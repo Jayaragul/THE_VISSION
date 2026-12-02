@@ -1,0 +1,41 @@
+name: Search discovery
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  schedule:
+    - cron: '47 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: search-discovery
+  cancel-in-progress: false
+jobs:
+  indexnow:
+    if: github.repository == 'Jayaragul/THE_VISSION' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .scratch/indexnow/state.json
+          key: indexnow-main-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-main-
+      - name: Notify search engines about changed pages
+        run: node tools/notify-search.mjs
+      - uses: actions/cache/save@v4
+        with:
+          path: .scratch/indexnow/state.json
+          key: indexnow-main-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: search-discovery-${{ github.run_id }}
+          path: .scratch/indexnow/report.json
+          retention-days: 14

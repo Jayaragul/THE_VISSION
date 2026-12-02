@@ -5,8 +5,8 @@ edits to configuration files, and they make the paper measurably better.
 
 Before anything else, two rules that are not negotiable:
 
-1. **Never hand-edit an HTML file.** Everything outside the table in the next section is
-   build output. The next run overwrites it and CI will fail your PR.
+1. **Edit source and rebuild reading-page HTML.** Owner verification files at the
+   repository root are an exception: preserve their supplied bytes exactly.
 2. **Never invent a fact.** Not a URL, a date, a prize figure, a publisher name. If you
    cannot open the page, it does not go in.
 
@@ -31,6 +31,14 @@ Anything not listed — `index.html`, `story/`, `edition/`, `assets/img/covers/`
 ---
 
 ## Good first contributions
+
+### Improve the AI briefing
+
+Useful reports include the missing story or wrong category, its primary source URL,
+publication date and why it matters to an AI engineer. Add parser, ranking and next-run
+regressions to `test/`; add newsroom eval cases to `evals/newsroom-cases.json`. Technical
+brief changes go in `input/technical-briefings.json` and need source review. Do not
+add a claim or availability label that the source does not support.
 
 ### Add a hackathon
 
