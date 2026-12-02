@@ -279,7 +279,7 @@ atomicWrite(
 // archive. At roughly a third of a megabyte a day, keeping them forever would add ~120MB a
 // year to a repository whose whole point is being cheap to clone. Two weeks is enough to
 // backfill a missed edition or debug a bad run.
-const RETAIN_DAYS = 14;
+const RETAIN_DAYS = readJSON(join(ROOT, 'input', 'retention.json')).windows.candidates;
 for (const f of readdirSync(outDir)) {
   if (!/^\d{4}-\d{2}-\d{2}\.json$/.test(f)) continue;
   const age = (Date.parse(date) - Date.parse(f.slice(0, 10))) / 86400000;

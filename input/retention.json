@@ -21,8 +21,10 @@
     "candidates": 7
   },
   "capacity": {
-    "$comment": "GitHub Pages publishes at most 1 GB. That ceiling is not a warning the platform gives you gradually — the deploy simply starts failing. tools/retention.mjs projects the crossing date from measured growth so it arrives as a scheduled decision instead of an outage. When usedPercent passes warnAtPercent, the migration in CLAUDE.md ('When the archive outgrows Pages') is the next move, and there is a year or more to make it.",
+    "$comment": "Measured archive/index growth projects a ten-year planning horizon. The warning threshold requests maintenance. The publish guard reserves headroom below the host limit.",
     "limitMB": 1024,
-    "warnAtPercent": 70
+    "warnAtPercent": 70,
+    "horizonYears": 10,
+    "blockAtPercent": 95
   }
 }

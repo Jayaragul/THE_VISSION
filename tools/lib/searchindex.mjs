@@ -278,3 +278,26 @@ function lowerBound(sorted, target) {
   }
   return lo;
 }
+
+// Partition by saved record year so a search never downloads the entire lifetime.
+export function writeYearSearchIndexes({ editions, digests, wireHistory, briefs = [] }, write) {
+  const years = [...new Set([...editions.map(doc => doc.edition.date.slice(0, 4)), ...digests.map(doc => doc.edition.date.slice(0, 4)), ...wireHistory.map(doc => doc.date.slice(0, 4)), ...briefs.map(doc => doc.date.slice(0, 4))])].sort().reverse();
+  const entries = [];
+  for (const year of years) {
+    const docs = collectDocs({
+      editions: editions.filter(doc => doc.edition.date.startsWith(year)),
+      digests: digests.filter(doc => doc.edition.date.startsWith(year)),
+      wireHistory: wireHistory.filter(doc => doc.date.startsWith(year)),
+    });
+    for (const brief of briefs.filter(doc => doc.date.startsWith(year))) docs.push({ id: brief.id, kind:'brief', title:brief.title, beat:brief.desk, date:brief.date, url:`brief/${brief.id}.html`, text:brief.summary, entities:[] });
+    const index = buildSearchIndex(docs);
+    const path = `generated/search/${year}.json`;
+    const json = JSON.stringify(index);
+    write(path, json);
+    if (year === years[0]) write('generated/search-index.json', json);
+    entries.push({ year, url:path, documents:docs.length });
+  }
+  const manifest = { schema_version:1, latest_year:years[0], years:entries };
+  write('generated/search-years.json', JSON.stringify(manifest, null, 2) + '\n');
+  return manifest;
+}

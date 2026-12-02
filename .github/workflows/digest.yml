@@ -40,7 +40,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: 'lts/*'
 
       - name: Tests and newsroom evaluations
         run: |
@@ -77,6 +77,12 @@ jobs:
 
       - name: Check reading pages and saved history
         run: node tools/check-site.mjs
+
+      - name: Validate feeds and publication capacity
+        run: |
+          set -euo pipefail
+          node tools/check-feeds.mjs
+          node tools/retention.mjs --check
 
       - name: Publish
         run: |

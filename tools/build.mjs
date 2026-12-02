@@ -18,10 +18,11 @@ import { renderCover } from './lib/cover.mjs';
 import { selectWireItems, wireBlock, wireItemsHTML, stalenessBanner, wirePath, snapshotWire, loadWireHistory } from './lib/wire.mjs';
 import * as R from './lib/render.mjs';
 import { collectThreads, collectOpenQuestions, collectCorrections, daysBetween } from './lib/continuity.mjs';
-import { collectDocs, buildSearchIndex } from './lib/searchindex.mjs';
+import { writeYearSearchIndexes } from './lib/searchindex.mjs';
 import { reviewedLeads } from './lib/news-quality.mjs';
 import { buildIntelligence, DESKS } from './lib/intelligence.mjs';
-import { collectHistory, renderHistory } from './lib/archive.mjs';
+import { collectHistory, writeHistoryPages } from './lib/archive.mjs';
+import { buildAgentFeeds } from './lib/agent-feeds.mjs';
 
 const ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -294,6 +295,7 @@ function writeCovers(editions) {
 // -------------------------------------------------------------- front page --
 
 function renderEditionPage(ctx, ed, { depth, canonical, isFront, prev, next }) {
+  ctx = { ...ctx, latestDate: ed.edition.date, generatedAt: ed.edition.generatedAt };
   const stories = [...ed.stories];
   const lead = stories.find((s) => s.prominence === 'lead') || stories[0];
   const briefs = stories.filter((s) => s.prominence === 'brief');
@@ -471,6 +473,7 @@ ${editionNav}
 // ------------------------------------------------------------ story pages ---
 
 function renderStoryPage(ctx, ed, story, { thread = null, answer = null } = {}) {
+  ctx = { ...ctx, latestDate: ed.edition.date, generatedAt: ed.edition.generatedAt };
   const depth = 1;
   const beat = beatMap.get(story.beat);
   const related = ed.stories
@@ -1168,6 +1171,7 @@ ${sources.map((s) => `<a class="source" href="${e(s.url)}" rel="noopener nofollo
 
 function renderDigestPage(ctx, digests, { index, isLatest }) {
   const digest = digests[index];
+  ctx = { ...ctx, latestDate: digest.edition.date, generatedAt: digest.edition.generatedAt };
   const depth = isLatest ? 0 : 1;
   const prev = digests[index + 1]?.edition.date;
   const next = digests[index - 1]?.edition.date;
@@ -1371,6 +1375,7 @@ ${nav}
 // this history exists at all: the wire itself keeps no record of its own past.
 function renderWirePage(ctx, history, { index }) {
   const snap = history[index];
+  ctx = { ...ctx, latestDate: snap.date, generatedAt: snap.harvestedAt };
   const depth = 1;
   const prev = history[index + 1]?.date;
   const next = history[index - 1]?.date;
@@ -1435,11 +1440,11 @@ function renderSearch(ctx) {
 <h1 class="editorsnote__title">Search the whole archive.</h1>
 <p class="editorsnote__body">Every published story, plus the ranked digest and the raw wire — each
 result labelled with which one it came from, since only the Edition is this paper's own reporting.
-Runs entirely in your browser against a single downloaded index — nothing is sent anywhere, and
-there is nothing to send it to.</p>
+Select a saved year to search its records. Search runs in your browser using one yearly index.</p>
 </div>
 </section>
 <section class="section" style="border-bottom:0">
+<label for="search-year">Saved year</label><select id="search-year" style="font:inherit;padding:10px;margin:0 0 18px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule)">${ctx.searchYears.map(year => `<option value="${year}">${year}</option>`).join('')}</select>
 <input type="search" id="search-input" class="search-input" placeholder="Search stories, digest and wire — try a company, model or topic…" autocomplete="off" aria-label="Search the archive">
 <p id="search-status" class="search-status" role="status"></p>
 <div id="search-results"></div>
@@ -1450,9 +1455,10 @@ there is nothing to send it to.</p>
   var input = document.getElementById('search-input');
   var status = document.getElementById('search-status');
   var results = document.getElementById('search-results');
-  var indexUrl = ${JSON.stringify(R.rel(0, 'generated/search-index.json'))};
+  var year = document.getElementById('search-year');
+  var version = 0;
   var beatLabels = ${JSON.stringify(Object.fromEntries(ctx.beats.map((b) => [b.id, b.label])))};
-  var kindLabels = { story: 'Edition', digest: 'Digest', wire: 'Wire' };
+  var kindLabels = { story: 'Edition', digest: 'Digest', wire: 'Wire', brief:'Technical brief' };
   // Generated from the same STOPWORDS set the build tokenizer uses, so this list at least
   // can never drift even though the two tokenizer FUNCTIONS are separate copies.
   var stopwords = ${JSON.stringify([...STOPWORDS])};
@@ -1607,20 +1613,23 @@ there is nothing to send it to.</p>
     debounceTimer = setTimeout(runSearch, 120);
   }
 
-  status.textContent = 'Loading the archive…';
-  fetch(indexUrl)
-    .then(function (r) { return r.json(); })
-    .then(function (json) {
-      idx = json;
-      runSearch();
-      input.addEventListener('input', debouncedSearch);
-      var params = new URLSearchParams(location.search);
-      var initial = params.get('q');
-      if (initial) { input.value = initial; runSearch(); }
-    })
-    .catch(function () {
-      status.textContent = 'Could not load the search index. Try the archive instead.';
-    });
+  function loadYear() {
+    var request = ++version;
+    idx = null;
+    results.innerHTML = '';
+    status.textContent = 'Loading ' + year.value + ' records…';
+    fetch('./generated/search/' + year.value + '.json')
+      .then(function (response) { if (!response.ok) throw new Error('Index unavailable'); return response.json(); })
+      .then(function (json) { if (request !== version) return; idx = json; runSearch(); })
+      .catch(function () { if (request === version) status.textContent = 'Could not load this year. Browse the dated archive or try again.'; });
+  }
+  var params = new URLSearchParams(location.search);
+  var selectedYear = params.get('year');
+  if (selectedYear && Array.from(year.options).some(function (option) { return option.value === selectedYear; })) year.value = selectedYear;
+  if (params.get('q')) input.value = params.get('q');
+  input.addEventListener('input', debouncedSearch);
+  year.addEventListener('change', loadYear);
+  loadYear();
 })();
 </script>`;
 
@@ -1990,7 +1999,7 @@ function renderRSS(editions) {
 <channel>
   <title>${escapeXML(site.name)}</title>
   <link>${escapeXML(site.baseUrl)}/</link>
-  <atom:link href="${escapeXML(site.baseUrl)}/rss.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="${escapeXML(site.baseUrl)}/feeds/editions.xml" rel="self" type="application/rss+xml"/>
   <description>${escapeXML(site.description)}</description>
   <language>${escapeXML(site.locale)}</language>
   <lastBuildDate>${new Date(editions[0].edition.generatedAt).toUTCString()}</lastBuildDate>
@@ -2004,6 +2013,7 @@ ${items}
 function renderSitemap(editions, entities, digests, wireHistory, weeklies) {
   const urls = [
     { loc: `${site.baseUrl}/`, priority: '1.0', freq: 'daily' },
+    { loc: `${site.baseUrl}/feeds.html`, priority: '0.6', freq: 'monthly' },
     { loc: `${site.baseUrl}/archive.html`, priority: '0.6', freq: 'daily' },
     { loc: `${site.baseUrl}/topics.html`, priority: '0.6', freq: 'daily' },
     { loc: `${site.baseUrl}/open-questions.html`, priority: '0.7', freq: 'daily' },
@@ -2176,6 +2186,8 @@ if (ctx.harvestedAt) {
   });
 }
 const wireHistory = loadWireHistory(OUT('generated', 'wire'));
+const searchManifest = writeYearSearchIndexes({ editions, digests, wireHistory, briefs: readJSON(OUT('input', 'technical-briefings.json')).briefs }, write);
+ctx.searchYears = searchManifest.years.map(entry => entry.year);
 
 // Covers first — pages reference them.
 const coverCount = writeCovers(editions);
@@ -2194,7 +2206,7 @@ write(
 );
 
 
-if (latestDigest) buildIntelligence(ctx, latestDigest, readJSON(OUT('input', 'technical-briefings.json')), write, readJSON(OUT('input', 'beats.json')).edition.lookbackHours);
+const intelligenceCards = latestDigest ? buildIntelligence(ctx, latestDigest, readJSON(OUT('input', 'technical-briefings.json')), write, readJSON(OUT('input', 'beats.json')).edition.lookbackHours) : [];
 
 // One page per edition — the archive, unchanged, never a front page again.
 editions.forEach((ed, i) => {
@@ -2300,8 +2312,8 @@ prune('weekly', '.html', new Set(weeklies.map((w) => `${w.week.date}.html`)));
 
 const history = collectHistory(editions, digests, wireHistory);
 const archivedBriefs = readJSON(OUT('input', 'technical-briefings.json')).briefs;
-write('archive.html', renderHistory(ctx, history, weeklies, archivedBriefs));
-write('generated/history.json', JSON.stringify({ dates: history, briefs: archivedBriefs.map(brief => ({ id: brief.id, date: brief.date, title: brief.title, href: `brief/${brief.id}.html` })) }, null, 2) + '\n');
+writeHistoryPages(ctx, history, weeklies, archivedBriefs, write);
+write('generated/history.json', JSON.stringify({ dates: history.map(({headlines, ...day}) => day), briefs: archivedBriefs.map(brief => ({ id: brief.id, date: brief.date, title: brief.title, href: `brief/${brief.id}.html` })) }, null, 2) + '\n');
 write('open-questions.html', renderOpenQuestions(ctx, openQuestions, editions));
 write('corrections.html', renderCorrections(ctx, corrections));
 write('topics.html', renderTopics(ctx, entities));
@@ -2312,76 +2324,11 @@ write('legal.html', renderLegal(ctx));
 write('terms.html', renderTerms(ctx));
 write('privacy.html', renderPrivacy(ctx));
 write('404.html', render404(ctx));
-write('rss.xml', renderRSS(editions));
+write('feeds/editions.xml', renderRSS(editions));
+buildAgentFeeds(ctx, intelligenceCards, history, write);
 write('sitemap.xml', renderSitemap(editions, entities, digests, wireHistory, weeklies));
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site.baseUrl}/sitemap.xml\n`);
 write('.nojekyll', '');
-
-// llms.txt (see llmstxt.org) — an orientation file for language models and agents, in the
-// same spirit as robots.txt for crawlers. Lists only endpoints that are actually real: this
-// is a static site with no server, so there is no query API, search endpoint or MCP server
-// to describe, however useful one might be. Regenerated on every build from the same
-// editions array everything else on the site uses, so the numbers here can't drift from
-// what's actually published the way a hand-maintained copy would.
-write(
-  'llms.txt',
-  `# ${site.name}
-
-> ${site.description}
-
-The current front page is assembled from publisher feeds by deterministic tools, without
-a model or API key. Headlines are publisher-written; some items include a short, attributed
-feed excerpt selected without rewriting. These are not independent fact checks. The 18
-archived AI-written editions were published before 12 September 2026; this branch does not
-write new ones. See /methodology.html for the precise limits of each tier.
-
-The site publishes at three trust levels, each with its own machine-readable data. Higher
-in this list means more checking stands behind it:
-
-1. **Edition** — the historical AI-written archive. Human-readable at
-   /edition/<date>.html, or as data at /generated/<date>.json (schema:
-   /schema/edition.schema.json). ${editions.length} editions published; latest is
-   ${latest.edition.date} (No. ${latest.edition.number}) at /generated/${latest.edition.date}.json.
-2. **Digest** — fresh headlines clustered and ranked by a deterministic program,
-   with occasional short publisher-feed excerpts and no model involved. /digest.html, or as data at /generated/digest/<date>.json (schema:
-   /schema/digest.schema.json).
-3. **Wire** — unedited headlines straight from publisher RSS feeds, refreshed independently
-   of the digest and historical edition archive.
-   Embedded on the front page; snapshots at /generated/wire/<date>.json.
-
-A fourth page, the **Weekly review** (/weekly.html), is not a peer of the three tiers above
-— it introduces no new reporting. Once a week it synthesises what the paper already
-published: which of its own declared threads moved, what it asked and has not yet answered,
-and what it corrected. No model runs it; data at /generated/weekly/<date>.json (schema:
-/schema/weekly.schema.json).
-
-## Data
-
-- /generated/index.json — manifest of every edition published: date, number, title, story/
-  source/primary counts, and the URL of that edition's own JSON. Start here.
-- /generated/<date>.json — one edition's full content: every story's headline, deck,
-  body, sources (with publisher and tier), confidence label and beat.
-- /rss.xml — edition headlines as RSS.
-- /sitemap.xml — every URL on the site.
-
-## Citing a story
-
-Each story's permalink (/story/<id>.html) never changes once published — the id in its URL
-is permanent, and the archive is a record rather than a live document. Cite the permalink,
-not the front page, since the front page's content changes daily. Each story page carries
-its own schema.org NewsArticle JSON-LD with full source citations.
-
-## Licence
-
-Content is CC BY-NC-ND 4.0 — see /legal.html. No derivatives means summarising or quoting
-with attribution is fine; republishing a rewritten version is not.
-
-## Source
-
-${site.social?.repo || 'See the repository linked from the site footer.'} — the pipeline,
-the editorial rules and the validator that gates every edition are all in the open.
-`
-);
 
 // Machine-readable manifest — this is the API for anything that wants the data.
 write(
@@ -2407,24 +2354,6 @@ write(
     null,
     2
   ) + '\n'
-);
-
-// Search index: a BM25F inverted index over every published story plus the digest and wire
-// tiers, deduplicated by source URL — see tools/lib/searchindex.mjs for why this is BM25 and
-// not a semantic layer, and for why deduplication matters (the same headline otherwise
-// resurfaces once per tier). search.html filters this client-side; nothing here talks to a
-// server, because there isn't one.
-//
-// Built from `digests` and `wireHistory` — the SAME already-loaded, already-windowed arrays
-// the digest and wire pages themselves render from — never from a fresh directory read.
-// All saved daily records are rendered and indexed together, including older dates.
-write(
-  'generated/search-index.json',
-  JSON.stringify(
-    buildSearchIndex(collectDocs({ editions, digests, wireHistory, digestPathFn: digestPath })),
-    null,
-    0
-  )
 );
 
 write('generated/latest.json', JSON.stringify(latest, null, 2) + '\n');

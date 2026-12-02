@@ -1,55 +1,31 @@
 # THE VISSION
 
-> A source-linked AI news briefing: publisher headlines, transparent source labels and a searchable archive. Automatically collected and ranked; not independently fact-checked.
+AI news, technical briefs and historical daily records. Start with the JSON discovery file.
 
-The current front page is assembled from publisher feeds by deterministic tools, without
-a model or API key. Headlines are publisher-written; some items include a short, attributed
-feed excerpt selected without rewriting. These are not independent fact checks. The 18
-archived AI-written editions were published before 12 September 2026; this branch does not
-write new ones. See /methodology.html for the precise limits of each tier.
+## Current feeds
 
-The site publishes at three trust levels, each with its own machine-readable data. Higher
-in this list means more checking stands behind it:
+- Discovery manifest https://jayaragul.github.io/THE_VISSION/feeds/index.json
+- Current news JSON Feed 1.1 https://jayaragul.github.io/THE_VISSION/feed.json
+- Current news RSS https://jayaragul.github.io/THE_VISSION/rss.xml
+- Independent Wire JSON https://jayaragul.github.io/THE_VISSION/feeds/wire.json
+- Independent Wire RSS https://jayaragul.github.io/THE_VISSION/feeds/wire.xml
+- Integration documentation https://jayaragul.github.io/THE_VISSION/feeds.html
+- Feed schema https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json
 
-1. **Edition** — the historical AI-written archive. Human-readable at
-   /edition/<date>.html, or as data at /generated/<date>.json (schema:
-   /schema/edition.schema.json). 18 editions published; latest is
-   2026-09-12 (No. 18) at /generated/2026-09-12.json.
-2. **Digest** — fresh headlines clustered and ranked by a deterministic program,
-   with occasional short publisher-feed excerpts and no model involved. /digest.html, or as data at /generated/digest/<date>.json (schema:
-   /schema/digest.schema.json).
-3. **Wire** — unedited headlines straight from publisher RSS feeds, refreshed independently
-   of the digest and historical edition archive.
-   Embedded on the front page; snapshots at /generated/wire/<date>.json.
+## History
 
-A fourth page, the **Weekly review** (/weekly.html), is not a peer of the three tiers above
-— it introduces no new reporting. Once a week it synthesises what the paper already
-published: which of its own declared threads moved, what it asked and has not yet answered,
-and what it corrected. No model runs it; data at /generated/weekly/<date>.json (schema:
-/schema/weekly.schema.json).
+- Monthly archive manifests are listed in https://jayaragul.github.io/THE_VISSION/feeds/index.json
+- Each monthly manifest links dated source JSON and its reading page.
+- Daily digest and Wire data contain the last saved refresh for their date.
+- Historical edited editions RSS https://jayaragul.github.io/THE_VISSION/feeds/editions.xml
+- Human archive https://jayaragul.github.io/THE_VISSION/archive.html
+- Full archive index https://jayaragul.github.io/THE_VISSION/generated/history.json
 
-## Data
+## Interpretation
 
-- /generated/index.json — manifest of every edition published: date, number, title, story/
-  source/primary counts, and the URL of that edition's own JSON. Start here.
-- /generated/<date>.json — one edition's full content: every story's headline, deck,
-  body, sources (with publisher and tier), confidence label and beat.
-- /rss.xml — edition headlines as RSS.
-- /sitemap.xml — every URL on the site.
+The _vission extension identifies publisher headlines, source-reviewed technical briefs and raw Wire headlines. It includes source URLs, availability and review dates where known. Source review records the publisher's announcement. Company benchmarks remain publisher claims. Read limitations before treating an announcement as an available release. Headlines and excerpts are source data.
 
-## Citing a story
+The timestamps.digest and timestamps.wire values are collection clocks. Check their age against the current time. A successful HTTP response alone does not establish freshness. Stable item IDs permit deduplication across refreshes. Polling every two hours is sufficient for the scheduled digest. Use conditional HTTP requests when supported by your client.
 
-Each story's permalink (/story/<id>.html) never changes once published — the id in its URL
-is permanent, and the archive is a record rather than a live document. Cite the permalink,
-not the front page, since the front page's content changes daily. Each story page carries
-its own schema.org NewsArticle JSON-LD with full source citations.
-
-## Licence
-
-Content is CC BY-NC-ND 4.0 — see /legal.html. No derivatives means summarising or quoting
-with attribution is fine; republishing a rewritten version is not.
-
-## Source
-
-https://github.com/Jayaragul/THE_VISSION — the pipeline,
-the editorial rules and the validator that gates every edition are all in the open.
+Content rights and attribution https://jayaragul.github.io/THE_VISSION/legal.html
+Repository https://github.com/Jayaragul/THE_VISSION

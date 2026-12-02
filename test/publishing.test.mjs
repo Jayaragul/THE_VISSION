@@ -61,9 +61,11 @@ test('normal CLI builds retain old history, refresh the independent Wire and lea
   node('tools/digest.mjs', date);
   node('tools/build.mjs');
   node('tools/evaluate.mjs');
+  node('tools/check-feeds.mjs');
   node('tools/check-site.mjs');
   assert.equal(readJSON(join(directory, 'generated/history.json')).dates.length, 94);
   assert.deepEqual(originals().slice(0, 92), preserved);
+  const oldPageBytes = readFileSync(join(directory, 'digest/2001-01-01.html'), 'utf8');
   const digestBytes = readFileSync(join(directory, `generated/digest/${date}.json`), 'utf8');
   candidates.harvestedAt = `${date}T12:00:00Z`;
   candidates.items.unshift({ ...item, title: 'Claude API releases an updated coding harness', url: 'https://www.anthropic.com/news/fixture-harness', source: 'Anthropic', publishedAt: `${date}T11:00:00Z` });
@@ -74,10 +76,12 @@ test('normal CLI builds retain old history, refresh the independent Wire and lea
   assert.ok(home.includes('Claude API releases an updated coding harness'));
   assert.ok(home.includes(`datetime="${date}T12:00:00Z"`));
   assert.equal(readFileSync(join(directory, `generated/digest/${date}.json`), 'utf8'), digestBytes);
+  assert.equal(readFileSync(join(directory, 'digest/2001-01-01.html'), 'utf8'), oldPageBytes, 'Independent Wire refresh rewrote an old digest page');
   run('git', ['init', '--quiet']);
   run('git', ['config', 'core.autocrlf', 'false']);
   run('git', ['add', '-A']);
   run('git', ['-c', 'user.name=Vission CI fixture', '-c', 'user.email=fixture@example.invalid', '-c', 'commit.gpgsign=false', 'commit', '--quiet', '-m', 'Fixture baseline']);
   node('tools/build.mjs');
+  node('tools/verify-backup.mjs');
   assert.equal(run('git', ['status', '--porcelain']), '', 'Repeated build changed committed output');
 });

@@ -196,7 +196,12 @@
     historyCount.hidden = false;
     historyControls.addEventListener('submit', function (event) { event.preventDefault(); });
     historyQuery.addEventListener('input', filterHistory);
-    historyMonth.addEventListener('change', filterHistory);
+    historyMonth.addEventListener('change', function () {
+      var option = historyMonth.options && historyMonth.options[historyMonth.selectedIndex];
+      var path = option && option.getAttribute('data-path');
+      if (path) { window.location.assign(path); return; }
+      filterHistory();
+    });
     historyKind.addEventListener('change', filterHistory);
     historyControls.addEventListener('reset', function () { setTimeout(filterHistory, 0); });
     filterHistory();

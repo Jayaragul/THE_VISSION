@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  THE VISSION — The daily record of artificial intelligence
+  Built by Jayaragul N · CBE Devs
+  https://github.com/Jayaragul/THE_VISSION
+
+  Every page here is build output. The source of truth is generated/*.json.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feeds and agents — THE VISSION</title>
+<meta name="description" content="RSS, JSON Feed and dated archives for people and AI agents.">
+<link rel="canonical" href="https://jayaragul.github.io/THE_VISSION/feeds.html">
+<meta name="generator" content="THE VISSION pipeline">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+
+<meta name="news_keywords" content="artificial intelligence">
+<meta property="og:locale" content="en">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE VISSION">
+<meta property="og:title" content="Feeds and agents — THE VISSION">
+<meta property="og:description" content="RSS, JSON Feed and dated archives for people and AI agents.">
+<meta property="og:url" content="https://jayaragul.github.io/THE_VISSION/feeds.html">
+<meta property="og:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Feeds and agents — THE VISSION">
+<meta name="twitter:description" content="RSS, JSON Feed and dated archives for people and AI agents.">
+<meta name="twitter:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg">
+
+<meta name="author" content="THE VISSION Desk — founded by Jayaragul N">
+<meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="./feed.json">
+<link rel="describedby" type="application/json" title="Feed discovery" href="./feeds/index.json">
+<link rel="alternate" type="application/rss+xml" title="THE VISSION" href="./rss.xml">
+<link rel="stylesheet" href="./assets/css/site.css">
+<link rel="stylesheet" href="./assets/css/intelligence.css">
+<script>try{var t=localStorage.getItem('tv-theme')||'dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"THE VISSION","url":"https://jayaragul.github.io/THE_VISSION/","description":"A source-linked AI news briefing: publisher headlines, transparent source labels and a searchable archive. Automatically collected and ranked; not independently fact-checked.","slogan":"The daily record of artificial intelligence","foundingDate":"2026","founder":{"@type":"Person","name":"Jayaragul N"},"copyrightHolder":{"@type":"Person","name":"Jayaragul N"},"logo":"https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg","sameAs":["https://github.com/Jayaragul/THE_VISSION"],"ethicsPolicy":"https://jayaragul.github.io/THE_VISSION/methodology.html","publishingPrinciples":"https://jayaragul.github.io/THE_VISSION/methodology.html"}</script>
+</head>
+<body class="intelligence">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="intel-header"><div class="intel-wrap"><div class="intel-header__top"><a class="intel-community" href="https://github.com/Jayaragul/THE_VISSION">CBE DEVS <span>/ INTELLIGENCE</span></a><div class="intel-header__actions"><a href="search.html">Search archive</a><button type="button" data-theme-toggle aria-label="Switch color theme">Light</button></div></div><div class="intel-brand"><a href="index.html">THE VISSION<span>.</span></a><p>Understand AI.<br>Build what comes next.</p></div><nav class="intel-nav" aria-label="Primary"><a href="index.html">Today</a><a href="models.html">Models</a><a href="research.html">Research</a><a href="agents.html">Agents</a><a href="devtools.html">Dev Tools</a><a href="compute.html">Compute</a><a href="github.html">GitHub Radar</a><a href="news.html">All news</a><a href="index.html#wire">Wire</a><a href="archive.html">Archive</a></nav></div></header>
+<main id="main">
+<div class="intel-wrap"> <div class="intel-page-title"><p class="intel-eyebrow">Feeds and integration</p><h1>Read Vission your way</h1><p>Subscribe in a reader, fetch current news from an agent, or explore the dated source records.</p></div>
+<section class="intel-section"><h2>Current news</h2><div class="intel-resource-links"><a href="feed.json">JSON Feed</a><a href="rss.xml">RSS</a><a href="feeds/wire.json">Wire JSON</a><a href="feeds/wire.xml">Wire RSS</a></div></section>
+<section class="intel-section"><h2>For agents and developers</h2><p class="intel-method-note">Start with the discovery manifest. Item IDs remain stable across refreshes. Source links, publication times, availability and claim limitations travel with the news. These public files require no API key.</p><div class="intel-resource-links"><a href="feeds/index.json">Discovery manifest</a><a href="schema/news-feed.schema.json">Feed schema</a><a href="llms.txt">Agent reading guide</a></div><pre class="feed-example"><code>const feed = await fetch('https://jayaragul.github.io/THE_VISSION/feed.json').then(r =&gt; r.json());
+for (const item of feed.items) {
+  console.log(item.title, item.url, item._vission.sources);
+}</code></pre></section>
+<section class="intel-section"><h2>History and freshness</h2><p class="intel-method-note">The discovery manifest lists one file per archived month. Each points to the daily JSON records and reading pages. Digest and Wire timestamps are independent. Compare their age with the current time before presenting a feed as current.</p><div class="intel-resource-links"><a href="archive.html">Browse the archive</a><a href="feeds/editions.xml">Historical editions RSS</a></div></section></div>
+</main>
+<footer class="intel-footer"><div class="intel-wrap"><div class="intel-footer__top"><a class="intel-footer__brand" href="index.html">THE VISSION.</a><p>AI research, engineering and open-source intelligence.<br>An open project by CBE Devs.</p></div><nav aria-label="Publication"><a href="archive.html">Archive</a><a href="digest.html">Full digest</a><a href="methodology.html">How we select stories</a><a href="hackathons.html">Opportunities</a><a href="feeds.html">Feeds &amp; agents</a><a href="generated/intelligence.json">Open data</a><a href="privacy.html">Privacy</a><a href="https://github.com/Jayaragul/THE_VISSION">Source code</a></nav><p class="intel-footer__legal">© Jayaragul N · Source-reviewed briefs and attributed publisher reports · <a href="legal.html">Rights and licensing</a></p></div></footer>
+<script src="./assets/js/app.js" defer></script>
+</body>
+</html>

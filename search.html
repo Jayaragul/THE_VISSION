@@ -35,6 +35,8 @@
 <meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="./feed.json">
+<link rel="describedby" type="application/json" title="Feed discovery" href="./feeds/index.json">
 <link rel="alternate" type="application/rss+xml" title="THE VISSION" href="./rss.xml">
 <link rel="stylesheet" href="./assets/css/site.css">
 <script>try{var t=localStorage.getItem('tv-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -80,11 +82,11 @@
 <h1 class="editorsnote__title">Search the whole archive.</h1>
 <p class="editorsnote__body">Every published story, plus the ranked digest and the raw wire — each
 result labelled with which one it came from, since only the Edition is this paper's own reporting.
-Runs entirely in your browser against a single downloaded index — nothing is sent anywhere, and
-there is nothing to send it to.</p>
+Select a saved year to search its records. Search runs in your browser using one yearly index.</p>
 </div>
 </section>
 <section class="section" style="border-bottom:0">
+<label for="search-year">Saved year</label><select id="search-year" style="font:inherit;padding:10px;margin:0 0 18px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule)"><option value="2026">2026</option></select>
 <input type="search" id="search-input" class="search-input" placeholder="Search stories, digest and wire — try a company, model or topic…" autocomplete="off" aria-label="Search the archive">
 <p id="search-status" class="search-status" role="status"></p>
 <div id="search-results"></div>
@@ -95,9 +97,10 @@ there is nothing to send it to.</p>
   var input = document.getElementById('search-input');
   var status = document.getElementById('search-status');
   var results = document.getElementById('search-results');
-  var indexUrl = "./generated/search-index.json";
+  var year = document.getElementById('search-year');
+  var version = 0;
   var beatLabels = {"models":"Models","research":"Research","business":"Business","policy":"Policy","infrastructure":"Infrastructure","society":"Society","india":"India","agents":"Agents","devtools":"Dev Tools"};
-  var kindLabels = { story: 'Edition', digest: 'Digest', wire: 'Wire' };
+  var kindLabels = { story: 'Edition', digest: 'Digest', wire: 'Wire', brief:'Technical brief' };
   // Generated from the same STOPWORDS set the build tokenizer uses, so this list at least
   // can never drift even though the two tokenizer FUNCTIONS are separate copies.
   var stopwords = ["the","a","an","and","or","of","to","in","on","for","with","at","by","from","as","is","are","was","were","be","been","it","its","that","this"];
@@ -252,20 +255,23 @@ there is nothing to send it to.</p>
     debounceTimer = setTimeout(runSearch, 120);
   }
 
-  status.textContent = 'Loading the archive…';
-  fetch(indexUrl)
-    .then(function (r) { return r.json(); })
-    .then(function (json) {
-      idx = json;
-      runSearch();
-      input.addEventListener('input', debouncedSearch);
-      var params = new URLSearchParams(location.search);
-      var initial = params.get('q');
-      if (initial) { input.value = initial; runSearch(); }
-    })
-    .catch(function () {
-      status.textContent = 'Could not load the search index. Try the archive instead.';
-    });
+  function loadYear() {
+    var request = ++version;
+    idx = null;
+    results.innerHTML = '';
+    status.textContent = 'Loading ' + year.value + ' records…';
+    fetch('./generated/search/' + year.value + '.json')
+      .then(function (response) { if (!response.ok) throw new Error('Index unavailable'); return response.json(); })
+      .then(function (json) { if (request !== version) return; idx = json; runSearch(); })
+      .catch(function () { if (request === version) status.textContent = 'Could not load this year. Browse the dated archive or try again.'; });
+  }
+  var params = new URLSearchParams(location.search);
+  var selectedYear = params.get('year');
+  if (selectedYear && Array.from(year.options).some(function (option) { return option.value === selectedYear; })) year.value = selectedYear;
+  if (params.get('q')) input.value = params.get('q');
+  input.addEventListener('input', debouncedSearch);
+  year.addEventListener('change', loadYear);
+  loadYear();
 })();
 </script>
 </main>

@@ -42,7 +42,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: 'lts/*'
 
       # Walks every source URL the paper has ever cited. Never fails the job: a publisher
       # having a bad afternoon is not a reason to go red, and the ledger records repeat
@@ -58,6 +58,8 @@ jobs:
           set -euo pipefail
           node tools/build.mjs
           node tools/validate.mjs
+          node tools/check-site.mjs
+          node tools/check-feeds.mjs
 
       - name: Commit the ledger
         run: |
@@ -78,6 +80,7 @@ jobs:
       - name: Raise an issue if the archive needs attention
         if: always()
         env:
+          MAINTENANCE_STATUS: ${{ job.status }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -162,6 +165,19 @@ jobs:
           incident. Run \`node tools/retention.mjs\` for the projected crossing date."
           fi
 
+          HORIZON_FITS="$(node tools/retention.mjs --json | node -e "let text='';process.stdin.on('data',chunk=>text+=chunk).on('end',()=>console.log(JSON.parse(text).horizonFits))")"
+          if [ "$HORIZON_FITS" != "true" ]; then
+            NEED=1
+            BODY="${BODY}
+
+          The measured ten-year storage projection exceeds the configured hosting budget. Run node tools/retention.mjs and plan archive storage migration."
+          fi
+          if [ "$MAINTENANCE_STATUS" != "success" ]; then
+            NEED=1
+            BODY="${BODY}
+
+          Maintenance failed before all checks completed. Inspect the linked run."
+          fi
           if [ "$NEED" -eq 0 ]; then
             echo "Archive healthy: ${ROT} dead links, ${PCT}% of ceiling, every feed answering."
             exit 0

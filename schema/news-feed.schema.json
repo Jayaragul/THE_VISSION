@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vission JSON Feed 1.1",
+  "type": "object",
+  "required": ["version", "title", "home_page_url", "feed_url", "_vission", "items"],
+  "properties": {
+    "version": {"type":"string","enum":["https://jsonfeed.org/version/1.1"]},
+    "title": {"type":"string","minLength":1},
+    "home_page_url": {"type":"string","format":"uri","pattern":"^https://"},
+    "feed_url": {"type":"string","format":"uri","pattern":"^https://"},
+    "_vission": {"type":"object","required":["schema_version","updated_at"],"properties":{"schema_version":{"type":"integer","enum":[1]},"updated_at":{"type":"string","format":"date-time"}}},
+    "items": {"type":"array","items":{"type":"object","required":["id","url","external_url","title","content_text","_vission"],"properties":{
+      "id":{"type":"string","minLength":1},"url":{"type":"string","format":"uri","pattern":"^https://"},"external_url":{"type":"string","format":"uri","pattern":"^https://"},"title":{"type":"string","minLength":1},"content_text":{"type":"string","minLength":1},"date_published":{"type":"string","format":"date-time"},
+      "_vission":{"type":"object","required":["schema_version","kind","sources","independently_fact_checked"],"properties":{"schema_version":{"type":"integer","enum":[1]},"kind":{"type":"string","enum":["technical_brief","publisher_headline","wire_headline"]},"sources":{"type":"array","minItems":1,"items":{"type":"object","required":["url","publisher"],"properties":{"url":{"type":"string","format":"uri","pattern":"^https://"},"publisher":{"type":"string","minLength":1}}}},"independently_fact_checked":{"type":"boolean"}}}
+    }}}
+  }
+}

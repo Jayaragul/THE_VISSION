@@ -66,8 +66,8 @@ as published, per rule 3.
 Dependabot checks GitHub Actions weekly and proposes grouped update pull requests.
 Updates need review and merge; this configuration does not automatically deploy untested
 workflow changes. Verify runs on pull requests, main pushes, manual requests and weekly,
-testing Node 22, Node 24 and the latest LTS runtime. The LTS entry is a compatibility
-probe; publishing remains on its explicit Node version until an upgrade is reviewed.
+testing current and previous LTS runtimes. Publishing uses the current LTS and runs the
+same regression gates before publication.
 
 Run locally:
 
@@ -97,3 +97,43 @@ and [Dependabot updates](https://docs.github.com/en/code-security/how-tos/secure
 
 Local checks do not prove that GitHub permissions, secrets or deployments are configured.
 Changes must reach the default branch before their schedules and update checks activate.
+
+
+## Long-term operating controls added in December 2026
+
+Current news RSS and JSON Feed are built from the current briefing. The independent Wire
+has its own feeds and collection clock. Discovery and monthly archive manifests live under
+`feeds/`. Feed schemas and source/availability fields are checked before publication.
+
+Archive browsing is split by month, and search indexes are split by saved year. Historical
+source JSON remains permanent. Archived digest and Wire pages use their own snapshot clocks,
+so an unrelated refresh does not rewrite their metadata. A synthetic ten-year regression
+checks that archive pages and individual search downloads stay bounded.
+
+`node tools/retention.mjs` measures daily archive and shared-index growth. The ten-year
+projection uses the greater of lifetime average, recent 30-date average and the latest daily
+size. Frozen illustrated editions are fixed cost. Capacity warnings request planning, and
+a guard blocks a publish at 95% of the configured hosting budget while preserving the last
+deployment. Future content volume and hosting limits can change the projection.
+
+Publishing uses the current LTS runtime. Verify tests current and previous LTS versions,
+including feed contracts and backup recovery. Dependabot remains responsible for proposing
+Actions updates. Those pull requests still require review.
+
+The monthly Backup and restore workflow creates a portable repository archive, records its
+SHA-256 checksum, restores it into an isolated directory, rebuilds the site, and checks saved
+JSON records. Verified backup artifacts are retained for 90 days. An owner should also copy
+backups to storage outside the GitHub account, since the repository, workflows and artifacts
+share a provider and account.
+
+Live feed health runs every four hours and reports unavailable endpoints or clocks older
+than twelve hours. A GitHub-wide outage can prevent the monitor itself from running. An
+external monitor remains an owner-operated dependency for independent outage detection.
+
+To check a downloaded backup locally, run
+
+`node tools/verify-backup.mjs --archive /absolute/path/vission-backup.tar.gz --checksum /absolute/path/vission-backup.sha256`.
+
+The source-controlled site, explicit clocks, bounded downloads and tested recovery reduce
+failure modes. Maintaining the hosting account, upstream sources and update reviews remains
+necessary over a ten-year lifetime.

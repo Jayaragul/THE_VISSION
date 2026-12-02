@@ -66,6 +66,8 @@ ${opts.keywords?.length ? `<meta name="keywords" content="${e(opts.keywords.slic
 <meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${r('assets/img/favicon.svg')}" type="image/svg+xml">
+<link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="${r('feed.json')}">
+<link rel="describedby" type="application/json" title="Feed discovery" href="${r('feeds/index.json')}">
 <link rel="alternate" type="application/rss+xml" title="${e(site.name)}" href="${r('rss.xml')}">
 <link rel="stylesheet" href="${r('assets/css/site.css')}">${opts.intelligence ? `\n<link rel="stylesheet" href="${r('assets/css/intelligence.css')}">` : ''}
 <script>try{var t=localStorage.getItem('tv-theme')${opts.intelligence ? "||'dark'" : ''};if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>

@@ -1,0 +1,48 @@
+name: Backup and restore
+on:
+  schedule:
+    - cron: '37 3 2 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: backup
+  cancel-in-progress: false
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - name: Create portable backup
+        run: |
+          set -euo pipefail
+          git archive --format=tar.gz --output "$RUNNER_TEMP/vission-backup.tar.gz" HEAD
+          cd "$RUNNER_TEMP"
+          sha256sum vission-backup.tar.gz > vission-backup.sha256
+      - name: Restore and rebuild the backup
+        run: node tools/verify-backup.mjs --archive "$RUNNER_TEMP/vission-backup.tar.gz" --checksum "$RUNNER_TEMP/vission-backup.sha256"
+      - name: Retain verified backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: vission-backup-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/vission-backup.tar.gz
+            ${{ runner.temp }}/vission-backup.sha256
+          retention-days: 90
+          if-no-files-found: error
+      - name: Report backup failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          gh label create backup-failure --color b60205 --description "Backup or restore check failed" --force
+          NUMBER="$(gh issue list --state open --label backup-failure --json number --jq '.[0].number')"
+          BODY="The monthly backup or restore check failed. Inspect the run and retry after repair. ${RUN_URL}"
+          if [ -n "$NUMBER" ]; then gh issue edit "$NUMBER" --body "$BODY"; else gh issue create --title "Backup restore needs attention" --label backup-failure --body "$BODY"; fi

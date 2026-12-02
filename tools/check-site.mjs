@@ -13,7 +13,8 @@ const read = path => readFileSync(join(root, path), 'utf8');
 const datedFiles = path => readdirSync(join(root, path)).filter(file => /^\d{4}-\d{2}-\d{2}\.json$/.test(file));
 const briefings = readJSON(join(root, 'input/technical-briefings.json'));
 validateBriefings(briefings);
-const pages = ['index.html', 'archive.html', 'news.html', 'github.html', ...DESKS.map(desk => `${desk.id}.html`), ...briefings.briefs.map(brief => `brief/${brief.id}.html`)];
+const archivePages = readdirSync(join(root,'archive')).filter(file=>file.endsWith('.html')).map(file=>'archive/'+file);
+const pages = ['index.html', 'archive.html', 'feeds.html', 'news.html', 'github.html', ...archivePages, ...DESKS.map(desk => `${desk.id}.html`), ...briefings.briefs.map(brief => `brief/${brief.id}.html`)];
 for (const file of pages) {
   const html = read(file);
   assert.ok(html.includes('<main id="main">'), `Missing reading surface in ${file}`);
@@ -30,13 +31,14 @@ const history = readJSON(join(root, 'generated/history.json')).dates;
 const savedDates = [...new Set(['generated', 'generated/digest', 'generated/wire'].flatMap(dir => datedFiles(dir).map(file => file.slice(0, 10))))].sort().reverse();
 assert.deepEqual(history.map(day => day.date), savedDates, 'Archive omits a saved date');
 const archive = read('archive.html');
-for (const brief of briefings.briefs) assert.ok(archive.includes(`href="brief/${brief.id}.html"`), `Archived technical brief is unlinked: ${brief.id}`);
+for (const brief of briefings.briefs) assert.ok(read('archive/' + brief.date.slice(0,7) + '.html').includes(`href="../brief/${brief.id}.html"`), `Archived technical brief is unlinked: ${brief.id}`);
 for (const day of history) {
-  assert.ok(archive.includes(`id="day-${day.date}"`), `Archive row missing for ${day.date}`);
+  const month = read('archive/' + day.date.slice(0,7) + '.html');
+  assert.ok(month.includes(`id="day-${day.date}"`), `Archive row missing for ${day.date}`);
   for (const record of day.records) {
     assert.ok(existsSync(join(root, record.href)), `Missing saved reading page ${record.href}`);
     assert.ok(existsSync(join(root, record.data)), `Missing original data ${record.data}`);
-    assert.ok(archive.includes(`href="${record.href}"`), `Unlinked archive record ${record.href}`);
+    assert.ok(month.includes(`href="../${record.href}"`), `Unlinked archive record ${record.href}`);
   }
 }
 const home = read('index.html');

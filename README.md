@@ -36,6 +36,27 @@ that only ran when the pipeline *succeeded*. See the postmortem in
 anyone who wants to run it with their own key, on their own schedule. This branch does not
 depend on it existing at all.
 
+## Agent feeds and long-term operation
+
+- Current JSON Feed — [feed.json](https://jayaragul.github.io/THE_VISSION/feed.json)
+- Current RSS — [rss.xml](https://jayaragul.github.io/THE_VISSION/rss.xml)
+- Discovery and monthly history — [feeds/index.json](https://jayaragul.github.io/THE_VISSION/feeds/index.json)
+- Integration guide — [feeds.html](https://jayaragul.github.io/THE_VISSION/feeds.html)
+
+Item IDs deduplicate refreshes. Source links, availability, review dates, limitations and
+independent Digest/Wire clocks are carried in the JSON Feed extension. Historical edition
+RSS remains at `feeds/editions.xml`.
+
+Archive reading pages are partitioned by month. Search downloads are partitioned by saved
+year, with the current year at the compatible `generated/search-index.json` alias. Every
+saved date and its original JSON remains accessible.
+
+CI validates feed contracts, runs a synthetic ten-year archive/search regression, and
+restores and rebuilds a Git archive. Monthly verified backups retain SHA-256 checksums and
+90-day artifacts. A four-hour live-health workflow checks publication clocks and endpoints.
+Capacity reports use measured archive/index growth and a ten-year horizon. See
+[RELIABILITY.md](RELIABILITY.md) for recovery, platform dependencies and owner responsibilities.
+
 ## Checks and saved history
 
 Run `node --test`, `node tools/evaluate.mjs`, `node tools/build.mjs` and

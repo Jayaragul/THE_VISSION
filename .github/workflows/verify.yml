@@ -24,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: ['22', '24', 'lts/*']
+        node: ['lts/*', 'lts/-1']
     steps:
       - uses: actions/checkout@v4
 
@@ -55,6 +55,16 @@ jobs:
 
       - name: Check reading pages and saved history
         run: node tools/check-site.mjs
+
+      - name: Validate feeds and publication capacity
+        run: |
+          set -euo pipefail
+          node tools/check-feeds.mjs
+          node tools/retention.mjs --check
+
+      - name: Exercise backup recovery
+        if: matrix.node == 'lts/*'
+        run: node tools/verify-backup.mjs
 
       - name: Assert the site matches the data
         run: |

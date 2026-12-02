@@ -1,0 +1,33 @@
+name: Live feed health
+on:
+  schedule:
+    - cron: '41 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: live-health
+  cancel-in-progress: false
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - name: Check live publication and freshness
+        run: node tools/check-live.mjs
+      - name: Report publication failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          gh label create publication-health --color b60205 --description "Live feed freshness or endpoint check failed" --force
+          NUMBER="$(gh issue list --state open --label publication-health --json number --jq '.[0].number')"
+          BODY="A live feed endpoint or its publication clock failed the health check. ${RUN_URL}"
+          if [ -n "$NUMBER" ]; then gh issue edit "$NUMBER" --body "$BODY"; else gh issue create --title "Live publication needs attention" --label publication-health --body "$BODY"; fi
