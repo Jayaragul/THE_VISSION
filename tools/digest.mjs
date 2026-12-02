@@ -160,7 +160,7 @@ const byBeat = new Map(beats.map((b) => [b.id, []]));
 const publisherSlots = new Map();
 for (const entry of scored.sort((a, b) => b.score - a.score)) {
   const bucket = byBeat.get(entry.cluster.beat);
-  const representative = entry.cluster.items.find(i => i.citable !== false);
+  const representative = [...entry.cluster.items].filter(i => i.citable !== false).sort((a,b) => a.tier - b.tier || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0))[0];
   const group = publisherGroup(representative);
   const used = publisherSlots.get(group) || 0;
   if (bucket && bucket.length < selectionCap.get(entry.cluster.beat) && used < 5) {
@@ -222,6 +222,10 @@ const items = selected.map(({ cluster, score, confidence }) => {
     slug,
     beat: cluster.beat,
     title: best.title,
+    ...(bySourceQuality.find(source => source.repository)?.repository ? { repository: bySourceQuality.find(source => source.repository).repository } : {}),
+    ...(bySourceQuality.find(source => source.authors?.length)?.authors ? { authors: bySourceQuality.find(source => source.authors?.length).authors } : {}),
+    ...(best.project ? { project: best.project } : {}),
+    ...(best.sourceKind ? { sourceKind: best.sourceKind } : {}),
     ...(excerpt ? { excerpt } : {}),
     publishedAt: best.publishedAt || undefined,
     confidence,

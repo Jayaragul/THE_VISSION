@@ -36,6 +36,40 @@ that only ran when the pipeline *succeeded*. See the postmortem in
 anyone who wants to run it with their own key, on their own schedule. This branch does not
 depend on it existing at all.
 
+## Checks and saved history
+
+Run `node --test`, `node tools/evaluate.mjs`, `node tools/build.mjs` and
+`node tools/check-site.mjs` before publishing. The eval cases live in
+`evals/newsroom-cases.json` and cover relevance, technical priority, event grouping,
+freshness and availability labels. The publishing integration test runs the real CLI
+in a temporary Git repository. It checks old archive dates, independent Wire updates
+and byte-identical rebuilds with a clean working tree.
+
+Verify, Digest and Wire workflows run these checks. Scheduled publishing stops on a
+failed test or eval. Feed collection retains its existing degraded-source behavior.
+
+The archive supports headline search, month filters and record-type filters. All saved
+edition, digest and Wire JSON records have reading pages and original-data links.
+Daily digest and Wire records retain the last saved refresh for each date. The archive
+index is available at `generated/history.json`.
+
+## Developer intelligence — 2 December 2026
+
+The current homepage is a compact daily briefing for builders. Dedicated Models,
+Research, Agents, Dev Tools, Compute and GitHub Radar pages provide the full reading
+experience. The all-news page supports search, topic filtering and newest-first sorting.
+
+Official feeds and selected GitHub release feeds supply the automated digest. A separate
+versioned input, `input/technical-briefings.json`, supplies source-reviewed technical
+cards with linked facts, availability status, practical context and limitations. These
+briefs require editorial source review when added or updated. They expire from the
+current view after 72 hours. The build validates their fields and source links.
+
+Ranking starts with developer relevance 25%, technical significance 25%, recency 20%,
+source reliability 15%, novelty 10% and community interest 5%. The signals are deterministic
+proxies. Community interest uses publisher coverage. The methodology page documents these
+limits. `generated/intelligence.json` exposes the resulting source-linked cards.
+
 ## News quality update — 23 October 2026
 
 The digest now enforces a 48-hour news window, caps publisher groups, labels preprints and company claims, and collects directly from Anthropic and METR. A separate, expiring source-review briefing highlights important additions without claiming independent fact-check certification. See [NEWS-QUALITY.md](NEWS-QUALITY.md) for the controls and their limits.
@@ -99,7 +133,7 @@ None depends on the others being up — that independence is the entire point (s
 | --- | --- | --- | --- |
 | What it is | Raw headlines, straight from ~30 public feeds | Publisher headlines clustered and ranked, with occasional short feed excerpts — no model-written prose | Researched, model-written stories — 18 of them, 17 Aug – 12 Sep 2026 |
 | Needs an API key? | No | No | Yes — and only on `editorial-ai`, not this branch |
-| Refreshes | Every 6 hours | 3× a day | Never again, on this branch |
+| Refreshes | Every 6 hours | Every 2 hours | Never again, on this branch |
 | Where it lives now | Embedded at the bottom of the front page | **The front page itself**, and [digest.html](https://jayaragul.github.io/THE_VISSION/digest.html) | [archive.html](https://jayaragul.github.io/THE_VISSION/archive.html), unchanged |
 | Verified? | No — publisher-attributed, unverified | No — multiple-publisher coverage is labeled as coverage, never fact-check certification | Yes — every claim was traced to a primary source before it ran |
 | Its history | `generated/wire/<date>.json` → [wire/&lt;date&gt;.html](https://jayaragul.github.io/THE_VISSION/) | `generated/digest/<date>.json` → [digest/&lt;date&gt;.html](https://jayaragul.github.io/THE_VISSION/digest.html) | `generated/<date>.json` → [edition/&lt;date&gt;.html](https://jayaragul.github.io/THE_VISSION/) |
@@ -167,7 +201,7 @@ follow its own README, and bring your own `GEMINI_API_KEY`.
 | Workflow | Schedule | Needs a key? |
 | --- | --- | --- |
 | `wire.yml` | every 6h | **no** |
-| `digest.yml` | 3×/day | **no** |
+| `digest.yml` | Every 2 hours | **no** |
 | `verify.yml` | every push | no |
 
 Just set **Settings → Pages → Source** to *Deploy from a branch*, `main`, `/ (root)` — no

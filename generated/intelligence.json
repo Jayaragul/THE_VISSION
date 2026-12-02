@@ -1,0 +1,1811 @@
+{
+  "generatedAt": "2026-12-02T12:19:47.622Z",
+  "lookbackHours": 72,
+  "items": [
+    {
+      "id": "amazon-ergo",
+      "title": "Amazon’s trillion-parameter bet on open weights",
+      "summary": "Amazon’s mixture-of-experts model targets coding and long-running agent workflows. Its weights are available for deployment and customization.",
+      "desk": "models",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.886,
+      "sources": [
+        {
+          "title": "Amazon’s trillion-parameter bet on open weights",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "tier": 2
+        },
+        {
+          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "tier": 2
+        },
+        {
+          "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock AgentCore runtime adds x86 support",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "amazon-ergo",
+        "match": [
+          "ergo"
+        ],
+        "title": "Amazon’s trillion-parameter bet on open weights",
+        "publisher": "Amazon",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "date": "2026-12-01",
+        "desk": "models",
+        "status": "Weights released",
+        "summary": "Amazon’s mixture-of-experts model targets coding and long-running agent workflows. Its weights are available for deployment and customization.",
+        "why": "Teams can evaluate and customize a large coding model while choosing their own serving infrastructure.",
+        "limitations": "The 2,200-token/s Turbo mode is a limited preview on Trainium3SR. Published performance figures are Amazon’s measurements.",
+        "local": "All model weights still need memory. The 55B active count describes computation per token. At four bits, 1.1T parameters alone take about 512 GiB before runtime overhead.",
+        "facts": [
+          {
+            "label": "Total parameters",
+            "value": "1.1T",
+            "source": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          {
+            "label": "Active per token",
+            "value": "55B",
+            "source": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          {
+            "label": "Context window",
+            "value": "1M tokens",
+            "source": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens",
+            "source": "https://www.aboutamazon.com/amazon-ergo"
+          }
+        ],
+        "links": [
+          [
+            "Model weights",
+            "https://huggingface.co/Amazon-FMR/Ergo"
+          ],
+          [
+            "Technical announcement",
+            "https://www.aboutamazon.com/amazon-ergo"
+          ]
+        ],
+        "architecture": "Mixture of experts",
+        "parametersBillions": 1100,
+        "activeBillions": 55,
+        "license": "Amazon Ergo Open Weight License",
+        "reviewedAt": "2026-12-02T11:42:58Z",
+        "model": "Amazon Ergo"
+      },
+      "href": "brief/amazon-ergo.html"
+    },
+    {
+      "id": "2026-12-02-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in",
+      "slug": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in",
+      "beat": "agents",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "confidence": "confirmed",
+      "score": 0.864,
+      "sources": [
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "tier": 1
+        },
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "publisher": "Ai2",
+          "url": "https://allenai.org/blog/dr-tulu2",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "id": "2026-12-02-agentic-harness-for-drone-command-and-control",
+      "slug": "agentic-harness-for-drone-command-and-control",
+      "beat": "research",
+      "title": "Agentic Harness for Drone Command and Control",
+      "sourceKind": "paper",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.821,
+      "sources": [
+        {
+          "title": "Agentic Harness for Drone Command and Control",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2601.15486",
+          "tier": 1
+        },
+        {
+          "title": "PARSEC: An Agentic Harness for Air Traffic Control",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.00879",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2601.15486"
+    },
+    {
+      "id": "2026-12-02-inference-time-search-using-side-information-for-diffusion-b",
+      "slug": "inference-time-search-using-side-information-for-diffusion-b",
+      "beat": "research",
+      "title": "Inference-Time Search Using Side Information for Diffusion-Based Image Reconstruction",
+      "sourceKind": "paper",
+      "excerpt": "However, existing approaches typically overlook side information that could significantly improve reconstruction quality, especially in severely ill-posed settings.",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.821,
+      "sources": [
+        {
+          "title": "Inference-Time Search Using Side Information for Diffusion-Based Image Reconstruction",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2510.03352",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "However, existing approaches typically overlook side information that could significantly improve reconstruction quality, especially in severely ill-posed settings.",
+      "href": "https://arxiv.org/abs/2510.03352"
+    },
+    {
+      "id": "2026-12-02-mergevla-cross-skill-model-merging-toward-a-generalist-visio",
+      "slug": "mergevla-cross-skill-model-merging-toward-a-generalist-visio",
+      "beat": "research",
+      "title": "MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent",
+      "sourceKind": "paper",
+      "excerpt": "18810v3 Announce Type: replace Abstract: Recent Vision-Language-Action (VLA) models reformulate vision-language models by tuning them with millions of robotic demonstrations.",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.821,
+      "sources": [
+        {
+          "title": "MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2511.18810",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "18810v3 Announce Type: replace Abstract: Recent Vision-Language-Action (VLA) models reformulate vision-language models by tuning them with millions of robotic demonstrations.",
+      "href": "https://arxiv.org/abs/2511.18810"
+    },
+    {
+      "id": "2026-12-02-sok-the-anatomy-of-healthcare-ai-security-and-privacy-resear",
+      "slug": "sok-the-anatomy-of-healthcare-ai-security-and-privacy-resear",
+      "beat": "research",
+      "title": "SoK: The Anatomy of Healthcare AI Security and Privacy Research - Understanding Threat Taxonomy and Domain Particularities for AI in Healthcare",
+      "sourceKind": "paper",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.821,
+      "sources": [
+        {
+          "title": "SoK: The Anatomy of Healthcare AI Security and Privacy Research - Understanding Threat Taxonomy and Domain Particularities for AI in Healthcare",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2409.07415",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2409.07415"
+    },
+    {
+      "id": "2026-12-02-toward-reliable-llm-evaluation-process-aware-measurement-and",
+      "slug": "toward-reliable-llm-evaluation-process-aware-measurement-and",
+      "beat": "research",
+      "title": "Toward Reliable LLM Evaluation: Process-Aware Measurement and Auditable Collaboration",
+      "sourceKind": "paper",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.821,
+      "sources": [
+        {
+          "title": "Toward Reliable LLM Evaluation: Process-Aware Measurement and Auditable Collaboration",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2602.08229",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2602.08229"
+    },
+    {
+      "id": "2026-12-02-deepseek-open-sources-code-to-run-ai-models-on-huawei-chips",
+      "slug": "deepseek-open-sources-code-to-run-ai-models-on-huawei-chips",
+      "beat": "infrastructure",
+      "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+      "publishedAt": "2026-12-02T08:30:12.000Z",
+      "confidence": "single-source",
+      "score": 0.794,
+      "sources": [
+        {
+          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
+    },
+    {
+      "id": "vera-rubin-ec2",
+      "title": "Vera Rubin reaches general availability on Amazon EC2",
+      "summary": "AWS has announced general availability of its NVIDIA Vera Rubin-powered P7 instances.",
+      "desk": "compute",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.778,
+      "sources": [
+        {
+          "title": "Vera Rubin reaches general availability on Amazon EC2",
+          "publisher": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+          "tier": 1
+        },
+        {
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "publisher": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "vera-rubin-ec2",
+        "match": [
+          "vera rubin",
+          "verarubin"
+        ],
+        "title": "Vera Rubin reaches general availability on Amazon EC2",
+        "publisher": "AWS",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "date": "2026-12-01",
+        "reviewedAt": "2026-12-02T11:42:58Z",
+        "desk": "compute",
+        "status": "Generally available",
+        "summary": "AWS has announced general availability of its NVIDIA Vera Rubin-powered P7 instances.",
+        "why": "Infrastructure teams can assess the new EC2 option for training and inference workloads.",
+        "limitations": "Instance availability, regional capacity and workload performance require checking against AWS service documentation.",
+        "facts": [
+          {
+            "label": "Platform",
+            "value": "Amazon EC2 P7",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+          }
+        ],
+        "links": [
+          [
+            "Availability details",
+            "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+          ]
+        ]
+      },
+      "href": "brief/vera-rubin-ec2.html"
+    },
+    {
+      "id": "2026-12-02-nvidia-local-ai-systems-give-america-private-secure-access-t",
+      "slug": "nvidia-local-ai-systems-give-america-private-secure-access-t",
+      "beat": "agents",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "publishedAt": "2026-12-01T10:00:02.000Z",
+      "confidence": "single-source",
+      "score": 0.769,
+      "sources": [
+        {
+          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+          "publisher": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    },
+    {
+      "id": "bedrock-routing",
+      "title": "Bedrock previews a gateway and cost-aware model routing",
+      "summary": "AWS has announced a gateway and smart routing features for applications using multiple models.",
+      "desk": "devtools",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.768,
+      "sources": [
+        {
+          "title": "Bedrock previews a gateway and cost-aware model routing",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+          "tier": 1
+        },
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "bedrock-routing",
+        "match": [
+          "bedrock gateway",
+          "smart routing"
+        ],
+        "title": "Bedrock previews a gateway and cost-aware model routing",
+        "publisher": "Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "date": "2026-12-01",
+        "desk": "devtools",
+        "status": "Gated preview",
+        "summary": "AWS has announced a gateway and smart routing features for applications using multiple models.",
+        "why": "Routing can help developers balance response quality and inference cost behind a shared integration.",
+        "limitations": "Access is gated preview. Savings vary with workload, model choice and routing policy.",
+        "facts": [
+          {
+            "label": "Access",
+            "value": "Gated preview",
+            "source": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+          },
+          {
+            "label": "Focus",
+            "value": "Model routing",
+            "source": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+          }
+        ],
+        "links": [
+          [
+            "Developer announcement",
+            "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/bedrock-routing.html"
+    },
+    {
+      "id": "claude-managed-agents",
+      "title": "Claude Managed Agents enters preview on Bedrock",
+      "summary": "AWS is bringing managed Claude agent execution to Bedrock with AWS identity, logging and monitoring integrations.",
+      "desk": "agents",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.768,
+      "sources": [
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+          "tier": 1
+        },
+        {
+          "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "claude-managed-agents",
+        "match": [
+          "claude managed agents"
+        ],
+        "title": "Claude Managed Agents enters preview on Bedrock",
+        "publisher": "AWS",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "date": "2026-12-01",
+        "desk": "agents",
+        "status": "Preview",
+        "summary": "AWS is bringing managed Claude agent execution to Bedrock with AWS identity, logging and monitoring integrations.",
+        "why": "A managed harness can reduce the infrastructure needed to operate long-running agent tasks.",
+        "limitations": "This is a preview. Evaluate region support, permissions and operational limits before adopting it.",
+        "facts": [
+          {
+            "label": "Identity",
+            "value": "IAM",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+          },
+          {
+            "label": "Observability",
+            "value": "CloudTrail / CloudWatch",
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+          }
+        ],
+        "links": [
+          [
+            "Preview details",
+            "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/claude-managed-agents.html"
+    },
+    {
+      "id": "2026-12-02-nvidia-s-kari-briski-open-models-are-driving-a-fundamental-s",
+      "slug": "nvidia-s-kari-briski-open-models-are-driving-a-fundamental-s",
+      "beat": "infrastructure",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "publishedAt": "2026-12-01T23:13:57.000Z",
+      "confidence": "single-source",
+      "score": 0.755,
+      "sources": [
+        {
+          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "publisher": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+          "tier": 1
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+    },
+    {
+      "id": "2026-12-02-anthropic-seemed-poised-to-end-privacy-then-its-research-dro",
+      "slug": "anthropic-seemed-poised-to-end-privacy-then-its-research-dro",
+      "beat": "research",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "publishedAt": "2026-12-01T21:07:43.000Z",
+      "confidence": "single-source",
+      "score": 0.749,
+      "sources": [
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "id": "2026-12-02-forget-the-hyperbole-here-s-what-anthropic-s-encryption-pape",
+      "slug": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-pape",
+      "beat": "research",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "publishedAt": "2026-12-01T19:17:08.000Z",
+      "confidence": "single-source",
+      "score": 0.744,
+      "sources": [
+        {
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    },
+    {
+      "id": "2026-12-02-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-ne",
+      "slug": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-ne",
+      "beat": "agents",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "publishedAt": "2026-12-01T18:59:25.000Z",
+      "confidence": "single-source",
+      "score": 0.744,
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "tier": 2
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "id": "2026-12-02-nvidia-s-justin-boitano-building-the-technology-foundation-f",
+      "slug": "nvidia-s-justin-boitano-building-the-technology-foundation-f",
+      "beat": "agents",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "confidence": "single-source",
+      "score": 0.74,
+      "sources": [
+        {
+          "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+          "publisher": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    },
+    {
+      "id": "2026-12-02-reduce-decision-model-latency-for-agent-security-with-nvidia",
+      "slug": "reduce-decision-model-latency-for-agent-security-with-nvidia",
+      "beat": "agents",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "publishedAt": "2026-12-01T19:58:05.000Z",
+      "confidence": "single-source",
+      "score": 0.734,
+      "sources": [
+        {
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "publisher": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+    },
+    {
+      "id": "2026-12-02-introducing-aws-continuum-for-agents-gated-preview",
+      "slug": "introducing-aws-continuum-for-agents-gated-preview",
+      "beat": "agents",
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "publishedAt": "2026-12-01T08:19:00.000Z",
+      "confidence": "single-source",
+      "score": 0.73,
+      "sources": [
+        {
+          "title": "Introducing AWS Continuum for agents (Gated Preview)",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/"
+    },
+    {
+      "id": "2026-12-02-aws-builds-for-more-ambitious-agents",
+      "slug": "aws-builds-for-more-ambitious-agents",
+      "beat": "agents",
+      "title": "AWS builds for more ambitious agents",
+      "publishedAt": "2026-12-01T17:52:24.000Z",
+      "confidence": "single-source",
+      "score": 0.728,
+      "sources": [
+        {
+          "title": "AWS builds for more ambitious agents",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "id": "cellgemma",
+      "title": "CellGemma brings virtual cell experiments to an open model",
+      "summary": "A Gemma-based biological model predicts changes in gene expression after a cellular intervention.",
+      "desk": "research",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.726,
+      "sources": [
+        {
+          "title": "CellGemma brings virtual cell experiments to an open model",
+          "publisher": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "tier": 1
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "publisher": "Google DeepMind",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "cellgemma",
+        "match": [
+          "cellgemma"
+        ],
+        "title": "CellGemma brings virtual cell experiments to an open model",
+        "publisher": "Google DeepMind",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "date": "2026-12-01",
+        "desk": "research",
+        "status": "Weights released",
+        "summary": "A Gemma-based biological model predicts changes in gene expression after a cellular intervention.",
+        "why": "Researchers can narrow a large set of experimental candidates before running laboratory studies.",
+        "limitations": "The reported evaluations concern cellular response prediction. Clinical effectiveness still requires experimental validation.",
+        "facts": [
+          {
+            "label": "Base architecture",
+            "value": "Gemma 4 E4B",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          },
+          {
+            "label": "Gene vocabulary",
+            "value": "~20,000 tokens",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          },
+          {
+            "label": "Domain",
+            "value": "Cell response",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          }
+        ],
+        "links": [
+          [
+            "Model and research",
+            "https://deepmind.google/models/gemma/cellgemma/"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/cellgemma.html"
+    },
+    {
+      "id": "2026-12-02-google-will-allow-you-to-opt-out-of-ai-training-without-losi",
+      "slug": "google-will-allow-you-to-opt-out-of-ai-training-without-losi",
+      "beat": "research",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "publishedAt": "2026-12-01T22:15:33.000Z",
+      "confidence": "single-source",
+      "score": 0.703,
+      "sources": [
+        {
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+      "id": "2026-12-02-b12920-model-add-clef-omni-33354",
+      "slug": "b12920-model-add-clef-omni-33354",
+      "beat": "devtools",
+      "title": "llama.cpp b12920: model: add clef-omni (#33354)",
+      "project": "llama.cpp",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-01T20:31:39.000Z",
+      "confidence": "single-source",
+      "score": 0.685,
+      "sources": [
+        {
+          "title": "b12920: model: add clef-omni (#33354)",
+          "publisher": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12920",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b12920"
+    },
+    {
+      "id": "2026-12-02-amazon-takes-another-shot-at-productivity-software-this-time",
+      "slug": "amazon-takes-another-shot-at-productivity-software-this-time",
+      "beat": "agents",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "confidence": "single-source",
+      "score": 0.68,
+      "sources": [
+        {
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "tier": 2
+        }
+      ],
+      "desk": "agents",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "href": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    },
+    {
+      "id": "aws-greenlight",
+      "title": "AWS Greenlight checks agent policies with automated reasoning",
+      "summary": "Greenlight applies automated reasoning to policies governing an agent’s use of tools.",
+      "desk": "agents",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.6782502916666667,
+      "sources": [
+        {
+          "title": "AWS Greenlight checks agent policies with automated reasoning",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "aws-greenlight",
+        "match": [
+          "greenlight"
+        ],
+        "title": "AWS Greenlight checks agent policies with automated reasoning",
+        "publisher": "Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+        "date": "2026-12-01",
+        "desk": "agents",
+        "status": "Preview",
+        "summary": "Greenlight applies automated reasoning to policies governing an agent’s use of tools.",
+        "why": "Teams can check intended permission boundaries as part of designing agent workflows.",
+        "limitations": "Policy verification depends on the expressed rules and modeled behavior. Preview access and service scope still apply.",
+        "facts": [
+          {
+            "label": "Method",
+            "value": "Automated reasoning",
+            "source": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+          },
+          {
+            "label": "Focus",
+            "value": "Agent tool policies",
+            "source": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+          }
+        ],
+        "links": [
+          [
+            "Policy verification",
+            "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/aws-greenlight.html"
+    },
+    {
+      "id": "trainium3sr",
+      "title": "Trainium3SR splits inference across two chip designs",
+      "summary": "AWS pairs Trainium3 processing with SRAM-based decoding for its new inference system.",
+      "desk": "compute",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.6782502916666667,
+      "sources": [
+        {
+          "title": "Trainium3SR splits inference across two chip designs",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "trainium3sr",
+        "match": [
+          "trainium3sr",
+          "trainium 3sr"
+        ],
+        "title": "Trainium3SR splits inference across two chip designs",
+        "publisher": "Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "date": "2026-12-01",
+        "desk": "compute",
+        "status": "Limited preview",
+        "summary": "AWS pairs Trainium3 processing with SRAM-based decoding for its new inference system.",
+        "why": "Separating inference stages can change the trade-off between latency, throughput and hardware cost.",
+        "limitations": "Ergo Turbo is in limited preview. The advertised peak decoding speed is hardware-specific and vendor-reported.",
+        "facts": [
+          {
+            "label": "Ergo Turbo peak",
+            "value": "2,200 tokens/s",
+            "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+          },
+          {
+            "label": "Serving mode",
+            "value": "Limited preview",
+            "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+          }
+        ],
+        "links": [
+          [
+            "Hardware announcement",
+            "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/trainium3sr.html"
+    },
+    {
+      "id": "2026-12-02-once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-u",
+      "slug": "once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-u",
+      "beat": "society",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "excerpt": "AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "publishedAt": "2026-12-01T21:21:29.000Z",
+      "confidence": "single-source",
+      "score": 0.663,
+      "sources": [
+        {
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "href": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "id": "2026-12-02-ai-data-startup-eon-raises-250m-at-7b-valuation",
+      "slug": "ai-data-startup-eon-raises-250m-at-7b-valuation",
+      "beat": "business",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "excerpt": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "publishedAt": "2026-12-01T19:38:52.000Z",
+      "confidence": "single-source",
+      "score": 0.658,
+      "sources": [
+        {
+          "title": "AI data startup Eon raises $250M at $7B valuation",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "tier": 2
+        }
+      ],
+      "desk": "business",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "href": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "id": "2026-12-02-ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "slug": "ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "beat": "models",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "excerpt": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI?",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.638,
+      "sources": [
+        {
+          "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+          "tier": 2
+        }
+      ],
+      "desk": "models",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI?",
+      "href": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+    },
+    {
+      "id": "2026-12-02-aws-bets-formal-logic-can-keep-ai-agents-in-line",
+      "slug": "aws-bets-formal-logic-can-keep-ai-agents-in-line",
+      "beat": "agents",
+      "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "excerpt": "Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.",
+      "publishedAt": "2026-12-01T16:30:02.000Z",
+      "confidence": "single-source",
+      "score": 0.637,
+      "sources": [
+        {
+          "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+          "publisher": "spectrum.ieee.org",
+          "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+          "tier": 4
+        }
+      ],
+      "desk": "agents",
+      "summary": "Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.",
+      "href": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+    },
+    {
+      "id": "2026-12-02-canada-may-take-some-public-services-offline-following-ai-po",
+      "slug": "canada-may-take-some-public-services-offline-following-ai-po",
+      "beat": "society",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "excerpt": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "publishedAt": "2026-12-01T15:18:24.000Z",
+      "confidence": "single-source",
+      "score": 0.635,
+      "sources": [
+        {
+          "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "href": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+    },
+    {
+      "id": "2026-12-02-tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-c",
+      "slug": "tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-c",
+      "beat": "infrastructure",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+      "publishedAt": "2026-12-02T08:50:06.000Z",
+      "confidence": "single-source",
+      "score": 0.632,
+      "sources": [
+        {
+          "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources"
+    },
+    {
+      "id": "2026-12-02-anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f",
+      "slug": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f",
+      "beat": "society",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "confidence": "single-source",
+      "score": 0.632,
+      "sources": [
+        {
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "id": "2026-12-02-b12924",
+      "slug": "b12924",
+      "beat": "devtools",
+      "title": "llama.cpp b12924",
+      "project": "llama.cpp",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T11:52:18.000Z",
+      "confidence": "single-source",
+      "score": 0.628,
+      "sources": [
+        {
+          "title": "b12924",
+          "publisher": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924"
+    },
+    {
+      "id": "2026-12-02-0-175-0-alpha-5",
+      "slug": "0-175-0-alpha-5",
+      "beat": "devtools",
+      "title": "OpenAI Codex 0.175.0-alpha.5",
+      "project": "OpenAI Codex",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T11:51:25.000Z",
+      "confidence": "single-source",
+      "score": 0.628,
+      "sources": [
+        {
+          "title": "0.175.0-alpha.5",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
+          "tier": 1
+        },
+        {
+          "title": "rust-v0.175.0-alpha.6",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
+          "tier": 1
+        },
+        {
+          "title": "0.175.0-alpha.4",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.4",
+          "tier": 1
+        },
+        {
+          "title": "0.175.0-alpha.3",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5"
+    },
+    {
+      "id": "2026-12-02-b12923",
+      "slug": "b12923",
+      "beat": "devtools",
+      "title": "llama.cpp b12923",
+      "project": "llama.cpp",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T11:14:35.000Z",
+      "confidence": "single-source",
+      "score": 0.626,
+      "sources": [
+        {
+          "title": "b12923",
+          "publisher": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12923",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b12923"
+    },
+    {
+      "id": "2026-12-02-as-customers-become-rivals-hong-kong-listed-insilico-pivots",
+      "slug": "as-customers-become-rivals-hong-kong-listed-insilico-pivots",
+      "beat": "business",
+      "title": "As customers become rivals, Hong Kong-listed Insilico pivots to bigger AI drug deals",
+      "publishedAt": "2026-12-02T06:00:13.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "As customers become rivals, Hong Kong-listed Insilico pivots to bigger AI drug deals",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/business/companies/article/3376524/customers-become-rivals-hong-kong-listed-insilico-pivots-bigger-ai-drug-deals",
+          "tier": 2
+        }
+      ],
+      "desk": "business",
+      "summary": "",
+      "href": "https://www.scmp.com/business/companies/article/3376524/customers-become-rivals-hong-kong-listed-insilico-pivots-bigger-ai-drug-deals"
+    },
+    {
+      "id": "2026-12-02-b12921",
+      "slug": "b12921",
+      "beat": "devtools",
+      "title": "llama.cpp b12921",
+      "project": "llama.cpp",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T07:09:27.000Z",
+      "confidence": "single-source",
+      "score": 0.615,
+      "sources": [
+        {
+          "title": "b12921",
+          "publisher": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12921",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b12921"
+    },
+    {
+      "id": "2026-12-02-b12925-hexagon-fix-f8-e4m3-inf-scale-handling-in-matmul-epil",
+      "slug": "b12925-hexagon-fix-f8-e4m3-inf-scale-handling-in-matmul-epil",
+      "beat": "devtools",
+      "title": "llama.cpp b12925: hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (#33497)",
+      "project": "llama.cpp",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T06:29:25.000Z",
+      "confidence": "single-source",
+      "score": 0.613,
+      "sources": [
+        {
+          "title": "b12925: hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (#33497)",
+          "publisher": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12925",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b12925"
+    },
+    {
+      "id": "clipstral",
+      "title": "Clipstral puts images, video and text in one embedding space",
+      "summary": "Mistral’s multimodal encoder maps visual inputs and multilingual text into shared vectors for retrieval and classification.",
+      "desk": "models",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "score": 0.6115836250000001,
+      "sources": [
+        {
+          "title": "Introducing Mistral Multimodal Embed",
+          "publisher": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "clipstral",
+        "match": [
+          "clipstral",
+          "mistral multimodal embed"
+        ],
+        "title": "Clipstral puts images, video and text in one embedding space",
+        "publisher": "Mistral",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "date": "2026-11-30",
+        "desk": "models",
+        "status": "Weights released",
+        "summary": "Mistral’s multimodal encoder maps visual inputs and multilingual text into shared vectors for retrieval and classification.",
+        "why": "One representation can support cross-modal search, duplicate detection and dataset curation.",
+        "limitations": "Mistral reports the retrieval results. Deployment memory and latency depend on input resolution, video length and the serving stack.",
+        "facts": [
+          {
+            "label": "Parameters",
+            "value": "1.24B",
+            "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+          },
+          {
+            "label": "Embedding size",
+            "value": "1,024",
+            "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+          },
+          {
+            "label": "License",
+            "value": "Apache 2.0",
+            "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+          }
+        ],
+        "links": [
+          [
+            "Technical report and weights",
+            "https://mistral.ai/news/mistral-multimodal-embed/"
+          ]
+        ],
+        "parametersBillions": 1.24,
+        "license": "Apache 2.0",
+        "architecture": "Multimodal encoder",
+        "reviewedAt": "2026-12-02T11:42:58Z",
+        "model": "Mistral Clipstral"
+      },
+      "href": "brief/clipstral.html"
+    },
+    {
+      "id": "2026-12-02-you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "slug": "you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "beat": "agents",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "excerpt": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "publishedAt": "2026-12-01T23:25:16.000Z",
+      "confidence": "single-source",
+      "score": 0.606,
+      "sources": [
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "tier": 2
+        }
+      ],
+      "desk": "agents",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "href": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "id": "2026-12-02-v0-40-20",
+      "slug": "v0-40-20",
+      "beat": "devtools",
+      "title": "Ollama v0.40.20",
+      "project": "Ollama",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T03:37:31.000Z",
+      "confidence": "single-source",
+      "score": 0.605,
+      "sources": [
+        {
+          "title": "v0.40.20",
+          "publisher": "Ollama",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1"
+    },
+    {
+      "id": "2026-12-02-0-173-0",
+      "slug": "0-173-0",
+      "beat": "devtools",
+      "title": "OpenAI Codex 0.173.0",
+      "project": "OpenAI Codex",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-02T02:19:06.000Z",
+      "confidence": "single-source",
+      "score": 0.601,
+      "sources": [
+        {
+          "title": "0.173.0",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
+    },
+    {
+      "id": "2026-12-02-elon-musk-s-neuralink-widens-its-lead-in-the-brain-implant-r",
+      "slug": "elon-musk-s-neuralink-widens-its-lead-in-the-brain-implant-r",
+      "beat": "models",
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "publishedAt": "2026-12-01T20:42:45.000Z",
+      "confidence": "single-source",
+      "score": 0.598,
+      "sources": [
+        {
+          "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+          "tier": 2
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    },
+    {
+      "id": "aisi-cyber-evaluation",
+      "title": "AISI reports new results on its hardest cyber range",
+      "summary": "The UK institute reports GPT-6 Astra and GPT-6.2 Astra completing its Zero Energy cyber range.",
+      "desk": "research",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.591,
+      "sources": [
+        {
+          "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "aisi-cyber-evaluation",
+        "match": [
+          "zero energy",
+          "hardest cyber range"
+        ],
+        "title": "AISI reports new results on its hardest cyber range",
+        "publisher": "UK AI Security Institute",
+        "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+        "date": "2026-12-01",
+        "desk": "research",
+        "status": "Independently evaluated",
+        "summary": "The UK institute reports GPT-6 Astra and GPT-6.2 Astra completing its Zero Energy cyber range.",
+        "why": "A specialist evaluation provides evidence about capabilities under a defined test setup.",
+        "limitations": "AISI tested in a simulated network with an initial-access misconfiguration and cyber safeguards disabled. The results apply to that evaluation setup.",
+        "facts": [
+          {
+            "label": "Evaluator",
+            "value": "UK AISI",
+            "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          },
+          {
+            "label": "Test environment",
+            "value": "Zero Energy",
+            "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          }
+        ],
+        "links": [
+          [
+            "Evaluation and methodology",
+            "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/aisi-cyber-evaluation.html"
+    },
+    {
+      "id": "2026-12-02-v2-1-334",
+      "slug": "v2-1-334",
+      "beat": "devtools",
+      "title": "Claude Code v2.1.334",
+      "project": "Claude Code",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-01T22:12:28.000Z",
+      "confidence": "single-source",
+      "score": 0.59,
+      "sources": [
+        {
+          "title": "v2.1.334",
+          "publisher": "Claude Code",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    },
+    {
+      "id": "2026-12-02-0-174-0-alpha-17",
+      "slug": "0-174-0-alpha-17",
+      "beat": "devtools",
+      "title": "OpenAI Codex 0.174.0-alpha.17",
+      "project": "OpenAI Codex",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-01T22:06:34.000Z",
+      "confidence": "single-source",
+      "score": 0.59,
+      "sources": [
+        {
+          "title": "0.174.0-alpha.17",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17",
+          "tier": 1
+        },
+        {
+          "title": "0.174.0-alpha.16",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.16",
+          "tier": 1
+        },
+        {
+          "title": "0.174.0-alpha.15",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17"
+    },
+    {
+      "id": "2026-12-02-v0-35-0rc0",
+      "slug": "v0-35-0rc0",
+      "beat": "devtools",
+      "title": "vLLM v0.35.0rc0",
+      "project": "vLLM",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-01T18:27:20.000Z",
+      "confidence": "single-source",
+      "score": 0.58,
+      "sources": [
+        {
+          "title": "v0.35.0rc0",
+          "publisher": "vLLM",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0"
+    },
+    {
+      "id": "2026-12-02-youtube-used-ai-to-make-your-year-end-recap-extremely-person",
+      "slug": "youtube-used-ai-to-make-your-year-end-recap-extremely-person",
+      "beat": "research",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "excerpt": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history.",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.58,
+      "sources": [
+        {
+          "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history.",
+      "href": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
+    },
+    {
+      "id": "2026-12-02-the-download-ai-s-impacts-on-cryptography-and-medicine",
+      "slug": "the-download-ai-s-impacts-on-cryptography-and-medicine",
+      "beat": "society",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "publishedAt": "2026-12-01T13:10:00.000Z",
+      "confidence": "single-source",
+      "score": 0.577,
+      "sources": [
+        {
+          "title": "The Download: AI’s impacts on cryptography and medicine",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+    },
+    {
+      "id": "2026-12-02-openai-and-aws-expand-partnership-at-re-invent",
+      "slug": "openai-and-aws-expand-partnership-at-re-invent",
+      "beat": "business",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "confidence": "single-source",
+      "score": 0.574,
+      "sources": [
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "tier": 1
+        }
+      ],
+      "desk": "business",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "href": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "id": "2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise",
+      "slug": "netomi-unlocks-the-agentic-web-for-the-enterprise",
+      "beat": "business",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.534,
+      "sources": [
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "href": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "id": "2026-12-02-v1-0-0",
+      "slug": "v1-0-0",
+      "beat": "devtools",
+      "title": "SGLang v1.0.0",
+      "project": "SGLang",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-01T00:44:14.000Z",
+      "confidence": "single-source",
+      "score": 0.53,
+      "sources": [
+        {
+          "title": "v1.0.0",
+          "publisher": "SGLang",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "",
+      "href": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+    },
+    {
+      "id": "antigravity-citations",
+      "title": "Antigravity adds scientific literature and citation workflows",
+      "summary": "Scientific Literature customizations support extracting information from papers and checking citations.",
+      "desk": "research",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.5282502916666667,
+      "sources": [
+        {
+          "title": "Antigravity adds scientific literature and citation workflows",
+          "publisher": "Google DeepMind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "antigravity-citations",
+        "match": [
+          "citation verification",
+          "scientific data curation"
+        ],
+        "title": "Antigravity adds scientific literature and citation workflows",
+        "publisher": "Google DeepMind",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "date": "2026-12-01",
+        "desk": "research",
+        "status": "Announced",
+        "summary": "Scientific Literature customizations support extracting information from papers and checking citations.",
+        "why": "Research teams can use a dedicated workflow to organize literature and inspect citation support.",
+        "limitations": "Citation checks still need review against the underlying papers and their methods.",
+        "facts": [
+          {
+            "label": "Workflow",
+            "value": "Scientific literature",
+            "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          },
+          {
+            "label": "Tasks",
+            "value": "Extraction / citation checks",
+            "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          }
+        ],
+        "links": [
+          [
+            "Research workflow",
+            "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/antigravity-citations.html"
+    },
+    {
+      "id": "cerebras-nvidia",
+      "title": "Cerebras and NVIDIA pair prefill with wafer-scale decoding",
+      "summary": "The collaboration connects NVIDIA GB300 NVL72 prefill with Cerebras CS-3 decoding through NVIDIA Dynamo.",
+      "desk": "compute",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.5282502916666667,
+      "sources": [
+        {
+          "title": "Cerebras and NVIDIA pair prefill with wafer-scale decoding",
+          "publisher": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "cerebras-nvidia",
+        "match": [
+          "cerebras and nvidia",
+          "nvidia and cerebras",
+          "cerebras-nvidia"
+        ],
+        "title": "Cerebras and NVIDIA pair prefill with wafer-scale decoding",
+        "publisher": "NVIDIA",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "date": "2026-12-01",
+        "desk": "compute",
+        "status": "Announced",
+        "summary": "The collaboration connects NVIDIA GB300 NVL72 prefill with Cerebras CS-3 decoding through NVIDIA Dynamo.",
+        "why": "Disaggregated serving gives infrastructure teams another architecture to evaluate for agent workloads.",
+        "limitations": "Cloud availability is planned. Announced deployment plans do not establish performance for a particular application.",
+        "facts": [
+          {
+            "label": "Prefill",
+            "value": "GB300 NVL72",
+            "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+          },
+          {
+            "label": "Decode",
+            "value": "Cerebras CS-3",
+            "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+          },
+          {
+            "label": "Orchestration",
+            "value": "Dynamo",
+            "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+          }
+        ],
+        "links": [
+          [
+            "Technical announcement",
+            "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z"
+      },
+      "href": "brief/cerebras-nvidia.html"
+    },
+    {
+      "id": "nemotron-4-super",
+      "title": "Nemotron 4 Super is announced for early 2027",
+      "summary": "NVIDIA has outlined its next open-model family for enterprise agent tasks, with Super expected to debut first.",
+      "desk": "models",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "score": 0.5282502916666667,
+      "sources": [
+        {
+          "title": "Nemotron 4 Super is announced for early 2027",
+          "publisher": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "tier": 1
+        }
+      ],
+      "brief": {
+        "id": "nemotron-4-super",
+        "match": [
+          "nemotron 4",
+          "nemotron-4",
+          "nvidia open models advance frontier"
+        ],
+        "title": "Nemotron 4 Super is announced for early 2027",
+        "publisher": "NVIDIA",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "date": "2026-12-01",
+        "desk": "models",
+        "status": "Announced",
+        "summary": "NVIDIA has outlined its next open-model family for enterprise agent tasks, with Super expected to debut first.",
+        "why": "It adds a model family to watch when planning future agent evaluations.",
+        "limitations": "Availability is planned for early 2027. The advertised efficiency gains are forward-looking vendor claims.",
+        "facts": [
+          {
+            "label": "Expected debut",
+            "value": "Early 2027",
+            "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          },
+          {
+            "label": "Focus",
+            "value": "Enterprise agents",
+            "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          }
+        ],
+        "links": [
+          [
+            "Official announcement",
+            "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          ]
+        ],
+        "reviewedAt": "2026-12-02T11:42:58Z",
+        "model": "Nemotron 4 Super"
+      },
+      "href": "brief/nemotron-4-super.html"
+    },
+    {
+      "id": "2026-12-02-letter-to-prime-minister-andy-burnham-from-ai-security-insti",
+      "slug": "letter-to-prime-minister-andy-burnham-from-ai-security-insti",
+      "beat": "society",
+      "title": "Letter to Prime Minister Andy Burnham from AI Security Institute",
+      "excerpt": "A letter to Prime Minister Andy Burnham from AISI's Directors, Henry de Zoete and Nate Burnikell.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.524,
+      "sources": [
+        {
+          "title": "Letter to Prime Minister Andy Burnham from AI Security Institute",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+          "tier": 1
+        }
+      ],
+      "desk": "society",
+      "summary": "A letter to Prime Minister Andy Burnham from AISI's Directors, Henry de Zoete and Nate Burnikell.",
+      "href": "https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+    },
+    {
+      "id": "2026-12-02-technical-primer-how-ai-is-being-used-to-build-ai",
+      "slug": "technical-primer-how-ai-is-being-used-to-build-ai",
+      "beat": "society",
+      "title": "Technical primer: how AI is being used to build AI",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.524,
+      "sources": [
+        {
+          "title": "Technical primer: how AI is being used to build AI",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+          "tier": 1
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+    },
+    {
+      "id": "2026-12-02-here-s-what-you-need-to-know-about-ai-s-potential-threat-to",
+      "slug": "here-s-what-you-need-to-know-about-ai-s-potential-threat-to",
+      "beat": "business",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "confidence": "single-source",
+      "score": 0.52,
+      "sources": [
+        {
+          "title": "Here’s what you need to know about AI’s potential threat to encryption",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+          "tier": 2
+        }
+      ],
+      "desk": "business",
+      "summary": "",
+      "href": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    },
+    {
+      "id": "2026-12-02-granite-docling-v2-compact-vision-language-models-for-end-to",
+      "slug": "granite-docling-v2-compact-vision-language-models-for-end-to",
+      "beat": "models",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "confidence": "single-source",
+      "score": 0.504,
+      "sources": [
+        {
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "id": "2026-12-02-ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "slug": "ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "beat": "policy",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "confidence": "single-source",
+      "score": 0.425,
+      "sources": [
+        {
+          "title": "AI has helped crack the No. 1 problem in math. What now?",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "tier": 2
+        }
+      ],
+      "desk": "policy",
+      "summary": "",
+      "href": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+    }
+  ]
+}

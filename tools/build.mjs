@@ -20,7 +20,8 @@ import * as R from './lib/render.mjs';
 import { collectThreads, collectOpenQuestions, collectCorrections, daysBetween } from './lib/continuity.mjs';
 import { collectDocs, buildSearchIndex } from './lib/searchindex.mjs';
 import { reviewedLeads } from './lib/news-quality.mjs';
-import { selectFrontPage } from './lib/frontpage.mjs';
+import { buildIntelligence, DESKS } from './lib/intelligence.mjs';
+import { collectHistory, renderHistory } from './lib/archive.mjs';
 
 const ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -34,7 +35,6 @@ const OUT = (...p) => join(ROOT, ...p);
 const site = readJSON(OUT('input', 'site.json'));
 const { beats } = readJSON(OUT('input', 'beats.json'));
 const sourceBook = readJSON(OUT('input', 'sources.json'));
-const retention = readJSON(OUT('input', 'retention.json'));
 const hackathonBook = existsSync(OUT('input', 'hackathons.json'))
   ? readJSON(OUT('input', 'hackathons.json'))
   : { hackathons: [] };
@@ -620,101 +620,6 @@ editorial rules before release. <a href="${R.rel(depth, 'methodology.html')}" st
 // section 1). The archive used to list editions only; a reader had no way to see what the
 // no-AI tiers were doing on a day the AI edition didn't run. This shows all three, honestly:
 // a real link where a record exists, a plain "not published" where it doesn't.
-function tierChip(label, href, count, unit) {
-  return href
-    ? `<a class="archive__tier" href="${href}">${e(label)} · ${count} ${unit}</a>`
-    : `<span class="archive__tier archive__tier--missing">${e(label)} · not published</span>`;
-}
-
-function renderArchive(ctx, editions, digests, wireHistory, weeklies) {
-  const byDate = new Map();
-  const get = (date) => {
-    if (!byDate.has(date)) byDate.set(date, { date, edition: null, digest: null, wire: null });
-    return byDate.get(date);
-  };
-  for (const ed of editions) get(ed.edition.date).edition = ed;
-  for (const d of digests) get(d.edition.date).digest = d;
-  for (const w of wireHistory) get(w.date).wire = w;
-
-  const dates = [...byDate.keys()].sort().reverse();
-
-  const rows = dates
-    .map((date) => {
-      const row = byDate.get(date);
-      const titleClass = row.edition ? 'archive__title' : 'archive__title archive__title--none';
-      const title = row.edition ? e(row.edition.edition.title) : 'No edited edition this day';
-      return `<div class="archive__row">
-<span class="archive__date">${e(date)}</span>
-<div class="archive__body">
-<span class="${titleClass}">${title}</span>
-<div class="archive__tiers">
-${tierChip('Edition', row.edition && R.rel(0, R.editionPath(date)), row.edition?.signals.storyCount, 'stories')}
-${tierChip('Digest', row.digest && R.rel(0, digestPath(date)), row.digest?.items.length, 'headlines')}
-${tierChip('Wire', row.wire && R.rel(0, wirePath(date)), row.wire?.items.length, 'headlines')}
-</div>
-</div>
-</div>`;
-    })
-    .join('');
-
-  const totals = editions.reduce(
-    (acc, ed) => ({
-      stories: acc.stories + ed.signals.storyCount,
-      sources: acc.sources + ed.signals.sourceCount,
-    }),
-    { stories: 0, sources: 0 }
-  );
-
-  const content = `<div class="wrap">
-<section class="editorsnote">
-<div class="editorsnote__label">Archive</div>
-<div>
-<h1 class="editorsnote__title">Every edition, kept.</h1>
-<p class="editorsnote__body">Each edition, digest and wire snapshot is a JSON file in the repository, rendered to HTML
-on every build. Nothing is rewritten after publication, so this is a record rather than a snapshot. Every day shows
-all three tiers — <a href="${R.rel(0, 'methodology.html')}">what each one is</a> — and says plainly when one didn't
-run rather than leaving a gap unexplained.</p>
-</div>
-</section>
-<section class="section">
-${R.signalsBlock({
-    storyCount: totals.stories,
-    sourceCount: totals.sources,
-    primaryCount: editions.reduce((n, ed) => n + ed.signals.primaryCount, 0),
-    beatCount: editions.length,
-    publisherCount: new Set(editions.flatMap((ed) => ed.stories.flatMap((s) => s.sources.map((x) => x.publisher)))).size,
-  })}
-</section>
-<section class="section">
-${R.sectionHead('Every day', 'Newest first — edition, digest and wire, side by side', dates.length)}
-${rows || '<p class="empty">Nothing published yet.</p>'}
-</section>
-${weeklies?.length
-    ? `<section class="section">
-${R.sectionHead('Weekly reviews', `${weeklies.length} to date — a 7-day span doesn't fit the day-by-day rows above, so it gets its own list`)}
-${weeklies
-        .map(
-          (w) => `<div class="archive__row">
-<span class="archive__date">${e(formatShort(w.week.from))} – ${e(formatShort(w.week.to))}</span>
-<div class="archive__body">
-<span class="archive__title"><a href="${R.rel(0, weeklyPath(w.week.date))}">${w.week.stats.storyCount} stories, ${w.week.stats.editionCount} edition${w.week.stats.editionCount === 1 ? '' : 's'}</a></span>
-</div>
-</div>`
-        )
-        .join('')}
-</section>`
-    : ''}
-</div>`;
-
-  return R.page(ctx, {
-    depth: 0,
-    canonical: 'archive.html',
-    title: `Archive — ${site.name}`,
-    description: `Every edition, digest and wire snapshot of ${site.name}, newest first.`,
-    content,
-  });
-}
-
 function renderTopics(ctx, entities) {
   const ranked = [...entities.values()].sort(
     (a, b) => b.items.length - a.items.length || cmp(a.name, b.name)
@@ -1077,6 +982,9 @@ digest and the wire below make no claim to have understood anything, only to hav
 
 <p>Current selection uses a hard 48-hour publication window relative to collection time, rejects undated and future leads, excludes recognizable buying guides and sponsored URLs, and limits each publisher group to five items. A separately maintained source-review list can surface important announcements with explicit context; reading a source does not independently reproduce its claims. Date-only newsroom dates are normalized to midnight UTC for ordering, not presented as exact publication times.</p>
 
+<h2 id="developer-ranking" style="font-size:1.3rem;margin:34px 0 12px">The developer briefing</h2>
+<p>The current homepage combines attributed feed headlines with a separate, source-reviewed technical briefing input. Each technical brief links its specifications to the announcement and states availability, practical relevance and limitations. Source review establishes what the publisher announced. Performance claims retain their publisher attribution. Briefs are checked before publication and expire from the current-news view after the configured news window.</p>
+<p>The initial ranking weights are developer relevance 25%, technical significance 25%, recency 20%, source reliability 15%, novelty 10% and community interest 5%. Keyword signals approximate relevance and significance. Community interest uses publisher coverage as a proxy. Category diversity and duplicate suppression are applied separately. These weights are editorial starting points.</p>
 <h2 id="digest" style="font-size:1.3rem;margin:34px 0 12px">The digest: no model at all</h2>
 <p>The front page runs without a model or API key. <code>tools/harvest.mjs</code> collects headlines and descriptions from public feeds;
 <code>tools/digest.mjs</code> clusters near-duplicate coverage of the same event, scores each
@@ -1173,12 +1081,7 @@ ${site.founder ? `${e(site.name)} was founded by <strong style="color:var(--ink-
 // does not attempt — a machine clustering and ranking headlines is not the same claim as a
 // machine understanding them, and this page is built to never blur that line.
 
-/** Newest first, capped at the retention window. The digest is a ranked snapshot of other
- *  publishers' headlines, not a permalink the paper has promised to keep — so unlike an
- *  edition it is allowed to age out. Rendering only the window is what enforces it: the
- *  prune() pass further down then removes the HTML that fell off the end. Left uncapped,
- *  daily digest pages alone would consume roughly a third of the GitHub Pages ceiling
- *  before the archive itself did. See input/retention.json. */
+/** Saved daily digests are rendered in full so older archive links remain usable. */
 function loadDigests() {
   const dir = OUT('generated', 'digest');
   if (!existsSync(dir)) return [];
@@ -1186,13 +1089,12 @@ function loadDigests() {
     .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
     .sort()
     .reverse()
-    .slice(0, retention.windows.digestPages)
     .map((f) => readJSON(join(dir, f)));
 }
 
 const digestPath = (date) => (date ? `digest/${date}.html` : 'digest.html');
 
-// No .slice() here, unlike loadDigests() — a weekly review is permanent (input/retention.json
+// All weekly records are rendered, alongside the daily history — a weekly review is permanent (input/retention.json
 // treats it like an edition, not like the ageable digest/wire tiers), so nothing prunes it and
 // nothing should silently stop rendering it after 90 of them exist.
 function loadWeeklies() {
@@ -1247,7 +1149,7 @@ function digestItemRow(ctx, item, depth, { compact = false } = {}) {
 ${item.publishedAt ? `<time datetime="${e(item.publishedAt)}" data-relative>${e(formatShort(item.publishedAt))}</time>` : ''}
 <span class="source-context">${e(sourceContext(primary))}</span>
 </div>
-<h3 class="digest-item__title"><a href="${e(primary.url)}" rel="noopener nofollow" target="_blank">${e(item.title)}</a></h3>${!compact && item.excerpt ? `
+<h3 class="digest-item__title"><a href="${e(primary.url)}" rel="noopener nofollow" target="_blank">${item.project ? `${e(item.project)} · ` : ''}${e(item.title)}</a></h3>${!compact && item.excerpt ? `
 <p class="digest-item__excerpt">${e(item.excerpt)} <span>— from ${e(primary.publisher)}’s feed</span></p>` : ''}
 <p class="digest-item__summary-line digest-item__summary-line--${confirmed ? 'confirmed' : 'single'}">${summaryLine}</p>
 <details class="digest-item__details">
@@ -1262,18 +1164,6 @@ ${sources.map((s) => `<a class="source" href="${e(s.url)}" rel="noopener nofollo
 </div>
 </details>
 </article>`;
-}
-
-const digestCoverPath = (item) => `assets/img/digest/${item.id}.svg`;
-
-function writeFrontPageCovers(digest) {
-  const { hero, rail } = selectFrontPage(digest.items);
-  const pictured = [hero, ...rail].filter(Boolean);
-  for (const item of pictured) {
-    const beat = beatMap.get(item.beat);
-    write(digestCoverPath(item), renderCover({ seed: item.id, beat: item.beat, accent: beat?.accent || '#c8102e' }));
-  }
-  prune('assets/img/digest', '.svg', new Set(pictured.map(item => `${item.id}.svg`)));
 }
 
 function renderDigestPage(ctx, digests, { index, isLatest }) {
@@ -1344,104 +1234,6 @@ ${nav}
  * The lead and short rail are presentation-only selections from this same digest snapshot.
  * Topic desks use digestItemRow(), so every item and source remains in the full digest too.
  */
-function renderFrontPage(ctx, digest) {
-  const depth = 0;
-  const items = digest.items;
-  const { hero, rail } = selectFrontPage(items);
-  const featured = new Set([hero, ...rail]);
-  const byBeat = new Map();
-  for (const item of items) {
-    if (featured.has(item)) continue;
-    if (!byBeat.has(item.beat)) byBeat.set(item.beat, []);
-    byBeat.get(item.beat).push(item);
-  }
-  const presentBeats = new Set(site.nav.filter((nav) => (byBeat.get(nav.id) || []).length).map((n) => n.id));
-  const sections = site.nav
-    .map((nav) => {
-      const list = byBeat.get(nav.id) || [];
-      if (!list.length) return '';
-      const beat = beatMap.get(nav.id) || nav;
-      const leading = list.slice(0, 2);
-      const rest = list.slice(2);
-      return `<section class="section news-section" id="${e(nav.id)}">
-${R.sectionHead(beat.label, beat.blurb, list.length)}
-<div class="news-section__grid">${leading.map(i => digestItemRow(ctx, i, depth)).join('')}</div>
-${rest.length ? `<details class="news-section__more"><summary>More ${e(beat.label.toLowerCase())} stories <span>${rest.length}</span></summary><div class="news-section__rest">${rest.map(i => digestItemRow(ctx, i, depth, { compact: true })).join('')}</div></details>` : ''}
-</section>`;
-    })
-    .join('');
-  const heroSource = hero?.sources?.[0];
-  const heroBeat = hero ? beatMap.get(hero.beat) : null;
-  const leadBlock = hero && heroSource ? `<section class="news-front" id="top-stories" aria-labelledby="news-front-title">
-<div class="news-front__heading"><div><p class="eyebrow">The front page</p><h2 id="news-front-title">Top stories</h2></div><a href="${R.rel(depth, 'digest.html')}">See the full digest <span aria-hidden="true">↗</span></a></div>
-<div class="news-front__grid">
-<article class="news-front__lead" style="--beat-accent:${e(heroBeat?.accent || '#c8102e')}">
-<a class="news-front__image" href="${e(heroSource.url)}" target="_blank" rel="noopener nofollow"><img src="${R.rel(depth, digestCoverPath(hero))}" alt="" width="1200" height="675" fetchpriority="high"></a><p class="news-front__artnote">Original illustration · not a photograph of the event</p>
-<div class="news-front__copy"><p class="eyebrow">${e(heroBeat?.label || hero.beat)} · ${hero.confidence === 'confirmed' ? 'Multiple-publisher coverage' : 'Single-source report'}</p>
-<h3><a href="${e(heroSource.url)}" target="_blank" rel="noopener nofollow">${e(hero.title)}</a></h3>
-${hero.excerpt ? `<p class="news-front__excerpt">${e(hero.excerpt)}</p>` : ''}
-<p class="news-front__source">${e(heroSource.publisher)}${hero.sources.length > 1 ? ` + ${hero.sources.length - 1} more` : ''} · ${e(sourceContext(heroSource))} · not fact-checked</p>
-<a class="news-front__read" href="${e(heroSource.url)}" target="_blank" rel="noopener nofollow">Read original report <span aria-hidden="true">↗</span></a></div>
-</article>
-<aside class="news-front__rail" aria-label="More top stories"><p class="news-front__rail-label">The latest</p>
-${rail.map(i => { const source = i.sources[0]; const beat = beatMap.get(i.beat); return `<article class="news-front__small" style="--beat-accent:${e(beat?.accent || '#c8102e')}">
-<a href="${e(source.url)}" target="_blank" rel="noopener nofollow"><img src="${R.rel(depth, digestCoverPath(i))}" alt="" width="1200" height="675" loading="lazy"></a>
-<div><p class="eyebrow">${e(beat?.label || i.beat)}</p><h3><a href="${e(source.url)}" target="_blank" rel="noopener nofollow">${e(i.title)}</a></h3><p class="news-front__source">${e(source.publisher)} · ${e(formatShort(i.publishedAt || digest.edition.date))}</p></div></article>`; }).join('')}
-</aside></div></section>` : '';
-
-  const archiveStories = editions[0]?.stories.slice(0, 3) || [];
-  const archiveBlock = archiveStories.length ? `<section class="section news-archive" id="from-the-archive">
-${R.sectionHead('From the archive', `Illustrated, AI-written editions · ${formatShort(editions[0].edition.date)}`, archiveStories.length)}
-<div class="news-archive__grid">${archiveStories.map(story => `<article><a href="${R.rel(depth, R.storyPath(story))}"><img src="${R.rel(depth, R.coverPath(story))}" alt="" width="1200" height="675" loading="lazy"></a><p class="eyebrow">${e(beatMap.get(story.beat)?.label || story.beat)} · ${e(formatShort(story.publishedAt))}</p><h3><a href="${R.rel(depth, R.storyPath(story))}">${e(story.headline)}</a></h3></article>`).join('')}</div>
-<p class="news-archive__foot"><a href="${R.rel(depth, 'archive.html')}">Browse all 18 archived editions →</a></p>
-</section>` : '';
-  const wire = wireBlock(ctx.wireItems, { depth, sourceBook, harvestedAt: ctx.harvestedAt });
-  const content = `<div class="wrap news-home">
-<section class="news-intro"><div><p class="eyebrow">The daily AI report · ${e(formatMasthead(digest.edition.date))}</p><h1>Today’s AI news<span>.</span></h1></div>
-<div class="news-intro__aside"><p>${items.length} current stories across research, products, policy and business. Open the original reporting behind every headline.</p>
-<p class="news-intro__stamp">Refreshed <time datetime="${e(digest.edition.generatedAt)}" data-relative>${e(formatMasthead(digest.edition.date))}</time></p><p class="news-intro__links"><a href="${R.rel(depth, 'search.html')}">Search stories →</a><a href="${R.rel(depth, 'digest.html')}">Read the full digest →</a></p></div></section>
-${leadBlock}
-${reviewedBriefing(digest)}
-<div class="news-home__section-title"><p class="eyebrow">Across the beat</p><h2>More to read</h2><p>Short excerpts come from publisher feeds; headlines and claims remain attributed to their sources.</p></div>
-${sections || '<p class="empty">No items cleared the classifier for this run.</p>'}
-${archiveBlock}
-${R.tierStrip(ctx, {
-    depth,
-    anchorNav: true,
-    here: 'digest',
-    editionCount: ctx.editionArchiveStoryCount,
-    digestCount: items.length,
-    wireCount: ctx.wireItems?.length,
-  })}
-${wire}
-</div>`;
-
-  return R.page(ctx, {
-    depth,
-    canonical: '',
-    anchorNav: true,
-    presentBeats,
-    title: `${site.name} — ${site.tagline}`,
-    description: `${items.length} AI headlines for ${digest.edition.date}, clustered and ranked without a model — no generated prose, every title is a source's own.`,
-    keywords: [
-      ...new Set([...items.map((i) => beatMap.get(i.beat)?.label).filter(Boolean), 'artificial intelligence']),
-    ],
-    jsonLd: {
-      '@context': 'https://schema.org',
-      '@type': 'CollectionPage',
-      name: `${site.name} — ${formatMasthead(digest.edition.date)}`,
-      description: site.description,
-      datePublished: digest.edition.generatedAt,
-      isPartOf: { '@type': 'Periodical', name: site.name, url: site.baseUrl },
-      hasPart: items.slice(0, 20).map((i) => ({
-        '@type': 'NewsArticle',
-        headline: i.title,
-        url: i.sources[0]?.url,
-      })),
-    },
-    content,
-  });
-}
 
 /**
  * The weekly review: a fully deterministic scoreboard over generated/weekly/<date>.json. This
@@ -2222,6 +2014,7 @@ function renderSitemap(editions, entities, digests, wireHistory, weeklies) {
       freq: 'weekly',
       lastmod: t.items[t.items.length - 1].ed.edition.date,
     })),
+    ...[...DESKS.map(desk => `${desk.id}.html`), 'news.html', 'github.html', ...readJSON(OUT('input', 'technical-briefings.json')).briefs.map(brief => `brief/${brief.id}.html`)].map(path => ({ loc: `${site.baseUrl}/${path}`, priority: '0.7', freq: 'daily' })),
     { loc: `${site.baseUrl}/search.html`, priority: '0.5', freq: 'weekly' },
     ...(digests.length ? [{ loc: `${site.baseUrl}/digest.html`, priority: '0.6', freq: 'hourly' }] : []),
     ...digests.map((d) => ({
@@ -2386,7 +2179,6 @@ const wireHistory = loadWireHistory(OUT('generated', 'wire'));
 
 // Covers first — pages reference them.
 const coverCount = writeCovers(editions);
-if (latestDigest) writeFrontPageCovers(latestDigest);
 write('assets/img/favicon.svg', favicon());
 write('assets/img/social-card.svg', socialCard());
 
@@ -2397,9 +2189,12 @@ write('assets/img/social-card.svg', socialCard());
 write(
   'index.html',
   latestDigest
-    ? renderFrontPage(ctx, latestDigest)
+    ? ''
     : renderEditionPage(ctx, latest, { depth: 0, canonical: '', isFront: false, prev: editions[1]?.edition.date, next: null })
 );
+
+
+if (latestDigest) buildIntelligence(ctx, latestDigest, readJSON(OUT('input', 'technical-briefings.json')), write, readJSON(OUT('input', 'beats.json')).edition.lookbackHours);
 
 // One page per edition — the archive, unchanged, never a front page again.
 editions.forEach((ed, i) => {
@@ -2503,7 +2298,10 @@ prune('digest', '.html', new Set(digests.map((d) => `${d.edition.date}.html`)));
 prune('wire', '.html', new Set(wireHistory.map((w) => `${w.date}.html`)));
 prune('weekly', '.html', new Set(weeklies.map((w) => `${w.week.date}.html`)));
 
-write('archive.html', renderArchive(ctx, editions, digests, wireHistory, weeklies));
+const history = collectHistory(editions, digests, wireHistory);
+const archivedBriefs = readJSON(OUT('input', 'technical-briefings.json')).briefs;
+write('archive.html', renderHistory(ctx, history, weeklies, archivedBriefs));
+write('generated/history.json', JSON.stringify({ dates: history, briefs: archivedBriefs.map(brief => ({ id: brief.id, date: brief.date, title: brief.title, href: `brief/${brief.id}.html` })) }, null, 2) + '\n');
 write('open-questions.html', renderOpenQuestions(ctx, openQuestions, editions));
 write('corrections.html', renderCorrections(ctx, corrections));
 write('topics.html', renderTopics(ctx, entities));
@@ -2619,9 +2417,7 @@ write(
 //
 // Built from `digests` and `wireHistory` — the SAME already-loaded, already-windowed arrays
 // the digest and wire pages themselves render from — never from a fresh directory read.
-// loadDigests() slices to retention.windows.digestPages (90 days) while generated/digest/
-// keeps every file forever, so indexing from the directory would link a search result at a
-// digest page prune() has already deleted.
+// All saved daily records are rendered and indexed together, including older dates.
 write(
   'generated/search-index.json',
   JSON.stringify(

@@ -35,6 +35,9 @@ jobs:
       - name: Unit tests
         run: node --test
 
+      - name: Newsroom evaluations
+        run: node tools/evaluate.mjs
+
       # Errors only, deliberately not --strict.
       #
       # --strict here would validate every one of the 18 archived editions and treat any
@@ -49,6 +52,9 @@ jobs:
 
       - name: Build
         run: node tools/build.mjs
+
+      - name: Check reading pages and saved history
+        run: node tools/check-site.mjs
 
       - name: Assert the site matches the data
         run: |

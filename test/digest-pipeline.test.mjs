@@ -409,3 +409,30 @@ test('a tier-1 source alongside a second source is not "sole" — the gate only 
   };
   assert.equal(heroEligible(item), true);
 });
+
+
+test('headline topic wins over unrelated geographic terms in a long summary', () => {
+  const localBeats = [
+    { id: 'society', label: 'Society', keywords: ['hacks', 'security'] },
+    { id: 'india', label: 'India', keywords: ['india', 'bengaluru', 'meity'] },
+  ];
+  assert.equal(classifyBeat({
+    title: 'Canada takes services offline after AI-powered hacks',
+    summary: 'Background examples include India, Bengaluru and Meity.',
+  }, localBeats), 'society');
+  assert.equal(classifyBeat({ title: 'A new development', summary: 'India Bengaluru Meity' }, localBeats), 'india');
+});
+
+test('a beat blurb cannot turn government coverage into an India story', () => {
+  const localBeats = [
+    { id: 'society', label: 'Society', keywords: ['public', 'security'] },
+    { id: 'india', label: 'India', blurb: 'AI government public services', keywords: ['india', 'bengaluru'] },
+  ];
+  assert.equal(classifyBeat({ title: 'Canada takes public services offline after AI hacks on government departments' }, localBeats), 'society');
+});
+
+test('classification cache follows vocabulary edits even when beat IDs stay the same', () => {
+  const item = { title: 'New deepfake rules' };
+  assert.equal(classifyBeat(item, [{ id: 'topic', label: 'Topic', keywords: ['deepfake'] }]), 'topic');
+  assert.equal(classifyBeat(item, [{ id: 'topic', label: 'Topic', keywords: ['funding'] }]), null);
+});

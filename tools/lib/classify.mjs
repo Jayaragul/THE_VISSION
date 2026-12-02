@@ -39,8 +39,8 @@ const MIN_OVERLAP = 2;
 // belong in a search seed and nowhere near a beat classifier, since every company appears in
 // every beat.
 function beatVocab(beat) {
-  const own = beat.keywords?.length ? beat.keywords : beat.queries || [];
-  return tokenize([beat.label, beat.blurb, ...own].join(' '));
+  if (beat.keywords?.length) return tokenize([beat.label, ...beat.keywords].join(' '));
+  return tokenize([beat.label, beat.blurb, ...(beat.queries || [])].join(' '));
 }
 
 /** Tokens that identify a beat on their own: "gemini" only ever means models, "deepfake" only
@@ -69,13 +69,19 @@ let distinctiveCache = null;
 let distinctiveCacheKey = null;
 
 export function classifyBeat(item, beats) {
+  if (item.sourceKind === 'paper' && beats.some(beat => beat.id === 'research')) return 'research';
+  if (item.sourceKind === 'release' && beats.some(beat => beat.id === 'devtools')) return 'devtools';
+  // Long summaries often mention unrelated countries or products. Prefer the event
+  // named in the headline, using the summary only when that headline is inconclusive.
+  const headlineBeat = item.summary ? classifyBeat({ title: item.title }, beats) : null;
+  if (headlineBeat) return headlineBeat;
   const text = `${item.title} ${item.summary || ''}`;
   const itemTokens = tokenize(text);
   if (!itemTokens.size) return null;
 
   // Recomputed only when the beat list itself changes — classifyBeat runs once per harvested
   // candidate, several hundred times a build.
-  const key = beats.map((b) => b.id).join('|');
+  const key = JSON.stringify(beats);
   if (distinctiveCacheKey !== key) {
     distinctiveCache = distinctiveTokens(beats);
     distinctiveCacheKey = key;
@@ -111,6 +117,11 @@ export function tierOf(item, sourceBook) {
   const host = hostOf(item.url);
   if (!host) return { tier: 4, host: null, blocked: false };
   if (matchPublisher(host, sourceBook.blocked)) return { tier: null, host, blocked: true };
+  if (host === 'github.com') {
+    const repository = new URL(item.url).pathname.split('/').slice(1, 3).join('/').toLowerCase();
+    const project = (sourceBook.releaseRepositories || []).find(entry => entry.repository.toLowerCase() === repository);
+    if (project) return { tier: 1, host, blocked: false, name: project.name };
+  }
   const known = matchPublisher(host, sourceBook.publishers);
   return { tier: known?.tier ?? 4, host, blocked: false, name: known?.name || host };
 }

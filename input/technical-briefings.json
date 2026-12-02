@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "briefs": [
+    {
+      "id": "amazon-ergo",
+      "match": [
+        "ergo"
+      ],
+      "title": "Amazon’s trillion-parameter bet on open weights",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "date": "2026-12-01",
+      "desk": "models",
+      "status": "Weights released",
+      "summary": "Amazon’s mixture-of-experts model targets coding and long-running agent workflows. Its weights are available for deployment and customization.",
+      "why": "Teams can evaluate and customize a large coding model while choosing their own serving infrastructure.",
+      "limitations": "The 2,200-token/s Turbo mode is a limited preview on Trainium3SR. Published performance figures are Amazon’s measurements.",
+      "local": "All model weights still need memory. The 55B active count describes computation per token. At four bits, 1.1T parameters alone take about 512 GiB before runtime overhead.",
+      "facts": [
+        {
+          "label": "Total parameters",
+          "value": "1.1T",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Active per token",
+          "value": "55B",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Context window",
+          "value": "1M tokens",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Max output",
+          "value": "128K tokens",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        }
+      ],
+      "links": [
+        [
+          "Model weights",
+          "https://huggingface.co/Amazon-FMR/Ergo"
+        ],
+        [
+          "Technical announcement",
+          "https://www.aboutamazon.com/amazon-ergo"
+        ]
+      ],
+      "architecture": "Mixture of experts",
+      "parametersBillions": 1100,
+      "activeBillions": 55,
+      "license": "Amazon Ergo Open Weight License",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "model": "Amazon Ergo"
+    },
+    {
+      "id": "cellgemma",
+      "match": [
+        "cellgemma"
+      ],
+      "title": "CellGemma brings virtual cell experiments to an open model",
+      "publisher": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "date": "2026-12-01",
+      "desk": "research",
+      "status": "Weights released",
+      "summary": "A Gemma-based biological model predicts changes in gene expression after a cellular intervention.",
+      "why": "Researchers can narrow a large set of experimental candidates before running laboratory studies.",
+      "limitations": "The reported evaluations concern cellular response prediction. Clinical effectiveness still requires experimental validation.",
+      "facts": [
+        {
+          "label": "Base architecture",
+          "value": "Gemma 4 E4B",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "label": "Gene vocabulary",
+          "value": "~20,000 tokens",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "label": "Domain",
+          "value": "Cell response",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ],
+      "links": [
+        [
+          "Model and research",
+          "https://deepmind.google/models/gemma/cellgemma/"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "clipstral",
+      "match": [
+        "clipstral",
+        "mistral multimodal embed"
+      ],
+      "title": "Clipstral puts images, video and text in one embedding space",
+      "publisher": "Mistral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "date": "2026-11-30",
+      "desk": "models",
+      "status": "Weights released",
+      "summary": "Mistral’s multimodal encoder maps visual inputs and multilingual text into shared vectors for retrieval and classification.",
+      "why": "One representation can support cross-modal search, duplicate detection and dataset curation.",
+      "limitations": "Mistral reports the retrieval results. Deployment memory and latency depend on input resolution, video length and the serving stack.",
+      "facts": [
+        {
+          "label": "Parameters",
+          "value": "1.24B",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "Embedding size",
+          "value": "1,024",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "License",
+          "value": "Apache 2.0",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        }
+      ],
+      "links": [
+        [
+          "Technical report and weights",
+          "https://mistral.ai/news/mistral-multimodal-embed/"
+        ]
+      ],
+      "parametersBillions": 1.24,
+      "license": "Apache 2.0",
+      "architecture": "Multimodal encoder",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "model": "Mistral Clipstral"
+    },
+    {
+      "id": "nemotron-4-super",
+      "match": [
+        "nemotron 4",
+        "nemotron-4",
+        "nvidia open models advance frontier"
+      ],
+      "title": "Nemotron 4 Super is announced for early 2027",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "date": "2026-12-01",
+      "desk": "models",
+      "status": "Announced",
+      "summary": "NVIDIA has outlined its next open-model family for enterprise agent tasks, with Super expected to debut first.",
+      "why": "It adds a model family to watch when planning future agent evaluations.",
+      "limitations": "Availability is planned for early 2027. The advertised efficiency gains are forward-looking vendor claims.",
+      "facts": [
+        {
+          "label": "Expected debut",
+          "value": "Early 2027",
+          "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "label": "Focus",
+          "value": "Enterprise agents",
+          "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        }
+      ],
+      "links": [
+        [
+          "Official announcement",
+          "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "model": "Nemotron 4 Super"
+    },
+    {
+      "id": "trainium3sr",
+      "match": [
+        "trainium3sr",
+        "trainium 3sr"
+      ],
+      "title": "Trainium3SR splits inference across two chip designs",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "date": "2026-12-01",
+      "desk": "compute",
+      "status": "Limited preview",
+      "summary": "AWS pairs Trainium3 processing with SRAM-based decoding for its new inference system.",
+      "why": "Separating inference stages can change the trade-off between latency, throughput and hardware cost.",
+      "limitations": "Ergo Turbo is in limited preview. The advertised peak decoding speed is hardware-specific and vendor-reported.",
+      "facts": [
+        {
+          "label": "Ergo Turbo peak",
+          "value": "2,200 tokens/s",
+          "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        },
+        {
+          "label": "Serving mode",
+          "value": "Limited preview",
+          "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        }
+      ],
+      "links": [
+        [
+          "Hardware announcement",
+          "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "cerebras-nvidia",
+      "match": [
+        "cerebras and nvidia",
+        "nvidia and cerebras",
+        "cerebras-nvidia"
+      ],
+      "title": "Cerebras and NVIDIA pair prefill with wafer-scale decoding",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "date": "2026-12-01",
+      "desk": "compute",
+      "status": "Announced",
+      "summary": "The collaboration connects NVIDIA GB300 NVL72 prefill with Cerebras CS-3 decoding through NVIDIA Dynamo.",
+      "why": "Disaggregated serving gives infrastructure teams another architecture to evaluate for agent workloads.",
+      "limitations": "Cloud availability is planned. Announced deployment plans do not establish performance for a particular application.",
+      "facts": [
+        {
+          "label": "Prefill",
+          "value": "GB300 NVL72",
+          "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "label": "Decode",
+          "value": "Cerebras CS-3",
+          "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "label": "Orchestration",
+          "value": "Dynamo",
+          "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        }
+      ],
+      "links": [
+        [
+          "Technical announcement",
+          "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "claude-managed-agents",
+      "match": [
+        "claude managed agents"
+      ],
+      "title": "Claude Managed Agents enters preview on Bedrock",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "date": "2026-12-01",
+      "desk": "agents",
+      "status": "Preview",
+      "summary": "AWS is bringing managed Claude agent execution to Bedrock with AWS identity, logging and monitoring integrations.",
+      "why": "A managed harness can reduce the infrastructure needed to operate long-running agent tasks.",
+      "limitations": "This is a preview. Evaluate region support, permissions and operational limits before adopting it.",
+      "facts": [
+        {
+          "label": "Identity",
+          "value": "IAM",
+          "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        },
+        {
+          "label": "Observability",
+          "value": "CloudTrail / CloudWatch",
+          "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        }
+      ],
+      "links": [
+        [
+          "Preview details",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "aws-greenlight",
+      "match": [
+        "greenlight"
+      ],
+      "title": "AWS Greenlight checks agent policies with automated reasoning",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "date": "2026-12-01",
+      "desk": "agents",
+      "status": "Preview",
+      "summary": "Greenlight applies automated reasoning to policies governing an agent’s use of tools.",
+      "why": "Teams can check intended permission boundaries as part of designing agent workflows.",
+      "limitations": "Policy verification depends on the expressed rules and modeled behavior. Preview access and service scope still apply.",
+      "facts": [
+        {
+          "label": "Method",
+          "value": "Automated reasoning",
+          "source": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+        },
+        {
+          "label": "Focus",
+          "value": "Agent tool policies",
+          "source": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+        }
+      ],
+      "links": [
+        [
+          "Policy verification",
+          "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "bedrock-routing",
+      "match": [
+        "bedrock gateway",
+        "smart routing"
+      ],
+      "title": "Bedrock previews a gateway and cost-aware model routing",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "date": "2026-12-01",
+      "desk": "devtools",
+      "status": "Gated preview",
+      "summary": "AWS has announced a gateway and smart routing features for applications using multiple models.",
+      "why": "Routing can help developers balance response quality and inference cost behind a shared integration.",
+      "limitations": "Access is gated preview. Savings vary with workload, model choice and routing policy.",
+      "facts": [
+        {
+          "label": "Access",
+          "value": "Gated preview",
+          "source": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+        },
+        {
+          "label": "Focus",
+          "value": "Model routing",
+          "source": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+        }
+      ],
+      "links": [
+        [
+          "Developer announcement",
+          "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "antigravity-citations",
+      "match": [
+        "citation verification",
+        "scientific data curation"
+      ],
+      "title": "Antigravity adds scientific literature and citation workflows",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-01",
+      "desk": "research",
+      "status": "Announced",
+      "summary": "Scientific Literature customizations support extracting information from papers and checking citations.",
+      "why": "Research teams can use a dedicated workflow to organize literature and inspect citation support.",
+      "limitations": "Citation checks still need review against the underlying papers and their methods.",
+      "facts": [
+        {
+          "label": "Workflow",
+          "value": "Scientific literature",
+          "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        },
+        {
+          "label": "Tasks",
+          "value": "Extraction / citation checks",
+          "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "links": [
+        [
+          "Research workflow",
+          "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "aisi-cyber-evaluation",
+      "match": [
+        "zero energy",
+        "hardest cyber range"
+      ],
+      "title": "AISI reports new results on its hardest cyber range",
+      "publisher": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "date": "2026-12-01",
+      "desk": "research",
+      "status": "Independently evaluated",
+      "summary": "The UK institute reports GPT-6 Astra and GPT-6.2 Astra completing its Zero Energy cyber range.",
+      "why": "A specialist evaluation provides evidence about capabilities under a defined test setup.",
+      "limitations": "AISI tested in a simulated network with an initial-access misconfiguration and cyber safeguards disabled. The results apply to that evaluation setup.",
+      "facts": [
+        {
+          "label": "Evaluator",
+          "value": "UK AISI",
+          "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "label": "Test environment",
+          "value": "Zero Energy",
+          "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        }
+      ],
+      "links": [
+        [
+          "Evaluation and methodology",
+          "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        ]
+      ],
+      "reviewedAt": "2026-12-02T11:42:58Z"
+    },
+    {
+      "id": "vera-rubin-ec2",
+      "match": [
+        "vera rubin",
+        "verarubin"
+      ],
+      "title": "Vera Rubin reaches general availability on Amazon EC2",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "date": "2026-12-01",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "desk": "compute",
+      "status": "Generally available",
+      "summary": "AWS has announced general availability of its NVIDIA Vera Rubin-powered P7 instances.",
+      "why": "Infrastructure teams can assess the new EC2 option for training and inference workloads.",
+      "limitations": "Instance availability, regional capacity and workload performance require checking against AWS service documentation.",
+      "facts": [
+        {
+          "label": "Platform",
+          "value": "Amazon EC2 P7",
+          "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+        }
+      ],
+      "links": [
+        [
+          "Availability details",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+        ]
+      ]
+    }
+  ]
+}

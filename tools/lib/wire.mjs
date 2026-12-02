@@ -36,7 +36,6 @@ export function selectWireItems(candidates, { limit = 24, sourceBook, perSourceC
       // Model-repo names are strong research leads but terrible headlines, and the
       // trending list is full of community re-uploads and quantisations.
       if (item.source === 'Hugging Face — trending models') return false;
-      if (!isAiRelevant(item.title)) return false;
 
       const host = hostOf(item.url);
       if (!host) return false;
@@ -97,8 +96,10 @@ export function wireItemsHTML(items, { sourceBook } = {}) {
 }
 
 /** The front-page module. Compact, and clearly separated from edited copy. */
-export function wireBlock(items, { depth = 0, sourceBook, harvestedAt } = {}) {
-  if (!items.length) return '';
+export function wireBlock(items, { depth = 0, sourceBook, harvestedAt, showEmpty = false } = {}) {
+  if (!items.length) return showEmpty
+    ? '<section class="section" id="wire"><h2 class="section__title">The Wire</h2><p class="intel-empty">No current feed headlines are available. Check back after the next collection.</p></section>'
+    : '';
   return `<section class="section" id="wire">
 <div class="section__head">
 <h2 class="section__title">The Wire</h2>

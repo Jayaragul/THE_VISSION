@@ -4,44 +4,107 @@
   "title": "THE VISSION digest",
   "description": "A deterministic, no-AI edition: clustered, ranked, source-attributed headlines with no generated prose. Titles are the best source's own headline, verbatim — nothing here is written, only aggregated. See ARCHITECTURE.md section 5.5 and tools/digest.mjs.",
   "type": "object",
-  "required": ["edition", "items"],
+  "required": [
+    "edition",
+    "items"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
+    "$schema": {
+      "type": "string"
+    },
     "edition": {
       "type": "object",
-      "required": ["date", "generatedAt", "itemCount"],
+      "required": [
+        "date",
+        "generatedAt",
+        "itemCount"
+      ],
       "additionalProperties": false,
       "properties": {
-        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "generatedAt": { "type": "string", "format": "date-time" },
-        "itemCount": { "type": "integer", "minimum": 0 }
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "itemCount": {
+          "type": "integer",
+          "minimum": 0
+        }
       }
     },
     "items": {
       "type": "array",
       "maxItems": 100,
-      "items": { "$ref": "#/$defs/item" }
+      "items": {
+        "$ref": "#/$defs/item"
+      }
     }
   },
   "$defs": {
     "item": {
       "type": "object",
-      "required": ["id", "slug", "beat", "title", "confidence", "score", "sources"],
+      "required": [
+        "id",
+        "slug",
+        "beat",
+        "title",
+        "confidence",
+        "score",
+        "sources"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$" },
-        "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 80 },
-        "beat": { "type": "string" },
-        "title": { "type": "string", "minLength": 8, "maxLength": 220 },
-        "excerpt": { "type": "string", "minLength": 58, "maxLength": 205, "description": "An unchanged complete sentence selected from the cited publisher's feed description; it is not independently verified." },
-        "publishedAt": { "type": "string", "format": "date-time" },
-        "confidence": { "type": "string", "enum": ["confirmed", "single-source"] },
-        "score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "maxLength": 80
+        },
+        "beat": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 58,
+          "maxLength": 205,
+          "description": "An unchanged complete sentence selected from the cited publisher's feed description; it is not independently verified."
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "confirmed",
+            "single-source"
+          ]
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
         "corroboratedBy": {
           "type": "array",
           "maxItems": 6,
-          "items": { "type": "string", "minLength": 2, "maxLength": 60 },
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 60
+          },
           "description": "Outlets seen covering this story through an aggregator. Named, never linked — the only URL available is an opaque redirect rather than the outlet's own page. These raise an item's ranking but never its confidence label, which is judged on citable sources alone."
         },
         "sources": {
@@ -50,14 +113,59 @@
           "maxItems": 8,
           "items": {
             "type": "object",
-            "required": ["title", "publisher", "url"],
+            "required": [
+              "title",
+              "publisher",
+              "url"
+            ],
             "additionalProperties": false,
             "properties": {
-              "title": { "type": "string", "minLength": 8, "maxLength": 260 },
-              "publisher": { "type": "string", "minLength": 2, "maxLength": 80 },
-              "url": { "type": "string", "format": "uri", "pattern": "^https://" },
-              "tier": { "type": "integer", "minimum": 1, "maximum": 4 }
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 260
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 80
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "tier": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              }
             }
+          }
+        },
+        "project": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sourceKind": {
+          "type": "string",
+          "enum": [
+            "release",
+            "paper"
+          ]
+        },
+        "repository": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://github\\.com/"
+        },
+        "authors": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "minLength": 1
           }
         }
       }

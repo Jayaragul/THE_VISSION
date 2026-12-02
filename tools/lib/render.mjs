@@ -67,8 +67,8 @@ ${opts.keywords?.length ? `<meta name="keywords" content="${e(opts.keywords.slic
 <meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${r('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="${e(site.name)}" href="${r('rss.xml')}">
-<link rel="stylesheet" href="${r('assets/css/site.css')}">
-<script>try{var t=localStorage.getItem('tv-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="${r('assets/css/site.css')}">${opts.intelligence ? `\n<link rel="stylesheet" href="${r('assets/css/intelligence.css')}">` : ''}
+<script>try{var t=localStorage.getItem('tv-theme')${opts.intelligence ? "||'dark'" : ''};if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${opts.jsonLd ? `<script type="application/ld+json">${safeJsonLd(opts.jsonLd)}</script>` : ''}
 <script type="application/ld+json">${safeJsonLd({
     '@context': 'https://schema.org',
@@ -89,13 +89,11 @@ ${opts.jsonLd ? `<script type="application/ld+json">${safeJsonLd(opts.jsonLd)}</
 <body${opts.bodyClass ? ` class="${opts.bodyClass}"` : ''}>
 ${opts.progress ? '<div class="progress" aria-hidden="true"></div>' : ''}
 <a class="skip" href="#main">Skip to content</a>
-${topbar(ctx, opts)}
-${masthead(ctx, opts)}
-${beatnav(ctx, opts)}
+${opts.header ?? ([topbar(ctx, opts), masthead(ctx, opts), beatnav(ctx, opts)].join('\n'))}
 <main id="main">
 ${opts.content}
 </main>
-${footer(ctx, opts)}
+${opts.footer ?? footer(ctx, opts)}
 <script src="${r('assets/js/app.js')}" defer></script>
 </body>
 </html>

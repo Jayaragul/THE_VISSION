@@ -44,3 +44,17 @@ test('newsroom parser accepts dated rows, deduplicates and never invents a date'
   assert.equal(result[0].datePrecision,'day');assert.equal(result[0].publishedAt,'2026-10-22T00:00:00.000Z');
   assert.deepEqual(parseAnthropicNews('<a href="/news/unpublished">Undated</a>'),[]);
 });
+
+
+test('generic models and agents do not admit unrelated headlines', () => {
+  for (const title of [
+    '11 Best Standing Desks: Our Picks After Testing 25+ Models',
+    'Federal agents raid a warehouse',
+    'New car models arrive this summer',
+  ]) assert.equal(newsworthy({ title, url: 'https://example.com/story' }), false);
+  for (const title of [
+    'Amazon releases its first open-weight model, Ergo',
+    'Introducing Amazon Nova 2',
+    'Amazon Bedrock adds a new inference API',
+  ]) assert.equal(newsworthy({ title, url: 'https://example.com/story' }), true);
+});

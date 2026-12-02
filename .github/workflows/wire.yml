@@ -37,6 +37,12 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Tests and newsroom evaluations
+        run: |
+          set -euo pipefail
+          node --test
+          node tools/evaluate.mjs
+
       # continue-on-error: a dead feed makes harvest.mjs exit non-zero on purpose (see
       # tools/lib/feedhealth.mjs) so the failure is loud somewhere — but this tier's whole
       # reason to exist is that it keeps publishing when something else is broken, so one
@@ -51,6 +57,9 @@ jobs:
 
       - name: Rebuild
         run: node tools/build.mjs
+
+      - name: Check reading pages and saved history
+        run: node tools/check-site.mjs
 
       - name: Publish
         run: |

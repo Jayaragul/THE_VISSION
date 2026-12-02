@@ -57,6 +57,9 @@
   }
 
   function stampAll() {
+    var delayed = document.querySelector('[data-intel-stale]');
+    var refreshed = document.querySelector('.intel-dateline time');
+    if (delayed && refreshed) delayed.hidden = Date.now() - Date.parse(refreshed.getAttribute('datetime')) < 6 * 3600000;
     var nodes = document.querySelectorAll('[data-relative]');
     for (var i = 0; i < nodes.length; i++) {
       var text = relative(nodes[i].getAttribute('datetime') || nodes[i].getAttribute('data-relative'));
@@ -106,6 +109,97 @@
       var el = document.getElementById(id);
       if (el) io.observe(el);
     });
+  }
+
+  // Filter the complete current digest in place. The full list remains readable
+  // when JavaScript is unavailable, and every headline keeps its source link.
+  var controls = document.querySelector('[data-news-controls]');
+  var newsList = document.querySelector('[data-news-list]');
+  if (controls && newsList) {
+    var query = document.getElementById('news-query');
+    var topic = document.getElementById('news-topic');
+    var sort = document.getElementById('news-sort');
+    var count = document.querySelector('[data-news-count]');
+    var empty = document.querySelector('[data-news-empty]');
+    var rows = Array.from(newsList.querySelectorAll('[data-news-item]'));
+    var searchable = new Map(rows.map(function (row) {
+      return [row, row.textContent.toLowerCase()];
+    }));
+
+    function filterNews() {
+      var terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var visible = 0;
+      rows.sort(function (a, b) {
+        if (sort.value === 'latest') {
+          var difference = (Date.parse(b.dataset.published) || 0) - (Date.parse(a.dataset.published) || 0);
+          if (difference) return difference;
+        }
+        return Number(a.dataset.rank) - Number(b.dataset.rank);
+      });
+      rows.forEach(function (row) {
+        row.hidden = (topic.value && row.dataset.beat !== topic.value) ||
+          !terms.every(function (term) { return searchable.get(row).includes(term); });
+        if (!row.hidden) visible++;
+        newsList.appendChild(row);
+      });
+      count.textContent = visible + ' of ' + rows.length + ' stories';
+      empty.hidden = visible > 0;
+    }
+
+    controls.hidden = false;
+    count.hidden = false;
+    controls.addEventListener('submit', function (event) { event.preventDefault(); });
+    query.addEventListener('input', filterNews);
+    topic.addEventListener('change', filterNews);
+    sort.addEventListener('change', filterNews);
+    Array.from(links).forEach(function (link) {
+      link.addEventListener('click', function () {
+        var beat = link.getAttribute('href').slice(1);
+        if (!rows.some(function (row) { return row.dataset.beat === beat; })) return;
+        query.value = '';
+        topic.value = beat;
+        filterNews();
+      });
+    });
+    controls.addEventListener('reset', function () {
+      setTimeout(filterNews, 0);
+    });
+    filterNews();
+  }
+
+  // Browse saved daily records without requiring a server or external search.
+  var historyControls = document.querySelector('[data-history-controls]');
+  if (historyControls) {
+    var historyQuery = document.getElementById('history-query');
+    var historyMonth = document.getElementById('history-month');
+    var historyKind = document.getElementById('history-kind');
+    var historyCount = document.querySelector('[data-history-count]');
+    var historyEmpty = document.querySelector('[data-history-empty]');
+    var historyDays = Array.from(document.querySelectorAll('[data-history-day]'));
+    function filterHistory() {
+      var terms = historyQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var visible = 0;
+      historyDays.forEach(function (day) {
+        var text = day.dataset.date + ' ' + day.dataset.search;
+        day.hidden = (historyMonth.value && !day.dataset.date.startsWith(historyMonth.value)) ||
+          (historyKind.value && !day.dataset.kinds.split(' ').includes(historyKind.value)) ||
+          !terms.every(function (term) { return text.includes(term); });
+        day.querySelectorAll('[data-history-record]').forEach(function (link) {
+          link.hidden = Boolean(historyKind.value && link.dataset.historyRecord !== historyKind.value);
+        });
+        if (!day.hidden) visible++;
+      });
+      historyCount.textContent = visible + ' of ' + historyDays.length + ' saved dates';
+      historyEmpty.hidden = visible > 0;
+    }
+    historyControls.hidden = false;
+    historyCount.hidden = false;
+    historyControls.addEventListener('submit', function (event) { event.preventDefault(); });
+    historyQuery.addEventListener('input', filterHistory);
+    historyMonth.addEventListener('change', filterHistory);
+    historyKind.addEventListener('change', filterHistory);
+    historyControls.addEventListener('reset', function () { setTimeout(filterHistory, 0); });
+    filterHistory();
   }
 
   // For whoever opens the console. This paper is read by people who do that.

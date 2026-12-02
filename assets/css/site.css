@@ -1451,6 +1451,26 @@ a.thread__title:hover { color: var(--accent); }
 /* The live digest is a front page: a clear lead, a short secondary rail, and topic desks.
    Its artwork is made locally from the same motif system as the illustrated archive. */
 .news-home { padding-bottom: 24px; }
+.news-home [hidden] { display: none !important; }
+.news-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; padding: 20px 0 12px; font: .9rem var(--sans); }
+.news-controls label { display: grid; gap: 8px; font-weight: 600; }
+.news-controls__search { flex: 1 1 280px; }
+.news-controls input, .news-controls select, .news-controls button { min-height: 44px; border: 1px solid var(--rule-strong); border-radius: 4px; padding: 10px 12px; background: var(--surface); color: var(--ink); font: 1rem var(--sans); max-width: 100%; }
+.news-controls input { width: 100%; }
+.news-controls select { appearance: none; padding-right: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-position: calc(100% - 17px) 50%, calc(100% - 12px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.news-controls button { cursor: pointer; }
+.news-controls :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.news-results { font: .9rem var(--sans); color: var(--muted); margin: 8px 0 18px; }
+.news-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 36px; }
+.news-list > div { min-width: 0; scroll-margin-top: 80px; }
+.news-list .digest-item__title { font-size: 1.35rem; line-height: 1.3; }
+.news-list .digest-item__excerpt { font-size: 1rem; }
+.news-home .news-front__source, .news-home .news-front__read, .news-home .news-intro__stamp, .news-list .meta, .news-list .source-context, .news-list .digest-item__summary-line, .news-list summary { font-size: .875rem; }
+@media (max-width: 700px) {
+  .news-list { grid-template-columns: 1fr; }
+  .news-controls label { flex: 1 1 140px; }
+  .news-controls .news-controls__search { flex-basis: 100%; }
+}
 .news-intro {
   display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(250px, .7fr);
   gap: 24px; align-items: end; padding: clamp(18px, 3vw, 32px) 0 22px;

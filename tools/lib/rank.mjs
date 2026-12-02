@@ -24,19 +24,24 @@ import { hostOf } from './util.mjs';
 import { recencyScore, tierOf } from './classify.mjs';
 import { bestTier, publisherDiversity } from './cluster.mjs';
 
-const WEIGHTS = {
-  // significance
-  corroboration: 0.26,
-  substance: 0.2,
-  // freshness
-  urgency: 0.12,
-  recency: 0.18,
-  // trust
-  sourceQuality: 0.16,
-  // hygiene
-  novelty: 0.06,
-  publisherDiversity: 0.02,
+// Initial editorial weights for a builder audience. These are transparent keyword
+// proxies, not judgments of scientific validity or measurements of social popularity.
+export const WEIGHTS = {
+  developerRelevance: 0.25,
+  technicalSignificance: 0.25,
+  recency: 0.20,
+  sourceQuality: 0.15,
+  novelty: 0.10,
+  communityInterest: 0.05,
 };
+
+export function developerRelevance(title) {
+  const text = String(title || '');
+  if (/\b(API|SDK|inference|embedding|weights?|agent|agents|agentic|coding|compiler|harness|MCP|benchmark|evaluation|paper|research|GPU|vulnerability|outage|breach)\b/i.test(text)) return 1;
+  if (/\b(model|models|release|releases|launch|launches|training|reasoning|open.source)\b/i.test(text)) return 0.8;
+  if (/\b(funding|raises?|valuation|stock|shares|investors?)\b/i.test(text)) return 0.15;
+  return 0.4;
+}
 
 function sourceQuality(tier) {
   // tier 1 → 1.0, tier 2 → 0.667, tier 3 → 0.333, tier 4 → 0
@@ -133,7 +138,7 @@ export function substanceScore(title, { uncorroboratedFirstParty = false } = {})
 
 /** The headline the digest will actually print: strongest source first, then most recent. */
 function bestItem(cluster) {
-  return [...cluster.items].sort(
+  return [...cluster.items].filter(item => item.citable !== false).sort(
     (a, b) => (a.tier ?? 4) - (b.tier ?? 4) || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0)
   )[0];
 }
@@ -180,18 +185,23 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
 
   const urgency = urgencyScore(top?.title, recency);
 
-  const score =
-    corroboration * WEIGHTS.corroboration +
-    substance * WEIGHTS.substance +
-    urgency * WEIGHTS.urgency +
+  const relevance = developerRelevance(top?.title);
+  const technicalSignificance = Math.max(substance, urgency);
+  const score = Math.max(0, Math.min(1,
+    relevance * WEIGHTS.developerRelevance +
+    technicalSignificance * WEIGHTS.technicalSignificance +
     recency * WEIGHTS.recency +
     quality * WEIGHTS.sourceQuality +
     novelty * WEIGHTS.novelty +
-    diversity * WEIGHTS.publisherDiversity;
+    corroboration * WEIGHTS.communityInterest
+  ));
 
   return {
     score,
     breakdown: {
+      developerRelevance: relevance,
+      technicalSignificance,
+      communityInterest: corroboration,
       corroboration,
       substance,
       urgency,

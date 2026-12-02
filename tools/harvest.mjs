@@ -18,9 +18,10 @@
 import { mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import { dirname, join, relative, resolve as resolvePath } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { isoDate, readJSON } from './lib/util.mjs';
+import { isoDate, readJSON, isAiRelevant } from './lib/util.mjs';
 import { parseAnthropicNews } from './lib/news-quality.mjs';
 import { parseFeed } from './lib/feed.mjs';
+import { parseAisiNews, parseDailyPapers } from './lib/source-formats.mjs';
 import { validDate, fetchText, atomicWrite, saveCandidates } from './lib/harvest-safety.mjs';
 import { accumulateHealth } from './lib/feedhealth.mjs';
 
@@ -41,6 +42,10 @@ const UA = 'Mozilla/5.0 (compatible; THE-VISSION-harvest/1.0; +https://github.co
 const FEEDS = [
   { source: 'Anthropic', url: 'https://www.anthropic.com/news', format: 'anthropic-newsroom' },
   { source: 'METR', url: 'https://metr.org/feed.xml' },
+  { source: 'UK AI Security Institute', url: 'https://www.aisi.gov.uk/blog', format: 'aisi-newsroom' },
+  { source: 'Mistral AI', url: 'https://mistral.ai/news/rss' },
+  { source: 'Ai2', url: 'https://allenai.org/rss.xml' },
+  { source: 'Hugging Face — daily papers', url: 'https://huggingface.co/api/daily_papers', format: 'daily-papers' },
   { source: 'TechCrunch', url: 'https://techcrunch.com/feed/' },
   { source: 'The Verge', url: 'https://www.theverge.com/rss/index.xml' },
   { source: 'Ars Technica', url: 'https://arstechnica.com/feed/' },
@@ -59,6 +64,8 @@ const FEEDS = [
   // Chinese-lab AI coverage specifically; this is broader background.
   { source: 'SCMP — China', url: 'https://www.scmp.com/rss/91/feed/' },
   { source: 'NVIDIA', url: 'https://blogs.nvidia.com/feed/' },
+  { source: 'NVIDIA — Developer', url: 'https://developer.nvidia.com/blog/feed/' },
+  { source: 'NVIDIA — Newsroom', url: 'https://nvidianews.nvidia.com/releases.xml' },
   { source: 'Google AI', url: 'https://blog.google/technology/ai/rss/' },
   { source: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml' },
   { source: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
@@ -67,25 +74,34 @@ const FEEDS = [
   // depended entirely on general press picking it up — and classifyBeat's narrow vocabulary
   // (see tools/lib/classify.mjs) was separately dropping most of what did get harvested from
   // digest.mjs. Both fixed together; these close the harvest side.
+  { source: 'AWS — News Blog', url: 'https://aws.amazon.com/blogs/aws/feed/' },
+  { source: 'AWS — What’s New', url: 'https://aws.amazon.com/about-aws/whats-new/recent/feed/', aiOnly: true },
   { source: 'Amazon Science', url: 'https://www.amazon.science/index.rss' },
   { source: 'AWS — Machine Learning', url: 'https://aws.amazon.com/blogs/machine-learning/feed/' },
   { source: 'Microsoft', url: 'https://blogs.microsoft.com/feed/' },
   { source: 'Meta Newsroom', url: 'https://about.fb.com/news/feed/' },
   { source: 'Meta Engineering', url: 'https://engineering.fb.com/feed/' },
-  { source: 'arXiv — cs.AI', url: 'https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=30' },
-  { source: 'arXiv — cs.CL', url: 'https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=20' },
-  { source: 'arXiv — cs.MA', url: 'https://export.arxiv.org/api/query?search_query=cat:cs.MA&sortBy=submittedDate&sortOrder=descending&max_results=15' },
+  { source: 'arXiv — cs.AI', url: 'https://rss.arxiv.org/rss/cs.AI' },
+  { source: 'arXiv — cs.CL', url: 'https://rss.arxiv.org/rss/cs.CL' },
+  { source: 'arXiv — cs.MA', url: 'https://rss.arxiv.org/rss/cs.MA' },
   // Added 26 Aug 2026: a robotics paper (Nvidia/UC Berkeley's tactile-manipulation work) was
   // invisible to this harvest despite covering exactly what this paper is meant to catch,
   // because cs.AI/cs.CL/cs.MA are all non-robotics categories. Robot learning and manipulation
   // papers are filed under cs.RO specifically.
-  { source: 'arXiv — cs.RO', url: 'https://export.arxiv.org/api/query?search_query=cat:cs.RO&sortBy=submittedDate&sortOrder=descending&max_results=20' },
+  { source: 'arXiv — cs.RO', url: 'https://rss.arxiv.org/rss/cs.RO' },
   // Added 26 Aug 2026 for the same reason as cs.RO, and it is the larger gap of the two:
   // cs.LG is where most architecture and training-method work is filed. Google's
   // Recirculation paper — a change to how information moves through a transformer at
   // inference — was invisible here despite being exactly this paper's subject.
-  { source: 'arXiv — cs.LG', url: 'https://export.arxiv.org/api/query?search_query=cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=25' },
+  { source: 'arXiv — cs.LG', url: 'https://rss.arxiv.org/rss/cs.LG' },
 ];
+
+// The source book lists exact repositories so hosted project releases can be
+// treated as primary sources without granting that status to all of GitHub.
+for (const project of readJSON(join(ROOT, 'input', 'sources.json')).releaseRepositories || []) {
+  FEEDS.push({ source: `${project.name} — releases`, project: project.name,
+    kind: 'release', url: `https://github.com/${project.repository}/releases.atom` });
+}
 
 // No lab publishes a feed for "everything happening with Chinese models" in English, and
 // several important sources (Anthropic among them) have no RSS at all. Rather than miss
@@ -146,15 +162,18 @@ async function harvestFeed(feed) {
   try {
     const body = await fetchWithTimeout(
       feed.url,
-      'application/rss+xml, application/atom+xml, application/xml, text/xml'
+      feed.format === 'daily-papers' ? 'application/json' : 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html'
     );
     const xml = body;
-    const parsed = feed.format === 'anthropic-newsroom' ? parseAnthropicNews(xml) : parseFeed(xml);
-    if (feed.format === 'anthropic-newsroom' && !parsed.length) throw new Error('Newsroom format changed: no dated articles parsed');
+    const parsers = { 'anthropic-newsroom': parseAnthropicNews, 'aisi-newsroom': parseAisiNews, 'daily-papers': parseDailyPapers };
+    const parsed = (parsers[feed.format] || parseFeed)(xml);
+    if (feed.format?.endsWith('-newsroom') && !parsed.length) throw new Error('Newsroom format changed: no dated articles parsed');
     const items = parsed
+      .filter(item => !feed.aiOnly || isAiRelevant(item.title))
       .sort((a, b) => compareText(b.publishedAt || '', a.publishedAt || '') || compareText(a.url || '', b.url || ''))
       .slice(0, PER_FEED_CAP)
-      .map((item) => ({ source: feed.source, discoveryOnly: !!feed.discoveryOnly, ...item }));
+      .map((item) => ({ source: feed.source, ...(feed.source.startsWith('arXiv') ? {sourceKind:'paper'} : {}), discoveryOnly: !!feed.discoveryOnly,
+        ...(feed.kind ? { sourceKind: feed.kind, project: feed.project } : {}), ...item }));
     return { id, feed: feed.source, ok: true, count: items.length, items };
   } catch (err) {
     return { id, feed: feed.source, ok: false, count: 0, error: err.message, items: [] };

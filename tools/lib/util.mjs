@@ -243,11 +243,15 @@ export const AI_TERMS = new RegExp(
   [
     '\\bAI\\b', 'artificial intelligence', 'machine learning', '\\bLLM', '\\bGPT\\b',
     'neural', 'transformer', 'deep learning', 'generative', 'inference', 'training run',
-    '\\bmodels?\\b', 'chatbot', 'agentic', '\\bagents?\\b', 'benchmark', 'open.?weights',
+    'chatbot', 'agentic', 'open.?weights?', 'language model', 'vision.language', 'foundation model',
+    '(deep research|coding|software|autonomous) agents?',
+    '\\bAWS\\b.{0,80}\\b(agents?|models?)\\b',
+    'CellGemma', 'Nemotron', 'Clipstral', 'Antigravity', '\\bvLLM\\b', '\\bSGLang\\b', '\\bOllama\\b', '\\bMCP\\b', '\\bCodex\\b',
     'fine.?tun', 'datacent', 'data cent', '\\bGPU', '\\bTPU\\b', 'accelerator',
     'OpenAI', 'Anthropic', 'Claude', 'Gemini', 'DeepMind', 'Nvidia', 'Qwen', 'DeepSeek',
     'Mistral', 'Llama', 'Hugging Face', 'Kimi', '\\bGLM\\b', 'MiniMax', 'Ernie', 'Copilot',
     'Midjourney', 'Stable Diffusion', 'Sora', 'xAI', 'Grok', 'Perplexity', 'Cohere',
+    '\\bBedrock\\b', '\\bSageMaker\\b', '\\bTrainium\\b', '\\bNova [0-9]',
   ].join('|'),
   'i'
 );

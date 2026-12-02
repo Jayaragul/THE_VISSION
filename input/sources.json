@@ -6,7 +6,19 @@
     "3": { "label": "Secondary", "note": "Credible but derivative; corroboration only." },
     "4": { "label": "Unvetted", "note": "Requires a tier 1 or 2 source for the same claim." }
   },
+  "releaseRepositories": [
+    { "repository": "vllm-project/vllm", "name": "vLLM" },
+    { "repository": "sgl-project/sglang", "name": "SGLang" },
+    { "repository": "ggml-org/llama.cpp", "name": "llama.cpp" },
+    { "repository": "ollama/ollama", "name": "Ollama" },
+    { "repository": "langchain-ai/langchain", "name": "LangChain" },
+    { "repository": "modelcontextprotocol/typescript-sdk", "name": "MCP TypeScript SDK" },
+    { "repository": "google/adk-python", "name": "Google ADK" },
+    { "repository": "openai/codex", "name": "OpenAI Codex" },
+    { "repository": "anthropics/claude-code", "name": "Claude Code" }
+  ],
   "publishers": [
+    { "host": "allenai.org", "name": "Ai2", "tier": 1, "self": true },
     { "host": "metr.org", "name": "METR", "tier": 1 },
     { "host": "1password.com", "name": "1Password", "tier": 1, "self": true },
     { "host": "canva.com", "name": "Canva", "tier": 1, "self": true },

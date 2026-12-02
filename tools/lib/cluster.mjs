@@ -19,7 +19,7 @@ function tokenize(str) {
       .toLowerCase()
       .replace(/[^a-z0-9\s]/g, ' ')
       .split(/\s+/)
-      .filter((w) => w.length > 2 && !STOPWORDS.has(w))
+      .filter((w) => w.length > 1 && !STOPWORDS.has(w))
   );
 }
 
@@ -63,12 +63,15 @@ export function clusterItems(items, { similarity = DEFAULT_SIMILARITY, windowHou
       });
       if (
         withinWindow &&
-        jaccard(entry.tokens, cluster.tokens) >= similarity &&
-        sharedCount(entry.tokens, cluster.tokens) >= MIN_SHARED_TOKENS
+        cluster.items.every(other => !entry.item.project || !other.project || entry.item.project === other.project) &&
+        cluster.items.some(other => {
+          const tokens = tokenize(other.title);
+          return jaccard(entry.tokens, tokens) >= similarity && sharedCount(entry.tokens, tokens) >= MIN_SHARED_TOKENS;
+        })
       ) {
         cluster.items.push(entry.item);
-        // Widen the cluster's vocabulary as items join, so a cluster of three headlines
-        // catches a fourth that shares words with any one of them, not only the first.
+        // Keep aggregate vocabulary for callers. Matching uses individual headlines so
+        // a broad cluster cannot dilute or manufacture similarity with a new event.
         for (const t of entry.tokens) cluster.tokens.add(t);
         placed = true;
         break;
