@@ -1,5 +1,12 @@
 # Reliability and ongoing maintenance
 
+The public active-session counter uses a separate Sites Worker and managed D1
+database. Source, migrations and SQL tests are backed up in `services/presence/`.
+Visible pages refresh every 30 seconds and sessions stop counting after 90 seconds
+without a heartbeat. Counter failure displays “Live count unavailable” and does
+not block news reading. The live-health workflow checks this endpoint too. See
+`ANALYTICS.md` for opt-out behavior and the limits of browser-session counts.
+
 This branch runs Wire and Digest only — no model, no API key, permanently. That is not a
 fallback: it is the answer to what actually happened here.
 

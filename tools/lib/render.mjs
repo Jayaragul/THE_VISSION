@@ -2,6 +2,7 @@
 // no hydration. What the crawler sees is what the reader sees.
 
 import { analyticsMarkup } from './analytics.mjs';
+import { liveCount, presenceScript, presenceEndpoint } from './presence.mjs';
 
 import { escapeHTML as e, formatMasthead, formatShort, hostOf, monogram, matchPublisher, safeJsonLd } from './util.mjs';
 
@@ -40,6 +41,7 @@ export function page(ctx, opts) {
 <meta charset="utf-8">
 <!--${colophon}-->
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${presenceEndpoint(site) ? `<link rel="stylesheet" href="${r('assets/css/presence.css')}">` : ''}
 <title>${e(opts.title)}</title>
 <meta name="description" content="${e(opts.description)}">
 <link rel="canonical" href="${e(canonical)}">
@@ -99,6 +101,7 @@ ${opts.header ?? ([topbar(ctx, opts), masthead(ctx, opts), beatnav(ctx, opts)].j
 ${opts.content}
 </main>
 ${opts.footer ?? footer(ctx, opts)}${analytics ? '\n' + analytics : ''}
+${presenceScript(site, r(''))}
 <script src="${r('assets/js/app.js')}" defer></script>
 </body>
 </html>
@@ -113,6 +116,7 @@ function topbar(ctx, opts) {
 ${opts.editionNumber ? `<span class="topbar__edition-number">No. ${opts.editionNumber}</span>` : ''}
 <span class="topbar__spacer"></span>
 ${ctx.generatedAt ? `<span class="live">Updated <time datetime="${e(ctx.generatedAt)}" data-relative>${e(formatShort(ctx.generatedAt))}</time></span>` : ''}
+${liveCount(ctx.site)}
 <button class="themetoggle" type="button" data-theme-toggle>Dark</button>
 </div></div>`;
 }

@@ -1,0 +1,8 @@
+.live-count { display: inline-block; white-space: nowrap; font: 500 .8rem/1.4 var(--mono, monospace); font-variant-numeric: tabular-nums; color: var(--muted, #666); }
+.live-count[hidden] { display: none !important; }
+.intel-header__actions { flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 680px) {
+  .intel-header__top { flex-wrap: wrap; }
+  .intel-header__actions { width: 100%; justify-content: space-between; gap: 12px; }
+  .live-count { font-size: .75rem; }
+}

@@ -1903,7 +1903,7 @@ function renderPrivacy(ctx) {
     title: `Privacy — ${site.name}`,
     description: enabled ? 'Optional Google Analytics, visitor choices and local preferences.' : 'How Vission handles local preferences, hosting and privacy.',
     content: `<div class="wrap">
-${legalLede('Privacy', 'Your reading, your choice.', enabled ? 'Optional analytics helps us understand which pages are useful. It stays off until you allow it.' : 'No analytics is currently enabled. Reading needs no account or registration.')}
+${legalLede('Privacy', 'Your reading, your choice.', enabled ? 'Analytics helps us understand which pages are useful. It starts by default and you can turn it off in Analytics preferences.' : 'No analytics is currently enabled. Reading needs no account or registration.')}
 <section class="section"><div class="prose">
 ${analyticsPrivacy(site)}
 <h2>Local preferences</h2><p>We remember your light or dark theme in your browser's local storage. When analytics is enabled, we also store your analytics choice there. These preferences stay on your device. Clearing browser storage removes them.</p>

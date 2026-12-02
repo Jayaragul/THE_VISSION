@@ -11,7 +11,7 @@
 [![Wire](https://github.com/Jayaragul/THE_VISSION/actions/workflows/wire.yml/badge.svg)](https://github.com/Jayaragul/THE_VISSION/actions/workflows/wire.yml)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](ARCHITECTURE.md#3-zero-dependencies-on-purpose)
 
-*Free to read. No ads, no sponsors, no newsletter popup. Optional analytics requires a reader's permission.*
+*Free to read. No ads, no sponsors, no newsletter popup. Analytics can be turned off in visitor preferences.*
 
 </div>
 
@@ -39,8 +39,7 @@ depend on it existing at all.
 ## Agent feeds and long-term operation
 
 Google Analytics support is configured through `input/site.json`. An empty
-Measurement ID keeps it disabled. Once configured, Google receives analytics only
-after a reader opts in. See [ANALYTICS.md](ANALYTICS.md) for account setup, Realtime
+Measurement ID keeps it disabled. Once configured, analytics starts by default with an opt-out and browser privacy-signal controls. See [ANALYTICS.md](ANALYTICS.md) for account setup, Realtime
 reports and the limits of visitor counts.
 
 - Current JSON Feed — [feed.json](https://jayaragul.github.io/THE_VISSION/feed.json)

@@ -1,4 +1,4 @@
-/* Optional GA4. No Google request is made until the reader opts in. */
+/* GA4 starts by default, with an opt-out and browser privacy-signal controls. */
 (function () {
   'use strict';
   var tag = document.currentScript;
@@ -57,9 +57,9 @@
   }
   function show() {
     panel.hidden = false;
-    close.hidden = !choice && !blocked;
+    close.hidden = false;
     allow.disabled = blocked;
-    status.textContent = blocked ? 'Your browser privacy signal keeps analytics off.' : choice === 'allow' ? 'Analytics is currently allowed in this browser.' : choice === 'deny' ? 'Analytics is currently off in this browser.' : '';
+    status.textContent = blocked ? 'Your browser privacy signal keeps analytics off.' : choice === 'deny' ? 'Analytics is currently off in this browser.' : 'Analytics is currently on in this browser.';
   }
   function save(value) {
     choice = value;
@@ -80,8 +80,8 @@
   allow.addEventListener('click', function () { if (!blocked) save('allow'); });
   deny.addEventListener('click', function () { save('deny'); });
   close.addEventListener('click', function () { panel.hidden = true; settings.focus(); });
-  document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && (choice || blocked)) { panel.hidden = true; settings.focus(); } });
-  if (blocked || choice !== 'allow') { window['ga-disable-' + id] = true; clearCookies(); }
+  document.addEventListener('keydown', function (event) { if (event.key === 'Escape') { panel.hidden = true; settings.focus(); } });
+  if (blocked || choice === 'deny') { window['ga-disable-' + id] = true; clearCookies(); }
   if (choice === 'allow' && !blocked) start();
-  else if (!choice && !blocked) show();
+  else if (!choice && !blocked) start();
 })();

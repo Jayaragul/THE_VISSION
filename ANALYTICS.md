@@ -12,21 +12,20 @@ credential there. Malformed IDs fail the build.
 2. Open Admin → Data streams → Add stream → Web.
 3. Use `https://jayaragul.github.io/THE_VISSION/` and name it THE VISSION.
 4. Disable Enhanced measurement for this stream. Our integration sends the
-   normal page view after opt-in. Disabling extra automatic measurements avoids
+   normal page view on arrival. Disabling extra automatic measurements avoids
    collecting search terms, outbound clicks and form interactions.
 5. Copy the Measurement ID beginning with `G-` into the site configuration.
    Use a stream dedicated to Vission: GA4 also receives the configured page path
    so this GitHub Pages project can be distinguished from other projects.
-6. Build, test and publish. On the live site, choose Allow analytics, then open
+6. Build, test and publish. On the live site, browse a page, then open
    Reports → Realtime in Google Analytics. Other reports may take longer.
 
 ## Collection behavior
 
 - Only the configured production origin and project path load the tag.
-- No Google script or analytics request is sent before opt-in. No cookieless
-  consent pings are sent while waiting for permission.
-- Allow and No thanks are available together. Analytics preferences at the
-  bottom of every page reopens the choice. Withdrawal disables the tag, removes
+- Analytics starts automatically without an initial permission panel.
+- Analytics preferences at the bottom of every page opens on/off controls.
+  An explicit opt-out disables the tag, removes
   project analytics cookies and reloads the page to unload its listeners.
 - The decision expires after 180 days. Analytics cookies are host-only, scoped
   to the project path, use the `vission` prefix and expire after 90 days.
@@ -46,9 +45,26 @@ Analytics starts after installation; it cannot recover previous visitor counts.
 The dashboard stays private to users granted access in Google Analytics.
 
 Test a visit on the production site, since localhost is deliberately excluded.
-If no data appears, verify the ID, opt-in choice, browser privacy signals and
+If no data appears, verify the ID, opt-out choice, browser privacy signals and
 requests to `googletagmanager.com` / Google Analytics in the browser network tab.
 
 Official references:
 - https://support.google.com/analytics/answer/9304153
 - https://developers.google.com/analytics/devguides/collection/ga4/reference/config
+
+## Public active count
+
+The header shows browser sessions active within the last 90 seconds. Visible pages
+refresh every 30 seconds. This independent counter stores only a random temporary
+session identifier and heartbeat time. It does not expose Google Analytics credentials.
+Privacy signals and the analytics opt-out suppress heartbeats while allowing a read of
+the aggregate number. Failures display “Live count unavailable”, never a fabricated zero.
+The counter is approximate and can include automated JavaScript clients.
+
+The Worker, schema, migration, and SQL tests are preserved under services/presence/.
+Its separate Sites deployment uses a managed D1 database. Deployment identity is in that
+service’s .openai/hosting.json. Source changes require rebuilding and publishing that
+service separately from GitHub Pages.
+
+The four-hour live-health workflow also checks the public counter's response and
+timestamp. A counter outage does not prevent the static news pages from loading.

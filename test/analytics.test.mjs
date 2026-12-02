@@ -51,15 +51,16 @@ test('configured shell includes nested-page-safe assets and privacy links withou
   assert.ok(!html.includes('src="https://www.googletagmanager.com'));
 });
 
-test('first visit and refusal send nothing to Google', () => {
+test('analytics starts by default without a prompt and can be turned off', () => {
   const b = browser();
-  assert.equal(b.elements.get('[data-analytics-panel]').hidden, false);
-  assert.equal(b.requests.length, 0);
+  assert.equal(b.elements.get('[data-analytics-panel]').hidden, true);
+  assert.equal(b.requests.length, 1);
+  b.click('settings');
   b.click('deny');
-  assert.equal(b.requests.length, 0);
+  assert.equal(b.requests.length, 1);
   assert.equal(b.context['ga-disable-' + id], true);
   assert.equal(JSON.parse(b.storage.get('tv-analytics-choice-v1')).value, 'deny');
-  assert.equal(b.reloads(), 0);
+  assert.equal(b.reloads(), 1);
 });
 
 test('opt-in loads one tag, strips queries and disables advertising signals', () => {
@@ -90,13 +91,13 @@ test('withdrawal stops collection, clears only scoped analytics cookies and unlo
   assert.ok(b.cookieWrites.every(value => !value.includes('unrelated')));
 });
 
-test('remembered denial, expired consent and browser privacy signals cannot enable tracking', () => {
+test('remembered denial and privacy signals keep analytics off, expired choices return to default', () => {
   const denied = browser({ saved: { value: 'deny', time: Date.now() } });
   assert.equal(denied.requests.length, 0);
   assert.equal(denied.elements.get('[data-analytics-panel]').hidden, true);
   const expired = browser({ saved: { value: 'allow', time: Date.now() - 181 * 86400000 } });
-  assert.equal(expired.requests.length, 0);
-  assert.equal(expired.elements.get('[data-analytics-panel]').hidden, false);
+  assert.equal(expired.requests.length, 1);
+  assert.equal(expired.elements.get('[data-analytics-panel]').hidden, true);
   for (const navigator of [{ globalPrivacyControl: true }, { doNotTrack: '1' }]) {
     const b = browser({ saved: { value: 'allow', time: Date.now() }, navigator });
     assert.equal(b.requests.length, 0);
@@ -117,7 +118,7 @@ test('local previews and sibling projects cannot send production analytics', () 
 
 test('blocked local storage does not break reading or prevent an explicit per-page choice', () => {
   const b = browser({ storageFails: true });
-  assert.equal(b.requests.length, 0);
+  assert.equal(b.requests.length, 1);
   b.click('allow');
   assert.equal(b.requests.length, 1);
 });
