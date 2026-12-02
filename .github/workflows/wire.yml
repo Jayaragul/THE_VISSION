@@ -32,6 +32,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -55,7 +57,20 @@ jobs:
         continue-on-error: true
         run: node tools/harvest.mjs
 
-      - name: Rebuild
+      - name: Check current publication quality
+        id: publication
+        run: node tools/check-publication.mjs --mode wire
+
+      - name: Save publication quality evidence
+        if: always() && steps.publication.outputs.report_written == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: wire-quality-${{ github.run_id }}
+          path: generated/publication/wire.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Rebuild the reading pages
         run: node tools/build.mjs
 
       - name: Check reading pages and saved history
@@ -78,12 +93,16 @@ jobs:
           # attributes contributor credit by email, so a bot-owned email here makes
           # github-actions[bot] a permanent second entry in the contributors graph no matter
           # what user.name says.
+          # Publish only the exact main revision tested and built above.
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "::error::main changed during this run; keeping the last verified publication. Retry on current main."
+            exit 1
+          fi
           git config user.name  "the-vission-desk[bot]"
           git config user.email "135336604+Jayaragul@users.noreply.github.com"
           git add -A
           git commit -m "Wire refresh — $(date -u '+%Y-%m-%d %H:%M UTC')"
-          # The editorial pipeline may have pushed while we were building.
-          git pull --rebase --autostash origin main
           git push
 
       # Fires independently of the job's overall result — continue-on-error above means a

@@ -7,6 +7,23 @@ export function validDate(value) {
   return Number.isFinite(ms) && new Date(ms).toISOString().slice(0, 10) === value;
 }
 
+export function candidateIdentity(value) {
+  try {
+    const url = new URL(value);
+    if (!['http:','https:'].includes(url.protocol)) return null;
+    url.hash='';
+    for(const key of [...url.searchParams.keys()]) if (/^utm_|^ref$|^fbclid$|^gclid$/i.test(key)) url.searchParams.delete(key);
+    url.searchParams.sort();
+    return url.href;
+  } catch { return null; }
+}
+
+export function validateFeedResponse(body, parsed, format) {
+  if (parsed.length) return;
+  if (format?.endsWith('-newsroom')) throw new Error('Newsroom format changed: no dated articles parsed');
+  if (format !== 'daily-papers' && !/<(?:rss|feed)\b/i.test(body)) throw new Error('Expected RSS/Atom, received an unrecognized document');
+}
+
 // The timeout covers headers AND streaming the body. Bound decoded bytes as well:
 // Content-Length may be absent, incorrect, or describe compressed data.
 export async function fetchText(url, { headers = {}, timeoutMs = 12000,

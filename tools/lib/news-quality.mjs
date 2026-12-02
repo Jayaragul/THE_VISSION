@@ -1,5 +1,9 @@
 import { isAiRelevant, hostOf } from './util.mjs';
 
+export function isFundingHeadline(title) {
+  return /\b(funding|valuation|series\s+[a-z])\b|\b(?:raises?|raised)\s+(?:(?:another|nearly|about|over|more than|up to|fresh|roughly)\s+)?(?:[$€£]\s*\d|\d[\d.,]*\s*(?:million|billion)\b)|\bbacks?\b.{0,100}[$€£]\s*\d|[$€£]\s*\d[\d.,]*\s*[mb]?\s+bet\b/i.test(String(title||''));
+}
+
 // Freshness is an admission rule, not merely a ranking penalty. Use the collection
 // clock so a deterministic rerun cannot make old stories new or admit future leads.
 export function isFresh(item, now, maxAgeHours = 48) {

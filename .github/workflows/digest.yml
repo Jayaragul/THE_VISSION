@@ -37,6 +37,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -72,6 +74,19 @@ jobs:
           set -euo pipefail
           node tools/digest.mjs "$DIGEST_DATE"
 
+      - name: Check current publication quality
+        id: publication
+        run: node tools/check-publication.mjs --mode digest --date "$DIGEST_DATE"
+
+      - name: Save publication quality evidence
+        if: always() && steps.publication.outputs.report_written == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-quality-${{ github.run_id }}
+          path: generated/publication/digest.json
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Build the site
         run: node tools/build.mjs
 
@@ -95,11 +110,16 @@ jobs:
           # attributes contributor credit by email, so a bot-owned email here makes
           # github-actions[bot] a permanent second entry in the contributors graph no matter
           # what user.name says.
+          # Publish only the exact main revision tested and built above.
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "::error::main changed during this run; keeping the last verified publication. Retry on current main."
+            exit 1
+          fi
           git config user.name  "the-vission-desk[bot]"
           git config user.email "135336604+Jayaragul@users.noreply.github.com"
           git add -A
           git commit -m "Digest refresh — $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git pull --rebase --autostash origin main
           git push
 
       # Fires independently of the job's overall result — continue-on-error above means a

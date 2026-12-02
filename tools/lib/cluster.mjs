@@ -64,6 +64,7 @@ export function clusterItems(items, { similarity = DEFAULT_SIMILARITY, windowHou
       if (
         withinWindow &&
         cluster.items.every(other => !entry.item.project || !other.project || entry.item.project === other.project) &&
+        cluster.items.every(other => entry.item.sourceKind !== 'release' || other.sourceKind !== 'release' || entry.item.url === other.url) &&
         cluster.items.some(other => {
           const tokens = tokenize(other.title);
           return jaccard(entry.tokens, tokens) >= similarity && sharedCount(entry.tokens, tokens) >= MIN_SHARED_TOKENS;

@@ -22,7 +22,7 @@ import { isoDate, readJSON, isAiRelevant } from './lib/util.mjs';
 import { parseAnthropicNews } from './lib/news-quality.mjs';
 import { parseFeed } from './lib/feed.mjs';
 import { parseAisiNews, parseDailyPapers } from './lib/source-formats.mjs';
-import { validDate, fetchText, atomicWrite, saveCandidates } from './lib/harvest-safety.mjs';
+import { validDate, fetchText, atomicWrite, saveCandidates, candidateIdentity, validateFeedResponse } from './lib/harvest-safety.mjs';
 import { accumulateHealth } from './lib/feedhealth.mjs';
 
 const ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..');
@@ -167,7 +167,7 @@ async function harvestFeed(feed) {
     const xml = body;
     const parsers = { 'anthropic-newsroom': parseAnthropicNews, 'aisi-newsroom': parseAisiNews, 'daily-papers': parseDailyPapers };
     const parsed = (parsers[feed.format] || parseFeed)(xml);
-    if (feed.format?.endsWith('-newsroom') && !parsed.length) throw new Error('Newsroom format changed: no dated articles parsed');
+    validateFeedResponse(body,parsed,feed.format);
     const items = parsed
       .filter(item => !feed.aiOnly || isAiRelevant(item.title))
       .sort((a, b) => compareText(b.publishedAt || '', a.publishedAt || '') || compareText(a.url || '', b.url || ''))
@@ -210,7 +210,8 @@ function dedupe(items) {
   const out = [];
   for (const item of items) {
     if (!item.url) continue;
-    const key = item.url.replace(/^https?:\/\//i, '').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+    const key = candidateIdentity(item.url);
+    if (!key) continue;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(item);

@@ -3,6 +3,7 @@ import { newsworthy, isFresh } from './news-quality.mjs';
 import { clusterItems } from './cluster.mjs';
 import { scoreCluster } from './rank.mjs';
 import { validateBriefings } from './intelligence.mjs';
+import { selectIntelligenceFrontPage } from './frontpage.mjs';
 
 export function evaluateNewsroom(suite, briefings) {
   assert.equal(suite.version, 1, 'Unsupported newsroom eval version');
@@ -34,6 +35,9 @@ export function evaluateNewsroom(suite, briefings) {
           break;
         case 'availability':
           assert.equal(briefs.find(brief => brief.id === entry.briefId)?.status, entry.expected);
+          break;
+        case 'homepage':
+          assert.equal(selectIntelligenceFrontPage(entry.cards,now).lead?.id,entry.expected);
           break;
         default:
           throw new Error(`Unknown eval kind ${entry.kind}`);

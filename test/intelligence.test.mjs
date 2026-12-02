@@ -55,7 +55,7 @@ test('homepage events appear once and every discovery link has a generated page'
   const home=outputs.get('index.html');
   const headlines=[...home.matchAll(/<h[13][^>]*><a[^>]*>(.*?)<\/a><\/h[13]>/g)].map(match=>match[1]);
   assert.equal(new Set(headlines).size,headlines.length);
-  assert.ok(home.includes('intel-model-visual'));
+  assert.ok(home.includes('id="lead-title"'));
   assert.ok(outputs.get('brief/amazon-ergo.html').includes('512 GiB'));
   assert.ok(outputs.get('brief/nemotron-4-super.html').includes('Announced'));
 });

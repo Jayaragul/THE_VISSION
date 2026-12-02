@@ -167,6 +167,15 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "announcementType": {
+          "type": "string",
+          "enum": [
+            "new",
+            "cross",
+            "replace",
+            "replace-cross"
+          ]
         }
       }
     }

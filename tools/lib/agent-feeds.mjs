@@ -24,6 +24,7 @@ export function makeNewsFeed(site, cards, { path = 'feed.json', updatedAt, wire 
         kind: wire ? 'wire_headline' : card.brief ? 'technical_brief' : 'publisher_headline',
         sources,
         independently_fact_checked: false,
+        ...(card.announcementType ? { research_announcement_type: card.announcementType, date_kind:card.announcementType.startsWith('replace')?'paper_update':card.announcementType==='new'?'paper_announcement':'category_listing' } : {}),
         ...(card.brief ? { availability: card.brief.status, source_reviewed_at: card.brief.reviewedAt, date_precision: 'day', facts: card.brief.facts, limitations: card.brief.limitations } : {}),
       },
     };

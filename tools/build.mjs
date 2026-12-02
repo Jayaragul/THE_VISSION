@@ -984,7 +984,7 @@ mitigations were the source tiers, the confidence label printed on every story, 
 that every source was one click away. That limitation does not apply to what runs now — the
 digest and the wire below make no claim to have understood anything, only to have counted it.</p>
 
-<p>Current selection uses a hard 48-hour publication window relative to collection time, rejects undated and future leads, excludes recognizable buying guides and sponsored URLs, and limits each publisher group to five items. A separately maintained source-review list can surface important announcements with explicit context; reading a source does not independently reproduce its claims. Date-only newsroom dates are normalized to midnight UTC for ordering, not presented as exact publication times.</p>
+<p>Current selection uses a ${readJSON(OUT('input', 'beats.json')).edition.lookbackHours}-hour Digest window and a 48-hour Wire window relative to collection time, rejects undated and future leads, excludes recognizable buying guides and sponsored URLs, and limits each publisher group to five items. A separately maintained source-review list can surface important announcements with explicit context; reading a source does not independently reproduce its claims. Date-only newsroom dates are normalized to midnight UTC for ordering, not presented as exact publication times.</p>
 
 <h2 id="developer-ranking" style="font-size:1.3rem;margin:34px 0 12px">The developer briefing</h2>
 <p>The current homepage combines attributed feed headlines with a separate, source-reviewed technical briefing input. Each technical brief links its specifications to the announcement and states availability, practical relevance and limitations. Source review establishes what the publisher announced. Performance claims retain their publisher attribution. Briefs are checked before publication and expire from the current-news view after the configured news window.</p>
@@ -1210,7 +1210,7 @@ ${next ? `<a href="${R.rel(depth, digestPath(next))}" style="text-decoration:non
 <p class="editorsnote__body">${digest.items.length} headlines, clustered and ranked by a deterministic program — recency,
 source attribution, coverage overlap and freshness, with topic and publisher caps. The digest ranks publisher headlines automatically. Every title on this page is a source's own headline; every item links straight to where it was
 reported. <a href="${R.rel(depth, 'methodology.html')}#digest">How this differs from the edited paper →</a></p>
-<p class="wire__stamp">Last refreshed <time datetime="${e(digest.edition.generatedAt)}" data-relative>${e(formatMasthead(digest.edition.date))}, ${e(digest.edition.generatedAt.slice(11, 16))} UTC</time> · runs three times a day, no model in the loop</p>
+<p class="wire__stamp">Last refreshed <time datetime="${e(digest.edition.generatedAt)}" data-relative>${e(formatMasthead(digest.edition.date))}, ${e(digest.edition.generatedAt.slice(11, 16))} UTC</time> · runs every two hours, no model in the loop</p>
 </div>
 </section>
 ${sections || '<p class="empty">No items cleared the classifier for this run.</p>'}
@@ -2116,7 +2116,7 @@ const weeklies = loadWeeklies();
 // track the latest edition — meaning every page, not just the front page, would have frozen
 // on 2026-09-12 forever the moment the editorial tier stopped, silently reintroducing the
 // exact staleness this branch exists to remove. They now track the latest Digest snapshot,
-// which is real and refreshes three times a day. Falls back to the latest edition only if
+// which is real and refreshes every two hours. Falls back to the latest edition only if
 // generated/digest/ is ever completely empty, which does not happen in ordinary operation —
 // wire.yml and digest.yml both commit to it on every scheduled run.
 const latestDigest = digests[0];

@@ -23,6 +23,7 @@
 import { hostOf } from './util.mjs';
 import { recencyScore, tierOf } from './classify.mjs';
 import { bestTier, publisherDiversity } from './cluster.mjs';
+import { isFundingHeadline } from './news-quality.mjs';
 
 // Initial editorial weights for a builder audience. These are transparent keyword
 // proxies, not judgments of scientific validity or measurements of social popularity.
@@ -37,6 +38,8 @@ export const WEIGHTS = {
 
 export function developerRelevance(title) {
   const text = String(title || '');
+  // Funding about an agent company is still funding, not a shipped agent feature.
+  if (isFundingHeadline(text)) return 0.15;
   if (/\b(API|SDK|inference|embedding|weights?|agent|agents|agentic|coding|compiler|harness|MCP|benchmark|evaluation|paper|research|GPU|vulnerability|outage|breach)\b/i.test(text)) return 1;
   if (/\b(model|models|release|releases|launch|launches|training|reasoning|open.source)\b/i.test(text)) return 0.8;
   if (/\b(funding|raises?|valuation|stock|shares|investors?)\b/i.test(text)) return 0.15;

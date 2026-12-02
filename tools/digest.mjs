@@ -226,6 +226,7 @@ const items = selected.map(({ cluster, score, confidence }) => {
     ...(bySourceQuality.find(source => source.authors?.length)?.authors ? { authors: bySourceQuality.find(source => source.authors?.length).authors } : {}),
     ...(best.project ? { project: best.project } : {}),
     ...(best.sourceKind ? { sourceKind: best.sourceKind } : {}),
+    ...(best.announcementType ? { announcementType: best.announcementType } : {}),
     ...(excerpt ? { excerpt } : {}),
     publishedAt: best.publishedAt || undefined,
     confidence,

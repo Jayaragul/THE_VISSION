@@ -1,4 +1,5 @@
 import { heroEligible } from './rank.mjs';
+import { isFresh } from './news-quality.mjs';
 
 // Keep the few visible front-page slots about different events. This only affects
 // presentation; the full digest continues to carry every ranked source cluster.
@@ -10,12 +11,43 @@ function headlineWords(title) {
     .filter(word => word.length > 1 && !COMMON.has(word)));
 }
 
-function sameHeadlineEvent(first, second) {
+export function sameHeadlineEvent(first, second) {
   const a = headlineWords(first.title);
   const b = headlineWords(second.title);
   if (!a.size || !b.size) return false;
   const shared = [...a].filter(word => b.has(word)).length;
   return shared >= 3 && shared / Math.min(a.size, b.size) >= 0.35;
+}
+
+// Choose from the current ranked data, including days with no reviewed briefs.
+// A recent, similarly ranked announcement can replace yesterday's lead.
+export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
+  const paper = card => card.sourceKind === 'paper' || card.desk === 'research' && card.sources?.some(source => /arxiv\.org/.test(source.url));
+  const ordered = cards.filter(card=>isFresh(card,now,lookbackHours)).sort((a,b) => b.score-a.score || Date.parse(b.publishedAt)-Date.parse(a.publishedAt) || String(a.id).localeCompare(String(b.id),'en'));
+  const primary = ordered.filter(card => !paper(card) && !card.project);
+  const pool = primary.length ? primary : ordered;
+  const recent = pool.find(card => Number.isFinite(Date.parse(card.publishedAt)) && Date.parse(card.publishedAt) <= now && now-Date.parse(card.publishedAt) <= 86400000);
+  const lead = recent && recent.score >= (pool[0]?.score || 0)-0.1 ? recent : pool[0];
+  const chosen = [];
+  const take = candidates => {
+    const card = candidates.find(candidate => !chosen.includes(candidate) && !chosen.some(other => sameHeadlineEvent(other,candidate)));
+    if (card) chosen.push(card);
+    return card;
+  };
+  if (lead) chosen.push(lead);
+  const heroOthers = [];
+  for (const desk of ['research','compute']) {
+    const card=take(ordered.filter(card=>card.desk===desk));
+    if (card) heroOthers.push(card);
+  }
+  while (heroOthers.length<2) { const card=take(ordered);if(!card)break;heroOthers.push(card); }
+  const developer=[];
+  for(let i=0;i<4;i++){const card=take(ordered.filter(card=>['agents','devtools','compute'].includes(card.desk)));if(!card)break;developer.push(card);}
+  const research=take(ordered.filter(card=>card.desk==='research'));
+  const pulse=[];
+  const pulsePool=[...ordered.filter(card=>!paper(card)),...ordered.filter(paper)];
+  for(let i=0;i<3;i++){const card=take(pulsePool);if(!card)break;pulse.push(card);}
+  return {lead,heroOthers,developer,research,pulse};
 }
 
 export function selectFrontPage(items) {

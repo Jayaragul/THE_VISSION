@@ -76,6 +76,8 @@ export function wireItemsHTML(items, { sourceBook } = {}) {
       let publisher = known?.name || item.source || host;
       let sourceType = known?.self ? 'Company post · self-reported' : known?.tier === 2 ? 'Newsroom report' : 'Source feed · unverified';
       if (host === 'arxiv.org') sourceType = 'Research preprint · not peer-reviewed';
+      if (host === 'arxiv.org' && item.announcementType?.startsWith('replace')) sourceType = 'Updated preprint · not a new publication';
+      if (host === 'arxiv.org' && item.announcementType === 'cross') sourceType = 'Research category listing · not a new publication';
       if (host === 'huggingface.co') {
         const jointMicrosoftBlog = /^https:\/\/huggingface\.co\/blog\/microsoft\//i.test(item.url);
         publisher = jointMicrosoftBlog ? 'Microsoft / Hugging Face' : 'Hugging Face hosted blog';

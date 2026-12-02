@@ -2,20 +2,211 @@
   "version": 1,
   "now": "2030-04-01T12:00:00Z",
   "cases": [
-    { "id": "shopping-models", "kind": "relevance", "item": { "title": "11 Best Standing Desks: Our Picks After Testing 25 Models", "url": "https://example.com/shopping" }, "expected": false },
-    { "id": "federal-agents", "kind": "relevance", "item": { "title": "Federal agents raid a warehouse", "url": "https://example.com/agents" }, "expected": false },
-    { "id": "technical-release", "kind": "relevance", "item": { "title": "Amazon releases an open-weight coding model", "url": "https://example.com/release" }, "expected": true },
-    { "id": "project-version", "kind": "relevance", "item": { "title": "v1.0.0", "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0", "sourceKind": "release", "project": "SGLang" }, "expected": true },
-    { "id": "sponsored-ai", "kind": "relevance", "item": { "title": "The new AI platform", "url": "https://example.com/story", "categories": ["sponsored"] }, "expected": false },
-    { "id": "technical-over-funding", "kind": "ranking", "higher": "New inference SDK releases open weights for coding agents", "lower": "AI startup raises $250 million at $7 billion valuation" },
-    { "id": "outage-over-outlook", "kind": "ranking", "higher": "AI inference API outage disrupts coding agents", "lower": "Analysts weigh the outlook for AI spending" },
-    { "id": "duplicate-event", "kind": "clustering", "items": [{ "title": "Google releases Gemini coding model with new reasoning tools" }, { "title": "Google releases new Gemini coding model and reasoning tools" }], "expected": 1 },
-    { "id": "separate-repositories", "kind": "clustering", "items": [{ "title": "Release version v1.0.0", "project": "vLLM" }, { "title": "Release version v1.0.0", "project": "SGLang" }], "expected": 2 },
-    { "id": "recent-admitted", "kind": "freshness", "publishedAt": "2030-04-01T10:00:00Z", "lookbackHours": 72, "expected": true },
-    { "id": "stale-rejected", "kind": "freshness", "publishedAt": "2030-03-28T10:00:00Z", "lookbackHours": 72, "expected": false },
-    { "id": "future-rejected", "kind": "freshness", "publishedAt": "2030-04-02T10:00:00Z", "lookbackHours": 72, "expected": false },
-    { "id": "ergo-weights", "kind": "availability", "briefId": "amazon-ergo", "expected": "Weights released" },
-    { "id": "nemotron-announcement", "kind": "availability", "briefId": "nemotron-4-super", "expected": "Announced" },
-    { "id": "trainium-preview", "kind": "availability", "briefId": "trainium3sr", "expected": "Limited preview" }
+    {
+      "id": "shopping-models",
+      "kind": "relevance",
+      "item": {
+        "title": "11 Best Standing Desks: Our Picks After Testing 25 Models",
+        "url": "https://example.com/shopping"
+      },
+      "expected": false
+    },
+    {
+      "id": "federal-agents",
+      "kind": "relevance",
+      "item": {
+        "title": "Federal agents raid a warehouse",
+        "url": "https://example.com/agents"
+      },
+      "expected": false
+    },
+    {
+      "id": "technical-release",
+      "kind": "relevance",
+      "item": {
+        "title": "Amazon releases an open-weight coding model",
+        "url": "https://example.com/release"
+      },
+      "expected": true
+    },
+    {
+      "id": "project-version",
+      "kind": "relevance",
+      "item": {
+        "title": "v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "sourceKind": "release",
+        "project": "SGLang"
+      },
+      "expected": true
+    },
+    {
+      "id": "sponsored-ai",
+      "kind": "relevance",
+      "item": {
+        "title": "The new AI platform",
+        "url": "https://example.com/story",
+        "categories": [
+          "sponsored"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "technical-over-funding",
+      "kind": "ranking",
+      "higher": "New inference SDK releases open weights for coding agents",
+      "lower": "AI startup raises $250 million at $7 billion valuation"
+    },
+    {
+      "id": "outage-over-outlook",
+      "kind": "ranking",
+      "higher": "AI inference API outage disrupts coding agents",
+      "lower": "Analysts weigh the outlook for AI spending"
+    },
+    {
+      "id": "duplicate-event",
+      "kind": "clustering",
+      "items": [
+        {
+          "title": "Google releases Gemini coding model with new reasoning tools"
+        },
+        {
+          "title": "Google releases new Gemini coding model and reasoning tools"
+        }
+      ],
+      "expected": 1
+    },
+    {
+      "id": "separate-repositories",
+      "kind": "clustering",
+      "items": [
+        {
+          "title": "Release version v1.0.0",
+          "project": "vLLM"
+        },
+        {
+          "title": "Release version v1.0.0",
+          "project": "SGLang"
+        }
+      ],
+      "expected": 2
+    },
+    {
+      "id": "recent-admitted",
+      "kind": "freshness",
+      "publishedAt": "2030-04-01T10:00:00Z",
+      "lookbackHours": 72,
+      "expected": true
+    },
+    {
+      "id": "stale-rejected",
+      "kind": "freshness",
+      "publishedAt": "2030-03-28T10:00:00Z",
+      "lookbackHours": 72,
+      "expected": false
+    },
+    {
+      "id": "future-rejected",
+      "kind": "freshness",
+      "publishedAt": "2030-04-02T10:00:00Z",
+      "lookbackHours": 72,
+      "expected": false
+    },
+    {
+      "id": "ergo-weights",
+      "kind": "availability",
+      "briefId": "amazon-ergo",
+      "expected": "Weights released"
+    },
+    {
+      "id": "nemotron-announcement",
+      "kind": "availability",
+      "briefId": "nemotron-4-super",
+      "expected": "Announced"
+    },
+    {
+      "id": "trainium-preview",
+      "kind": "availability",
+      "briefId": "trainium3sr",
+      "expected": "Limited preview"
+    },
+    {
+      "id": "agent-funding-is-not-a-shipped-agent",
+      "kind": "ranking",
+      "higher": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "lower": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents"
+    },
+    {
+      "id": "gpu-code-over-agent-funding",
+      "kind": "ranking",
+      "higher": "DeepSeek open-sources code to run AI models on Huawei chips",
+      "lower": "AI agent startup raises $75 million to build coding tools"
+    },
+    {
+      "id": "separate-project-versions",
+      "kind": "clustering",
+      "items": [
+        {
+          "title": "Release version v1.1",
+          "project": "vLLM",
+          "sourceKind": "release",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v1.1"
+        },
+        {
+          "title": "Release version v1.2",
+          "project": "vLLM",
+          "sourceKind": "release",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v1.2"
+        }
+      ],
+      "expected": 2
+    },
+    {
+      "id": "tomorrow-lead-is-not-pinned",
+      "kind": "homepage",
+      "cards": [
+        {
+          "id": "amazon-ergo",
+          "title": "Previous reviewed model release",
+          "brief": {
+            "id": "amazon-ergo"
+          },
+          "desk": "models",
+          "score": 0.88,
+          "publishedAt": "2030-03-31T00:00:00Z"
+        },
+        {
+          "id": "new-inference-api",
+          "title": "New inference API launches",
+          "desk": "devtools",
+          "score": 0.83,
+          "publishedAt": "2030-04-01T11:00:00Z"
+        }
+      ],
+      "expected": "new-inference-api"
+    },
+    {
+      "id": "automatic-lead-without-reviewed-briefs",
+      "kind": "homepage",
+      "cards": [
+        {
+          "id": "paper",
+          "title": "Research listing",
+          "desk": "research",
+          "sourceKind": "paper",
+          "score": 0.95,
+          "publishedAt": "2030-04-01T11:00:00Z"
+        },
+        {
+          "id": "release",
+          "title": "New coding model releases",
+          "desk": "models",
+          "score": 0.8,
+          "publishedAt": "2030-04-01T10:00:00Z"
+        }
+      ],
+      "expected": "release"
+    }
   ]
 }

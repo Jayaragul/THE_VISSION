@@ -35,7 +35,7 @@ function stripTags(str) {
 }
 
 function field(block, tag) {
-  const re = new RegExp(`<${tag}(?:[:\\s][^>]*)?>([\\s\\S]*?)</${tag.split(':').pop()}>`, 'i');
+  const re = new RegExp(`<${tag}(?:[:\\s][^>]*)?>([\\s\\S]*?)</${tag}>`, 'i');
   const m = re.exec(block);
   return m ? m[1].trim() : null;
 }
@@ -78,7 +78,8 @@ export function parseFeed(xml) {
     .map((block) => {
       const rawTitle = field(block, 'title');
       const title = rawTitle ? decodeEntities(stripTags(unwrapCDATA(rawTitle))) : null;
-      const url = extractLink(block);
+      const rawURL = extractLink(block);
+      const url = rawURL ? decodeEntities(rawURL) : null;
       const publishedAt = normalizeDate(
         field(block, 'pubDate') || field(block, 'published') || field(block, 'updated') || field(block, 'dc:date')
       );
@@ -91,7 +92,9 @@ export function parseFeed(xml) {
       const categories = [...block.matchAll(/<category\b([^>]*?)(?:\/>|>([\s\S]*?)<\/category>)/gi)]
         .map(([, attrs, body]) => decodeEntities(stripTags(unwrapCDATA(body || /\bterm=["']([^"']+)["']/i.exec(attrs)?.[1] || ''))))
         .filter(Boolean);
-      return { title, url, publishedAt, summary, ...(categories.length ? { categories } : {}) };
+      const announcementType = field(block, 'arxiv:announce_type');
+      return { title, url, publishedAt, summary, ...(categories.length ? { categories } : {}),
+        ...(['new','cross','replace','replace-cross'].includes(announcementType) ? {announcementType} : {}) };
     })
     .filter((item) => item.title && item.url);
 }

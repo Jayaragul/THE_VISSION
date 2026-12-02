@@ -41,6 +41,7 @@
 .intel-lead { display: grid; grid-template-columns: minmax(0, 1.28fr) minmax(210px, .9fr); gap: 24px 28px; min-width: 0; }
 .intel-lead__copy h1 { font: 500 clamp(2rem, 3.6vw, 3.1rem)/1.06 var(--serif); letter-spacing: -.025em; margin: 12px 0 16px; }
 .intel-lead__copy h1 a { text-decoration: none; }
+.intel-lead--text .intel-lead__copy { grid-column: 1 / -1; }
 .intel-lead__summary { color: var(--muted); font-size: 1rem; line-height: 1.65; }
 .intel-lead__actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 23px; }
 .intel-button { display: inline-block; color: var(--bg); background: var(--accent); padding: 11px 15px; border: 1px solid var(--accent); border-radius: 4px; font-size: .875rem; font-weight: 600; text-decoration: none; }

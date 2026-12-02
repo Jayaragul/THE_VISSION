@@ -3,6 +3,9 @@ import { page } from './render.mjs';
 import { wireBlock } from './wire.mjs';
 import { scoreCluster } from './rank.mjs';
 import { liveCount } from './presence.mjs';
+import { selectIntelligenceFrontPage } from './frontpage.mjs';
+import { candidateIdentity } from './harvest-safety.mjs';
+import { isFundingHeadline } from './news-quality.mjs';
 
 export const DESKS = [
   { id: 'models', label: 'Models', title: 'Model Radar', description: 'New models, specifications, availability and the resources to build with them.' },
@@ -12,7 +15,7 @@ export const DESKS = [
   { id: 'compute', label: 'Compute', title: 'Compute', description: 'The hardware and serving systems behind AI performance and cost.' },
 ];
 const STATUSES = new Set(['Announced', 'Preview', 'Limited preview', 'Gated preview', 'Generally available', 'Weights released', 'Independently evaluated']);
-const canonical = url => String(url).replace(/[?#].*$/, '').replace(/\/$/, '');
+const canonical = url => candidateIdentity(url) || String(url);
 const briefURL = brief => `brief/${brief.id}.html`;
 
 export function validateBriefings(doc) {
@@ -40,6 +43,7 @@ export function deskFor(item) {
   if (item.sourceKind === 'paper' || item.sources?.some(source => /(^|\.)arxiv\.org$/.test(hostOf(source.url)))) return 'research';
   const title = item.title || '';
   if (item.sources?.some(source => /github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(source.url))) return 'devtools';
+  if (item.beat === 'business' || isFundingHeadline(title)) return 'business';
   if (/\b(agent|agents|agentic|harness|MCP|orchestration)\b/i.test(title) && !/\b(model|models|weights|parameters)\b/i.test(title)) return 'agents';
   if (item.beat === 'infrastructure' || /\b(GPU|Trainium|Vera Rubin|EC2|accelerator|data cent(?:er|re))\b/i.test(title)) return 'compute';
   return item.beat;
@@ -48,7 +52,7 @@ export function deskFor(item) {
 function matchesBrief(item, brief) {
   const titles = [item.title, ...(item.sources || []).map(source => source.title)].join(' ').toLowerCase();
   return item.sources?.some(source => canonical(source.url) === canonical(brief.url)) ||
-    brief.match.some(term => titles.includes(term.toLowerCase()));
+    brief.match.some(term => new RegExp('(^|[^\\p{L}\\p{N}])'+term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?=$|[^\\p{L}\\p{N}])','iu').test(titles));
 }
 
 // Technical briefs are a separately reviewed input. Feed titles and the archived
@@ -78,6 +82,8 @@ export function collectIntelligence(digest, doc, lookbackHours = 72) {
 
 function status(card) {
   if (card.brief) return card.brief.status;
+  if (card.announcementType?.startsWith('replace')) return 'Updated preprint';
+  if (card.announcementType === 'cross') return 'Research listing';
   if (card.sources.some(source => /github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(source.url))) return 'Release published';
   if (card.sources[0]?.url.includes('arxiv.org/')) return 'Preprint';
   return card.sources[0]?.tier === 1 ? 'Official source' : 'Publisher report';
@@ -144,15 +150,9 @@ function modelTable(cards) {
 export function buildIntelligence(ctx, digest, doc, write, lookbackHours = 72) {
   const cards = collectIntelligence(digest, doc, lookbackHours);
   // One event per homepage slot. Every remaining event is available on its desk.
-  const lead = cards.find(card=>card.brief?.id==='amazon-ergo') || cards.find(card=>card.brief) || cards[0];
-  const heroOthers = ['research','compute'].map(desk=>cards.find(card=>card!==lead && card.brief && card.desk===desk)).filter(Boolean);
-  const featured = new Set([lead, ...heroOthers]);
-  const developer = cards.filter(card=>!featured.has(card) && ['agents','devtools','compute'].includes(card.desk)).slice(0,4);
-  developer.forEach(card=>featured.add(card));
-  const research = cards.find(card=>!featured.has(card) && card.desk==='research');
-  const pulse = cards.filter(card=>!featured.has(card) && card!==research).slice(0,3);
+  const {lead,heroOthers,developer,research,pulse} = selectIntelligenceFrontPage(cards,Date.parse(digest.edition.generatedAt),lookbackHours);
   const leadLink = lead?.href;
-  const hero = lead ? `<section class="intel-hero" aria-labelledby="lead-title"><article class="intel-lead"><div class="intel-lead__copy"><p class="intel-eyebrow">The big story / ${e(DESKS.find(desk=>desk.id===lead.desk)?.label || lead.desk)}</p><h1 id="lead-title"><a href="${e(leadLink)}">${e(lead.title)}</a></h1><p class="intel-lead__summary">${e(lead.summary)}</p><div class="intel-lead__actions"><a class="intel-button" href="${e(leadLink)}">${lead.brief ? 'Read the technical brief' : 'Read the original report'}</a><span class="intel-status">${e(status(lead))}</span></div></div>${lead.brief?.id === 'amazon-ergo' ? `<a class="intel-model-visual" href="${e(leadLink)}" aria-label="Explore ${e(lead.brief.architecture)} specifications"><span class="intel-model-visual__name">ERGO<span>AMAZON / FMR</span></span><div class="intel-model-visual__flow"><span>1.1T<small>total parameters</small></span><span class="intel-model-visual__line" aria-hidden="true"></span><span>55B<small>active per token</small></span></div><p>Mixture of experts <span>1M context</span></p></a>` : ''}<div class="intel-lead__facts">${facts(lead.brief,3)}<p>${e(lead.sources[0].publisher)} · ${e(formatShort(lead.publishedAt))} · <a href="${e(lead.sources[0].url)}">Primary source</a></p></div></article><aside class="intel-also"><h2>Also today</h2>${heroOthers.map(card=>cardHTML(card,{compact:true})).join('')}</aside></section>` : '<p class="intel-empty">The next briefing is being collected. Browse the archive while it updates.</p>';
+  const hero = lead ? `<section class="intel-hero" aria-labelledby="lead-title"><article class="intel-lead${lead.brief?.id==='amazon-ergo'?'':' intel-lead--text'}"><div class="intel-lead__copy"><p class="intel-eyebrow">The big story / ${e(DESKS.find(desk=>desk.id===lead.desk)?.label || lead.desk)}</p><h1 id="lead-title"><a href="${e(leadLink)}">${e(lead.title)}</a></h1><p class="intel-lead__summary">${e(lead.summary)}</p><div class="intel-lead__actions"><a class="intel-button" href="${e(leadLink)}">${lead.brief ? 'Read the technical brief' : 'Read the original report'}</a><span class="intel-status">${e(status(lead))}</span></div></div>${lead.brief?.id === 'amazon-ergo' ? `<a class="intel-model-visual" href="${e(leadLink)}" aria-label="Explore ${e(lead.brief.architecture)} specifications"><span class="intel-model-visual__name">ERGO<span>AMAZON / FMR</span></span><div class="intel-model-visual__flow"><span>1.1T<small>total parameters</small></span><span class="intel-model-visual__line" aria-hidden="true"></span><span>55B<small>active per token</small></span></div><p>Mixture of experts <span>1M context</span></p></a>` : ''}<div class="intel-lead__facts">${facts(lead.brief,3)}<p>${e(lead.sources[0].publisher)} · ${e(formatShort(lead.publishedAt))} · <a href="${e(lead.sources[0].url)}">Primary source</a></p></div></article><aside class="intel-also"><h2>Also today</h2>${heroOthers.map(card=>cardHTML(card,{compact:true})).join('')}</aside></section>` : '<p class="intel-empty">The next briefing is being collected. Browse the archive while it updates.</p>';
   const wire = wireBlock(ctx.wireItems || [], {
     sourceBook: ctx.sourceBook,
     harvestedAt: ctx.harvestedAt,

@@ -4,6 +4,7 @@
 // the story means, which is why digest.mjs never generates prose — see ARCHITECTURE.md.
 
 import { hostOf, matchPublisher, STOPWORDS } from './util.mjs';
+import { isFundingHeadline } from './news-quality.mjs';
 
 // A beat's vocab is a handful of curated queries — real headlines rarely reuse those exact
 // words, and "models" vs "model" was losing credit on nothing but the plural. Stripping a
@@ -71,6 +72,7 @@ let distinctiveCacheKey = null;
 export function classifyBeat(item, beats) {
   if (item.sourceKind === 'paper' && beats.some(beat => beat.id === 'research')) return 'research';
   if (item.sourceKind === 'release' && beats.some(beat => beat.id === 'devtools')) return 'devtools';
+  if (isFundingHeadline(item.title) && beats.some(beat=>beat.id==='business')) return 'business';
   // Long summaries often mention unrelated countries or products. Prefer the event
   // named in the headline, using the summary only when that headline is inconclusive.
   const headlineBeat = item.summary ? classifyBeat({ title: item.title }, beats) : null;

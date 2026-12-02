@@ -1,5 +1,42 @@
 # News quality controls
 
+## Current publication gates
+
+The automatic homepage chooses from the current ranked data. It has no permanent
+product pin and remains populated without newly written technical briefs. When a
+story from the last 24 hours is within 0.10 of the highest score, it can replace
+an older lead. Raw paper listings and version-only repository releases do not
+displace a current product announcement as the main story. Funding headlines
+remain funding even when they mention agents or coding tools.
+
+The Digest currently admits news from 72 hours; Wire uses 48 hours. arXiv's
+`replace` and `replace-cross` announcements are labeled as updated preprints,
+and cross-listings as research listings. Their feed announcement dates are not
+represented as proof of a new paper publication. JSON Feed carries the date kind.
+Tracked repository versions remain separate events, and URL deduplication keeps
+case-sensitive paths and meaningful query parameters.
+
+`input/publication.json` defines the live publication gates: a collection no more
+than 60 minutes old, at least five successful endpoints and 50% source success,
+at least two publisher groups, and at least one selected item from the last 24
+hours. Digest IDs, ranking ranges, source URLs, publication dates and collection
+clocks must be consistent. Empty or invalid selections cannot overwrite the last
+successful deployed site. A single failed endpoint can degrade coverage without
+blocking a healthy publication, and remains visible in source-health reports.
+
+Digest and Wire run their own gates after collection. Reports are saved at
+`generated/publication/digest.json` and `wire.json`, summarized in GitHub Actions,
+and retained as workflow artifacts for 14 days. Offline unit tests simulate the
+next day, missing reviewed briefs, stale collections, future news, source loss,
+unrelated word fragments and separate repository versions. These checks establish
+pipeline behavior, not independent verification of publishers' claims.
+
+The source-reviewed technical briefs in `input/technical-briefings.json` still
+require editorial review. Automatic ranking does not create replacement technical
+analyses, guarantee complete coverage, or measure actual social popularity.
+
+## Earlier controls and historical context
+
 The scheduled digest is an aggregator, not a fact-checker. Public labels describe source coverage rather than certifying truth. The legacy JSON value `confidence: "confirmed"` is retained for compatibility but renders as multiple-publisher coverage, explicitly not fact-checked.
 
 `tools/lib/news-quality.mjs` provides the 48-hour admission window, topic hygiene, parent-publisher grouping and Anthropic newsroom parser. `tools/digest.mjs` uses the harvest timestamp, applies topic caps and limits each publisher group to five items. The wire also rejects stale, future and recognizable non-news items. These controls are heuristics and do not establish the truth of a publisher's claims.
