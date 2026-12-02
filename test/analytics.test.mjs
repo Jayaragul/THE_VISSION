@@ -45,7 +45,7 @@ test('configured shell includes nested-page-safe assets and privacy links withou
   const site = JSON.parse(readFileSync(new URL('../input/site.json', import.meta.url)));
   site.analytics = { measurementId: id };
   const html = page({ site, latestDate: '2026-12-02' }, { title: 'Fixture', description: 'Fixture', depth: 1, content: '', header: '', footer: '' });
-  assert.match(html, /src="\.\.\/assets\/js\/analytics.js"/);
+  assert.match(html, /src="\.\.\/assets\/js\/analytics.js\?v=2"/);
   assert.match(html, /href="\.\.\/assets\/css\/analytics.css"/);
   assert.match(html, /href="\.\.\/privacy.html"/);
   assert.ok(!html.includes('src="https://www.googletagmanager.com'));

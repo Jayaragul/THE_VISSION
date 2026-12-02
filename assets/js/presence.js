@@ -58,4 +58,5 @@
   var timer = setInterval(refresh,30000);
   document.addEventListener('visibilitychange',function () { if (document.visibilityState !== 'hidden') refresh(); });
   window.addEventListener('pagehide',function () { stopped=true;clearInterval(timer); });
+  window.addEventListener('pageshow',function () { if (stopped) { stopped=false;timer=setInterval(refresh,30000);refresh(); } });
 })();

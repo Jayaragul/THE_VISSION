@@ -42,6 +42,7 @@ test('hidden pages and local previews cannot inflate production counts',async()=
  const hidden=await browser({hidden:true});assert.equal(hidden.requests.length,0);
  hidden.context.document.visibilityState='visible';hidden.events.visibilitychange();await new Promise(setImmediate);assert.equal(hidden.requests.length,1);
  hidden.events.pagehide();hidden.events.interval();await new Promise(setImmediate);assert.equal(hidden.requests.length,1);
+ hidden.events.pageshow();await new Promise(setImmediate);assert.equal(hidden.requests.length,2);
  const local=await browser({origin:'http://localhost:4174'});assert.equal(local.requests.length,0);assert.equal(local.label.hidden,true);
 });
 test('only explicit HTTPS count endpoints enable the counter',()=>{

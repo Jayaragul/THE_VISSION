@@ -17,7 +17,7 @@ export function analyticsMarkup(site, prefix = './') {
 <p data-analytics-status role="status"></p>
 <div class="analytics-choice__actions"><button type="button" data-analytics-deny>Turn analytics off</button><button type="button" data-analytics-allow>Turn analytics on</button><button type="button" data-analytics-close>Close</button></div>
 </section>
-<script src="${prefix}assets/js/analytics.js" data-measurement-id="${e(id)}" data-site-url="${e(site.baseUrl)}" defer></script>`;
+<script src="${prefix}assets/js/analytics.js?v=2" data-measurement-id="${e(id)}" data-site-url="${e(site.baseUrl)}" defer></script>`;
 }
 
 export function analyticsPrivacy(site) {
