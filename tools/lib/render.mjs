@@ -1,6 +1,8 @@
 // HTML templates. Pure string functions — no framework, no client-side rendering,
 // no hydration. What the crawler sees is what the reader sees.
 
+import { analyticsMarkup } from './analytics.mjs';
+
 import { escapeHTML as e, formatMasthead, formatShort, hostOf, monogram, matchPublisher, safeJsonLd } from './util.mjs';
 
 /** Path from a page at `depth` directories deep back to a root-relative asset. */
@@ -15,6 +17,7 @@ export function page(ctx, opts) {
   const { site } = ctx;
   const d = opts.depth || 0;
   const r = (p) => rel(d, p);
+  const analytics = analyticsMarkup(site, r(''));
   const canonical = opts.canonical ? `${site.baseUrl}/${opts.canonical}` : `${site.baseUrl}/`;
   const ogImage = opts.ogImage ? `${site.baseUrl}/${opts.ogImage}` : `${site.baseUrl}/assets/img/social-card.svg`;
 
@@ -69,7 +72,7 @@ ${opts.keywords?.length ? `<meta name="keywords" content="${e(opts.keywords.slic
 <link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="${r('feed.json')}">
 <link rel="describedby" type="application/json" title="Feed discovery" href="${r('feeds/index.json')}">
 <link rel="alternate" type="application/rss+xml" title="${e(site.name)}" href="${r('rss.xml')}">
-<link rel="stylesheet" href="${r('assets/css/site.css')}">${opts.intelligence ? `\n<link rel="stylesheet" href="${r('assets/css/intelligence.css')}">` : ''}
+<link rel="stylesheet" href="${r('assets/css/site.css')}">${opts.intelligence ? `\n<link rel="stylesheet" href="${r('assets/css/intelligence.css')}">` : ''}${analytics ? `\n<link rel="stylesheet" href="${r('assets/css/analytics.css')}">` : ''}
 <script>try{var t=localStorage.getItem('tv-theme')${opts.intelligence ? "||'dark'" : ''};if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${opts.jsonLd ? `<script type="application/ld+json">${safeJsonLd(opts.jsonLd)}</script>` : ''}
 <script type="application/ld+json">${safeJsonLd({
@@ -95,7 +98,7 @@ ${opts.header ?? ([topbar(ctx, opts), masthead(ctx, opts), beatnav(ctx, opts)].j
 <main id="main">
 ${opts.content}
 </main>
-${opts.footer ?? footer(ctx, opts)}
+${opts.footer ?? footer(ctx, opts)}${analytics ? '\n' + analytics : ''}
 <script src="${r('assets/js/app.js')}" defer></script>
 </body>
 </html>
