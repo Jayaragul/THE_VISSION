@@ -30,7 +30,7 @@ export function discoveryPlan(root,site,sitemap,previous={}) {
   }
   return {fingerprints,changed:urls.filter(url=>previous[url]!==fingerprints[url]),total:urls.length};
 }
-export async function notifyIndexNow(site,key,urls,{fetchImpl=fetch}={}) {
+export async function notifyIndexNow(site,key,urls,{fetchImpl=fetch,wait=ms=>new Promise(resolve=>setTimeout(resolve,ms))}={}) {
   if(!/^[a-zA-Z0-9-]{8,128}$/.test(key))throw new Error('Invalid IndexNow ownership key');
   const base=new URL(site.baseUrl.replace(/\/$/,'')+'/');
   const unique=[...new Set(urls)];
@@ -42,7 +42,16 @@ export async function notifyIndexNow(site,key,urls,{fetchImpl=fetch}={}) {
   const responses=[];
   for(let start=0;start<unique.length;start+=10000){
     const chunk=unique.slice(start,start+10000);
-    const response=await fetchImpl(INDEXNOW_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8'},body:JSON.stringify({host:base.hostname,key,keyLocation,urlList:chunk}),signal:AbortSignal.timeout(20000)});
+    let response;
+    for(let attempt=0;attempt<3;attempt++){
+      response=await fetchImpl(INDEXNOW_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8','User-Agent':'THE-VISSION-search-discovery/1.0'},body:JSON.stringify({host:base.hostname,key,keyLocation,urlList:chunk}),signal:AbortSignal.timeout(20000)});
+      if([200,202].includes(response.status))break;
+      await response.body?.cancel();
+      // A new ownership file may take time to reach the engine's validator.
+      // Retry only after the public proof above matched, with a strict bound.
+      if(attempt===2||!(response.status===403||response.status>=500))break;
+      await wait(15000*(attempt+1));
+    }
     if(![200,202].includes(response.status))throw new Error('IndexNow submission failed with HTTP '+response.status);
     responses.push({status:response.status,urls:chunk.length});
   }

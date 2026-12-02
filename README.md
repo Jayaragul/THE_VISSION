@@ -108,7 +108,7 @@ Edit source files in `tools/`, `assets/`, `input/` and `schema/`, then rebuild. 
 
 Google Search Console has the project sitemap at [sitemap.xml](https://jayaragul.github.io/THE_VISSION/sitemap.xml). Search engines determine when pages are crawled, indexed and ranked.
 
-The Search discovery workflow sends changed sitemap URLs to participating IndexNow engines after successful Pages deployments, with a six-hour fallback check. It compares content fingerprints so a collection-clock change alone does not trigger another submission. Ownership is verified through the project's deployed key file. A notification receipt is not proof of indexing, visitors or stars.
+The Search discovery workflow checks the project's sitemap every six hours and sends new or changed URLs to participating IndexNow engines. It compares content fingerprints so a collection-clock change alone does not trigger another submission. Ownership is verified through the project's deployed key file, with bounded retries for a newly published key. A notification receipt is not proof of indexing, visitors or stars.
 
 - `input/discovery.json`: IndexNow configuration.
 - `node tools/notify-search.mjs --dry-run`: inspect the number of changed pages without sending anything.

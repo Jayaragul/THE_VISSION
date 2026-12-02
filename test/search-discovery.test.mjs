@@ -41,3 +41,15 @@ test('API failures are surfaced and batches stay within the protocol limit',asyn
  assert.deepEqual(batches,[10000,1]);assert.equal(result.submitted,10001);
  await assert.rejects(notifyIndexNow(site,key,[urls[0]],{fetchImpl:async(url,options)=>options.method==='POST'?{status:429}:{ok:true,text:async()=>key}}),/429/);
 });
+test('a newly published key may be retried briefly without retrying rate-limit failures',async()=>{
+ let posts=0;const waits=[];
+ const result=await notifyIndexNow(site,key,['https://example.com/project/'],{wait:async value=>waits.push(value),fetchImpl:async(url,options)=>{
+  if(options.method!=='POST')return {ok:true,text:async()=>key};posts++;return {status:posts===1?403:200};
+ }});
+ assert.equal(result.submitted,1);assert.equal(posts,2);assert.deepEqual(waits,[15000]);
+ let failures=0;
+ await assert.rejects(notifyIndexNow(site,key,['https://example.com/project/'],{wait:async()=>{},fetchImpl:async(url,options)=>{
+  if(options.method!=='POST')return {ok:true,text:async()=>key};failures++;return {status:403};
+ }}),/403/);
+ assert.equal(failures,3);
+});

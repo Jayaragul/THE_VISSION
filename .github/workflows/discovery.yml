@@ -1,8 +1,5 @@
 name: Search discovery
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
   schedule:
     - cron: '47 */6 * * *'
   workflow_dispatch:
@@ -13,13 +10,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   indexnow:
-    if: github.repository == 'Jayaragul/THE_VISSION' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
+    if: github.repository == 'Jayaragul/THE_VISSION'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 'lts/*'
