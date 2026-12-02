@@ -276,3 +276,25 @@ Founded and owned by **Jayaragul N** · Current digest assembled from publisher 
 No advertising · No sponsorship · No position in anything covered
 
 </div>
+
+## Reader discovery and search
+
+The current homepage and desks use descriptive search titles and collection metadata.
+Source-reviewed briefs have Article and breadcrumb metadata with the review time as
+dateModified; the source event date is not invented as the brief publication date.
+A committed 1200×630 PNG supplies social previews without adding a build dependency.
+Follow links, native sharing and canonical-link copying help readers return and share.
+Sharing and feed clicks are measured only while analytics is enabled.
+
+Google Search Console uses the URL-prefix property
+`https://jayaragul.github.io/THE_VISSION/`. The owner-supplied verification file
+`google2ab5e7084f79c70a.html` is committed at the project root and must remain unchanged.
+After deployment, open that URL under the project prefix, click Verify in Search Console,
+and submit `sitemap.xml`. Publishing the file alone does not confirm Google verification.
+Monthly archives and technical briefs are listed in the sitemap. Internal search and
+404 pages are noindex and are not submitted as landing pages.
+
+Measure organic clicks/impressions in Search Console and referrals/return visits in
+Analytics. SEO improvements do not guarantee rankings or immediate traffic. The most
+useful content work is original, source-reviewed technical explanations and comparisons;
+aggregating more headlines alone does not establish a reason to return.

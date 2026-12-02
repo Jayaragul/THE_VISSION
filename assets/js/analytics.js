@@ -84,4 +84,12 @@
   if (blocked || choice === 'deny') { window['ga-disable-' + id] = true; clearCookies(); }
   if (choice === 'allow' && !blocked) start();
   else if (!choice && !blocked) start();
+  document.addEventListener('vission:engagement',function(event){
+    var detail=event.detail||{};
+    if(!started||blocked||choice==='deny'||window['ga-disable-'+id])return;
+    if(!['share','feed_follow_click'].includes(detail.action)||!['native','clipboard','guide','feed'].includes(detail.method))return;
+    var page=String(detail.page||'').split(/[?#]/)[0];
+    if(!(page===path.slice(0,-1)||page.indexOf(path)===0))return;
+    window.gtag('event',detail.action,{method:detail.method,content_type:'briefing',item_id:page});
+  });
 })();

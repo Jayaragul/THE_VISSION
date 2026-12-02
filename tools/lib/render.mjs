@@ -20,7 +20,8 @@ export function page(ctx, opts) {
   const r = (p) => rel(d, p);
   const analytics = analyticsMarkup(site, r(''));
   const canonical = opts.canonical ? `${site.baseUrl}/${opts.canonical}` : `${site.baseUrl}/`;
-  const ogImage = opts.ogImage ? `${site.baseUrl}/${opts.ogImage}` : `${site.baseUrl}/assets/img/social-card.svg`;
+  const customShareImage = opts.ogImage && /\.(png|jpe?g|webp)$/i.test(opts.ogImage);
+  const ogImage = customShareImage ? `${site.baseUrl}/${opts.ogImage}` : `${site.baseUrl}/assets/img/social-card.png`;
 
   // Signed in the source rather than on the page — a credit for anyone who opens view-source,
   // which on a paper for developers is a fair share of the readership.
@@ -46,7 +47,8 @@ ${presenceEndpoint(site) ? `<link rel="stylesheet" href="${r('assets/css/presenc
 <meta name="description" content="${e(opts.description)}">
 <link rel="canonical" href="${e(canonical)}">
 <meta name="generator" content="THE VISSION pipeline">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="${opts.noindex?'noindex, follow':'index, follow, max-image-preview:large'}">
+${site.searchConsoleVerification ? `<meta name="google-site-verification" content="${e(site.searchConsoleVerification)}">` : ''}
 ${/* Google has ignored meta keywords since 2009, so this is not here for search rank — it is
      here because agents and scrapers parsing a page for topicality still read it, and this
      paper's readership includes those. Built from the entities and tags actually attached to
@@ -62,10 +64,13 @@ ${opts.keywords?.length ? `<meta name="keywords" content="${e(opts.keywords.slic
 <meta property="og:description" content="${e(opts.description)}">
 <meta property="og:url" content="${e(canonical)}">
 <meta property="og:image" content="${e(ogImage)}">
+${!customShareImage ? '<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' : ''}
+<meta property="og:image:alt" content="${e(site.name)} — AI news for engineers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${e(opts.title)}">
 <meta name="twitter:description" content="${e(opts.description)}">
 <meta name="twitter:image" content="${e(ogImage)}">
+<meta name="twitter:image:alt" content="${e(site.name)} — AI news for engineers">
 
 <meta name="author" content="${e(site.founder ? `${site.name} Desk — founded by ${site.founder}` : `${site.name} Desk`)}">
 <meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
@@ -103,6 +108,7 @@ ${opts.content}
 ${opts.footer ?? footer(ctx, opts)}${analytics ? '\n' + analytics : ''}
 ${presenceScript(site, r(''))}
 <script src="${r('assets/js/app.js')}" defer></script>
+${opts.intelligence ? `<script src="${r('assets/js/share.js')}" defer></script>` : ''}
 </body>
 </html>
 `;

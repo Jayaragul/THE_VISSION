@@ -13,6 +13,7 @@ function browser({ saved, navigator = {}, origin = 'https://jayaragul.github.io'
   const requests = [];
   const cookieWrites = [];
   const storage = new Map(saved ? [['tv-analytics-choice-v1', JSON.stringify(saved)]] : []);
+  const events = {};
   let reloads = 0;
   const node = () => ({ hidden: true, disabled: false, textContent: '', listeners: {}, addEventListener(event, fn) { this.listeners[event] = fn; }, focus() {} });
   for (const key of ['panel', 'settings', 'allow', 'deny', 'close', 'status']) elements.set('[data-analytics-' + key + ']', node());
@@ -22,7 +23,7 @@ function browser({ saved, navigator = {}, origin = 'https://jayaragul.github.io'
     querySelector: key => elements.get(key),
     createElement: () => ({}),
     head: { appendChild: tag => requests.push(tag.src) },
-    addEventListener() {},
+    addEventListener(name, fn) { events[name]=fn; },
   };
   Object.defineProperty(document, 'cookie', { get: () => 'vission_ga=abc; vission_ga_TEST12345=xyz; unrelated=value', set: value => cookieWrites.push(value) });
   const context = {
@@ -32,7 +33,7 @@ function browser({ saved, navigator = {}, origin = 'https://jayaragul.github.io'
   };
   context.window = context;
   runInNewContext(script, context);
-  return { context, elements, requests, cookieWrites, storage, reloads: () => reloads, click(key) { elements.get('[data-analytics-' + key + ']').listeners.click(); } };
+  return { context, elements, requests, cookieWrites, storage, events, reloads: () => reloads, click(key) { elements.get('[data-analytics-' + key + ']').listeners.click(); } };
 }
 
 test('no analytics configuration emits no consent UI or Google tag', () => {
@@ -45,7 +46,7 @@ test('configured shell includes nested-page-safe assets and privacy links withou
   const site = JSON.parse(readFileSync(new URL('../input/site.json', import.meta.url)));
   site.analytics = { measurementId: id };
   const html = page({ site, latestDate: '2026-12-02' }, { title: 'Fixture', description: 'Fixture', depth: 1, content: '', header: '', footer: '' });
-  assert.match(html, /src="\.\.\/assets\/js\/analytics.js\?v=2"/);
+  assert.match(html, /src="\.\.\/assets\/js\/analytics.js\?v=3"/);
   assert.match(html, /href="\.\.\/assets\/css\/analytics.css"/);
   assert.match(html, /href="\.\.\/privacy.html"/);
   assert.ok(!html.includes('src="https://www.googletagmanager.com'));
@@ -121,4 +122,14 @@ test('blocked local storage does not break reading or prevent an explicit per-pa
   assert.equal(b.requests.length, 1);
   b.click('allow');
   assert.equal(b.requests.length, 1);
+});
+
+test('share and feed click signals respect opt-outs and strip query content',()=>{
+  const event={detail:{action:'share',method:'clipboard',page:'/THE_VISSION/brief/model.html?q=private'}};
+  const allowed=browser();allowed.events['vission:engagement'](event);
+  const recorded=allowed.context.dataLayer.find(args=>args[0]==='event');
+  assert.equal(recorded[1],'share');assert.equal(recorded[2].item_id,'/THE_VISSION/brief/model.html');
+  for(const options of [{saved:{value:'deny',time:Date.now()}},{navigator:{globalPrivacyControl:true}}]){
+    const blocked=browser(options);blocked.events['vission:engagement'](event);assert.equal(blocked.context.dataLayer,undefined);
+  }
 });

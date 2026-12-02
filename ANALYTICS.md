@@ -68,3 +68,10 @@ service separately from GitHub Pages.
 
 The four-hour live-health workflow also checks the public counter's response and
 timestamp. A counter outage does not prevent the static news pages from loading.
+
+## Reader discovery signals
+
+When analytics is enabled, the site records successful native-share handoffs and
+clipboard copies as `share`, and feed-guide/RSS/JSON link clicks as
+`feed_follow_click`. These are interaction signals, not verified posts or
+subscriptions. They respect analytics opt-outs and browser privacy signals.

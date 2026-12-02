@@ -1637,6 +1637,7 @@ Select a saved year to search its records. Search runs in your browser using one
   return R.page(ctx, {
     depth: 0,
     canonical: 'search.html',
+    noindex: true,
     title: `Search — ${site.name}`,
     description: `Search every story, digest headline and wire item THE VISSION has ever published.`,
     content,
@@ -1928,6 +1929,7 @@ or a link to something that never ran.</p>
   return R.page(ctx, {
     depth: 0,
     canonical: '404.html',
+    noindex: true,
     title: `Not found — ${site.name}`,
     description: 'Page not found.',
     content,
@@ -1985,8 +1987,9 @@ function renderSitemap(editions, entities, digests, wireHistory, weeklies) {
       freq: 'weekly',
       lastmod: t.items[t.items.length - 1].ed.edition.date,
     })),
-    ...[...DESKS.map(desk => `${desk.id}.html`), 'news.html', 'github.html', ...readJSON(OUT('input', 'technical-briefings.json')).briefs.map(brief => `brief/${brief.id}.html`)].map(path => ({ loc: `${site.baseUrl}/${path}`, priority: '0.7', freq: 'daily' })),
-    { loc: `${site.baseUrl}/search.html`, priority: '0.5', freq: 'weekly' },
+    ...[...DESKS.map(desk => `${desk.id}.html`), 'news.html', 'github.html'].map(path => ({ loc: `${site.baseUrl}/${path}`, priority: '0.7', freq: 'daily' })),
+    ...readJSON(OUT('input', 'technical-briefings.json')).briefs.map(brief=>({loc:`${site.baseUrl}/brief/${brief.id}.html`,priority:'0.7',freq:'monthly',lastmod:brief.reviewedAt})),
+    ...[...new Set([...editions.map(ed=>ed.edition.date),...digests.map(d=>d.edition.date),...wireHistory.map(w=>w.date),...readJSON(OUT('input','technical-briefings.json')).briefs.map(b=>b.date)].map(date=>date.slice(0,7)))].sort().map(month=>({loc:`${site.baseUrl}/archive/${month}.html`,priority:'0.5',freq:'monthly'})),
     ...(digests.length ? [{ loc: `${site.baseUrl}/digest.html`, priority: '0.6', freq: 'hourly' }] : []),
     ...digests.map((d) => ({
       loc: `${site.baseUrl}/${digestPath(d.edition.date)}`,

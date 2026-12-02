@@ -218,3 +218,10 @@
 .history-month-nav { margin: 24px 0; color: var(--muted); font-size: .875rem; }
 .history-month-nav summary { cursor: pointer; color: var(--accent); }
 .history-month-nav nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 16px; }
+.intel-growth { border: 1px solid var(--rule); background: var(--surface); padding: 24px; margin: 30px auto; max-width: 1200px; width: calc(100% - 40px); display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; }
+.intel-growth h2 { margin: 0 0 6px; font: 500 1.5rem/1.25 var(--serif); }
+.intel-growth p { color: var(--muted); font-size: .9rem; margin: 0; }
+.intel-growth__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.intel-growth__actions a, .intel-growth__actions button { color: var(--ink); background: transparent; border: 1px solid var(--rule-strong); border-radius: 5px; padding: 9px 14px; min-height: 44px; font: inherit; font-size: .875rem; text-decoration: none; cursor: pointer; }
+.intel-growth [data-share-status] { flex-basis: 100%; overflow-wrap: anywhere; }
+.intel-growth [data-share-status]:empty { display: none; }
