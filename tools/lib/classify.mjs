@@ -31,6 +31,7 @@ function tokenize(str) {
 // classifier. But holding every item to that bar discards short headlines that are perfectly
 // clear — "Introducing Gemini 3.7 Flash" is three words and unmistakably a models story.
 const MIN_OVERLAP = 2;
+const GENERIC_MODEL_TERMS = new Set('release launch frontier context window token reasoning assistant deprecation version flagship coding agentic api pricing'.split(' '));
 
 // Which vocabulary a beat classifies on. `keywords` is written for this job; `queries` are
 // WebSearch seeds and only stand in for beats that have no keywords yet (the test fixtures
@@ -94,7 +95,9 @@ export function classifyBeat(item, beats) {
   let bestOverlap = 0;
   let bestDistinctive = 0;
   for (const beat of beats) {
+    // Generic launch and coding terms alone cannot identify a model story.
     const vocab = beatVocab(beat);
+    if (beat.id === 'models' && ![...itemTokens].some(token => vocab.has(token) && !GENERIC_MODEL_TERMS.has(token))) continue;
     let overlap = 0;
     let distinctive = 0;
     for (const t of vocab) {

@@ -30,7 +30,11 @@ export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
   const lead = recent && recent.score >= (pool[0]?.score || 0)-0.1 ? recent : pool[0];
   const chosen = [];
   const take = candidates => {
-    const card = candidates.find(candidate => !chosen.includes(candidate) && !chosen.some(other => sameHeadlineEvent(other,candidate)));
+    const card = candidates.find(candidate => !chosen.some(other =>
+      other === candidate ||
+      (candidate.project && other.project === candidate.project) ||
+      sameHeadlineEvent(other, candidate)
+    ));
     if (card) chosen.push(card);
     return card;
   };
@@ -40,7 +44,7 @@ export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
     const card=take(ordered.filter(card=>card.desk===desk));
     if (card) heroOthers.push(card);
   }
-  while (heroOthers.length<2) { const card=take(ordered);if(!card)break;heroOthers.push(card); }
+  while (heroOthers.length<4) { const card=take(ordered);if(!card)break;heroOthers.push(card); }
   const developer=[];
   for(let i=0;i<4;i++){const card=take(ordered.filter(card=>['agents','devtools','compute'].includes(card.desk)));if(!card)break;developer.push(card);}
   const research=take(ordered.filter(card=>card.desk==='research'));

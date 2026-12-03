@@ -25,7 +25,7 @@ test('the automatic homepage stays populated without a manually added technical 
  const outputs=new Map();const site=readJSON(new URL('../input/site.json',import.meta.url));
  buildIntelligence({site,latestDate:'2030-04-02',generatedAt:new Date(now).toISOString()},{edition:{date:'2030-04-02',generatedAt:new Date(now).toISOString()},items},{version:1,briefs:[]},(path,html)=>outputs.set(path,html));
  const home=outputs.get('index.html');assert.match(home,/Google releases a coding model/);assert.match(home,/A new AI inference runtime ships/);assert.match(home,/Read the original report/);
- const selected=selectIntelligenceFrontPage(items.map(item=>({...item,desk:item.beat})),now);assert.equal(selected.heroOthers.length,2);
+ const selected=selectIntelligenceFrontPage(items.map(item=>({...item,desk:item.beat})),now);assert.equal(selected.heroOthers.length,3);
 });
 test('a paper listing does not displace a current product release as the main story',()=>{
  const paper={...card('An AI benchmark paper','research',.95,'2030-04-02T11:00:00Z'),sourceKind:'paper'};
@@ -62,4 +62,18 @@ test('a feed returning an HTML error page cannot count as a healthy empty source
  assert.throws(()=>validateFeedResponse('<html>Temporarily blocked</html>',[]),/Expected RSS/);
  assert.doesNotThrow(()=>validateFeedResponse('<rss><channel></channel></rss>',[]));
  assert.doesNotThrow(()=>validateFeedResponse('[]',[],'daily-papers'));
+});
+
+test('the five-minute briefing selects five distinct developments including at most one release per project', () => {
+  const titles = ['Coding assistant pricing', 'GPU capacity doubles', 'Audio dataset published', 'v1.2', 'v1.1', 'Offline embedding search'];
+  const desks = ['models', 'compute', 'research', 'devtools', 'devtools', 'agents'];
+  const cards = titles.map((title, i) => ({
+    ...card(title, desks[i], 1 - i / 100, '2030-04-02T11:00:00Z'),
+    project: i === 3 || i === 4 ? 'Example runtime' : undefined
+  }));
+  const {lead, heroOthers} = selectIntelligenceFrontPage(cards, now);
+  const briefing = [lead, ...heroOthers];
+  assert.equal(briefing.length, 5);
+  assert.equal(briefing.filter(item => item.project).length, 1);
+  assert.ok(briefing.includes(cards[5]));
 });

@@ -26,7 +26,7 @@ export function publisherExcerpt(summary, title) {
   const clean = plainText(summary);
   if (!clean || /https?:\/\/|subscribe|sign up|read more|newsletter/i.test(clean)) return null;
   const titleWords = new Set(words(title));
-  const sentences = clean.match(/[^.!?]+[.!?](?=\s|$)/g) || [];
+  const sentences = clean.split(/(?<=[.!?])\s+/).filter(sentence => /[.!?]$/.test(sentence));
   const choices = sentences.map(raw => {
     const sentence = raw.trim();
     const tokens = words(sentence);

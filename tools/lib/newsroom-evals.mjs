@@ -2,6 +2,9 @@ import assert from 'node:assert/strict';
 import { newsworthy, isFresh } from './news-quality.mjs';
 import { clusterItems } from './cluster.mjs';
 import { scoreCluster } from './rank.mjs';
+import { classifyBeat } from './classify.mjs';
+import { publisherExcerpt } from './excerpt.mjs';
+import { readJSON } from './util.mjs';
 import { validateBriefings } from './intelligence.mjs';
 import { selectIntelligenceFrontPage } from './frontpage.mjs';
 
@@ -21,6 +24,12 @@ export function evaluateNewsroom(suite, briefings) {
       assert.ok(entry.id && !ids.has(entry.id), 'Case IDs must be unique');
       ids.add(entry.id);
       switch (entry.kind) {
+        case 'classification':
+          assert.equal(classifyBeat(entry.item, readJSON(new URL('../../input/beats.json', import.meta.url)).beats), entry.expected);
+          break;
+        case 'excerpt':
+          assert.equal(publisherExcerpt(entry.item.summary, entry.item.title), entry.expected);
+          break;
         case 'relevance':
           assert.equal(newsworthy(entry.item), entry.expected);
           break;

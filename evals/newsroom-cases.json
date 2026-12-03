@@ -207,6 +207,42 @@
         }
       ],
       "expected": "release"
+    },
+    {
+      "id": "topic-ai",
+      "kind": "classification",
+      "item": {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      },
+      "expected": "agents"
+    },
+    {
+      "id": "topic-elon",
+      "kind": "classification",
+      "item": {
+        "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+        "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
+      },
+      "expected": null
+    },
+    {
+      "id": "topic-glm-5.4",
+      "kind": "classification",
+      "item": {
+        "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+      },
+      "expected": "models"
+    },
+    {
+      "id": "preserve-model-version",
+      "kind": "excerpt",
+      "item": {
+        "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+      },
+      "expected": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
     }
   ]
 }
