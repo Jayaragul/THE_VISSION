@@ -49,7 +49,7 @@
 <link rel="stylesheet" href="./assets/css/intelligence.css">
 <link rel="stylesheet" href="./assets/css/analytics.css">
 <script>try{var t=localStorage.getItem('tv-theme')||'dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Developer Changelog","description":"SDKs, APIs, inference engines and changes that affect your stack.","url":"https://jayaragul.github.io/THE_VISSION/devtools.html","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"OpenAI Codex rust-v0.176.0-alpha.5","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5"},{"@type":"ListItem","position":2,"name":"llama.cpp b12978: opencl: split backend implementation by operation (#29354)","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12978"},{"@type":"ListItem","position":3,"name":"OpenAI Codex 0.176.0-alpha.4","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4"},{"@type":"ListItem","position":4,"name":"llama.cpp v1.1.1","url":"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"},{"@type":"ListItem","position":5,"name":"llama.cpp b12977","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12977"},{"@type":"ListItem","position":6,"name":"OpenAI Codex 0.176.0-alpha.3","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3"},{"@type":"ListItem","position":7,"name":"llama.cpp b12974","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12974"},{"@type":"ListItem","position":8,"name":"OpenAI Codex 0.176.0-alpha.2","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2"},{"@type":"ListItem","position":9,"name":"Ollama v0.40.21","url":"https://github.com/ollama/ollama/releases/tag/v0.40.21"},{"@type":"ListItem","position":10,"name":"OpenAI Codex 0.174.0","url":"https://github.com/openai/codex/releases/tag/rust-v0.174.0"},{"@type":"ListItem","position":11,"name":"Ollama v0.40.20","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20"},{"@type":"ListItem","position":12,"name":"Ollama v0.40.21-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Developer Changelog","description":"SDKs, APIs, inference engines and changes that affect your stack.","url":"https://jayaragul.github.io/THE_VISSION/devtools.html","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"llama.cpp b12979: cuda : batch contiguous concat slices in one launch (#33463)","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12979"},{"@type":"ListItem","position":2,"name":"llama.cpp b12994","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12994"},{"@type":"ListItem","position":3,"name":"OpenAI Codex rust-v0.176.0-alpha.10","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10"},{"@type":"ListItem","position":4,"name":"OpenAI Codex 0.176.0-alpha.9","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9"},{"@type":"ListItem","position":5,"name":"vLLM v0.35.0rc1","url":"https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"},{"@type":"ListItem","position":6,"name":"llama.cpp b12992","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12992"},{"@type":"ListItem","position":7,"name":"OpenAI Codex 0.176.0-alpha.8","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8"},{"@type":"ListItem","position":8,"name":"llama.cpp b12991","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12991"},{"@type":"ListItem","position":9,"name":"llama.cpp b12988","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b12988"},{"@type":"ListItem","position":10,"name":"OpenAI Codex 0.176.0-alpha.7","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7"},{"@type":"ListItem","position":11,"name":"OpenAI Codex 0.176.0-alpha.6","url":"https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6"},{"@type":"ListItem","position":12,"name":"Ollama v0.40.21","url":"https://github.com/ollama/ollama/releases/tag/v0.40.21"}]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"THE VISSION","url":"https://jayaragul.github.io/THE_VISSION/","description":"A source-linked AI news briefing: publisher headlines, transparent source labels and a searchable archive. Automatically collected and ranked; not independently fact-checked.","slogan":"The daily record of artificial intelligence","foundingDate":"2026","founder":{"@type":"Person","name":"Jayaragul N"},"copyrightHolder":{"@type":"Person","name":"Jayaragul N"},"logo":"https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg","sameAs":["https://github.com/Jayaragul/THE_VISSION"],"ethicsPolicy":"https://jayaragul.github.io/THE_VISSION/methodology.html","publishingPrinciples":"https://jayaragul.github.io/THE_VISSION/methodology.html"}</script>
 </head>
 <body class="intelligence">
@@ -59,69 +59,93 @@
 <main id="main">
 <div class="intel-wrap"><div class="intel-page-title"><p class="intel-eyebrow">Intelligence / Dev Tools · 4 Dec 2026</p><h1>Developer Changelog</h1><p>SDKs, APIs, inference engines and changes that affect your stack.</p></div><form class="news-controls intel-controls" data-news-controls hidden role="search" aria-label="Filter current news"><label class="news-controls__search" for="news-query">Find a story<input id="news-query" type="search" placeholder="Search a model, tool or publisher" autocomplete="off"></label><label for="news-topic">Topic<select id="news-topic"><option value="">All topics</option><option value="devtools">Dev Tools</option></select></label><label for="news-sort">Sort by<select id="news-sort"><option value="rank">Developer relevance</option><option value="latest">Newest first</option></select></label><button type="reset">Clear filters</button></form><p class="news-results" data-news-count role="status" hidden></p><div class="intel-feed" data-news-list><div data-news-item data-beat="devtools" data-rank="0" data-published="2026-12-04T08:52:08.000Z"><article class="intel-card">
 <div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T08:52:08.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5">OpenAI Codex rust-v0.176.0-alpha.5</a></h3>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12979">llama.cpp b12979: cuda : batch contiguous concat slices in one launch (#33463)</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5" rel="noopener">OpenAI Codex</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="1" data-published="2026-12-04T08:38:57.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T08:38:57.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12978">llama.cpp b12978: opencl: split backend implementation by operation (#29354)</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12979" rel="noopener">llama.cpp</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="1" data-published="2026-12-04T18:53:10.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T18:53:10.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12994">llama.cpp b12994</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12978" rel="noopener">llama.cpp</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="2" data-published="2026-12-04T08:35:40.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T08:35:40.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4">OpenAI Codex 0.176.0-alpha.4</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12994" rel="noopener">llama.cpp</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="2" data-published="2026-12-04T18:39:07.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T18:39:07.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10">OpenAI Codex rust-v0.176.0-alpha.10</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4" rel="noopener">OpenAI Codex</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="3" data-published="2026-12-04T08:27:51.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T08:27:51.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1">llama.cpp v1.1.1</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10" rel="noopener">OpenAI Codex</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="3" data-published="2026-12-04T18:16:55.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T18:16:55.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9">OpenAI Codex 0.176.0-alpha.9</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1" rel="noopener">llama.cpp</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="4" data-published="2026-12-04T07:50:03.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T07:50:03.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12977">llama.cpp b12977</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9" rel="noopener">OpenAI Codex</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="4" data-published="2026-12-04T17:25:36.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T17:25:36.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1">vLLM v0.35.0rc1</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12977" rel="noopener">llama.cpp</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="5" data-published="2026-12-04T07:00:36.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T07:00:36.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3">OpenAI Codex 0.176.0-alpha.3</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>vLLM</summary><ul><li><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1" rel="noopener">vLLM</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="5" data-published="2026-12-04T16:47:06.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T16:47:06.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12992">llama.cpp b12992</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3" rel="noopener">OpenAI Codex</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="6" data-published="2026-12-04T06:29:01.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T06:29:01.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12974">llama.cpp b12974</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12992" rel="noopener">llama.cpp</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="6" data-published="2026-12-04T16:45:53.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T16:45:53.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8">OpenAI Codex 0.176.0-alpha.8</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12974" rel="noopener">llama.cpp</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="7" data-published="2026-12-04T05:30:56.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T05:30:56.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2">OpenAI Codex 0.176.0-alpha.2</a></h3>
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8" rel="noopener">OpenAI Codex</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="7" data-published="2026-12-04T16:26:00.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T16:26:00.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12991">llama.cpp b12991</a></h3>
 
 
 
 
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2" rel="noopener">OpenAI Codex</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="8" data-published="2026-12-04T05:22:25.000Z"><article class="intel-card">
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12991" rel="noopener">llama.cpp</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="8" data-published="2026-12-04T16:10:50.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T16:10:50.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12988">llama.cpp b12988</a></h3>
+
+
+
+
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>llama.cpp</summary><ul><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12988" rel="noopener">llama.cpp</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="9" data-published="2026-12-04T13:12:49.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T13:12:49.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7">OpenAI Codex 0.176.0-alpha.7</a></h3>
+
+
+
+
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7" rel="noopener">OpenAI Codex</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="10" data-published="2026-12-04T11:41:26.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T11:41:26.000Z">4 Dec 2026</time></div>
+<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6">OpenAI Codex 0.176.0-alpha.6</a></h3>
+
+
+
+
+<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6" rel="noopener">OpenAI Codex</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="devtools" data-rank="11" data-published="2026-12-04T05:22:25.000Z"><article class="intel-card">
 <div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T05:22:25.000Z">4 Dec 2026</time></div>
 <h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.21">Ollama v0.40.21</a></h3>
 
@@ -129,30 +153,6 @@
 
 
 <div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>Ollama</summary><ul><li><a href="https://github.com/ollama/ollama/releases/tag/v0.40.21" rel="noopener">Ollama</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="9" data-published="2026-12-04T02:06:59.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T02:06:59.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">OpenAI Codex 0.174.0</a></h3>
-<p class="intel-card__summary">New Features Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud .</p>
-
-
-
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>OpenAI Codex</summary><ul><li><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0" rel="noopener">OpenAI Codex</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="10" data-published="2026-12-04T01:22:45.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T01:22:45.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.20">Ollama v0.40.20</a></h3>
-<p class="intel-card__summary">Medgemma 2 Medgemma 2 is Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.</p>
-
-
-
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>Ollama</summary><ul><li><a href="https://github.com/ollama/ollama/releases/tag/v0.40.20" rel="noopener">Ollama</a></li></ul></details></div>
-</article></div><div data-news-item data-beat="devtools" data-rank="11" data-published="2026-12-04T00:29:06.000Z"><article class="intel-card">
-<div class="intel-card__meta"><span>Dev Tools</span><time datetime="2026-12-04T00:29:06.000Z">4 Dec 2026</time></div>
-<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0">Ollama v0.40.21-rc0</a></h3>
-
-
-
-
-<div class="intel-card__foot"><span class="intel-status">Release published</span><details class="intel-sources"><summary>Ollama</summary><ul><li><a href="https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0" rel="noopener">Ollama</a></li></ul></details></div>
 </article></div></div><p class="intel-empty" data-news-empty hidden>No stories match your filters. Try a different query or clear your search.</p></div>
 </main>
 <footer class="intel-footer"><div class="intel-wrap"><div class="intel-footer__top"><a class="intel-footer__brand" href="index.html">THE VISSION.</a><p>AI research, engineering and open-source intelligence.<br>An open project by CBE Devs.</p></div><nav aria-label="Publication"><a href="archive.html">Archive</a><a href="digest.html">Full digest</a><a href="methodology.html">How we select stories</a><a href="hackathons.html">Opportunities</a><a href="feeds.html">Feeds &amp; agents</a><a href="generated/intelligence.json">Open data</a><a href="privacy.html">Privacy</a><a href="https://github.com/Jayaragul/THE_VISSION">Source code</a></nav><p class="intel-footer__legal">© Jayaragul N · Source-reviewed briefs and attributed publisher reports · <a href="legal.html">Rights and licensing</a></p></div></footer>
