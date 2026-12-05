@@ -176,6 +176,19 @@
             "replace",
             "replace-cross"
           ]
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{24}$"
+        },
+        "ranking": {
+          "type": "object"
+        },
+        "timestamps": {
+          "type": "object"
+        },
+        "research": {
+          "type": "object"
         }
       }
     }

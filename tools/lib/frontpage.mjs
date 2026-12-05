@@ -1,5 +1,6 @@
 import { heroEligible } from './rank.mjs';
 import { isFresh } from './news-quality.mjs';
+import { meaningfulChange } from './event-signals.mjs';
 
 // Keep the few visible front-page slots about different events. This only affects
 // presentation; the full digest continues to carry every ranked source cluster.
@@ -23,7 +24,12 @@ export function sameHeadlineEvent(first, second) {
 // A recent, similarly ranked announcement can replace yesterday's lead.
 export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
   const paper = card => card.sourceKind === 'paper' || card.desk === 'research' && card.sources?.some(source => /arxiv\.org/.test(source.url));
-  const ordered = cards.filter(card=>isFresh(card,now,lookbackHours)).sort((a,b) => b.score-a.score || Date.parse(b.publishedAt)-Date.parse(a.publishedAt) || String(a.id).localeCompare(String(b.id),'en'));
+  const ordered = cards.filter(card=>isFresh(card,now,lookbackHours)).filter(card=>{
+    const penalties=card.ranking?.signals?.penalties || {};
+    if (penalties.routinePrerelease || penalties.rumor) return false;
+    if ((card.announcementType?.startsWith('replace') || card.announcementType==='cross') && !meaningfulChange(card)) return false;
+    return true;
+  }).sort((a,b) => b.score-a.score || Date.parse(b.publishedAt)-Date.parse(a.publishedAt) || String(a.id).localeCompare(String(b.id),'en'));
   const primary = ordered.filter(card => !paper(card) && !card.project);
   const pool = primary.length ? primary : ordered;
   const recent = pool.find(card => Number.isFinite(Date.parse(card.publishedAt)) && Date.parse(card.publishedAt) <= now && now-Date.parse(card.publishedAt) <= 86400000);

@@ -24,22 +24,20 @@ import { hostOf } from './util.mjs';
 import { recencyScore, tierOf } from './classify.mjs';
 import { bestTier, publisherDiversity } from './cluster.mjs';
 import { isFundingHeadline } from './news-quality.mjs';
+import { readFileSync } from 'node:fs';
+import { eventPenalties } from './event-signals.mjs';
 
 // Initial editorial weights for a builder audience. These are transparent keyword
 // proxies, not judgments of scientific validity or measurements of social popularity.
-export const WEIGHTS = {
-  developerRelevance: 0.25,
-  technicalSignificance: 0.25,
-  recency: 0.20,
-  sourceQuality: 0.15,
-  novelty: 0.10,
-  communityInterest: 0.05,
-};
+const RANKING = JSON.parse(readFileSync(new URL('../../input/ranking.json', import.meta.url)));
+export const WEIGHTS = RANKING.weights;
+if (RANKING.version !== 1 || Object.values(WEIGHTS).some(value => !Number.isFinite(value) || value < 0) || Math.abs(Object.values(WEIGHTS).reduce((a,b)=>a+b,0)-1)>1e-8) throw new Error('Invalid ranking weights');
 
 export function developerRelevance(title) {
   const text = String(title || '');
   // Funding about an agent company is still funding, not a shipped agent feature.
   if (isFundingHeadline(text)) return 0.15;
+  if (/CVE-\d{4}-\d+|\bsecurity (?:fix|patch)\b/i.test(text)) return 1;
   if (/\b(API|SDK|inference|embedding|weights?|agent|agents|agentic|coding|compiler|harness|MCP|benchmark|evaluation|paper|research|GPU|vulnerability|outage|breach)\b/i.test(text)) return 1;
   if (/\b(model|models|release|releases|launch|launches|training|reasoning|open.source)\b/i.test(text)) return 0.8;
   if (/\b(funding|raises?|valuation|stock|shares|investors?)\b/i.test(text)) return 0.15;
@@ -88,7 +86,7 @@ const CORPORATE_COMMS =
 // down" far more often than "GitHub is down", so the outage sense is required to appear as a
 // verb phrase or alongside an unambiguous word like outage or offline.
 const BREAKING =
-  /\b(outage|offline|degraded|disruption|downtime|breach\w*|hacked|compromis\w+|exploit(ed|ing|s)?\b|zero.?day|vulnerabilit\w+|CVE-\d)\b|\b(is|are|was|were|went|goes|going)\s+down\b|\bdown\s+for\b/i;
+  /\b(outage|offline|degraded|disruption|downtime|breach\w*|hacked|compromis\w+|exploit(ed|ing|s)?\b|zero.?day|vulnerabilit\w+|CVE-\d{4}-\d+)\b|\b(is|are|was|were|went|goes|going)\s+down\b|\bdown\s+for\b/i;
 
 // A capability actually reaching users. Distinct from EVENT_VERB, which is a broad
 // "something happened" signal covering lawsuits, funding and departures too.
@@ -190,13 +188,15 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
 
   const relevance = developerRelevance(top?.title);
   const technicalSignificance = Math.max(substance, urgency);
+  const penalties = eventPenalties(top || {}, RANKING.penalties);
+  const penalty = Object.values(penalties).reduce((sum,value)=>sum+value,0);
   const score = Math.max(0, Math.min(1,
     relevance * WEIGHTS.developerRelevance +
     technicalSignificance * WEIGHTS.technicalSignificance +
     recency * WEIGHTS.recency +
     quality * WEIGHTS.sourceQuality +
     novelty * WEIGHTS.novelty +
-    corroboration * WEIGHTS.communityInterest
+    corroboration * WEIGHTS.communityInterest - penalty
   ));
 
   return {
@@ -213,6 +213,7 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
       novelty,
       publisherDiversity: diversity,
       uncorroboratedFirstParty,
+      penalties,
     },
     bestTier: tier,
   };

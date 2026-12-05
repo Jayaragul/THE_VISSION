@@ -18,6 +18,8 @@ import { classifyBeat, tierOf } from './lib/classify.mjs';
 import { isFresh, newsworthy, reviewedLeads, publisherGroup } from './lib/news-quality.mjs';
 import { clusterItems, publisherDiversity } from './lib/cluster.mjs';
 import { scoreCluster, confidenceOf } from './lib/rank.mjs';
+import { createHash } from 'node:crypto';
+import { coverageReport } from './lib/coverage.mjs';
 import { publisherExcerpt } from './lib/excerpt.mjs';
 import { validate as validateSchema, assertSupported } from './lib/schema.mjs';
 
@@ -140,7 +142,7 @@ const seenUrls = priorDigestUrls(date);
 
 
 const scored = clusters.map((cluster) => {
-  const { score, bestTier: tier } = scoreCluster(cluster, {
+  const { score, breakdown, bestTier: tier } = scoreCluster(cluster, {
     seenUrls,
     now,
     maxAgeHours: editionRules.lookbackHours,
@@ -150,7 +152,7 @@ const scored = clusters.map((cluster) => {
   // claim, and printing it on the strength of sources the page does not show would be telling
   // the reader something they cannot check. Ranking may use soft evidence; a claim may not.
   const citableOnly = { ...cluster, items: cluster.items.filter((i) => i.citable !== false) };
-  return { cluster, score, confidence: confidenceOf(citableOnly), tier };
+  return { cluster, score, breakdown, confidence: confidenceOf(citableOnly), tier };
 });
 
 // Per-beat quota, same shape as the editorial pipeline's own targets — highest-scored
@@ -165,12 +167,14 @@ for (const entry of scored.sort((a, b) => b.score - a.score)) {
   const used = publisherSlots.get(group) || 0;
   if (bucket && bucket.length < selectionCap.get(entry.cluster.beat) && used < 5) {
     bucket.push(entry); publisherSlots.set(group, used + 1);
+  } else {
+    entry.exclusionReason = used >= 5 ? 'publisher-quota-excluded' : 'beat-quota-excluded';
   }
 }
 
 const selected = [...byBeat.values()].flat().sort((a, b) => b.score - a.score);
 
-const items = selected.map(({ cluster, score, confidence }) => {
+const items = selected.map(({ cluster, score, breakdown, confidence }) => {
   // The title is the best-available source's own headline — highest tier first, then most
   // recent — never rewritten. This is the whole difference from the AI edition, made
   // structural rather than a matter of style.
@@ -221,12 +225,16 @@ const items = selected.map(({ cluster, score, confidence }) => {
     id: `${date}-${slug}`,
     slug,
     beat: cluster.beat,
+    eventId: createHash('sha256').update(best.url).digest('hex').slice(0,24),
+    ranking: { weights: readJSON(join(ROOT,'input/ranking.json')).weights, signals: breakdown, grouping: cluster.grouping },
+    timestamps: { originalPublishedAt: best.originalPublishedAt || (best.announcementType?.startsWith('replace') || best.announcementType==='cross' ? null : best.publishedAt || null), modifiedAt:best.modifiedAt || null, firstDiscoveredAt:best.firstDiscoveredAt || null, contentVerifiedAt:best.contentVerifiedAt || null, eventDate:null },
     title: best.title,
     ...(bySourceQuality.find(source => source.repository)?.repository ? { repository: bySourceQuality.find(source => source.repository).repository } : {}),
     ...(bySourceQuality.find(source => source.authors?.length)?.authors ? { authors: bySourceQuality.find(source => source.authors?.length).authors } : {}),
     ...(best.project ? { project: best.project } : {}),
     ...(best.sourceKind ? { sourceKind: best.sourceKind } : {}),
     ...(best.announcementType ? { announcementType: best.announcementType } : {}),
+    ...(best.research ? {research:best.research} : {}),
     ...(excerpt ? { excerpt } : {}),
     publishedAt: best.publishedAt || undefined,
     confidence,
@@ -281,3 +289,6 @@ console.log(
 );
 const confirmed = items.filter((i) => i.confidence === 'confirmed').length;
 console.log(`  ${confirmed} multi-publisher clusters (not fact-checked), ${items.length - confirmed} single-source`);
+
+mkdirSync(join(ROOT,'generated/coverage'),{recursive:true});
+atomicWrite(join(ROOT,'generated/coverage/latest.json'),JSON.stringify(coverageReport({candidates,classified:withMeta,scored,selected,lookbackHours:editionRules.lookbackHours}),null,2)+'\n');

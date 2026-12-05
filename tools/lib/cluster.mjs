@@ -1,5 +1,7 @@
 import { publisherGroup } from './news-quality.mjs';
 import { STOPWORDS } from './util.mjs';
+import { compatibleEvents, paperId } from './event-signals.mjs';
+import { candidateIdentity } from './harvest-safety.mjs';
 
 // Groups harvested items that are plausibly reporting on the same event, using title
 // token-overlap and a time window — no embeddings, no fuzzy-matching library, nothing that
@@ -63,11 +65,14 @@ export function clusterItems(items, { similarity = DEFAULT_SIMILARITY, windowHou
       });
       if (
         withinWindow &&
+        cluster.items.every(other => compatibleEvents(entry.item, other)) &&
         cluster.items.every(other => !entry.item.project || !other.project || entry.item.project === other.project) &&
         cluster.items.every(other => entry.item.sourceKind !== 'release' || other.sourceKind !== 'release' || entry.item.url === other.url) &&
         cluster.items.some(other => {
           const tokens = tokenize(other.title);
-          return jaccard(entry.tokens, tokens) >= similarity && sharedCount(entry.tokens, tokens) >= MIN_SHARED_TOKENS;
+          return (candidateIdentity(entry.item.url) && candidateIdentity(entry.item.url) === candidateIdentity(other.url)) ||
+            (paperId(entry.item) && paperId(entry.item) === paperId(other)) ||
+            (jaccard(entry.tokens, tokens) >= similarity && sharedCount(entry.tokens, tokens) >= MIN_SHARED_TOKENS);
         })
       ) {
         cluster.items.push(entry.item);
@@ -83,7 +88,8 @@ export function clusterItems(items, { similarity = DEFAULT_SIMILARITY, windowHou
     }
   }
 
-  return clusters.map(({ items, tokens }) => ({ items, tokens }));
+  return clusters.map(({ items, tokens }) => ({ items, tokens,
+    grouping: { method: 'canonical URL, stable paper ID or title overlap within time window', similarity, windowHours, sourceCount: items.length } }));
 }
 
 /** Distinct publisher identities in a cluster, by the same canonical-name rule
