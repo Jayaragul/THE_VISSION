@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { collectSource, boundedMap } from '../../tools/lib/collector.mjs';
+import { collectSource, boundedMap, preserveDiscovery } from '../../tools/lib/collector.mjs';
 import { fetchDocument } from '../../tools/lib/harvest-safety.mjs';
 import { clusterItems } from '../../tools/lib/cluster.mjs';
 import { scoreCluster } from '../../tools/lib/rank.mjs';
@@ -25,6 +25,12 @@ test('incremental collection preserves publication and discovery through skip an
   assert.equal(unchanged.items[0].publishedAt,'2030-04-01T11:00:00.000Z');
   assert.equal(unchanged.items[0].firstDiscoveredAt,first.items[0].firstDiscoveredAt);
   assert.notEqual(unchanged.items[0].contentVerifiedAt,first.items[0].contentVerifiedAt);
+});
+
+test('a lost Actions cache recovers earlier discovery from persisted candidate snapshots',()=>{
+  const item={url:'https://example.com/model?utm_source=rss',firstDiscoveredAt:'2030-04-02T00:00:00Z'};
+  preserveDiscovery([{items:[item]}],[{items:[{url:'https://example.com/model',firstDiscoveredAt:'2030-04-01T00:00:00Z'}]}]);
+  assert.equal(item.firstDiscoveredAt,'2030-04-01T00:00:00.000Z');
 });
 
 test('long rate limits defer a source without dropping healthy sources or hammering an empty cache', async () => {

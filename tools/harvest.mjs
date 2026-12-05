@@ -24,7 +24,7 @@ import { parseFeed } from './lib/feed.mjs';
 import { parseAisiNews, parseDailyPapers } from './lib/source-formats.mjs';
 import { validDate, fetchText, atomicWrite, saveCandidates, candidateIdentity, validateFeedResponse } from './lib/harvest-safety.mjs';
 import { fetchDocument } from './lib/harvest-safety.mjs';
-import { boundedMap, collectSource, validateRegistry } from './lib/collector.mjs';
+import { boundedMap, collectSource, validateRegistry, preserveDiscovery } from './lib/collector.mjs';
 import { accumulateHealth } from './lib/feedhealth.mjs';
 
 const ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..');
@@ -46,6 +46,9 @@ const runs = await boundedMap(enabled, config.concurrency, source => collectSour
   now: started, request: fetchDocument, limit: config.perSourceLimit,
   maxCachedAgeHours: config.maxCachedAgeHours, force: process.argv.includes('--force')
 }));
+const snapshotDirectory=join(ROOT,'generated/candidates');
+const snapshots=existsSync(snapshotDirectory)?readdirSync(snapshotDirectory).filter(file=>/^\d{4}-\d{2}-\d{2}\.json$/.test(file)).map(file=>readJSON(join(snapshotDirectory,file))):[];
+preserveDiscovery(runs,snapshots);
 mkdirSync(dirname(cachePath), { recursive: true });
 atomicWrite(cachePath, JSON.stringify({version:1,sources:Object.fromEntries(runs.map(run => [run.id,run.state]))}));
 

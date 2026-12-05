@@ -29,6 +29,19 @@ export function validateRegistry(config) {
   return config;
 }
 
+export function preserveDiscovery(runs, snapshots) {
+  const earliest = new Map();
+  for (const snapshot of snapshots) for (const item of snapshot.items || []) {
+    const key = candidateIdentity(item.url);
+    const time = Date.parse(item.firstDiscoveredAt || '');
+    if (key && Number.isFinite(time) && (!earliest.has(key) || time < earliest.get(key))) earliest.set(key,time);
+  }
+  for (const run of runs) for (const item of run.items) {
+    const time = earliest.get(candidateIdentity(item.url));
+    if (Number.isFinite(time) && time < Date.parse(item.firstDiscoveredAt)) item.firstDiscoveredAt = new Date(time).toISOString();
+  }
+}
+
 // Source cache contains normalized items, never credentials or a whole publisher page.
 export async function collectSource(source, previous = {}, { now, request, limit = 40, force = false, maxCachedAgeHours = 24 }) {
   const clock = new Date(now).toISOString();
