@@ -1415,7 +1415,12 @@
         "eligible": true,
         "leadEligible": false,
         "reason": "eligible attributed event",
-        "evidence": [],
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "SEC filing"
+          }
+        ],
         "technicalPriority": false
       },
       "eventId": "39c310c23ba3fb012435f791",
@@ -2059,74 +2064,6 @@
       "href": "https://spectrum.ieee.org/anthropic-ipo-security"
     },
     {
-      "id": "2026-12-05-trump-backs-congressional-investigation-into-nvidia-ceo-jens",
-      "slug": "trump-backs-congressional-investigation-into-nvidia-ceo-jens",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "8b993fb8bb0ebe5e7c013862",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5229887924382717,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-03T22:46:02.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
-        "contentVerifiedAt": "2026-12-05T09:06:42.485Z",
-        "eventDate": null
-      },
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "publishedAt": "2026-12-03T22:46:02.000Z",
-      "confidence": "single-source",
-      "score": 0.546,
-      "sources": [
-        {
-          "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-          "tier": 2
-        }
-      ],
-      "desk": "compute",
-      "summary": "",
-      "href": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
-    },
-    {
       "id": "2026-12-05-ash-a-leading-physical-ai-model-built-for-the-edge",
       "slug": "ash-a-leading-physical-ai-model-built-for-the-edge",
       "beat": "robotics",
@@ -2267,6 +2204,79 @@
       "desk": "devtools",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "href": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "id": "2026-12-05-trump-backs-congressional-investigation-into-nvidia-ceo-jens",
+      "slug": "trump-backs-congressional-investigation-into-nvidia-ceo-jens",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "congressional investigation"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "8b993fb8bb0ebe5e7c013862",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.5229887924382717,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-03T22:46:02.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+        "contentVerifiedAt": "2026-12-05T09:06:42.485Z",
+        "eventDate": null
+      },
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "publishedAt": "2026-12-03T22:46:02.000Z",
+      "confidence": "single-source",
+      "score": 0.534,
+      "sources": [
+        {
+          "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+          "tier": 2
+        }
+      ],
+      "desk": "policy",
+      "summary": "",
+      "href": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
     },
     {
       "id": "2026-12-05-inference-startup-baseten-raises-3b-at-30b-valuation",

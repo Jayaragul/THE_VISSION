@@ -19,7 +19,7 @@ export function contextualTopic(item) {
   const summary = String(item.summary || '').replace(/<[^>]+>/g,' ');
   const text = title+' '+summary;
   const rules = [
-    ['policy', /\b(?:privacy|personal data|data licens\w*|terms of service|copyright|legislation|regulat\w*|lawmakers?|court|lawsuit|elections?|midterms)\b|\blicen[cs](?:e[sd]?|ing)\b.{0,45}\b(?:your|user|customer)\b.{0,25}\bdata\b|\b(?:human agent|real person)\b.{0,60}\b(?:202\d|must|law|demand)\b|\b(?:California|state)\b.{0,90}\b(?:demand|must|law|202\d)\b/i],
+    ['policy', /\b(?:privacy|personal data|data licens\w*|terms of service|copyright|legislation|regulat\w*|lawmakers?|court|lawsuit|elections?|midterms|congressional investigation|congressional hearing|SEC filing|antitrust)\b|\blicen[cs](?:e[sd]?|ing)\b.{0,45}\b(?:your|user|customer)\b.{0,25}\bdata\b|\b(?:human agent|real person)\b.{0,60}\b(?:202\d|must|law|demand)\b|\b(?:California|state)\b.{0,90}\b(?:demand|must|law|202\d)\b/i],
     ['security', /\b(?:jailbreak\w*|vulnerabilit\w*|exploits?|CVE-\d{4}-\d+|prompt.injection|security (?:patch|fix|advisory)|remote code execution)\b/i],
     ['robotics', /\b(?:physical AI|robotics|robots?|embodied AI|robot learning)\b/i],
     ['inference', /\b(?:throughput|prefill|KV.cache|speculative decoding|tokens per second|inference (?:engine|runtime|serving|optimization)|serving (?:engine|runtime))\b/i],

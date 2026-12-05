@@ -18,6 +18,7 @@ test('privacy context and human customer-service agents do not imply agent engin
   const item=title=>({title,url:'https://arstechnica.com/test',source:'Ars Technica'});
   assert.equal(classifyCandidate(item('A new privacy law requires AI agents to obtain data consent'),beats,book).beat,'policy');
   assert.equal(classifyCandidate(item('California requires a real person when chatbot customers demand a human agent in 2027'),beats,book).beat,'policy');
+  assert.equal(classifyCandidate(item('Congressional investigation into an AI chip company'),beats,book).beat,'policy');
 });
 
 test('internal tags stay out of curated admission while stable versions and substantive previews remain eligible',()=>{

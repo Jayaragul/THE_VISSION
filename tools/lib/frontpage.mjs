@@ -56,7 +56,7 @@ export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
   }
   while (heroOthers.length<4) { const card=take(ordered);if(!card)break;heroOthers.push(card); }
   const developer=[];
-  for(let i=0;i<4;i++){const card=take(ordered.filter(card=>['agents','devtools','compute'].includes(card.desk)));if(!card)break;developer.push(card);}
+  for(let i=0;i<4;i++){const card=take(ordered.filter(card=>['agents','devtools','inference'].includes(card.desk)));if(!card)break;developer.push(card);}
   const research=take(ordered.filter(card=>card.desk==='research'));
   const pulse=[];
   const pulsePool=[...ordered.filter(card=>!paper(card)),...ordered.filter(paper)];
