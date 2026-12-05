@@ -12,7 +12,7 @@
 import { mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { join, resolve as resolvePath, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readJSON, isoDate, slugify, isAiRelevant } from './lib/util.mjs';
+import { readJSON, isoDate, slugify, isAiRelevant, AI_TERMS } from './lib/util.mjs';
 import { validDate, atomicWrite } from './lib/harvest-safety.mjs';
 import { classifyCandidate } from './lib/classify.mjs';
 import { isFresh, newsworthy, reviewedLeads, publisherGroup } from './lib/news-quality.mjs';
@@ -88,7 +88,8 @@ function priorDigestUrls(beforeDate) {
 // under Models on the first run of this pipeline, via the single shared token "open".
 const usable = pool.filter(item => newsworthy(item) && isFresh(item, now, editionRules.lookbackHours));
 
-const withMeta = usable.map(item=>classifyCandidate(item,beats,sourceBook)).filter(Boolean);
+const classified = usable.map(item=>classifyCandidate(item,beats,sourceBook)).filter(Boolean);
+const withMeta = classified.filter(item=>item.editorial.eligible);
 
 const clusters = clusterItems(withMeta)
   // A cluster of nothing but aggregator copies has no headline the digest is allowed to print
@@ -164,6 +165,7 @@ const items = selected.map(({ cluster, score, breakdown, confidence }) => {
   );
   const best = bySourceQuality[0];
   const excerpt = publisherExcerpt(best.summary, best.title);
+  const {editorial:scoredEditorial,...signals}=breakdown;
   // Truncating slugify()'s output can land mid-word right after a hyphen and leave a
   // trailing one — strip it again rather than ship an id that fails the schema pattern.
   const slug = slugify(best.title).slice(0, 60).replace(/-+$/, '') || `item-${Math.abs(best.url.length)}`;
@@ -203,8 +205,10 @@ const items = selected.map(({ cluster, score, breakdown, confidence }) => {
     id: `${date}-${slug}`,
     slug,
     beat: cluster.beat,
+    editorial: best.editorial,
+    ...(best.sourceTopic ? {sourceTopic:best.sourceTopic,relevanceEvidence:AI_TERMS.exec(best.title+' '+(best.summary || ''))?.[0] || ''} : {}),
     eventId: createHash('sha256').update(best.url).digest('hex').slice(0,24),
-    ranking: { weights: readJSON(join(ROOT,'input/ranking.json')).weights, signals: breakdown, grouping: cluster.grouping },
+    ranking: { weights: readJSON(join(ROOT,'input/ranking.json')).weights, signals, grouping: cluster.grouping },
     timestamps: { originalPublishedAt: best.originalPublishedAt || (best.announcementType?.startsWith('replace') || best.announcementType==='cross' ? null : best.publishedAt || null), modifiedAt:best.modifiedAt || null, firstDiscoveredAt:best.firstDiscoveredAt || null, contentVerifiedAt:best.contentVerifiedAt || null, eventDate:null },
     title: best.title,
     ...(bySourceQuality.find(source => source.repository)?.repository ? { repository: bySourceQuality.find(source => source.repository).repository } : {}),
@@ -269,4 +273,4 @@ const confirmed = items.filter((i) => i.confidence === 'confirmed').length;
 console.log(`  ${confirmed} multi-publisher clusters (not fact-checked), ${items.length - confirmed} single-source`);
 
 mkdirSync(join(ROOT,'generated/coverage'),{recursive:true});
-atomicWrite(join(ROOT,'generated/coverage/latest.json'),JSON.stringify(coverageReport({candidates,classified:withMeta,scored,selected,lookbackHours:editionRules.lookbackHours}),null,2)+'\n');
+atomicWrite(join(ROOT,'generated/coverage/latest.json'),JSON.stringify(coverageReport({candidates,classified,scored,selected,lookbackHours:editionRules.lookbackHours}),null,2)+'\n');

@@ -243,10 +243,10 @@ export const AI_TERMS = new RegExp(
   [
     '\\bAI\\b', 'artificial intelligence', 'machine learning', '\\bLLM', '\\bGPT\\b',
     'neural', 'transformer', 'deep learning', 'generative', 'inference', 'training run',
-    'chatbot', 'agentic', 'open.?weights?', 'language model', 'vision.language', 'foundation model',
+    '\\bmodel (?:API|weights?)\\b', 'KV.cache', 'prompt.injection', 'coding assistant', 'robot learning', 'speculative decoding', 'prefill', 'reasoning model', 'agent orchestration', 'Model Context Protocol', 'chatbot', 'agentic', 'open.?weights?', 'language model', 'vision.language', 'foundation model',
     '(deep research|coding|software|autonomous) agents?',
     '\\bAWS\\b.{0,80}\\b(agents?|models?)\\b',
-    'CellGemma', 'Nemotron', 'Clipstral', 'Antigravity', '\\bvLLM\\b', '\\bSGLang\\b', '\\bOllama\\b', '\\bMCP\\b', '\\bCodex\\b',
+    '\\b(?:Med|Cell)?Gemma\\b', 'pretraining.{0,30}loss', 'scaling laws?', 'Nemotron', 'Clipstral', 'Antigravity', '\\bvLLM\\b', '\\bSGLang\\b', '\\bOllama\\b', '\\bMCP\\b', '\\bCodex\\b',
     'fine.?tun', 'datacent', 'data cent', '\\bGPU', '\\bTPU\\b', 'accelerator',
     'OpenAI', 'Anthropic', 'Claude', 'Gemini', 'DeepMind', 'Nvidia', 'Qwen', 'DeepSeek',
     'Mistral', 'Llama', 'Hugging Face', 'Kimi', '\\bGLM\\b', 'MiniMax', 'Ernie', 'Copilot',

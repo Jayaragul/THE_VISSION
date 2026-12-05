@@ -26,6 +26,7 @@ import { bestTier, publisherDiversity } from './cluster.mjs';
 import { isFundingHeadline } from './news-quality.mjs';
 import { readFileSync } from 'node:fs';
 import { eventPenalties } from './event-signals.mjs';
+import { editorialDecision } from './editorial.mjs';
 
 // Initial editorial weights for a builder audience. These are transparent keyword
 // proxies, not judgments of scientific validity or measurements of social popularity.
@@ -188,22 +189,25 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
   const urgency = urgencyScore(top?.title, recency);
 
   const relevance = developerRelevance(top?.title);
-  const technicalSignificance = Math.max(substance, urgency);
+  const editorial = top?.editorial || editorialDecision(top || {},cluster.beat);
+  const contextualRelevance = editorial.topic==='policy' || editorial.topic==='business' ? Math.min(relevance,0.35) : editorial.technicalPriority ? 1 : relevance;
+  const technicalSignificance = Math.max(substance, urgency, editorial.technicalPriority?1:0);
+  const categoryBoost = editorial.technicalPriority ? (RANKING.categoryBoosts[editorial.eventType] || 0) : 0;
   const penalties = eventPenalties(top || {}, RANKING.penalties);
   const penalty = Object.values(penalties).reduce((sum,value)=>sum+value,0);
   const score = Math.max(0, Math.min(1,
-    relevance * WEIGHTS.developerRelevance +
+    contextualRelevance * WEIGHTS.developerRelevance +
     technicalSignificance * WEIGHTS.technicalSignificance +
     recency * WEIGHTS.recency +
     quality * WEIGHTS.sourceQuality +
     novelty * WEIGHTS.novelty +
-    corroboration * WEIGHTS.communityInterest - penalty
+    corroboration * WEIGHTS.communityInterest + categoryBoost - penalty
   ));
 
   return {
     score,
     breakdown: {
-      developerRelevance: relevance,
+      developerRelevance: contextualRelevance,
       technicalSignificance,
       communityInterest: corroboration,
       corroboration,
@@ -215,6 +219,8 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
       publisherDiversity: diversity,
       uncorroboratedFirstParty,
       penalties,
+      categoryBoost,
+      editorial,
     },
     bestTier: tier,
   };

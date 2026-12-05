@@ -7,12 +7,14 @@ export function coverageReport({ candidates, classified, scored, selected, lookb
   for (const entry of scored) for (const item of entry.cluster.items) members.set(candidateIdentity(item.url), entry);
   const accepted = new Set(selected);
   const classifiedURLs = new Set(classified.map(item => candidateIdentity(item.url)));
+  const decisions = new Map(classified.map(item=>[candidateIdentity(item.url),item.editorial]));
   const rows = candidates.items.map(item => {
     const entry = members.get(candidateIdentity(item.url));
     let stage = 'not-eligible';
     if (!newsworthy(item)) stage = 'relevance-excluded';
     else if (!isFresh(item, now, lookbackHours)) stage = 'date-ineligible';
     else if (!classifiedURLs.has(candidateIdentity(item.url))) stage = 'classification-failed';
+    else if (decisions.get(candidateIdentity(item.url))?.eligible===false) stage='editorially-ineligible';
     else if (!entry) stage = 'no-citable-event';
     else if (accepted.has(entry)) stage = entry.cluster.items.length > 1 ? 'promoted-with-related-sources' : 'promoted';
     else stage = entry.exclusionReason || 'ranking-excluded';

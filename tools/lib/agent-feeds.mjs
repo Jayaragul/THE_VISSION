@@ -22,7 +22,7 @@ export function makeNewsFeed(site, cards, { path = 'feed.json', updatedAt, wire 
       _vission: {
         schema_version: 1,
         kind: wire ? 'wire_headline' : card.brief ? 'technical_brief' : 'publisher_headline',
-        sources, ranking:card.ranking || null, timestamps:card.timestamps || null, research:card.research || null,
+        sources, editorial:card.editorial || null, ranking:card.ranking || null, timestamps:card.timestamps || null, research:card.research || null,
         independently_fact_checked: false,
         ...(card.announcementType ? { research_announcement_type: card.announcementType, date_kind:card.announcementType.startsWith('replace')?'paper_update':card.announcementType==='new'?'paper_announcement':'category_listing' } : {}),
         ...(card.brief ? { availability: card.brief.status, source_reviewed_at: card.brief.reviewedAt, date_precision: 'day', facts: card.brief.facts, limitations: card.brief.limitations } : {}),

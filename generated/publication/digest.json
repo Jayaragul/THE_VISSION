@@ -2,40 +2,47 @@
   "version": 1,
   "mode": "digest",
   "passed": true,
-  "checkedAt": "2026-12-05T08:25:11.973Z",
-  "harvestedAt": "2026-12-05T08:25:11.672Z",
+  "checkedAt": "2026-12-05T09:04:52.308Z",
+  "harvestedAt": "2026-12-05T08:50:45.746Z",
   "metrics": {
     "successfulFeeds": 68,
-    "totalFeeds": 68,
-    "collected": 1300,
-    "usable": 334,
-    "selected": 60,
-    "recentItems": 27,
-    "publishers": 25
+    "totalFeeds": 69,
+    "collected": 1331,
+    "usable": 338,
+    "selected": 62,
+    "recentItems": 28,
+    "publishers": 27
   },
-  "failedSources": [],
-  "warnings": [],
+  "failedSources": [
+    {
+      "source": "Google News",
+      "error": "HTTP 429"
+    }
+  ],
+  "warnings": [
+    "1 collection endpoint(s) failed; inspect the source-health report"
+  ],
   "errors": [],
   "topStories": [
     {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+    },
+    {
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
     },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     },
     {
-      "title": "Release v5.26.0",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
-      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
-      "url": "https://www.nature.com/articles/s42256-026-01338-1"
-    },
-    {
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "url": "https://arxiv.org/abs/2612.05163"
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
     }
   ]
 }

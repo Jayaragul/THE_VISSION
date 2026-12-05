@@ -39,6 +39,7 @@ jobs:
         run: |
           node tools/evaluate.mjs
           node tools/evaluate-intelligence.mjs
+          node tools/evaluate-editorial.mjs
 
       # Errors only, deliberately not --strict.
       #

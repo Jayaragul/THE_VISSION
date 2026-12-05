@@ -21,7 +21,7 @@ export function newsworthy(item) {
   if (/^https:\/\/(?:www\.)?technologyreview\.com\/2026\/10\/22\/(?:1146109|1146103|1146812|1146948)\//i.test(item.url)) return false;
   if (/\b(buying guide|which models to buy|best .{0,50}(laptops?|phones?|deals)|deals of the week)\b/i.test(item.title || '')) return false;
   // Only a separately reviewed, versioned input may supply this explicit override.
-  return item.reviewed === true || (item.sourceKind === 'release' && /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(item.url)) || isAiRelevant(item.title);
+  return item.reviewed === true || (item.sourceKind === 'release' && /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(item.url)) || (item.sourceTopic==='research' && isAiRelevant(item.title+' '+(item.summary || item.relevanceEvidence || ''))) || isAiRelevant(item.title);
 }
 
 export function publisherGroup(item) {

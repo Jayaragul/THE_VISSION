@@ -122,7 +122,7 @@ ${/* Forty headlines is a reasonable desktop column and a very long scroll on a 
 <input type="checkbox" id="wire-showall" class="wire__toggleinput">
 <ul class="wire">${wireItemsHTML(items, { sourceBook })}</ul>
 <label for="wire-showall" class="wire__toggle">Show all ${items.length} headlines</label>
-${harvestedAt ? `<p class="wire__stamp">Collected <time datetime="${e(harvestedAt)}" data-relative>${e(harvestedAt.slice(0, 10))}, ${e(harvestedAt.slice(11, 16))} UTC</time> · runs four times a day, no model in the loop</p>` : ''}
+${harvestedAt ? `<p class="wire__stamp">Collected <time datetime="${e(harvestedAt)}" data-relative>${e(harvestedAt.slice(0, 10))}, ${e(harvestedAt.slice(11, 16))} UTC</time> · refresh target every 30 minutes with Digest; independent Wire fallback every 6 hours</p>` : ''}
 </section>`;
 }
 

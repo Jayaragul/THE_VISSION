@@ -7,9 +7,9 @@
     "4": { "label": "Unvetted", "note": "Requires a tier 1 or 2 source for the same claim." }
   },
   "releaseRepositories": [
-    { "repository": "vllm-project/vllm", "name": "vLLM" },
-    { "repository": "sgl-project/sglang", "name": "SGLang" },
-    { "repository": "ggml-org/llama.cpp", "name": "llama.cpp" },
+    { "repository": "vllm-project/vllm", "name": "vLLM", "topic": "inference" },
+    { "repository": "sgl-project/sglang", "name": "SGLang", "topic": "inference" },
+    { "repository": "ggml-org/llama.cpp", "name": "llama.cpp", "topic": "inference" },
     { "repository": "ollama/ollama", "name": "Ollama" },
     { "repository": "langchain-ai/langchain", "name": "LangChain" },
     { "repository": "modelcontextprotocol/typescript-sdk", "name": "MCP TypeScript SDK" },
@@ -28,6 +28,7 @@
     {"name":"ROCm","repository":"ROCm/ROCm"}
   ],
   "publishers": [
+    {"host":"spectrum.ieee.org","name":"IEEE Spectrum","tier":2},
     {"host":"research.google","name":"Google Research","tier":1,"self":true},
     {"host":"developers.googleblog.com","name":"Google AI Developers","tier":1,"self":true},
     {"host":"www.microsoft.com","name":"Microsoft Research","tier":1,"self":true},

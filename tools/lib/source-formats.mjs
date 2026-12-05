@@ -1,5 +1,17 @@
 import { parseFeed } from './feed.mjs';
 
+export function parseAnthropicResearch(html) {
+  const seen=new Set();
+  return [...String(html).matchAll(/<article\b[\s\S]*?<\/article>/g)].flatMap(([card])=>{
+    const date=/<time[^>]*>([^<]+)<\/time>/.exec(card)?.[1]?.trim();
+    const match=/<a[^>]*href="(\/(?:research|engineering)\/[a-z0-9-]+)"[^>]*>([^<]+)<\/a>/.exec(card);
+    if(!match || !date || !/^[A-Z][a-z]{2} \d{1,2}, \d{4}$/.test(date) || seen.has(match[1]))return [];
+    seen.add(match[1]);
+    const summary=/<p[^>]*metaDescription[^>]*>([\s\S]*?)<\/p>/.exec(card)?.[1] || '';
+    return parseFeed(`<rss><item><title>${match[2]}</title><link>https://www.anthropic.com${match[1]}</link><pubDate>${date} 00:00:00 GMT</pubDate><description>${summary}</description></item></rss>`).map(item=>({...item,datePrecision:'day',sourceTopic:'research'}));
+  });
+}
+
 // AISI publishes dated HTML cards. Dates come from each card, never the page's
 // modification time or the collection clock. Reuse the feed parser's text decoding.
 export function parseAisiNews(html) {

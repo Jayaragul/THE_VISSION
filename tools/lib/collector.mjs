@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { parseFeed } from './feed.mjs';
-import { parseAisiNews, parseDailyPapers } from './source-formats.mjs';
+import { parseAisiNews, parseDailyPapers, parseAnthropicResearch } from './source-formats.mjs';
 import { parseAnthropicNews } from './news-quality.mjs';
 import { candidateIdentity, validateFeedResponse } from './harvest-safety.mjs';
 import { isAiRelevant } from './util.mjs';
@@ -24,7 +24,7 @@ export function validateRegistry(config) {
   for (const source of config.sources) {
     if (!source.id || ids.has(source.id) || !Number.isFinite(source.pollMinutes) || source.pollMinutes < 15) throw new Error('Invalid source ID or interval');
     ids.add(source.id);
-    if (source.enabled && (!source.url?.startsWith('https://') || !['rss','anthropic-newsroom','aisi-newsroom','daily-papers'].includes(source.format))) throw new Error('Invalid enabled source endpoint or parser');
+    if (source.enabled && (!source.url?.startsWith('https://') || !['rss','anthropic-newsroom','anthropic-research-newsroom','aisi-newsroom','daily-papers'].includes(source.format))) throw new Error('Invalid enabled source endpoint or parser');
   }
   return config;
 }
@@ -59,7 +59,7 @@ export async function collectSource(source, previous = {}, { now, request, limit
   try {
     const result = await request(source.url, { headers, onAttempt: () => requests++ });
     if (result.status === 304 && !validCache) throw new Error('304 without a usable source cache');
-    const parsers = { 'anthropic-newsroom': parseAnthropicNews, 'aisi-newsroom': parseAisiNews, 'daily-papers': parseDailyPapers };
+    const parsers = { 'anthropic-newsroom': parseAnthropicNews, 'anthropic-research-newsroom':parseAnthropicResearch, 'aisi-newsroom': parseAisiNews, 'daily-papers': parseDailyPapers };
     const parsed = result.status === 304 ? previous.items : (parsers[source.format] || parseFeed)(result.text);
     if (result.status !== 304) validateFeedResponse(result.text, parsed, source.format);
     const prior = new Map((previous.items || []).map(item => [candidateIdentity(item.url), item]));

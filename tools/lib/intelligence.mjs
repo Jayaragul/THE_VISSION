@@ -1,5 +1,6 @@
 import { starGrowth } from './repository-history.mjs';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { contextualTopic } from './editorial.mjs';
 import { publicationStatus } from './event-signals.mjs';
 import { modelCatalogue, catalogueHTML, hardwareHTML, healthHTML } from './reference-pages.mjs';
 import { escapeHTML as e, formatShort, hostOf, cmp, cmpDesc } from './util.mjs';
@@ -50,6 +51,9 @@ export function validateBriefings(doc) {
 }
 
 export function deskFor(item) {
+  if(item.editorial?.topic)return item.editorial.topic==='infrastructure'?'compute':item.editorial.topic;
+  const context=contextualTopic(item);
+  if(context)return context.topic;
   if (item.sourceKind === 'paper' || item.sources?.some(source => /(^|\.)arxiv\.org$/.test(hostOf(source.url)))) return 'research';
   const title = item.title || '';
   if (item.sources?.some(source => /github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(source.url))) return 'devtools';
@@ -97,7 +101,7 @@ function status(card) {
   if (card.announcementType === 'cross') return 'Research listing';
   if (card.sources.some(source => /github\.com\/[^/]+\/[^/]+\/releases\/tag\//.test(source.url))) return 'Release published';
   if (card.sources[0]?.url.includes('arxiv.org/')) return 'Preprint';
-  return card.sources[0]?.tier === 1 ? 'Official source' : 'Publisher report';
+  return card.sources[0]?.tier === 1 ? 'Official source' : card.sources[0]?.tier===2?'Publisher report':card.sources[0]?.url.includes('huggingface.co/blog/')?'Hosted author post':'Unvetted source';
 }
 
 function facts(brief, limit = 4) {
@@ -121,7 +125,7 @@ ${!compact && card.authors?.length ? `<p class="intel-card__authors">${e(card.au
 ${!compact && card.repository ? `<p class="intel-card__code"><a href="${e(card.repository)}">Implementation on GitHub</a></p>` : ''}
 ${!compact ? facts(card.brief, 3) : ''}
 ${!compact && card.brief?.why ? `<p><strong>Why it matters</strong> ${e(card.brief.why)}</p>` : ''}
-${!compact && card.ranking ? `<details><summary>Why this story was selected</summary><p>Score ${e(card.score)}. Technical relevance ${e(card.ranking.signals.developerRelevance)}, freshness ${e(Number(card.ranking.signals.recency).toFixed(2))}, source quality ${e(Number(card.ranking.signals.sourceQuality).toFixed(2))}.</p><p>${e(Object.keys(card.ranking.signals.penalties || {}).join(', ') || 'No routine-update penalty')}. Grouped using ${e(card.ranking.grouping?.method || 'source identity')}.</p></details>` : ''}
+${!compact && card.ranking ? `<details><summary>Why this story was selected</summary><p>${e(card.editorial?.eventType || 'report')} · ${e(card.editorial?.reason || 'Ranked source event')}. ${e((card.editorial?.evidence || []).map(value=>value.signal+' — '+value.evidence).join('; '))}</p><p>Score ${e(card.score)}. Technical relevance ${e(card.ranking.signals.developerRelevance)}, freshness ${e(Number(card.ranking.signals.recency).toFixed(2))}, source quality ${e(Number(card.ranking.signals.sourceQuality).toFixed(2))}.</p><p>${e(Object.keys(card.ranking.signals.penalties || {}).join(', ') || 'No routine-update penalty')}. Grouped using ${e(card.ranking.grouping?.method || 'source identity')}.</p></details>` : ''}
 <div class="intel-card__foot"><span class="intel-status">${e(status(card))}</span>${sourceLinks(card)}</div>
 </article>`;
 }

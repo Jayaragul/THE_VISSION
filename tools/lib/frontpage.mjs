@@ -1,6 +1,7 @@
 import { heroEligible } from './rank.mjs';
 import { isFresh } from './news-quality.mjs';
 import { meaningfulChange } from './event-signals.mjs';
+import { editorialDecision } from './editorial.mjs';
 
 // Keep the few visible front-page slots about different events. This only affects
 // presentation; the full digest continues to carry every ranked source cluster.
@@ -26,11 +27,14 @@ export function selectIntelligenceFrontPage(cards, now, lookbackHours=72) {
   const paper = card => card.sourceKind === 'paper' || card.desk === 'research' && card.sources?.some(source => /arxiv\.org/.test(source.url));
   const ordered = cards.filter(card=>isFresh(card,now,lookbackHours)).filter(card=>{
     const penalties=card.ranking?.signals?.penalties || {};
+    if ((card.editorial || editorialDecision(card,card.desk)).eligible===false) return false;
     if (penalties.routinePrerelease || penalties.rumor) return false;
     if ((card.announcementType?.startsWith('replace') || card.announcementType==='cross') && !meaningfulChange(card)) return false;
     return true;
   }).sort((a,b) => b.score-a.score || Date.parse(b.publishedAt)-Date.parse(a.publishedAt) || String(a.id).localeCompare(String(b.id),'en'));
-  const primary = ordered.filter(card => !paper(card) && !card.project);
+  const technical = ordered.filter(card=>(card.editorial || editorialDecision(card,card.desk)).leadEligible);
+  const technicalProducts=technical.filter(card=>!paper(card));
+  const primary = technicalProducts.length ? technicalProducts : technical.length ? technical : ordered.filter(card => !paper(card) && !card.project);
   const pool = primary.length ? primary : ordered;
   const recent = pool.find(card => Number.isFinite(Date.parse(card.publishedAt)) && Date.parse(card.publishedAt) <= now && now-Date.parse(card.publishedAt) <= 86400000);
   const lead = recent && recent.score >= (pool[0]?.score || 0)-0.1 ? recent : pool[0];

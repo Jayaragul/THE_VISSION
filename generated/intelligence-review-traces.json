@@ -1,0 +1,2369 @@
+{
+  "baselineCommit": "a6ff7e2",
+  "examples": [
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-009",
+          "feed": "Ars Technica",
+          "ok": true,
+          "count": 20,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T22:52:03.000Z",
+        "selection": {
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "sourceId": "source-009",
+          "stage": "promoted",
+          "score": 0.7651321975308643,
+          "beat": "agents",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.765,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.8673276543209877,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "source": {
+          "id": "source-009",
+          "organization": "Ars Technica",
+          "endpoint": "https://arstechnica.com/feed/",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-009",
+            "feed": "Ars Technica",
+            "ok": true,
+            "count": 20,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 2,
+            "host": "arstechnica.com",
+            "blocked": false,
+            "name": "Ars Technica"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "publishedAt": "2026-12-04T22:52:03.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-009"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "policy",
+            "eventType": "policy_development",
+            "eligible": true,
+            "leadEligible": false,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "topic context",
+                "evidence": "California to chatbot-weary customers: Starting in 2027, you can demand"
+              }
+            ],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "policy",
+          "method": "contextual phrase",
+          "evidence": [
+            "California to chatbot-weary customers: Starting in 2027, you can demand"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.601,
+          "publishedEventSignals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.8614091589506173,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.6014484984567902,
+            "breakdown": {
+              "developerRelevance": 0.35,
+              "technicalSignificance": 0.5,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.8614091589506173,
+              "sourceQuality": 0.6666666666666667,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "policy",
+                "eventType": "policy_development",
+                "eligible": true,
+                "leadEligible": false,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "topic context",
+                    "evidence": "California to chatbot-weary customers: Starting in 2027, you can demand"
+                  }
+                ],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 2
+          }
+        },
+        "selection": {
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "sourceId": "source-009",
+          "stage": "promoted",
+          "score": 0.6014484984567902,
+          "beat": "policy",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 8
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": false
+        }
+      }
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-034",
+          "feed": "SGLang — releases",
+          "ok": true,
+          "count": 10,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T23:33:38.000Z",
+        "selection": {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "title": "v1.0.0",
+          "sourceId": "source-034",
+          "stage": "promoted",
+          "score": 0.6045573518518519,
+          "beat": "devtools",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.605,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.876953425925926,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source": {
+          "id": "source-034",
+          "organization": "SGLang — releases",
+          "endpoint": "https://github.com/sgl-project/sglang/releases.atom",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-034",
+            "feed": "SGLang — releases",
+            "ok": true,
+            "count": 10,
+            "httpStatus": 304,
+            "requests": 0,
+            "deferred": true,
+            "lastSuccess": "2026-12-05T08:16:03.056Z",
+            "lastAttempt": "2026-12-05T08:16:03.056Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "github.com",
+            "blocked": false,
+            "name": "SGLang"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "publishedAt": "2026-12-04T23:33:38.000Z",
+          "modifiedAt": "2026-12-04T23:33:38.000Z",
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:16:03.056Z",
+          "collectedFrom": [
+            "source-034"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "inference",
+            "eventType": "major_release",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "release channel",
+                "evidence": "major_release"
+              }
+            ],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "inference",
+          "method": "release source topic",
+          "evidence": [
+            "inference"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 1,
+          "publishedEventSignals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.8710349305555556,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0.1
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 1,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.25,
+              "urgency": 0,
+              "recency": 0.8710349305555556,
+              "sourceQuality": 1,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0.1,
+              "editorial": {
+                "topic": "inference",
+                "eventType": "major_release",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "release channel",
+                    "evidence": "major_release"
+                  }
+                ],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "title": "v1.0.0",
+          "sourceId": "source-034",
+          "stage": "promoted",
+          "score": 1,
+          "beat": "inference",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 5
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": true,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-020",
+          "feed": "Hugging Face — blog",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T15:30:06.000Z",
+        "selection": {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "sourceId": "source-020",
+          "stage": "promoted",
+          "score": 0.5821715493827161,
+          "beat": "models",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.582,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.7650244135802469,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": {
+          "id": "source-020",
+          "organization": "Hugging Face — blog",
+          "endpoint": "https://huggingface.co/blog/feed.xml",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-020",
+            "feed": "Hugging Face — blog",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 3,
+            "host": "huggingface.co",
+            "blocked": false,
+            "name": "Hugging Face hosted author"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedAt": "2026-12-04T15:30:06.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-020"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "robotics",
+            "eventType": "report",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "topic context",
+                "evidence": "Physical AI"
+              }
+            ],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "robotics",
+          "method": "contextual phrase",
+          "evidence": [
+            "Physical AI"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.543,
+          "publishedEventSignals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7591059182098765,
+            "sourceQuality": 0.33333333333333337,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.5434878503086421,
+            "breakdown": {
+              "developerRelevance": 0.8,
+              "technicalSignificance": 0.5,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.7591059182098765,
+              "sourceQuality": 0.33333333333333337,
+              "novelty": 0,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "robotics",
+                "eventType": "report",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "topic context",
+                    "evidence": "Physical AI"
+                  }
+                ],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 3
+          }
+        },
+        "selection": {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "sourceId": "source-020",
+          "stage": "promoted",
+          "score": 0.5434878503086421,
+          "beat": "robotics",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 5
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-012",
+          "feed": "IEEE Spectrum — AI",
+          "ok": true,
+          "count": 30,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T14:00:01.000Z",
+        "selection": {
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+          "sourceId": "source-012",
+          "stage": "promoted",
+          "score": 0.45154397222222226,
+          "beat": "security",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.452,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.7441717901234568,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.7441717901234568,
+            "recency": 0.7441717901234568,
+            "sourceQuality": 0,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "source": {
+          "id": "source-012",
+          "organization": "IEEE Spectrum — AI",
+          "endpoint": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-012",
+            "feed": "IEEE Spectrum — AI",
+            "ok": true,
+            "count": 30,
+            "httpStatus": 304,
+            "requests": 1,
+            "unchanged": true,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 2,
+            "host": "spectrum.ieee.org",
+            "blocked": false,
+            "name": "IEEE Spectrum"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "publishedAt": "2026-12-04T14:00:01.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-012"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "security",
+            "eventType": "report",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "topic context",
+                "evidence": "Jailbreak"
+              }
+            ],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "security",
+          "method": "contextual phrase",
+          "evidence": [
+            "Jailbreak"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.549,
+          "publishedEventSignals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.7382532947530864,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.7382532947530864,
+            "recency": 0.7382532947530864,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.5488806493055557,
+            "breakdown": {
+              "developerRelevance": 0.4,
+              "technicalSignificance": 0.7382532947530864,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0.7382532947530864,
+              "recency": 0.7382532947530864,
+              "sourceQuality": 0.6666666666666667,
+              "novelty": 0,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "security",
+                "eventType": "report",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "topic context",
+                    "evidence": "Jailbreak"
+                  }
+                ],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 2
+          }
+        },
+        "selection": {
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+          "sourceId": "source-012",
+          "stage": "promoted",
+          "score": 0.5488806493055557,
+          "beat": "security",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 5
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-015",
+          "feed": "NVIDIA — Developer",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T17:49:23.000Z",
+        "selection": {
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "sourceId": "source-015",
+          "stage": "promoted",
+          "score": 0.651119851851852,
+          "beat": "infrastructure",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.651,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7972659259259259,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+        "source": {
+          "id": "source-015",
+          "organization": "NVIDIA — Developer",
+          "endpoint": "https://developer.nvidia.com/blog/feed/",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-015",
+            "feed": "NVIDIA — Developer",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 304,
+            "requests": 1,
+            "unchanged": true,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "developer.nvidia.com",
+            "blocked": false,
+            "name": "NVIDIA"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "publishedAt": "2026-12-04T17:49:23.000Z",
+          "modifiedAt": "2026-12-04T17:49:28.000Z",
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-015"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "inference",
+            "eventType": "capability_update",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "engineering capability",
+                "evidence": "2x Throughput"
+              },
+              {
+                "signal": "developer capability",
+                "evidence": "released"
+              },
+              {
+                "signal": "topic context",
+                "evidence": "Throughput"
+              }
+            ],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "inference",
+          "method": "contextual phrase",
+          "evidence": [
+            "Throughput"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.925,
+          "publishedEventSignals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7913474305555556,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0.1
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.9249361527777779,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.7913474305555556,
+              "sourceQuality": 1,
+              "novelty": 0,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0.1,
+              "editorial": {
+                "topic": "inference",
+                "eventType": "capability_update",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "engineering capability",
+                    "evidence": "2x Throughput"
+                  },
+                  {
+                    "signal": "developer capability",
+                    "evidence": "released"
+                  },
+                  {
+                    "signal": "topic context",
+                    "evidence": "Throughput"
+                  }
+                ],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "sourceId": "source-015",
+          "stage": "promoted",
+          "score": 0.9249361527777779,
+          "beat": "inference",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 5
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": true,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-062",
+          "feed": "Google Research",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-03T17:11:00.000Z",
+        "selection": {
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "sourceId": "source-062",
+          "stage": "promoted",
+          "score": 0.6826761790123458,
+          "beat": "models",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.683,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.27302853703703706,
+            "recency": 0.4550475617283951,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "source": {
+          "id": "source-062",
+          "organization": "Google Research",
+          "endpoint": "https://research.google/blog/rss/",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-062",
+            "feed": "Google Research",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 200,
+            "requests": 2,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "research.google",
+            "blocked": false,
+            "name": "Google Research"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "publishedAt": "2026-12-03T17:11:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-062"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "models",
+            "eventType": "model_release",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "model announcement",
+                "evidence": "Introducing"
+              }
+            ],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "models",
+          "method": "curated vocabulary overlap",
+          "evidence": [
+            "model"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.956,
+          "publishedEventSignals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.26947743981481476,
+            "recency": 0.44912906635802463,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0.1
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.9564924799382717,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0.26947743981481476,
+              "recency": 0.44912906635802463,
+              "sourceQuality": 1,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0.1,
+              "editorial": {
+                "topic": "models",
+                "eventType": "model_release",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "model announcement",
+                    "evidence": "Introducing"
+                  }
+                ],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "sourceId": "source-062",
+          "stage": "promoted",
+          "score": 0.9564924799382717,
+          "beat": "models",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 14
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": true,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78161748b2857fb9e51baadc4a509e9486dfcb8d",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-042",
+          "feed": "PyTorch — releases",
+          "ok": true,
+          "count": 10,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-05T07:53:28.000Z",
+        "selection": {
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78161748b2857fb9e51baadc4a509e9486dfcb8d",
+          "title": "trunk/78161748b2857fb9e51baadc4a509e9486dfcb8d: [Dynamo] Use nominal types in is_function (#207120)",
+          "sourceId": "source-042",
+          "stage": "promoted",
+          "score": 0.6276977839506174,
+          "beat": "devtools",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.628,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.992655586419753,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78161748b2857fb9e51baadc4a509e9486dfcb8d",
+        "source": {
+          "id": "source-042",
+          "organization": "PyTorch — releases",
+          "endpoint": "https://github.com/pytorch/pytorch/releases.atom",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-042",
+            "feed": "PyTorch — releases",
+            "ok": true,
+            "count": 10,
+            "httpStatus": 304,
+            "requests": 0,
+            "deferred": true,
+            "lastSuccess": "2026-12-05T08:16:03.056Z",
+            "lastAttempt": "2026-12-05T08:16:03.056Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "github.com",
+            "blocked": false,
+            "name": "PyTorch"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78161748b2857fb9e51baadc4a509e9486dfcb8d",
+          "publishedAt": "2026-12-05T07:53:28.000Z",
+          "modifiedAt": "2026-12-05T07:53:28.000Z",
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:16:03.056Z",
+          "collectedFrom": [
+            "source-042"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "devtools",
+            "eventType": "internal_build",
+            "eligible": false,
+            "leadEligible": false,
+            "reason": "internal build",
+            "evidence": [
+              {
+                "signal": "release channel",
+                "evidence": "internal_build"
+              }
+            ],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "devtools",
+          "method": "release source topic",
+          "evidence": [
+            "devtools"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": null,
+          "publishedEventSignals": null,
+          "isolatedCandidateRecalculation": {
+            "score": 0.6265140848765433,
+            "breakdown": {
+              "developerRelevance": 0.4,
+              "technicalSignificance": 0.25,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.25,
+              "urgency": 0,
+              "recency": 0.9867370910493827,
+              "sourceQuality": 1,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "devtools",
+                "eventType": "internal_build",
+                "eligible": false,
+                "leadEligible": false,
+                "reason": "internal build",
+                "evidence": [
+                  {
+                    "signal": "release channel",
+                    "evidence": "internal_build"
+                  }
+                ],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78161748b2857fb9e51baadc4a509e9486dfcb8d",
+          "title": "trunk/78161748b2857fb9e51baadc4a509e9486dfcb8d: [Dynamo] Use nominal types in is_function (#207120)",
+          "sourceId": "source-042",
+          "stage": "editorially-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null,
+          "publisherCap": 5,
+          "beatCap": 12
+        },
+        "rendering": {
+          "selectedInDigest": false,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": false
+        }
+      }
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-008",
+          "feed": "The Verge",
+          "ok": true,
+          "count": 10,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T23:32:35.000Z",
+        "selection": {
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "sourceId": "source-008",
+          "stage": "promoted",
+          "score": 0.6170087407407407,
+          "beat": "agents",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.617,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.8767103703703704,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "source": {
+          "id": "source-008",
+          "organization": "The Verge",
+          "endpoint": "https://www.theverge.com/rss/index.xml",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-008",
+            "feed": "The Verge",
+            "ok": true,
+            "count": 10,
+            "httpStatus": 304,
+            "requests": 1,
+            "unchanged": true,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 2,
+            "host": "theverge.com",
+            "blocked": false,
+            "name": "The Verge"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "publishedAt": "2026-12-04T23:32:35.000Z",
+          "modifiedAt": "2026-12-05T06:21:39.000Z",
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-008"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "policy",
+            "eventType": "policy_development",
+            "eligible": true,
+            "leadEligible": false,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "topic context",
+                "evidence": "license to your data"
+              }
+            ],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "policy",
+          "method": "contextual phrase",
+          "evidence": [
+            "license to your data"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.603,
+          "publishedEventSignals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.870791875,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.6033250416666667,
+            "breakdown": {
+              "developerRelevance": 0.35,
+              "technicalSignificance": 0.5,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.870791875,
+              "sourceQuality": 0.6666666666666667,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "policy",
+                "eventType": "policy_development",
+                "eligible": true,
+                "leadEligible": false,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "topic context",
+                    "evidence": "license to your data"
+                  }
+                ],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 2
+          }
+        },
+        "selection": {
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "sourceId": "source-008",
+          "stage": "promoted",
+          "score": 0.6033250416666667,
+          "beat": "policy",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 8
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": false
+        }
+      }
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-011",
+          "feed": "MIT Technology Review",
+          "ok": true,
+          "count": 10,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T13:10:00.000Z",
+        "selection": {
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "sourceId": "source-011",
+          "stage": "promoted",
+          "score": 0.588185438271605,
+          "beat": "inference",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.588,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7325938580246913,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": true
+      },
+      "after": {
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "source": {
+          "id": "source-011",
+          "organization": "MIT Technology Review",
+          "endpoint": "https://www.technologyreview.com/feed/",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-011",
+            "feed": "MIT Technology Review",
+            "ok": true,
+            "count": 10,
+            "httpStatus": 304,
+            "requests": 1,
+            "unchanged": true,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 2,
+            "host": "technologyreview.com",
+            "blocked": false,
+            "name": "MIT Technology Review"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "publishedAt": "2026-12-04T13:10:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-011"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": null,
+            "eventType": "report",
+            "eligible": false,
+            "leadEligible": false,
+            "reason": "multi-story newsletter",
+            "evidence": [],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": null,
+          "method": "curated vocabulary overlap",
+          "evidence": []
+        },
+        "scoring": {
+          "publishedEventScore": null,
+          "publishedEventSignals": null,
+          "isolatedCandidateRecalculation": {
+            "score": 0.5870017391975308,
+            "breakdown": {
+              "developerRelevance": 0.4,
+              "technicalSignificance": 0.5,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.726675362654321,
+              "sourceQuality": 0.6666666666666667,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": null,
+                "eventType": "report",
+                "eligible": false,
+                "leadEligible": false,
+                "reason": "multi-story newsletter",
+                "evidence": [],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 2
+          }
+        },
+        "selection": {
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "sourceId": "source-011",
+          "stage": "editorially-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null,
+          "publisherCap": 5,
+          "beatCap": null
+        },
+        "rendering": {
+          "selectedInDigest": false,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": false
+        }
+      }
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-020",
+          "feed": "Hugging Face — blog",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "selection": {
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "sourceId": "source-020",
+          "stage": "promoted",
+          "score": 0.4391113641975309,
+          "beat": "models",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "score": 0.439,
+        "scoringBreakdown": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.5497234876543209,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {}
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://huggingface.co/blog/qwen4",
+        "source": {
+          "id": "source-020",
+          "organization": "Hugging Face — blog",
+          "endpoint": "https://huggingface.co/blog/feed.xml",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-020",
+            "feed": "Hugging Face — blog",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 2,
+            "host": "huggingface.co",
+            "blocked": false,
+            "name": "Hugging Face editorial"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://huggingface.co/blog/qwen4",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-020"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "models",
+            "eventType": "model_release",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "model announcement",
+                "evidence": "Welcome"
+              }
+            ],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "models",
+          "method": "curated vocabulary overlap",
+          "evidence": [
+            "qwen"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.825,
+          "publishedEventSignals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5438049922839506,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.1
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.8254276651234568,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.5,
+              "urgency": 0,
+              "recency": 0.5438049922839506,
+              "sourceQuality": 0.6666666666666667,
+              "novelty": 0,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": false,
+              "penalties": {},
+              "categoryBoost": 0.1,
+              "editorial": {
+                "topic": "models",
+                "eventType": "model_release",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "model announcement",
+                    "evidence": "Welcome"
+                  }
+                ],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 2
+          }
+        },
+        "selection": {
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "sourceId": "source-020",
+          "stage": "promoted",
+          "score": 0.8254276651234568,
+          "beat": "models",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 14
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": true,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-018",
+          "feed": "Google DeepMind",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-11-18T21:35:43.000Z",
+        "selection": {
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "sourceId": "source-018",
+          "stage": "date-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null
+        },
+        "score": null,
+        "scoringBreakdown": null,
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+        "source": {
+          "id": "source-018",
+          "organization": "Google DeepMind",
+          "endpoint": "https://deepmind.google/blog/rss.xml",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-018",
+            "feed": "Google DeepMind",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "deepmind.google",
+            "blocked": false,
+            "name": "Google DeepMind"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "publishedAt": "2026-11-18T21:35:43.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-018"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": false,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "models",
+            "eventType": "model_release",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [
+              {
+                "signal": "model announcement",
+                "evidence": "Introducing"
+              }
+            ],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "models",
+          "method": "curated vocabulary overlap",
+          "evidence": [
+            "gemini"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": null,
+          "publishedEventSignals": null,
+          "isolatedCandidateRecalculation": {
+            "score": 0.8666666666666667,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.25,
+              "urgency": 0,
+              "recency": 0,
+              "sourceQuality": 1,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0.1,
+              "editorial": {
+                "topic": "models",
+                "eventType": "model_release",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [
+                  {
+                    "signal": "model announcement",
+                    "evidence": "Introducing"
+                  }
+                ],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "sourceId": "source-018",
+          "stage": "date-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null,
+          "publisherCap": 5,
+          "beatCap": 14
+        },
+        "rendering": {
+          "selectedInDigest": false,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": true
+        }
+      }
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "before": {
+        "candidateExists": true,
+        "fetch": {
+          "id": "source-019",
+          "feed": "OpenAI",
+          "ok": true,
+          "count": 40,
+          "httpStatus": 200,
+          "requests": 0,
+          "deferred": true,
+          "lastSuccess": "2026-12-05T08:21:56.784Z",
+          "lastAttempt": "2026-12-05T08:21:56.784Z"
+        },
+        "publishedAt": "2026-12-01T16:30:00.000Z",
+        "selection": {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "sourceId": "source-019",
+          "stage": "date-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null
+        },
+        "score": null,
+        "scoringBreakdown": null,
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": {
+          "id": "source-019",
+          "organization": "OpenAI",
+          "endpoint": "https://openai.com/news/rss.xml",
+          "method": "rss-atom",
+          "metadata": {
+            "id": "source-019",
+            "feed": "OpenAI",
+            "ok": true,
+            "count": 40,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "openai.com",
+            "blocked": false,
+            "name": "OpenAI"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://openai.com/index/openai-aws-reinvent-2026",
+          "publishedAt": "2026-12-01T16:30:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "source-019"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": false,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "business",
+            "eventType": "report",
+            "eligible": true,
+            "leadEligible": false,
+            "reason": "eligible attributed event",
+            "evidence": [],
+            "technicalPriority": false
+          }
+        },
+        "classification": {
+          "topic": "business",
+          "method": "curated vocabulary overlap",
+          "evidence": [
+            "partnership"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": null,
+          "publishedEventSignals": null,
+          "isolatedCandidateRecalculation": {
+            "score": 0.31666666666666665,
+            "breakdown": {
+              "developerRelevance": 0.35,
+              "technicalSignificance": 0.25,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.25,
+              "urgency": 0,
+              "recency": 0,
+              "sourceQuality": 1,
+              "novelty": 0,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0,
+              "editorial": {
+                "topic": "business",
+                "eventType": "report",
+                "eligible": true,
+                "leadEligible": false,
+                "reason": "eligible attributed event",
+                "evidence": [],
+                "technicalPriority": false
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "sourceId": "source-019",
+          "stage": "date-ineligible",
+          "score": null,
+          "beat": null,
+          "grouping": null,
+          "publisherCap": 5,
+          "beatCap": 10
+        },
+        "rendering": {
+          "selectedInDigest": false,
+          "linkedAboveRawWire": false,
+          "eligibleForLead": false
+        }
+      }
+    },
+    {
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "before": {
+        "candidateExists": false,
+        "fetch": null,
+        "publishedAt": null,
+        "selection": {
+          "stage": "not-collected"
+        },
+        "score": null,
+        "scoringBreakdown": null,
+        "linkedAboveRawWire": false
+      },
+      "after": {
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": {
+          "id": "anthropic-research",
+          "organization": "Anthropic Research",
+          "endpoint": "https://www.anthropic.com/research",
+          "method": "dated-html",
+          "metadata": {
+            "id": "anthropic-research",
+            "feed": "Anthropic Research",
+            "ok": true,
+            "count": 24,
+            "httpStatus": 200,
+            "requests": 1,
+            "unchanged": false,
+            "lastSuccess": "2026-12-05T08:50:32.067Z",
+            "lastAttempt": "2026-12-05T08:50:32.067Z"
+          },
+          "reliability": {
+            "tier": 1,
+            "host": "anthropic.com",
+            "blocked": false,
+            "name": "Anthropic"
+          }
+        },
+        "normalization": {
+          "canonicalURL": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-05T08:50:32.067Z",
+          "contentVerifiedAt": "2026-12-05T08:50:32.067Z",
+          "collectedFrom": [
+            "anthropic-research"
+          ]
+        },
+        "admission": {
+          "relevant": true,
+          "fresh": true,
+          "lookbackHours": 72,
+          "editorial": {
+            "topic": "research",
+            "eventType": "research_contribution",
+            "eligible": true,
+            "leadEligible": true,
+            "reason": "eligible attributed event",
+            "evidence": [],
+            "technicalPriority": true
+          }
+        },
+        "classification": {
+          "topic": "research",
+          "method": "research publication context",
+          "evidence": [
+            "research"
+          ]
+        },
+        "scoring": {
+          "publishedEventScore": 0.935,
+          "publishedEventSignals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.5438049922839506,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "isolatedCandidateRecalculation": {
+            "score": 0.9354276651234568,
+            "breakdown": {
+              "developerRelevance": 1,
+              "technicalSignificance": 1,
+              "communityInterest": 0.3333333333333333,
+              "corroboration": 0.3333333333333333,
+              "substance": 0.25,
+              "urgency": 0,
+              "recency": 0.5438049922839506,
+              "sourceQuality": 1,
+              "novelty": 1,
+              "publisherDiversity": 1,
+              "uncorroboratedFirstParty": true,
+              "penalties": {},
+              "categoryBoost": 0.06,
+              "editorial": {
+                "topic": "research",
+                "eventType": "research_contribution",
+                "eligible": true,
+                "leadEligible": true,
+                "reason": "eligible attributed event",
+                "evidence": [],
+                "technicalPriority": true
+              }
+            },
+            "bestTier": 1
+          }
+        },
+        "selection": {
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "sourceId": "anthropic-research",
+          "stage": "promoted",
+          "score": 0.9354276651234568,
+          "beat": "research",
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          },
+          "publisherCap": 5,
+          "beatCap": 10
+        },
+        "rendering": {
+          "selectedInDigest": true,
+          "linkedAboveRawWire": true,
+          "eligibleForLead": true
+        }
+      }
+    }
+  ]
+}

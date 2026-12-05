@@ -1,8 +1,8 @@
 # Verified source registry
 
-The centralized configuration is input/collection.json. Runtime health joins by source ID in generated/feed-health.json. Verification checks HTTP and the configured parser. A valid empty RSS/Atom feed is reachable even when it has no releases. An organization marked disabled is a documented coverage gap.
+Configuration is input/collection.json. Runtime health joins by source ID in generated/feed-health.json. Verification checks the actual HTTP response and configured parser. A valid empty feed is distinct from a failed response.
 
-Verified at 2026-12-05T07:58:39.995Z. 68/69 attempted endpoints passed. 68 endpoints remain enabled.
+69 enabled sources of 76 registered entries. Original endpoint verification was 2026-12-05T07:58:39.995Z. Additional research endpoint rows carry their own checkedAt.
 
 | ID | Organization | Endpoint / official URL | Method | Categories | Type / reliability | Minutes | Enabled | Verified HTTP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -81,7 +81,6 @@ Verified at 2026-12-05T07:58:39.995Z. 68/69 attempted endpoints passed. 68 endpo
 | coverage-physical-intelligence | Physical Intelligence | https://www.physicalintelligence.company | unconfigured | ai | coverage-gap / unverified-endpoint | 180 | no — No verified permitted dated endpoint configured | Not attempted |
 | coverage-reuters | Reuters | https://www.reuters.com | unconfigured | ai | coverage-gap / unverified-endpoint | 180 | no — No accessible public feed verified | Not attempted |
 | coverage-github-security-advisories | GitHub Security Advisories | https://github.com/advisories | unconfigured | ai | coverage-gap / unverified-endpoint | 180 | no — Requires validated ecosystem query and rate budget | Not attempted |
+| anthropic-research | Anthropic Research | https://www.anthropic.com/research | dated-html | research | publication / primary | 30 | yes | 200 |
 
-## Runtime fields
-
-Last attempt, last successful fetch, next target attempt, HTTP status, consecutive failures, empty responses and observed item count are stored in generated/feed-health.json and displayed at health.html. Validator/cache state lives under .scratch/collector-cache and is restored in Actions. Disabled sources receive no automated fetches. Official URLs are source-owned origins or exact configured repository URLs. Feed endpoint success is not fact verification. A working release feed may still have no published releases.
+Anthropic Research is separately monitored because the company news listing omits research publications. Source-host trust is contextual: root Hugging Face editorial posts use tier 2 and community author paths use tier 3. IEEE Spectrum is registered as a newsroom. Source classification describes attribution and is not independent verification.

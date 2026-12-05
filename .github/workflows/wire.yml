@@ -45,6 +45,7 @@ jobs:
           node --test
           node tools/evaluate.mjs
           node tools/evaluate-intelligence.mjs
+          node tools/evaluate-editorial.mjs
 
       # continue-on-error: a dead feed makes harvest.mjs exit non-zero on purpose (see
       # tools/lib/feedhealth.mjs) so the failure is loud somewhere — but this tier's whole

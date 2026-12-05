@@ -5,6 +5,7 @@
 
 import { hostOf, matchPublisher, STOPWORDS } from './util.mjs';
 import { isFundingHeadline } from './news-quality.mjs';
+import { contextualTopic, editorialDecision } from './editorial.mjs';
 
 // A beat's vocab is a handful of curated queries — real headlines rarely reuse those exact
 // words, and "models" vs "model" was losing credit on nothing but the plural. Stripping a
@@ -71,9 +72,13 @@ let distinctiveCache = null;
 let distinctiveCacheKey = null;
 
 export function classifyBeat(item, beats) {
-  if (item.sourceKind === 'paper' && beats.some(beat => beat.id === 'research')) return 'research';
-  if (item.sourceKind === 'release' && beats.some(beat => beat.id === 'devtools')) return 'devtools';
   if (isFundingHeadline(item.title) && beats.some(beat=>beat.id==='business')) return 'business';
+  if (editorialDecision(item).reason==='multi-story newsletter') return null;
+  const context = contextualTopic(item);
+  if (context && beats.some(beat=>beat.id===context.topic)) return context.topic;
+  if (item.sourceTopic==='research' && beats.some(beat=>beat.id==='research')) return 'research';
+  if (item.sourceKind === 'paper' && beats.some(beat => beat.id === 'research')) return 'research';
+  if (item.sourceKind === 'release') return beats.some(beat=>beat.id===item.sourceTopic)?item.sourceTopic:beats.some(beat=>beat.id==='devtools')?'devtools':null;
   // Long summaries often mention unrelated countries or products. Prefer the event
   // named in the headline, using the summary only when that headline is inconclusive.
   const headlineBeat = item.summary ? classifyBeat({ title: item.title }, beats) : null;
@@ -118,20 +123,38 @@ export function classifyBeat(item, beats) {
   return bestOverlap >= MIN_OVERLAP || bestDistinctive >= 1 ? best : null;
 }
 
+export function classificationEvidence(item, beats) {
+  const topic=classifyBeat(item,beats);
+  const context=contextualTopic(item);
+  if(context?.topic===topic)return {topic,method:'contextual phrase',evidence:[context.evidence]};
+  if(item.sourceKind==='release')return {topic,method:'release source topic',evidence:[item.sourceTopic || 'devtools']};
+  if(item.sourceKind==='paper'||item.sourceTopic==='research')return {topic,method:'research publication context',evidence:[item.sourceKind || item.sourceTopic]};
+  const beat=beats.find(beat=>beat.id===topic);
+  const headlineTopic=item.summary?classifyBeat({title:item.title},beats):topic;
+  const tokens=tokenize(headlineTopic===topic?item.title:item.title+' '+(item.summary || ''));
+  return {topic,method:'curated vocabulary overlap',evidence:beat?[...beatVocab(beat)].filter(token=>tokens.has(token)):[]};
+}
+
 export function classifyCandidate(item, beats, sourceBook) {
+  const project=(sourceBook.releaseRepositories || []).find(project=>item.url?.includes('github.com/'+project.repository+'/'));
+  item={...item,...(project?.topic?{sourceTopic:project.topic}:{})};
   const {tier,blocked,name}=tierOf(item,sourceBook);
   if (blocked && !item.discoveryOnly) return null;
   const beat=item.reviewed && beats.some(beat=>beat.id===item.beat)?item.beat:classifyBeat(item,beats);
-  if (!beat) return null;
+  if (!beat && editorialDecision(item).eligible) return null;
   const publisher=item.discoveryOnly?/\s[-–—]\s([^-–—]{2,40})$/.exec(item.title)?.[1]?.trim():name || item.source;
   if (!publisher) return null;
-  return {...item,tier:item.discoveryOnly?3:tier,publisher,beat,citable:!item.discoveryOnly};
+  return {...item,tier:item.discoveryOnly?3:tier,publisher,beat,editorial:editorialDecision(item,beat),citable:!item.discoveryOnly};
 }
 
 export function tierOf(item, sourceBook) {
   const host = hostOf(item.url);
   if (!host) return { tier: 4, host: null, blocked: false };
   if (matchPublisher(host, sourceBook.blocked)) return { tier: null, host, blocked: true };
+  if (host==='huggingface.co' && /^\/blog\//.test(new URL(item.url).pathname)) {
+    const hosted=/^\/blog\/[^/]+\//.test(new URL(item.url).pathname);
+    return {tier:hosted?3:2,host,blocked:false,name:hosted?'Hugging Face hosted author':'Hugging Face editorial'};
+  }
   if (host === 'github.com') {
     const repository = new URL(item.url).pathname.split('/').slice(1, 3).join('/').toLowerCase();
     const project = (sourceBook.releaseRepositories || []).find(entry => entry.repository.toLowerCase() === repository);
