@@ -87,3 +87,5 @@ Key changed source files are `editorial.mjs`, `classify.mjs`, `rank.mjs`, `front
 ## Verification record
 
 The local regression suite passed 247 tests, the existing newsroom suite passed 24/24, and the new 66-event evaluation passed its configured gates. Source collection and publication passed with 68/69 healthy sources, one rate-limited Google News discovery query, 62 selected events and 27 publisher groups. The research endpoint returned a valid dated article collection. Reading-page, feed, workflow syntax and backup-recovery checks passed. Final hosted workflow results are available in GitHub Actions.
+
+The live browser check confirmed SGLang as the lead, Qwen 4 and MedGemma in the visible model coverage, and the corrected cadence stamp. It also exposed a second internal branch format, viable/strict, which is now excluded alongside trunk and nightly builds. A targeted regression covers that format. Research reporting about access to evaluators no longer automatically receives a technical-contribution adjustment. With the latest hosted collection, the final local publication check passed with 69/69 healthy sources and 58 selected events.

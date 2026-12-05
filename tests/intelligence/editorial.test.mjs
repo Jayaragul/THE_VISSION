@@ -24,6 +24,7 @@ test('internal tags stay out of curated admission while stable versions and subs
   const release=title=>({title,sourceKind:'release',url:'https://github.com/example/runtime/releases/tag/'+encodeURIComponent(title)});
   assert.equal(releaseType(release('trunk/abcdef012345')),'internal_build');
   assert.equal(editorialDecision(release('nightly-20300401'),'devtools').eligible,false);
+  assert.equal(editorialDecision(release('viable/strict/1796457017'),'devtools').eligible,false);
   assert.equal(editorialDecision(release('v0.34.1rc0'),'inference').eligible,false);
   assert.equal(editorialDecision(release('b12001'),'inference').eligible,false);
   assert.equal(editorialDecision(release('v4.0.0'),'inference').technicalPriority,true);
@@ -57,6 +58,7 @@ test('attributed selection evidence contains the matched capability and its actu
   assert.equal(candidate.beat,'inference');
   assert.ok(candidate.editorial.evidence.some(signal=>signal.evidence.includes('3x throughput')));
   assert.equal(result.breakdown.categoryBoost,.1);
+  assert.equal(editorialDecision({title:'A company is restricting its independent evaluators'},'research').technicalPriority,false);
 });
 
 test('evaluation labels include at least fifty events and a frozen baseline for every example',()=>{

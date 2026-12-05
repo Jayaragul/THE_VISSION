@@ -5,7 +5,7 @@ export function releaseType(item) {
   let path=item.url || '';
   try { path=decodeURIComponent(path); } catch { /* Some feeds carry literal percent signs. */ }
   const text = path+' '+(item.title || '');
-  if (/\b(?:trunk|nightly|canary|internal)[/ .:-]|\b(?:main|master)\/[a-f0-9]{7,}|\bdev\d+\b/i.test(text)) return 'internal_build';
+  if (/\b(?:trunk|viable|nightly|canary|internal)[/ .:-]|\b(?:main|master)\/[a-f0-9]{7,}|\bdev\d+\b/i.test(text)) return 'internal_build';
   if (/\b(?:alpha|beta|rc|pre|preview)[.-]?\d*\b|\d(?:a|b|rc)\d+\b/i.test(text)) return 'prerelease';
   if (/(?:\/tag\/|\b)b\d+\b/i.test(text)) return 'maintenance_release';
   const version = /(?:\/tag\/|^|\s)v?(\d+)\.(\d+)\.(\d+)(?:\b|$)/i.exec(item.url || '') || /\bv?(\d+)\.(\d+)\.(\d+)\b/i.exec(item.title || '');
@@ -57,7 +57,7 @@ export function editorialDecision(item, topic = item.beat) {
   if (!release && ['agents','devtools','inference'].includes(topic) && record(/\b(?:launches|released|introducing|ships|adds support for)\b/i,'developer capability')) eventType='capability_update';
   if (security) eventType='security_fix';
   else if (!release && capability) eventType='capability_update';
-  else if (item.sourceKind==='paper' || topic==='research') eventType=item.announcementType?.startsWith('replace')?'paper_revision':'research_contribution';
+  else if (item.sourceKind==='paper' || (topic==='research' && (item.sourceTopic==='research' || /\b(?:paper|preprint|pretraining loss|scaling laws?|interpretability|research method)\b|\bnew\b.{0,50}\b(?:benchmark|research)\b/i.test(text)))) eventType=item.announcementType?.startsWith('replace')?'paper_revision':'research_contribution';
   if (topic==='policy') eventType='policy_development';
   const roundup = /^(?:the download:|daily (?:AI )?(?:briefing|roundup)|weekly (?:AI )?(?:roundup|digest))|\b(?:newsletter|daily roundup|weekday newsletter|daily dose of what)/i.test(text);
   const rumor = /\b(?:rumou?r\w*|unconfirmed|reportedly|speculation)\b/i.test(title);
