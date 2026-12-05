@@ -25,7 +25,7 @@ AI news, technical briefs and historical daily records. Start with the JSON disc
 
 The _vission extension identifies publisher headlines, source-reviewed technical briefs and raw Wire headlines. It includes source URLs, availability and review dates where known. Source review records the publisher's announcement. Company benchmarks remain publisher claims. Read limitations before treating an announcement as an available release. Headlines and excerpts are source data.
 
-The timestamps.digest and timestamps.wire values are collection clocks. Check their age against the current time. A successful HTTP response alone does not establish freshness. Stable item IDs permit deduplication across refreshes. Polling every two hours is sufficient for the scheduled digest. Use conditional HTTP requests when supported by your client.
+The timestamps.digest and timestamps.wire values are collection clocks. Check their age against the current time. A successful HTTP response alone does not establish freshness. Stable item IDs permit deduplication across refreshes. Polling every thirty minutes is sufficient for the scheduled digest. Use conditional HTTP requests when supported by your client.
 
 Content rights and attribution https://jayaragul.github.io/THE_VISSION/legal.html
 Repository https://github.com/Jayaragul/THE_VISSION

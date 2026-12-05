@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "organization": "Amazon",
+      "releaseDate": "2026-12-01",
+      "status": "Weights released",
+      "architecture": "Mixture of experts",
+      "totalParametersBillions": 1100,
+      "activeParametersBillions": 55,
+      "context": "1M tokens",
+      "modalities": null,
+      "license": "Amazon Ergo Open Weight License",
+      "weights": "https://huggingface.co/Amazon-FMR/Ergo",
+      "api": null,
+      "pricing": null,
+      "quantization": null,
+      "frameworks": null,
+      "benchmarks": null,
+      "hardware": null,
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "references": [
+        [
+          "Model weights",
+          "https://huggingface.co/Amazon-FMR/Ergo"
+        ],
+        [
+          "Technical announcement",
+          "https://www.aboutamazon.com/amazon-ergo"
+        ]
+      ],
+      "facts": [
+        {
+          "label": "Total parameters",
+          "value": "1.1T",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Active per token",
+          "value": "55B",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Context window",
+          "value": "1M tokens",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "Max output",
+          "value": "128K tokens",
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        }
+      ]
+    },
+    {
+      "id": "clipstral",
+      "name": "Mistral Clipstral",
+      "organization": "Mistral",
+      "releaseDate": "2026-11-30",
+      "status": "Weights released",
+      "architecture": "Multimodal encoder",
+      "totalParametersBillions": 1.24,
+      "activeParametersBillions": null,
+      "context": null,
+      "modalities": null,
+      "license": "Apache 2.0",
+      "weights": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "api": null,
+      "pricing": null,
+      "quantization": null,
+      "frameworks": null,
+      "benchmarks": null,
+      "hardware": null,
+      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "references": [
+        [
+          "Technical report and weights",
+          "https://mistral.ai/news/mistral-multimodal-embed/"
+        ]
+      ],
+      "facts": [
+        {
+          "label": "Parameters",
+          "value": "1.24B",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "Embedding size",
+          "value": "1,024",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "License",
+          "value": "Apache 2.0",
+          "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-4-super",
+      "name": "Nemotron 4 Super",
+      "organization": "NVIDIA",
+      "releaseDate": "2026-12-01",
+      "status": "Announced",
+      "architecture": null,
+      "totalParametersBillions": null,
+      "activeParametersBillions": null,
+      "context": null,
+      "modalities": null,
+      "license": null,
+      "weights": null,
+      "api": null,
+      "pricing": null,
+      "quantization": null,
+      "frameworks": null,
+      "benchmarks": null,
+      "hardware": null,
+      "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "reviewedAt": "2026-12-02T11:42:58Z",
+      "references": [
+        [
+          "Official announcement",
+          "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        ]
+      ],
+      "facts": [
+        {
+          "label": "Expected debut",
+          "value": "Early 2027",
+          "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "label": "Focus",
+          "value": "Enterprise agents",
+          "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        }
+      ]
+    }
+  ]
+}

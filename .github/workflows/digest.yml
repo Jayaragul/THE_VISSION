@@ -9,8 +9,8 @@ name: Digest
 
 on:
   schedule:
-    # Refresh the homepage every two hours to surface new announcements promptly.
-    - cron: '15 */2 * * *'
+    # Half-hour collection target. Sources use independent due times and validators.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -49,6 +49,7 @@ jobs:
           set -euo pipefail
           node --test
           node tools/evaluate.mjs
+          node tools/evaluate-intelligence.mjs
 
       - name: Resolve one date for the whole run
         run: |
@@ -64,6 +65,12 @@ jobs:
       # already written generated/candidates/<date>.json from every feed that did answer by
       # the time it exits. "Report dead feed" below surfaces it independently of this job's
       # overall result.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .scratch/collector-cache
+          key: collector-main-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: collector-main-
+
       - name: Harvest
         id: harvest
         continue-on-error: true
@@ -87,8 +94,21 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Refresh daily repository observations
+        run: node tools/repositories.mjs
+
+      - uses: actions/cache/save@v4
+        with:
+          path: .scratch/collector-cache
+          key: collector-main-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Build the site
         run: node tools/build.mjs
+
+      - name: Coverage audit and measured intelligence metrics
+        run: |
+          node tools/audit-coverage.mjs
+          node tools/report-intelligence.mjs
 
       - name: Check reading pages and saved history
         run: node tools/check-site.mjs

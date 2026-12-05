@@ -80,7 +80,7 @@ Public feeds and selected repository releases
                             GitHub Pages
 ```
 
-The Digest workflow runs every two hours. Wire has its own six-hour workflow and is also refreshed by Digest collection. GitHub scheduling and upstream sources can be delayed.
+The Digest workflow targets every thirty minutes with per-source intervals and conditional HTTP requests. Wire has its own six-hour workflow and is also refreshed by Digest collection. GitHub scheduling and upstream sources can be delayed.
 
 Tests, newsroom evals, feed/page checks and publication quality gates run before a scheduled update is pushed. A stale collection, widespread source failure, empty selection or inconsistent dates blocks that publication. One failed endpoint can remain a visible warning while healthy sources keep publishing. See [NEWS-QUALITY.md](NEWS-QUALITY.md) and the latest [Digest quality report](https://jayaragul.github.io/THE_VISSION/generated/publication/digest.json).
 
@@ -135,3 +135,5 @@ Before deploying a permitted copy, review [LICENSE](LICENSE). Set your own `base
 The source is available under the repository's **non-commercial software terms**. Content has separate terms in [LICENSE](LICENSE). This project does not change those terms by describing a deployment example.
 
 The 18 historical AI-written editions remain archived. Their former model-dependent workflow lives on the separate [editorial-ai branch](https://github.com/Jayaragul/THE_VISSION/tree/editorial-ai). The current main-branch news collection and ranking do not depend on that branch or an LLM API key.
+
+Engineering documentation: [audit](docs/INTELLIGENCE_AUDIT.md), [architecture](docs/ARCHITECTURE.md), [source registry](docs/SOURCE_REGISTRY.md), [ranking](docs/RANKING.md), [evaluation](docs/EVALUATION.md) and [operations](docs/OPERATIONS.md).

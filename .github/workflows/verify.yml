@@ -36,7 +36,9 @@ jobs:
         run: node --test
 
       - name: Newsroom evaluations
-        run: node tools/evaluate.mjs
+        run: |
+          node tools/evaluate.mjs
+          node tools/evaluate-intelligence.mjs
 
       # Errors only, deliberately not --strict.
       #

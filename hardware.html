@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  THE VISSION — The daily record of artificial intelligence
+  Built by Jayaragul N · CBE Devs
+  https://github.com/Jayaragul/THE_VISSION
+
+  Every page here is build output. The source of truth is generated/*.json.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./assets/css/presence.css">
+<title>Can I run it? — THE VISSION</title>
+<meta name="description" content="Estimate model weights, KV cache and runtime memory.">
+<link rel="canonical" href="https://jayaragul.github.io/THE_VISSION/hardware.html">
+<meta name="generator" content="THE VISSION pipeline">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+
+
+<meta name="news_keywords" content="artificial intelligence">
+<meta property="og:locale" content="en">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE VISSION">
+<meta property="og:title" content="Can I run it? — THE VISSION">
+<meta property="og:description" content="Estimate model weights, KV cache and runtime memory.">
+<meta property="og:url" content="https://jayaragul.github.io/THE_VISSION/hardware.html">
+<meta property="og:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="THE VISSION — AI news for engineers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can I run it? — THE VISSION">
+<meta name="twitter:description" content="Estimate model weights, KV cache and runtime memory.">
+<meta name="twitter:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.png">
+<meta name="twitter:image:alt" content="THE VISSION — AI news for engineers">
+
+<meta name="author" content="THE VISSION Desk — founded by Jayaragul N">
+<meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="./feed.json">
+<link rel="describedby" type="application/json" title="Feed discovery" href="./feeds/index.json">
+<link rel="alternate" type="application/rss+xml" title="THE VISSION" href="./rss.xml">
+<link rel="stylesheet" href="./assets/css/site.css">
+<link rel="stylesheet" href="./assets/css/intelligence.css">
+<link rel="stylesheet" href="./assets/css/analytics.css">
+<script>try{var t=localStorage.getItem('tv-theme')||'dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"THE VISSION","url":"https://jayaragul.github.io/THE_VISSION/","description":"A source-linked AI news briefing: publisher headlines, transparent source labels and a searchable archive. Automatically collected and ranked; not independently fact-checked.","slogan":"The daily record of artificial intelligence","foundingDate":"2026","founder":{"@type":"Person","name":"Jayaragul N"},"copyrightHolder":{"@type":"Person","name":"Jayaragul N"},"logo":"https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg","sameAs":["https://github.com/Jayaragul/THE_VISSION"],"ethicsPolicy":"https://jayaragul.github.io/THE_VISSION/methodology.html","publishingPrinciples":"https://jayaragul.github.io/THE_VISSION/methodology.html"}</script>
+</head>
+<body class="intelligence">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="intel-header"><div class="intel-wrap"><div class="intel-header__top"><a class="intel-community" href="https://github.com/Jayaragul/THE_VISSION">CBE DEVS <span>/ INTELLIGENCE</span></a><div class="intel-header__actions"><span class="live-count" data-live-count role="status" aria-live="off" title="Approximate browser sessions active in the last 90 seconds">Live count loading</span><a href="feeds.html" data-feed-follow="guide">Get updates</a><a href="search.html">Search archive</a><button type="button" data-theme-toggle aria-label="Switch color theme">Light</button></div></div><div class="intel-brand"><a href="index.html">THE VISSION<span>.</span></a><p>Understand AI.<br>Build what comes next.</p></div><nav class="intel-nav" aria-label="Primary"><a href="index.html">Today</a><a href="models.html" aria-current="page">Models</a><a href="research.html">Research</a><a href="agents.html">Agents</a><a href="devtools.html">Dev Tools</a><a href="inference.html">Inference</a><a href="robotics.html">Robotics</a><a href="science.html">Scientific AI</a><a href="security.html">Security</a><a href="compute.html">Compute</a><a href="github.html">GitHub Radar</a><a href="news.html">All news</a><a href="index.html#wire">Wire</a><a href="archive.html">Archive</a></nav></div></header>
+<main id="main">
+<div class="intel-wrap intel-article"><h1>Can I run it?</h1><p>Estimate memory for a conventional transformer. Enter total parameters, including all experts for MoE. Active parameters describe computation per token.</p><form data-hardware class="hardware-form"><label>Total parameters in billions<input name="parametersBillions" type="number" min="1" step="any" value="7" required></label><label>Precision<select name="precision"><option>FP32</option><option>FP16</option><option>BF16</option><option>INT8</option><option selected>Q4</option><option>GGUF_Q4</option><option>GPTQ4</option><option>AWQ4</option><option>NF4</option></select></label><label>GPU memory profile<select name="vramGiB"><option value="6">6 GiB VRAM</option><option value="8">8 GiB VRAM</option><option value="12" selected>12 GiB VRAM</option><option value="16">16 GiB VRAM</option><option value="24">24 GiB VRAM</option><option value="48">48 GiB VRAM</option><option value="80">80 GiB VRAM</option></select></label><label>System RAM in GiB<input name="ramGiB" type="number" min="1" step="any" value="32" required></label><label>Context tokens<input name="context" type="number" min="1" step="any" value="4096" required></label><label>Concurrent requests<input name="concurrency" type="number" min="1" step="any" value="1" required></label><label>Runtime and activation allowance in GiB<input name="runtimeGiB" type="number" min="0" step="any" value="2" required></label><details><summary>KV-cache architecture inputs</summary><p>From the model configuration. Leave at zero when unknown.</p><label>Transformer layers<input name="layers" type="number" min="0" step="any" value="0" required></label><label>KV heads per layer<input name="kvHeads" type="number" min="0" step="any" value="0" required></label><label>Head dimension<input name="headDimension" type="number" min="0" step="any" value="0" required></label></details><button type="submit">Estimate memory</button></form><p data-hardware-result role="status">Enter a model and workload, then estimate.</p><h2>Assumptions</h2><p>Weights = total parameters × bits / 8. Four-bit storage adds a 10% allowance for scales and metadata, INT8 adds 5%. Actual formats vary. The named four-bit options share this rough allowance; download sizes and framework measurements are more precise. The conventional KV estimate uses 2 × layers × KV heads × head dimension × context × concurrent requests × 2 bytes. Runtime and activations use your entered allowance. Missing KV dimensions leave an incomplete subtotal.</p><p>These estimates do not measure speed or guarantee compatibility. CPU offloading, device sharding, sparse attention and framework workspace require measurements. Combined RAM and VRAM do not behave as one uniform memory pool.</p><noscript><p>Use the formulas above or enable JavaScript for the calculator.</p></noscript></div><script type="module" src="assets/js/hardware.js"></script>
+</main>
+<footer class="intel-footer"><div class="intel-wrap"><div class="intel-footer__top"><a class="intel-footer__brand" href="index.html">THE VISSION.</a><p>AI research, engineering and open-source intelligence.<br>An open project by CBE Devs.</p></div><nav aria-label="Publication"><a href="archive.html">Archive</a><a href="digest.html">Full digest</a><a href="methodology.html">How we select stories</a><a href="hackathons.html">Opportunities</a><a href="health.html">Source health</a><a href="hardware.html">Can I run it?</a><a href="feeds.html">Feeds &amp; agents</a><a href="generated/intelligence.json">Open data</a><a href="privacy.html">Privacy</a><a href="https://github.com/Jayaragul/THE_VISSION">Source code</a></nav><p class="intel-footer__legal">© Jayaragul N · Source-reviewed briefs and attributed publisher reports · <a href="legal.html">Rights and licensing</a></p></div></footer>
+<div class="analytics-settings"><button type="button" data-analytics-settings hidden>Analytics preferences</button></div>
+<section class="analytics-choice" data-analytics-panel hidden aria-labelledby="analytics-title">
+<h2 id="analytics-title">Analytics preferences</h2>
+<p>Google Analytics measures visits and popular pages by default. You can turn it off here. Reading works either way. <a href="./privacy.html">Privacy details</a></p>
+<p data-analytics-status role="status"></p>
+<div class="analytics-choice__actions"><button type="button" data-analytics-deny>Turn analytics off</button><button type="button" data-analytics-allow>Turn analytics on</button><button type="button" data-analytics-close>Close</button></div>
+</section>
+<script src="./assets/js/analytics.js?v=3" data-measurement-id="G-ZF2T0SSZGM" data-site-url="https://jayaragul.github.io/THE_VISSION" defer></script>
+<script src="./assets/js/presence.js" data-endpoint="https://vission-live-presence.amicableknoll4.chatgpt.site/count" data-site-url="https://jayaragul.github.io/THE_VISSION" defer></script>
+<script src="./assets/js/app.js" defer></script>
+<script src="./assets/js/share.js" defer></script>
+</body>
+</html>

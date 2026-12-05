@@ -44,6 +44,7 @@ jobs:
           set -euo pipefail
           node --test
           node tools/evaluate.mjs
+          node tools/evaluate-intelligence.mjs
 
       # continue-on-error: a dead feed makes harvest.mjs exit non-zero on purpose (see
       # tools/lib/feedhealth.mjs) so the failure is loud somewhere — but this tier's whole
@@ -52,14 +53,25 @@ jobs:
       # generated/candidates/<date>.json from every feed that did answer by the time it exits;
       # only the dead-feed check runs after that. The "Report dead feed" step below still
       # surfaces it, decoupled from whether the rest of this job succeeds.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .scratch/collector-cache
+          key: collector-main-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: collector-main-
+
       - name: Harvest public feeds
         id: harvest
         continue-on-error: true
         run: node tools/harvest.mjs
 
+      - name: Promote collected events into the briefing
+        run: node tools/digest.mjs
+
       - name: Check current publication quality
         id: publication
-        run: node tools/check-publication.mjs --mode wire
+        run: |
+          node tools/check-publication.mjs --mode wire
+          node tools/check-publication.mjs --mode digest
 
       - name: Save publication quality evidence
         if: always() && steps.publication.outputs.report_written == 'true'
@@ -70,8 +82,21 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Refresh daily repository observations
+        run: node tools/repositories.mjs
+
+      - uses: actions/cache/save@v4
+        with:
+          path: .scratch/collector-cache
+          key: collector-main-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Rebuild the reading pages
         run: node tools/build.mjs
+
+      - name: Coverage audit and measured intelligence metrics
+        run: |
+          node tools/audit-coverage.mjs
+          node tools/report-intelligence.mjs
 
       - name: Check reading pages and saved history
         run: node tools/check-site.mjs

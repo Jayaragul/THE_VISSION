@@ -225,3 +225,10 @@
 .intel-growth__actions a, .intel-growth__actions button { color: var(--ink); background: transparent; border: 1px solid var(--rule-strong); border-radius: 5px; padding: 9px 14px; min-height: 44px; font: inherit; font-size: .875rem; text-decoration: none; cursor: pointer; }
 .intel-growth [data-share-status] { flex-basis: 100%; overflow-wrap: anywhere; }
 .intel-growth [data-share-status]:empty { display: none; }
+
+.hardware-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin:24px 0; }
+.hardware-form label { display:grid; gap:6px; font-size:.9rem; }
+.hardware-form input, .hardware-form select, .hardware-form button { width:100%; min-height:44px; padding:10px; background:var(--paper); color:var(--ink); border:1px solid var(--rule-strong); font:inherit; }
+.hardware-form details { grid-column:1/-1; }
+.hardware-form details label { margin-top:12px; }
+.intel-table td, .intel-card details p { overflow-wrap:anywhere; }

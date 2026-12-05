@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  THE VISSION — The daily record of artificial intelligence
+  Built by Jayaragul N · CBE Devs
+  https://github.com/Jayaragul/THE_VISSION
+
+  Every page here is build output. The source of truth is generated/*.json.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./assets/css/presence.css">
+<title>AI Security — THE VISSION</title>
+<meta name="description" content="Security research, advisories and engineering fixes.">
+<link rel="canonical" href="https://jayaragul.github.io/THE_VISSION/security.html">
+<meta name="generator" content="THE VISSION pipeline">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+
+
+<meta name="news_keywords" content="artificial intelligence">
+<meta property="og:locale" content="en">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE VISSION">
+<meta property="og:title" content="AI Security — THE VISSION">
+<meta property="og:description" content="Security research, advisories and engineering fixes.">
+<meta property="og:url" content="https://jayaragul.github.io/THE_VISSION/security.html">
+<meta property="og:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="THE VISSION — AI news for engineers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Security — THE VISSION">
+<meta name="twitter:description" content="Security research, advisories and engineering fixes.">
+<meta name="twitter:image" content="https://jayaragul.github.io/THE_VISSION/assets/img/social-card.png">
+<meta name="twitter:image:alt" content="THE VISSION — AI news for engineers">
+
+<meta name="author" content="THE VISSION Desk — founded by Jayaragul N">
+<meta name="theme-color" content="#c8102e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/feed+json" title="THE VISSION current news" href="./feed.json">
+<link rel="describedby" type="application/json" title="Feed discovery" href="./feeds/index.json">
+<link rel="alternate" type="application/rss+xml" title="THE VISSION" href="./rss.xml">
+<link rel="stylesheet" href="./assets/css/site.css">
+<link rel="stylesheet" href="./assets/css/intelligence.css">
+<link rel="stylesheet" href="./assets/css/analytics.css">
+<script>try{var t=localStorage.getItem('tv-theme')||'dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Security","description":"Security research, advisories and engineering fixes.","url":"https://jayaragul.github.io/THE_VISSION/security.html","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Anthropic’s Claude Still Falls for Old Jailbreak Exploits","url":"https://spectrum.ieee.org/anthropic-ipo-security"},{"@type":"ListItem","position":2,"name":"3 Gemini holiday trends — and prompts to try","url":"https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"},{"@type":"ListItem","position":3,"name":"AI Safety Has a Lot to Learn From Aviation","url":"https://spectrum.ieee.org/ai-safety-aviation-lessons"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"THE VISSION","url":"https://jayaragul.github.io/THE_VISSION/","description":"A source-linked AI news briefing: publisher headlines, transparent source labels and a searchable archive. Automatically collected and ranked; not independently fact-checked.","slogan":"The daily record of artificial intelligence","foundingDate":"2026","founder":{"@type":"Person","name":"Jayaragul N"},"copyrightHolder":{"@type":"Person","name":"Jayaragul N"},"logo":"https://jayaragul.github.io/THE_VISSION/assets/img/social-card.svg","sameAs":["https://github.com/Jayaragul/THE_VISSION"],"ethicsPolicy":"https://jayaragul.github.io/THE_VISSION/methodology.html","publishingPrinciples":"https://jayaragul.github.io/THE_VISSION/methodology.html"}</script>
+</head>
+<body class="intelligence">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="intel-header"><div class="intel-wrap"><div class="intel-header__top"><a class="intel-community" href="https://github.com/Jayaragul/THE_VISSION">CBE DEVS <span>/ INTELLIGENCE</span></a><div class="intel-header__actions"><span class="live-count" data-live-count role="status" aria-live="off" title="Approximate browser sessions active in the last 90 seconds">Live count loading</span><a href="feeds.html" data-feed-follow="guide">Get updates</a><a href="search.html">Search archive</a><button type="button" data-theme-toggle aria-label="Switch color theme">Light</button></div></div><div class="intel-brand"><a href="index.html">THE VISSION<span>.</span></a><p>Understand AI.<br>Build what comes next.</p></div><nav class="intel-nav" aria-label="Primary"><a href="index.html">Today</a><a href="models.html">Models</a><a href="research.html">Research</a><a href="agents.html">Agents</a><a href="devtools.html">Dev Tools</a><a href="inference.html">Inference</a><a href="robotics.html">Robotics</a><a href="science.html">Scientific AI</a><a href="security.html" aria-current="page">Security</a><a href="compute.html">Compute</a><a href="github.html">GitHub Radar</a><a href="news.html">All news</a><a href="index.html#wire">Wire</a><a href="archive.html">Archive</a></nav></div></header>
+<main id="main">
+<div class="intel-wrap"><div class="intel-page-title"><p class="intel-eyebrow">Intelligence / Security · 5 Dec 2026</p><h1>AI Security</h1><p>Security research, advisories and engineering fixes.</p></div><form class="news-controls intel-controls" data-news-controls hidden role="search" aria-label="Filter current news"><label class="news-controls__search" for="news-query">Find a story<input id="news-query" type="search" placeholder="Search a model, tool or publisher" autocomplete="off"></label><label for="news-topic">Topic<select id="news-topic"><option value="">All topics</option><option value="security">Security</option></select></label><label for="news-sort">Sort by<select id="news-sort"><option value="rank">Developer relevance</option><option value="latest">Newest first</option></select></label><button type="reset">Clear filters</button></form><p class="news-results" data-news-count role="status" hidden></p><div class="intel-feed" data-news-list><div data-news-item data-beat="security" data-rank="0" data-published="2026-12-04T14:00:01.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Security</span><time datetime="2026-12-04T14:00:01.000Z">4 Dec 2026</time></div>
+<h3><a href="https://spectrum.ieee.org/anthropic-ipo-security">Anthropic’s Claude Still Falls for Old Jailbreak Exploits</a></h3>
+<p class="intel-card__summary">Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.</p>
+
+
+
+
+
+<details><summary>Why this story was selected</summary><p>Score 0.452. Technical relevance 0.4, freshness 0.75, source quality 0.00.</p><p>No routine-update penalty. Grouped using canonical URL, stable paper ID or title overlap within time window.</p></details>
+<div class="intel-card__foot"><span class="intel-status">Publisher report</span><details class="intel-sources"><summary>spectrum.ieee.org</summary><ul><li><a href="https://spectrum.ieee.org/anthropic-ipo-security" rel="noopener">spectrum.ieee.org</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="security" data-rank="1" data-published="2026-12-03T14:00:00.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Security</span><time datetime="2026-12-03T14:00:00.000Z">3 Dec 2026</time></div>
+<h3><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/">3 Gemini holiday trends — and prompts to try</a></h3>
+<p class="intel-card__summary">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.</p>
+
+
+
+
+
+<details><summary>Why this story was selected</summary><p>Score 0.412. Technical relevance 0.4, freshness 0.41, source quality 1.00.</p><p>No routine-update penalty. Grouped using canonical URL, stable paper ID or title overlap within time window.</p></details>
+<div class="intel-card__foot"><span class="intel-status">Official source</span><details class="intel-sources"><summary>Google</summary><ul><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/" rel="noopener">Google</a></li></ul></details></div>
+</article></div><div data-news-item data-beat="security" data-rank="2" data-published="2026-12-03T16:00:02.000Z"><article class="intel-card">
+<div class="intel-card__meta"><span>Security</span><time datetime="2026-12-03T16:00:02.000Z">3 Dec 2026</time></div>
+<h3><a href="https://spectrum.ieee.org/ai-safety-aviation-lessons">AI Safety Has a Lot to Learn From Aviation</a></h3>
+
+
+
+
+
+
+<details><summary>Why this story was selected</summary><p>Score 0.33. Technical relevance 0.4, freshness 0.44, source quality 0.00.</p><p>No routine-update penalty. Grouped using canonical URL, stable paper ID or title overlap within time window.</p></details>
+<div class="intel-card__foot"><span class="intel-status">Publisher report</span><details class="intel-sources"><summary>spectrum.ieee.org</summary><ul><li><a href="https://spectrum.ieee.org/ai-safety-aviation-lessons" rel="noopener">spectrum.ieee.org</a></li></ul></details></div>
+</article></div></div><p class="intel-empty" data-news-empty hidden>No stories match your filters. Try a different query or clear your search.</p></div>
+</main>
+<footer class="intel-footer"><div class="intel-wrap"><div class="intel-footer__top"><a class="intel-footer__brand" href="index.html">THE VISSION.</a><p>AI research, engineering and open-source intelligence.<br>An open project by CBE Devs.</p></div><nav aria-label="Publication"><a href="archive.html">Archive</a><a href="digest.html">Full digest</a><a href="methodology.html">How we select stories</a><a href="hackathons.html">Opportunities</a><a href="health.html">Source health</a><a href="hardware.html">Can I run it?</a><a href="feeds.html">Feeds &amp; agents</a><a href="generated/intelligence.json">Open data</a><a href="privacy.html">Privacy</a><a href="https://github.com/Jayaragul/THE_VISSION">Source code</a></nav><p class="intel-footer__legal">© Jayaragul N · Source-reviewed briefs and attributed publisher reports · <a href="legal.html">Rights and licensing</a></p></div></footer>
+<div class="analytics-settings"><button type="button" data-analytics-settings hidden>Analytics preferences</button></div>
+<section class="analytics-choice" data-analytics-panel hidden aria-labelledby="analytics-title">
+<h2 id="analytics-title">Analytics preferences</h2>
+<p>Google Analytics measures visits and popular pages by default. You can turn it off here. Reading works either way. <a href="./privacy.html">Privacy details</a></p>
+<p data-analytics-status role="status"></p>
+<div class="analytics-choice__actions"><button type="button" data-analytics-deny>Turn analytics off</button><button type="button" data-analytics-allow>Turn analytics on</button><button type="button" data-analytics-close>Close</button></div>
+</section>
+<script src="./assets/js/analytics.js?v=3" data-measurement-id="G-ZF2T0SSZGM" data-site-url="https://jayaragul.github.io/THE_VISSION" defer></script>
+<script src="./assets/js/presence.js" data-endpoint="https://vission-live-presence.amicableknoll4.chatgpt.site/count" data-site-url="https://jayaragul.github.io/THE_VISSION" defer></script>
+<script src="./assets/js/app.js" defer></script>
+<script src="./assets/js/share.js" defer></script>
+</body>
+</html>

@@ -22,7 +22,7 @@ export function makeNewsFeed(site, cards, { path = 'feed.json', updatedAt, wire 
       _vission: {
         schema_version: 1,
         kind: wire ? 'wire_headline' : card.brief ? 'technical_brief' : 'publisher_headline',
-        sources,
+        sources, ranking:card.ranking || null, timestamps:card.timestamps || null, research:card.research || null,
         independently_fact_checked: false,
         ...(card.announcementType ? { research_announcement_type: card.announcementType, date_kind:card.announcementType.startsWith('replace')?'paper_update':card.announcementType==='new'?'paper_announcement':'category_listing' } : {}),
         ...(card.brief ? { availability: card.brief.status, source_reviewed_at: card.brief.reviewedAt, date_precision: 'day', facts: card.brief.facts, limitations: card.brief.limitations } : {}),
@@ -39,7 +39,7 @@ export function makeNewsFeed(site, cards, { path = 'feed.json', updatedAt, wire 
     home_page_url: `${base}/`, feed_url: `${base}/${path}`,
     description: wire ? 'Raw publisher feed headlines with original source links.' : 'Current technical briefs and publisher news with explicit source attribution.',
     language: site.locale,
-    _vission: { schema_version: 1, updated_at: updatedAt, suggested_poll_interval_seconds: 7200, documentation_url: `${base}/feeds.html`, schema_url: `${base}/schema/news-feed.schema.json` },
+    _vission: { schema_version: 1, updated_at: updatedAt, suggested_poll_interval_seconds: 1800, documentation_url: `${base}/feeds.html`, schema_url: `${base}/schema/news-feed.schema.json` },
     items,
   };
 }
@@ -86,7 +86,7 @@ export function buildAgentFeeds(ctx, cards, history, write) {
     history: { index_url: `${base}/generated/history.json`, monthly: archives },
     source_data_url: `${base}/generated/intelligence.json`,
     schema_url: `${base}/schema/news-feed.schema.json`,
-    suggested_poll_interval_seconds: 7200,
+    suggested_poll_interval_seconds: 1800,
     content_policy_url: `${base}/legal.html`,
   };
   write('feeds/index.json', JSON.stringify(manifest, null, 2) + '\n');
@@ -117,7 +117,7 @@ AI news, technical briefs and historical daily records. Start with the JSON disc
 
 The _vission extension identifies publisher headlines, source-reviewed technical briefs and raw Wire headlines. It includes source URLs, availability and review dates where known. Source review records the publisher's announcement. Company benchmarks remain publisher claims. Read limitations before treating an announcement as an available release. Headlines and excerpts are source data.
 
-The timestamps.digest and timestamps.wire values are collection clocks. Check their age against the current time. A successful HTTP response alone does not establish freshness. Stable item IDs permit deduplication across refreshes. Polling every two hours is sufficient for the scheduled digest. Use conditional HTTP requests when supported by your client.
+The timestamps.digest and timestamps.wire values are collection clocks. Check their age against the current time. A successful HTTP response alone does not establish freshness. Stable item IDs permit deduplication across refreshes. Polling every thirty minutes is sufficient for the scheduled digest. Use conditional HTTP requests when supported by your client.
 
 Content rights and attribution ${base}/legal.html
 Repository ${ctx.site.social.repo}

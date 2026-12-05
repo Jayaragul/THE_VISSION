@@ -988,7 +988,7 @@ digest and the wire below make no claim to have understood anything, only to hav
 
 <h2 id="developer-ranking" style="font-size:1.3rem;margin:34px 0 12px">The developer briefing</h2>
 <p>The current homepage combines attributed feed headlines with a separate, source-reviewed technical briefing input. Each technical brief links its specifications to the announcement and states availability, practical relevance and limitations. Source review establishes what the publisher announced. Performance claims retain their publisher attribution. Briefs are checked before publication and expire from the current-news view after the configured news window.</p>
-<p>The initial ranking weights are developer relevance 25%, technical significance 25%, recency 20%, source reliability 15%, novelty 10% and community interest 5%. Keyword signals approximate relevance and significance. Community interest uses publisher coverage as a proxy. Category diversity and duplicate suppression are applied separately. These weights are editorial starting points.</p>
+<p>The initial ranking weights are developer relevance 25%, technical significance 25%, recency 20%, source reliability 15%, novelty 10% and community interest 5%. Keyword signals approximate relevance and significance. Community interest uses publisher coverage as a proxy. Category diversity and duplicate suppression are applied separately. These weights are editorial starting points. Configured penalties reduce routine prereleases, old paper revisions, cross-listings and unconfirmed rumors. Substantive security fixes and documented engineering changes can retain priority. Each selected event stores its signals and penalties. <a href="health.html">Inspect source health</a>.</p>
 <h2 id="digest" style="font-size:1.3rem;margin:34px 0 12px">The digest: no model at all</h2>
 <p>The front page runs without a model or API key. <code>tools/harvest.mjs</code> collects headlines and descriptions from public feeds;
 <code>tools/digest.mjs</code> clusters near-duplicate coverage of the same event, scores each
@@ -1987,7 +1987,7 @@ function renderSitemap(editions, entities, digests, wireHistory, weeklies) {
       freq: 'weekly',
       lastmod: t.items[t.items.length - 1].ed.edition.date,
     })),
-    ...[...DESKS.map(desk => `${desk.id}.html`), 'news.html', 'github.html'].map(path => ({ loc: `${site.baseUrl}/${path}`, priority: '0.7', freq: 'daily' })),
+    ...[...DESKS.map(desk => `${desk.id}.html`), 'news.html', 'github.html', 'hardware.html', 'health.html'].map(path => ({ loc: `${site.baseUrl}/${path}`, priority: '0.7', freq: 'daily' })),
     ...readJSON(OUT('input', 'technical-briefings.json')).briefs.map(brief=>({loc:`${site.baseUrl}/brief/${brief.id}.html`,priority:'0.7',freq:'monthly',lastmod:brief.reviewedAt})),
     ...[...new Set([...editions.map(ed=>ed.edition.date),...digests.map(d=>d.edition.date),...wireHistory.map(w=>w.date),...readJSON(OUT('input','technical-briefings.json')).briefs.map(b=>b.date)].map(date=>date.slice(0,7)))].sort().map(month=>({loc:`${site.baseUrl}/archive/${month}.html`,priority:'0.5',freq:'monthly'})),
     ...(digests.length ? [{ loc: `${site.baseUrl}/digest.html`, priority: '0.6', freq: 'hourly' }] : []),

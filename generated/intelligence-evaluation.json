@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "baselineCommit": "51e75ff",
+  "fixtureClock": "2030-04-01T12:00:00Z",
+  "labels": "Small hand-labeled synthetic regression set. Scores are proxies for editorial priority.",
+  "before": {
+    "precisionAt3": 0,
+    "ndcgAt5": 0.45904971897690794,
+    "order": [
+      "rumor",
+      "crosslist",
+      "old-revision",
+      "major-model",
+      "new-paper",
+      "routine-alpha",
+      "routine-patch",
+      "security-fix"
+    ]
+  },
+  "after": {
+    "precisionAt3": 1,
+    "ndcgAt5": 0.9726277152807828,
+    "order": [
+      "security-fix",
+      "major-model",
+      "new-paper",
+      "routine-patch",
+      "old-revision",
+      "crosslist",
+      "rumor",
+      "routine-alpha"
+    ]
+  },
+  "examples": [
+    {
+      "id": "major-model",
+      "title": "Lab releases a new open-weight coding model",
+      "relevance": 3,
+      "ageHours": 6,
+      "baselineScore": 0.8229166666666667,
+      "before": 0.8229166666666667,
+      "after": 0.8229166666666667,
+      "penalties": {}
+    },
+    {
+      "id": "security-fix",
+      "title": "Runtime security patch fixes CVE-2030-12345 remote code execution",
+      "sourceKind": "release",
+      "relevance": 3,
+      "ageHours": 2,
+      "baselineScore": 0.6208333333333333,
+      "before": 0.6208333333333333,
+      "after": 0.9479166666666667,
+      "penalties": {}
+    },
+    {
+      "id": "new-paper",
+      "title": "New AI inference benchmark and evaluation dataset",
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "relevance": 3,
+      "ageHours": 8,
+      "baselineScore": 0.8083333333333335,
+      "before": 0.8083333333333335,
+      "after": 0.8083333333333335,
+      "penalties": {}
+    },
+    {
+      "id": "old-revision",
+      "title": "AI agent research evaluation benchmark",
+      "sourceKind": "paper",
+      "announcementType": "replace",
+      "relevance": 1,
+      "ageHours": 0,
+      "baselineScore": 0.8416666666666667,
+      "before": 0.8416666666666667,
+      "after": 0.6616666666666666,
+      "penalties": {
+        "paperRevision": 0.18
+      }
+    },
+    {
+      "id": "crosslist",
+      "title": "AI inference benchmark research",
+      "sourceKind": "paper",
+      "announcementType": "cross",
+      "relevance": 0,
+      "ageHours": 0,
+      "baselineScore": 0.8416666666666667,
+      "before": 0.8416666666666667,
+      "after": 0.6416666666666666,
+      "penalties": {
+        "paperCrosslist": 0.2
+      }
+    },
+    {
+      "id": "routine-alpha",
+      "title": "Release v1.2.3-alpha.10",
+      "sourceKind": "release",
+      "relevance": 0,
+      "ageHours": 0,
+      "baselineScore": 0.7916666666666667,
+      "before": 0.7916666666666667,
+      "after": 0.49166666666666675,
+      "penalties": {
+        "routinePrerelease": 0.3
+      }
+    },
+    {
+      "id": "rumor",
+      "title": "Reportedly a lab releases a new coding model",
+      "relevance": 1,
+      "ageHours": 0,
+      "baselineScore": 0.8666666666666668,
+      "before": 0.8666666666666668,
+      "after": 0.6166666666666668,
+      "penalties": {
+        "rumor": 0.25
+      }
+    },
+    {
+      "id": "routine-patch",
+      "title": "Release v1.2.3",
+      "sourceKind": "release",
+      "relevance": 0,
+      "ageHours": 0,
+      "baselineScore": 0.7916666666666667,
+      "before": 0.7916666666666667,
+      "after": 0.6716666666666667,
+      "penalties": {
+        "routineMaintenance": 0.12
+      }
+    }
+  ]
+}
