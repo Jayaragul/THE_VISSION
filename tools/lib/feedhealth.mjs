@@ -20,6 +20,11 @@ export function accumulateHealth(prevFeeds, runs, { deadAfter, now = new Date().
   const dead = [];
   for (const r of runs) {
     const prev = prevFeeds[r.id] || { consecutiveFailures: 0, consecutiveEmpty: 0, totalRuns: 0 };
+    if (r.deferred) {
+      health[r.id] = prev;
+      if (prev.consecutiveFailures >= deadAfter) dead.push({id:r.id,...prev});
+      continue;
+    }
     // A 200 carrying zero items is not a success in any sense that matters — the feed is
     // reachable and contributing nothing, which is the same coverage hole as a 404 wearing a
     // friendlier status code. consecutiveFailures structurally cannot see it, because it

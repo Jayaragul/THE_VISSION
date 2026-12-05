@@ -23,10 +23,12 @@ import { parseAnthropicNews } from './lib/news-quality.mjs';
 import { parseFeed } from './lib/feed.mjs';
 import { parseAisiNews, parseDailyPapers } from './lib/source-formats.mjs';
 import { validDate, fetchText, atomicWrite, saveCandidates, candidateIdentity, validateFeedResponse } from './lib/harvest-safety.mjs';
+import { fetchDocument } from './lib/harvest-safety.mjs';
+import { boundedMap, collectSource, validateRegistry } from './lib/collector.mjs';
 import { accumulateHealth } from './lib/feedhealth.mjs';
 
 const ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..');
-const date = process.argv[2] || isoDate();
+const date = (process.argv[2] && process.argv[2] !== '--force' ? process.argv[2] : isoDate());
 if (!validDate(date)) {
   console.error(`✗ "${date}" is not a YYYY-MM-DD date`);
   process.exit(2);
@@ -35,191 +37,40 @@ if (!validDate(date)) {
 const TIMEOUT_MS = 12000;
 const UA = 'Mozilla/5.0 (compatible; THE-VISSION-harvest/1.0; +https://github.com/Jayaragul/THE_VISSION)';
 
-// Direct feeds: general AI press, every lab that publishes one, and arXiv's own API for new
-// papers. Verified reachable when this file was written — see the checks run alongside it.
-// A URL going stale over time degrades this list gracefully (that feed just returns nothing)
-// rather than breaking the run, so there is no urgency to keep this perfectly current.
-const FEEDS = [
-  { source: 'Anthropic', url: 'https://www.anthropic.com/news', format: 'anthropic-newsroom' },
-  { source: 'METR', url: 'https://metr.org/feed.xml' },
-  { source: 'UK AI Security Institute', url: 'https://www.aisi.gov.uk/blog', format: 'aisi-newsroom' },
-  { source: 'Mistral AI', url: 'https://mistral.ai/news/rss' },
-  { source: 'Ai2', url: 'https://allenai.org/rss.xml' },
-  { source: 'Hugging Face — daily papers', url: 'https://huggingface.co/api/daily_papers', format: 'daily-papers' },
-  { source: 'TechCrunch', url: 'https://techcrunch.com/feed/' },
-  { source: 'The Verge', url: 'https://www.theverge.com/rss/index.xml' },
-  { source: 'Ars Technica', url: 'https://arstechnica.com/feed/' },
-  { source: 'WIRED', url: 'https://www.wired.com/feed/rss' },
-  // VentureBeat removed 8 Sep 2026: returns 429 to every fetch, from GitHub Actions' runners
-  // and from a plain browser UA tested independently — not a URL problem or a UA-blocking
-  // problem, a standing rate-limit/block on the feed itself. Confirmed dead 8+ consecutive
-  // runs in generated/feed-health.json before removal. Re-add only after confirming the feed
-  // actually serves a 200 again.
-  // MarkTechPost removed 17 Aug 2026: returns 403 to any automated fetch, every run.
-  // Left here as a note so nobody re-adds it without checking.
-  { source: 'MIT Technology Review', url: 'https://www.technologyreview.com/feed/' },
-  { source: 'IEEE Spectrum — AI', url: 'https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss' },
-  // Section 91 is SCMP's general China/tech mix, not a tech-only feed — labelled for what
-  // it actually contains. The Google News query below is the targeted mechanism for
-  // Chinese-lab AI coverage specifically; this is broader background.
-  { source: 'SCMP — China', url: 'https://www.scmp.com/rss/91/feed/' },
-  { source: 'NVIDIA', url: 'https://blogs.nvidia.com/feed/' },
-  { source: 'NVIDIA — Developer', url: 'https://developer.nvidia.com/blog/feed/' },
-  { source: 'NVIDIA — Newsroom', url: 'https://nvidianews.nvidia.com/releases.xml' },
-  { source: 'Google AI', url: 'https://blog.google/technology/ai/rss/' },
-  { source: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml' },
-  { source: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
-  { source: 'Hugging Face — blog', url: 'https://huggingface.co/blog/feed.xml' },
-  // Added 18 Aug 2026: Amazon, Microsoft and Meta had no direct feed, so their AI coverage
-  // depended entirely on general press picking it up — and classifyBeat's narrow vocabulary
-  // (see tools/lib/classify.mjs) was separately dropping most of what did get harvested from
-  // digest.mjs. Both fixed together; these close the harvest side.
-  { source: 'AWS — News Blog', url: 'https://aws.amazon.com/blogs/aws/feed/' },
-  { source: 'AWS — What’s New', url: 'https://aws.amazon.com/about-aws/whats-new/recent/feed/', aiOnly: true },
-  { source: 'Amazon Science', url: 'https://www.amazon.science/index.rss' },
-  { source: 'AWS — Machine Learning', url: 'https://aws.amazon.com/blogs/machine-learning/feed/' },
-  { source: 'Microsoft', url: 'https://blogs.microsoft.com/feed/' },
-  { source: 'Meta Newsroom', url: 'https://about.fb.com/news/feed/' },
-  { source: 'Meta Engineering', url: 'https://engineering.fb.com/feed/' },
-  { source: 'arXiv — cs.AI', url: 'https://rss.arxiv.org/rss/cs.AI' },
-  { source: 'arXiv — cs.CL', url: 'https://rss.arxiv.org/rss/cs.CL' },
-  { source: 'arXiv — cs.MA', url: 'https://rss.arxiv.org/rss/cs.MA' },
-  // Added 26 Aug 2026: a robotics paper (Nvidia/UC Berkeley's tactile-manipulation work) was
-  // invisible to this harvest despite covering exactly what this paper is meant to catch,
-  // because cs.AI/cs.CL/cs.MA are all non-robotics categories. Robot learning and manipulation
-  // papers are filed under cs.RO specifically.
-  { source: 'arXiv — cs.RO', url: 'https://rss.arxiv.org/rss/cs.RO' },
-  // Added 26 Aug 2026 for the same reason as cs.RO, and it is the larger gap of the two:
-  // cs.LG is where most architecture and training-method work is filed. Google's
-  // Recirculation paper — a change to how information moves through a transformer at
-  // inference — was invisible here despite being exactly this paper's subject.
-  { source: 'arXiv — cs.LG', url: 'https://rss.arxiv.org/rss/cs.LG' },
-];
-
-// The source book lists exact repositories so hosted project releases can be
-// treated as primary sources without granting that status to all of GitHub.
-for (const project of readJSON(join(ROOT, 'input', 'sources.json')).releaseRepositories || []) {
-  FEEDS.push({ source: `${project.name} — releases`, project: project.name,
-    kind: 'release', url: `https://github.com/${project.repository}/releases.atom` });
-}
-
-// No lab publishes a feed for "everything happening with Chinese models" in English, and
-// several important sources (Anthropic among them) have no RSS at all. Rather than miss
-// that coverage, run a handful of topic searches through Google News's RSS endpoint — no
-// key, no scraping, just a search rendered as a feed. These are aggregator redirects, not
-// publishers: every item from this block is marked discoveryOnly and must be opened to find
-// the real underlying source before it can be cited. Treat it exactly like a WebSearch hit.
-const TOPIC_SEARCHES = [
-  'Gemini AI model Google DeepMind',
-  // Zhipu is the company; Z.ai is the product domain and GLM the model family. Coverage uses
-  // all three interchangeably, and a query naming only some of them misses the rest — the
-  // GLM-5.3 release was reported under "Zhipu" by outlets this harvest never saw.
-  '(Qwen OR DeepSeek OR "Kimi K" OR GLM OR Zhipu OR "Z.ai" OR MiniMax OR Baidu Ernie) AI model China',
-  // Several labs now soft-launch a model anonymously under a codename, let it climb the
-  // public leaderboards, and only claim it days later — Ox Alpha did exactly this. Nothing
-  // keyed to a company name can catch that window, because the company is deliberately not
-  // named yet; the leaderboards and the speculation are the only signal there is.
-  'new AI model preview OR "stealth launch" OR anonymous model OpenRouter leaderboard',
-  // Vertical, post-trained models on top of open weights are a distinct and growing class
-  // this harvest had no coverage of at all: Harvey's legal model built on Kimi K3 was
-  // invisible, and the general AI press feeds only picked it up sporadically.
-  'legal OR finance OR healthcare AI model fine-tuned enterprise launch',
-  'Mistral AI model release',
-  'Anthropic Claude announcement',
-  '(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI',
-  'AI startup funding round raised',
-  'AI regulation OR "AI Act" OR AI policy government',
-];
-
-// Every one of these shares the display name "Google News", but each is a distinct query
-// against a distinct endpoint and must not share a feed-health record — see harvestFeed()
-// and the health-keying below, which key on `id`, not `source`, for exactly this reason.
-for (const q of TOPIC_SEARCHES) {
-  FEEDS.push({
-    source: 'Google News',
-    id: `google-news:${q}`,
-    discoveryOnly: true,
-    url: `https://news.google.com/rss/search?q=${encodeURIComponent(`when:2d ${q}`)}&hl=en-US&gl=US&ceid=US:en`,
-  });
-}
-
-function fetchWithTimeout(url, accept) {
-  return fetchText(url, { timeoutMs: TIMEOUT_MS, headers: { 'user-agent': UA, accept } });
-}
-
-// Some publishers (OpenAI's is the extreme case) put their entire multi-year archive in
-// one feed rather than the usual recent-20. Sorting within the feed and capping keeps the
-// candidate pool focused on actual leads and keeps the file small enough to read cheaply —
-// which is the entire point of harvesting instead of searching.
-const PER_FEED_CAP = 40;
-const compareText = (a, b) => a < b ? -1 : a > b ? 1 : 0;
-
-async function harvestFeed(feed) {
-  // `id` is what feed health is keyed on and must be unique per feed; `feed` (the source
-  // name) is only ever a display label and several entries deliberately share one — see the
-  // Google News topic searches above.
-  const id = feed.id || feed.source;
-  try {
-    const body = await fetchWithTimeout(
-      feed.url,
-      feed.format === 'daily-papers' ? 'application/json' : 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html'
-    );
-    const xml = body;
-    const parsers = { 'anthropic-newsroom': parseAnthropicNews, 'aisi-newsroom': parseAisiNews, 'daily-papers': parseDailyPapers };
-    const parsed = (parsers[feed.format] || parseFeed)(xml);
-    validateFeedResponse(body,parsed,feed.format);
-    const items = parsed
-      .filter(item => !feed.aiOnly || isAiRelevant(item.title))
-      .sort((a, b) => compareText(b.publishedAt || '', a.publishedAt || '') || compareText(a.url || '', b.url || ''))
-      .slice(0, PER_FEED_CAP)
-      .map((item) => ({ source: feed.source, ...(feed.source.startsWith('arXiv') ? {sourceKind:'paper'} : {}), discoveryOnly: !!feed.discoveryOnly,
-        ...(feed.kind ? { sourceKind: feed.kind, project: feed.project } : {}), ...item }));
-    return { id, feed: feed.source, ok: true, count: items.length, items };
-  } catch (err) {
-    return { id, feed: feed.source, ok: false, count: 0, error: err.message, items: [] };
-  }
-}
-
-// Hugging Face's model API needs no key and gives a clean trending-by-recent-likes signal —
-// a real complement to the blog feeds, since most model releases show up here before any
-// lab writes a post about them.
-async function harvestHuggingFaceTrending() {
-  const name = 'Hugging Face — trending models';
-  try {
-    const body = await fetchWithTimeout(
-      'https://huggingface.co/api/models?sort=likes7d&direction=-1&limit=25',
-      'application/json'
-    );
-    const rows = JSON.parse(body);
-    const items = rows.map((m) => ({
-      source: name,
-      discoveryOnly: false,
-      title: m.id,
-      url: `https://huggingface.co/${m.id}`,
-      publishedAt: m.createdAt || null,
-      summary: Array.isArray(m.tags) ? m.tags.slice(0, 6).join(', ') : null,
-    }));
-    return { id: name, feed: name, ok: true, count: items.length, items };
-  } catch (err) {
-    return { id: name, feed: name, ok: false, count: 0, error: err.message, items: [] };
-  }
-}
+const config = validateRegistry(readJSON(join(ROOT,'input/collection.json')));
+const cachePath = join(ROOT,'.scratch/collector-cache/state.json');
+const prior = existsSync(cachePath) ? readJSON(cachePath).sources || {} : {};
+const started = Date.now();
+const enabled = config.sources.filter(source => source.enabled);
+const runs = await boundedMap(enabled, config.concurrency, source => collectSource(source, prior[source.id], {
+  now: started, request: fetchDocument, limit: config.perSourceLimit,
+  maxCachedAgeHours: config.maxCachedAgeHours, force: process.argv.includes('--force')
+}));
+mkdirSync(dirname(cachePath), { recursive: true });
+atomicWrite(cachePath, JSON.stringify({version:1,sources:Object.fromEntries(runs.map(run => [run.id,run.state]))}));
 
 function dedupe(items) {
-  const seen = new Set();
+  const seen = new Map();
   const out = [];
   for (const item of items) {
     if (!item.url) continue;
     const key = candidateIdentity(item.url);
     if (!key) continue;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    out.push(item);
+    if (seen.has(key)) {
+      const existing = seen.get(key);
+      existing.collectedFrom = [...new Set([...existing.collectedFrom, item.sourceId].filter(Boolean))];
+      continue;
+    }
+    const record = {...item,collectedFrom:[item.sourceId].filter(Boolean)};
+    seen.set(key,record);
+    out.push(record);
   }
   return out;
 }
 
-const runs = await Promise.all([...FEEDS.map(harvestFeed), harvestHuggingFaceTrending()]);
+const compareText = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+
+
 
 const allItems = dedupe(runs.flatMap((r) => r.items)).sort((a, b) =>
   compareText(b.publishedAt || '', a.publishedAt || '') || compareText(a.url || '', b.url || '')
@@ -229,6 +80,11 @@ const outDir = join(ROOT, 'generated', 'candidates');
 mkdirSync(outDir, { recursive: true });
 const outPath = join(outDir, `${date}.json`);
 
+const previousCount=existsSync(outPath)?readJSON(outPath).itemCount:null;
+const warnings=[];
+if(previousCount>50 && allItems.length<previousCount/2)warnings.push('Candidate count fell below half the previous collection');
+if(runs.reduce((n,r)=>n+r.items.length,0)>allItems.length*2.5)warnings.push('Duplicate URL ratio exceeds 60%; inspect overlap and parsers');
+for(const warning of warnings)console.warn('WARNING: '+warning);
 const saved = saveCandidates(outPath, {
   $comment:
     'Leads, not sources. Every item here is exactly as trustworthy as a search snippet — open it, verify it, and cite the real publisher before it appears in an edition. Items with discoveryOnly:true come from a news-search aggregator and point at a redirect, not the publisher; never cite the aggregator itself.',
@@ -236,7 +92,8 @@ const saved = saveCandidates(outPath, {
   feedCount: runs.length,
   okCount: runs.filter((r) => r.ok).length,
   itemCount: allItems.length,
-  feeds: runs.map(({ feed, ok, count, error }) => ({ feed, ok, count, error: error || undefined })),
+  feeds: runs.map(({ id, feed, ok, count, error, httpStatus, requests, unchanged, deferred, state }) => ({ id, feed, ok, count, error, httpStatus, requests, unchanged, deferred, lastSuccess: state.lastSuccess, lastAttempt: state.lastAttempt })),
+  collection: { warnings, durationMs: Date.now()-started, requests: runs.reduce((n,r)=>n+r.requests,0), duplicatesRemoved: runs.reduce((n,r)=>n+r.items.length,0)-allItems.length, registered: config.sources.length, enabled: enabled.length },
   items: allItems,
 });
 
@@ -260,6 +117,7 @@ if (existsSync(HEALTH_PATH)) {
 }
 
 const { health, dead } = accumulateHealth(prevHealth, runs, { deadAfter: DEAD_AFTER });
+for (const run of runs) Object.assign(health[run.id], { feed:run.feed, endpoint:run.endpoint, lastAttempt:run.state.lastAttempt, lastOk:run.state.lastSuccess || null, httpStatus:run.httpStatus, nextAttempt:run.state.nextAttempt, consecutiveFailures:run.state.failures || 0 });
 
 atomicWrite(
   HEALTH_PATH,

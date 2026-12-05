@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "concurrency": 6,
+  "perSourceLimit": 40,
+  "maxCachedAgeHours": 24,
+  "sources": [
+    {
+      "id": "source-001",
+      "organization": "Anthropic",
+      "officialUrl": "https://www.anthropic.com",
+      "url": "https://www.anthropic.com/news",
+      "format": "anthropic-newsroom",
+      "method": "dated-html",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-002",
+      "organization": "METR",
+      "officialUrl": "https://metr.org",
+      "url": "https://metr.org/feed.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-003",
+      "organization": "UK AI Security Institute",
+      "officialUrl": "https://www.aisi.gov.uk",
+      "url": "https://www.aisi.gov.uk/blog",
+      "format": "aisi-newsroom",
+      "method": "dated-html",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-004",
+      "organization": "Mistral AI",
+      "officialUrl": "https://mistral.ai",
+      "url": "https://mistral.ai/news/rss",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-005",
+      "organization": "Ai2",
+      "officialUrl": "https://allenai.org",
+      "url": "https://allenai.org/rss.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-006",
+      "organization": "Hugging Face — daily papers",
+      "officialUrl": "https://huggingface.co",
+      "url": "https://huggingface.co/api/daily_papers",
+      "format": "daily-papers",
+      "method": "json-api",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-007",
+      "organization": "TechCrunch",
+      "officialUrl": "https://techcrunch.com",
+      "url": "https://techcrunch.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-008",
+      "organization": "The Verge",
+      "officialUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-009",
+      "organization": "Ars Technica",
+      "officialUrl": "https://arstechnica.com",
+      "url": "https://arstechnica.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-010",
+      "organization": "WIRED",
+      "officialUrl": "https://www.wired.com",
+      "url": "https://www.wired.com/feed/rss",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-011",
+      "organization": "MIT Technology Review",
+      "officialUrl": "https://www.technologyreview.com",
+      "url": "https://www.technologyreview.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-012",
+      "organization": "IEEE Spectrum — AI",
+      "officialUrl": "https://spectrum.ieee.org",
+      "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-013",
+      "organization": "SCMP — China",
+      "officialUrl": "https://www.scmp.com",
+      "url": "https://www.scmp.com/rss/91/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "newsroom",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-014",
+      "organization": "NVIDIA",
+      "officialUrl": "https://blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-015",
+      "organization": "NVIDIA — Developer",
+      "officialUrl": "https://developer.nvidia.com",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-016",
+      "organization": "NVIDIA — Newsroom",
+      "officialUrl": "https://nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/releases.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-017",
+      "organization": "Google AI",
+      "officialUrl": "https://blog.google",
+      "url": "https://blog.google/technology/ai/rss/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-018",
+      "organization": "Google DeepMind",
+      "officialUrl": "https://deepmind.google",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-019",
+      "organization": "OpenAI",
+      "officialUrl": "https://openai.com",
+      "url": "https://openai.com/news/rss.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-020",
+      "organization": "Hugging Face — blog",
+      "officialUrl": "https://huggingface.co",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-021",
+      "organization": "AWS — News Blog",
+      "officialUrl": "https://aws.amazon.com",
+      "url": "https://aws.amazon.com/blogs/aws/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-022",
+      "organization": "AWS — What’s New",
+      "officialUrl": "https://aws.amazon.com",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true,
+      "aiOnly": true
+    },
+    {
+      "id": "source-023",
+      "organization": "Amazon Science",
+      "officialUrl": "https://www.amazon.science",
+      "url": "https://www.amazon.science/index.rss",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-024",
+      "organization": "AWS — Machine Learning",
+      "officialUrl": "https://aws.amazon.com",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-025",
+      "organization": "Microsoft",
+      "officialUrl": "https://blogs.microsoft.com",
+      "url": "https://blogs.microsoft.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-026",
+      "organization": "Meta Newsroom",
+      "officialUrl": "https://about.fb.com",
+      "url": "https://about.fb.com/news/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-027",
+      "organization": "Meta Engineering",
+      "officialUrl": "https://engineering.fb.com",
+      "url": "https://engineering.fb.com/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-028",
+      "organization": "arXiv — cs.AI",
+      "officialUrl": "https://rss.arxiv.org",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-029",
+      "organization": "arXiv — cs.CL",
+      "officialUrl": "https://rss.arxiv.org",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-030",
+      "organization": "arXiv — cs.MA",
+      "officialUrl": "https://rss.arxiv.org",
+      "url": "https://rss.arxiv.org/rss/cs.MA",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-031",
+      "organization": "arXiv — cs.RO",
+      "officialUrl": "https://rss.arxiv.org",
+      "url": "https://rss.arxiv.org/rss/cs.RO",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-032",
+      "organization": "arXiv — cs.LG",
+      "officialUrl": "https://rss.arxiv.org",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "research",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-033",
+      "organization": "vLLM — releases",
+      "officialUrl": "https://github.com/vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "vLLM",
+      "repository": "vllm-project/vllm"
+    },
+    {
+      "id": "source-034",
+      "organization": "SGLang — releases",
+      "officialUrl": "https://github.com/sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "SGLang",
+      "repository": "sgl-project/sglang"
+    },
+    {
+      "id": "source-035",
+      "organization": "llama.cpp — releases",
+      "officialUrl": "https://github.com/ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "llama.cpp",
+      "repository": "ggml-org/llama.cpp"
+    },
+    {
+      "id": "source-036",
+      "organization": "Ollama — releases",
+      "officialUrl": "https://github.com/ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Ollama",
+      "repository": "ollama/ollama"
+    },
+    {
+      "id": "source-037",
+      "organization": "LangChain — releases",
+      "officialUrl": "https://github.com/langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "LangChain",
+      "repository": "langchain-ai/langchain"
+    },
+    {
+      "id": "source-038",
+      "organization": "MCP TypeScript SDK — releases",
+      "officialUrl": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "MCP TypeScript SDK",
+      "repository": "modelcontextprotocol/typescript-sdk"
+    },
+    {
+      "id": "source-039",
+      "organization": "Google ADK — releases",
+      "officialUrl": "https://github.com/google/adk-python",
+      "url": "https://github.com/google/adk-python/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Google ADK",
+      "repository": "google/adk-python"
+    },
+    {
+      "id": "source-040",
+      "organization": "OpenAI Codex — releases",
+      "officialUrl": "https://github.com/openai/codex",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "OpenAI Codex",
+      "repository": "openai/codex"
+    },
+    {
+      "id": "source-041",
+      "organization": "Claude Code — releases",
+      "officialUrl": "https://github.com/anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Claude Code",
+      "repository": "anthropics/claude-code"
+    },
+    {
+      "id": "source-042",
+      "organization": "PyTorch — releases",
+      "officialUrl": "https://github.com/pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "PyTorch",
+      "repository": "pytorch/pytorch"
+    },
+    {
+      "id": "source-043",
+      "organization": "Transformers — releases",
+      "officialUrl": "https://github.com/huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Transformers",
+      "repository": "huggingface/transformers"
+    },
+    {
+      "id": "source-044",
+      "organization": "Triton — releases",
+      "officialUrl": "https://github.com/triton-lang/triton",
+      "url": "https://github.com/triton-lang/triton/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Triton",
+      "repository": "triton-lang/triton"
+    },
+    {
+      "id": "source-045",
+      "organization": "JAX — releases",
+      "officialUrl": "https://github.com/jax-ml/jax",
+      "url": "https://github.com/jax-ml/jax/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "JAX",
+      "repository": "jax-ml/jax"
+    },
+    {
+      "id": "source-046",
+      "organization": "OpenAI Agents SDK — releases",
+      "officialUrl": "https://github.com/openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "OpenAI Agents SDK",
+      "repository": "openai/openai-agents-python"
+    },
+    {
+      "id": "source-047",
+      "organization": "LangGraph — releases",
+      "officialUrl": "https://github.com/langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "LangGraph",
+      "repository": "langchain-ai/langgraph"
+    },
+    {
+      "id": "source-048",
+      "organization": "LeRobot — releases",
+      "officialUrl": "https://github.com/huggingface/lerobot",
+      "url": "https://github.com/huggingface/lerobot/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "LeRobot",
+      "repository": "huggingface/lerobot"
+    },
+    {
+      "id": "source-049",
+      "organization": "Qwen — releases",
+      "officialUrl": "https://github.com/QwenLM/Qwen3",
+      "url": "https://github.com/QwenLM/Qwen3/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "Qwen",
+      "repository": "QwenLM/Qwen3"
+    },
+    {
+      "id": "source-050",
+      "organization": "DeepSeek — releases",
+      "officialUrl": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "DeepSeek",
+      "repository": "deepseek-ai/DeepSeek-V3"
+    },
+    {
+      "id": "source-051",
+      "organization": "ROCm — releases",
+      "officialUrl": "https://github.com/ROCm/ROCm",
+      "url": "https://github.com/ROCm/ROCm/releases.atom",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "engineering"
+      ],
+      "sourceType": "release",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 60,
+      "enabled": true,
+      "project": "ROCm",
+      "repository": "ROCm/ROCm"
+    },
+    {
+      "id": "google-news:Gemini AI model Google DeepMind",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20Gemini%20AI%20model%20Google%20DeepMind&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20(Qwen%20OR%20DeepSeek%20OR%20%22Kimi%20K%22%20OR%20GLM%20OR%20Zhipu%20OR%20%22Z.ai%22%20OR%20MiniMax%20OR%20Baidu%20Ernie)%20AI%20model%20China&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:new AI model preview OR \"stealth launch\" OR anonymous model OpenRouter leaderboard",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20new%20AI%20model%20preview%20OR%20%22stealth%20launch%22%20OR%20anonymous%20model%20OpenRouter%20leaderboard&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20legal%20OR%20finance%20OR%20healthcare%20AI%20model%20fine-tuned%20enterprise%20launch&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:Mistral AI model release",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20Mistral%20AI%20model%20release&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:Anthropic Claude announcement",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20Anthropic%20Claude%20announcement&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20(Amazon%20OR%20AWS)%20(Nova%20OR%20Bedrock%20OR%20Trainium%20OR%20Rufus)%20AI&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:AI startup funding round raised",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20AI%20startup%20funding%20round%20raised&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "organization": "Google News",
+      "officialUrl": "https://news.google.com",
+      "url": "https://news.google.com/rss/search?q=when%3A2d%20AI%20regulation%20OR%20%22AI%20Act%22%20OR%20AI%20policy%20government&hl=en-US&gl=US&ceid=US:en",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "discovery",
+      "reliability": "discovery-only",
+      "pollMinutes": 60,
+      "enabled": true,
+      "discoveryOnly": true
+    },
+    {
+      "id": "source-061",
+      "organization": "Microsoft Research",
+      "officialUrl": "https://www.microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-062",
+      "organization": "Google Research",
+      "officialUrl": "https://research.google",
+      "url": "https://research.google/blog/rss/",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-063",
+      "organization": "Google AI Developers",
+      "officialUrl": "https://developers.googleblog.com",
+      "url": "https://developers.googleblog.com/feeds/posts/default",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-064",
+      "organization": "AMD ROCm Blog",
+      "officialUrl": "https://rocm.blogs.amd.com",
+      "url": "https://rocm.blogs.amd.com/feed.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": false,
+      "disabledReason": "2026-12-05T07:58:39.995Z endpoint verification: HTTP 404"
+    },
+    {
+      "id": "source-065",
+      "organization": "Nature Machine Intelligence",
+      "officialUrl": "https://www.nature.com",
+      "url": "https://www.nature.com/natmachintell.rss",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-066",
+      "organization": "CISA advisories",
+      "officialUrl": "https://www.cisa.gov",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-067",
+      "organization": "NIST",
+      "officialUrl": "https://www.nist.gov",
+      "url": "https://www.nist.gov/news-events/news/rss.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 30,
+      "enabled": true
+    },
+    {
+      "id": "source-068",
+      "organization": "Science",
+      "officialUrl": "https://www.science.org",
+      "url": "https://www.science.org/rss/news_current.xml",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "source-069",
+      "organization": "bioRxiv neuroscience",
+      "officialUrl": "https://connect.biorxiv.org",
+      "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience",
+      "format": "rss",
+      "method": "rss-atom",
+      "categories": [
+        "research"
+      ],
+      "sourceType": "publication",
+      "reliability": "primary-or-institutional",
+      "pollMinutes": 180,
+      "enabled": true
+    },
+    {
+      "id": "coverage-xai",
+      "organization": "xAI",
+      "officialUrl": "https://x.ai",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "No verified permitted dated endpoint configured"
+    },
+    {
+      "id": "coverage-meta-ai",
+      "organization": "Meta AI",
+      "officialUrl": "https://ai.meta.com",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "Covered indirectly by Meta newsroom; dedicated endpoint unverified"
+    },
+    {
+      "id": "coverage-openreview",
+      "organization": "OpenReview",
+      "officialUrl": "https://openreview.net",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "Requires a defined venue query and validated pagination"
+    },
+    {
+      "id": "coverage-physical-intelligence",
+      "organization": "Physical Intelligence",
+      "officialUrl": "https://www.physicalintelligence.company",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "No verified permitted dated endpoint configured"
+    },
+    {
+      "id": "coverage-reuters",
+      "organization": "Reuters",
+      "officialUrl": "https://www.reuters.com",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "No accessible public feed verified"
+    },
+    {
+      "id": "coverage-github-security-advisories",
+      "organization": "GitHub Security Advisories",
+      "officialUrl": "https://github.com/advisories",
+      "url": null,
+      "method": "unconfigured",
+      "categories": [
+        "ai"
+      ],
+      "sourceType": "coverage-gap",
+      "reliability": "unverified-endpoint",
+      "pollMinutes": 180,
+      "enabled": false,
+      "disabledReason": "Requires validated ecosystem query and rate budget"
+    }
+  ]
+}

@@ -83,6 +83,7 @@ export function parseFeed(xml) {
       const publishedAt = normalizeDate(
         field(block, 'pubDate') || field(block, 'published') || field(block, 'updated') || field(block, 'dc:date')
       );
+      const modifiedAt = normalizeDate(field(block, 'updated'));
       const rawSummary = field(block, 'summary') || field(block, 'description') || field(block, 'content');
       const summary = rawSummary
         ? decodeEntities(stripTags(unwrapCDATA(rawSummary))).slice(0, 320) || null
@@ -93,7 +94,17 @@ export function parseFeed(xml) {
         .map(([, attrs, body]) => decodeEntities(stripTags(unwrapCDATA(body || /\bterm=["']([^"']+)["']/i.exec(attrs)?.[1] || ''))))
         .filter(Boolean);
       const announcementType = field(block, 'arxiv:announce_type');
+      const isPaper = /arxiv\.org\/(?:abs|pdf)\//.test(url || '');
+      const authors = [...block.matchAll(/<dc:creator[^>]*>([\s\S]*?)<\/dc:creator>|<author[^>]*>[\s\S]*?<name[^>]*>([\s\S]*?)<\/name>[\s\S]*?<\/author>/gi)]
+        .map(match => decodeEntities(stripTags(match[1] || match[2]))).filter(Boolean).slice(0,12);
       return { title, url, publishedAt, summary, ...(categories.length ? { categories } : {}),
+        ...(isPaper ? {sourceKind:'paper', research:{status:announcementType?.startsWith('replace')?'updated-preprint':announcementType==='cross'?'cross-listed-preprint':'preprint',
+          originalPublishedAt:field(block,'published')?normalizeDate(field(block,'published')):announcementType==='new'?publishedAt:null,
+          latestRevisionAt:modifiedAt || (announcementType?.startsWith('replace')?publishedAt:null),
+          abstract:rawSummary?decodeEntities(stripTags(unwrapCDATA(rawSummary))).slice(0,5000):null,
+          institution:null,problem:null,method:null,datasets:null,results:null,limitations:null},...(authors.length?{authors}:{})} : {}),
+        ...(modifiedAt ? { modifiedAt } : {}),
+        ...(field(block, 'published') ? { originalPublishedAt: normalizeDate(field(block, 'published')) } : {}),
         ...(['new','cross','replace','replace-cross'].includes(announcementType) ? {announcementType} : {}) };
     })
     .filter((item) => item.title && item.url);
