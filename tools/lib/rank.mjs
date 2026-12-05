@@ -158,7 +158,8 @@ export function scoreCluster(cluster, { seenUrls, now, maxAgeHours = 48 }) {
   );
   const recency = recencyScore(newest ? new Date(newest).toISOString() : null, now, maxAgeHours);
 
-  const tier = bestTier(cluster);
+  const citable=cluster.items.filter(item=>item.citable!==false);
+  const tier = citable.length ? bestTier({items:citable}) : 4;
   const quality = sourceQuality(tier);
 
   const publishers = publisherDiversity(cluster);

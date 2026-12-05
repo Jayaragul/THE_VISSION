@@ -11,6 +11,7 @@ import { diagnoseURL } from '../../tools/lib/coverage.mjs';
 import { starGrowth } from '../../tools/lib/repository-history.mjs';
 import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
+import { classifyCandidate } from '../../tools/lib/classify.mjs';
 const now = Date.parse('2030-04-01T12:00:00Z');
 const source = {id:'test',organization:'Test',url:'https://example.com/rss',pollMinutes:30,sourceType:'publication',format:'rss'};
 const xml = '<rss><channel><item><title>Lab releases an AI coding model</title><link>https://example.com/model</link><pubDate>Mon, 01 Apr 2030 11:00:00 GMT</pubDate></item></channel></rss>';
@@ -31,6 +32,23 @@ test('a lost Actions cache recovers earlier discovery from persisted candidate s
   const item={url:'https://example.com/model?utm_source=rss',firstDiscoveredAt:'2030-04-02T00:00:00Z'};
   preserveDiscovery([{items:[item]}],[{items:[{url:'https://example.com/model',firstDiscoveredAt:'2030-04-01T00:00:00Z'}]}]);
   assert.equal(item.firstDiscoveredAt,'2030-04-01T00:00:00.000Z');
+});
+
+test('changing a source URL invalidates its old validators and cached items',async()=>{
+  const previous={endpoint:'https://old.example/rss',items:[{title:'old'}],etag:'old-tag',lastSuccess:new Date(now).toISOString(),nextAttempt:new Date(now+600000).toISOString()};
+  const run=await collectSource(source,previous,{now,request:async(url,options)=>{assert.equal(options.headers['if-none-match'],undefined);return {status:200,text:xml};}});
+  assert.equal(run.deferred,undefined);assert.equal(run.state.endpoint,source.url);assert.notEqual(run.items[0].title,'old');
+});
+
+test('discovery redirects support grouping without becoming citable sources or improving source quality',()=>{
+  const beats=[{id:'models',label:'Models',keywords:['model','weights']}];
+  const book={blocked:[{host:'news.google.com'}],publishers:[]};
+  const lead=classifyCandidate({title:'Lab releases model weights - Example News',url:'https://news.google.com/rss/articles/one',discoveryOnly:true},beats,book);
+  assert.equal(lead.publisher,'Example News');assert.equal(lead.citable,false);
+  assert.equal(classifyCandidate({...lead,discoveryOnly:false},beats,book),null);
+  const primary={title:'Lab releases model weights',url:'https://example.com/a',tier:4,publisher:'Unvetted',publishedAt:new Date(now).toISOString()};
+  const result=scoreCluster({items:[primary,{...lead,publishedAt:primary.publishedAt}]},{now,seenUrls:new Set()});
+  assert.equal(result.breakdown.sourceQuality,0);
 });
 
 test('long rate limits defer a source without dropping healthy sources or hammering an empty cache', async () => {

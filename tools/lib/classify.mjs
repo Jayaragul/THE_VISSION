@@ -118,6 +118,16 @@ export function classifyBeat(item, beats) {
   return bestOverlap >= MIN_OVERLAP || bestDistinctive >= 1 ? best : null;
 }
 
+export function classifyCandidate(item, beats, sourceBook) {
+  const {tier,blocked,name}=tierOf(item,sourceBook);
+  if (blocked && !item.discoveryOnly) return null;
+  const beat=item.reviewed && beats.some(beat=>beat.id===item.beat)?item.beat:classifyBeat(item,beats);
+  if (!beat) return null;
+  const publisher=item.discoveryOnly?/\s[-–—]\s([^-–—]{2,40})$/.exec(item.title)?.[1]?.trim():name || item.source;
+  if (!publisher) return null;
+  return {...item,tier:item.discoveryOnly?3:tier,publisher,beat,citable:!item.discoveryOnly};
+}
+
 export function tierOf(item, sourceBook) {
   const host = hostOf(item.url);
   if (!host) return { tier: 4, host: null, blocked: false };

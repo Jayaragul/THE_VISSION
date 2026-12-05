@@ -44,6 +44,7 @@ export function preserveDiscovery(runs, snapshots) {
 
 // Source cache contains normalized items, never credentials or a whole publisher page.
 export async function collectSource(source, previous = {}, { now, request, limit = 40, force = false, maxCachedAgeHours = 24 }) {
+  if (previous.endpoint && previous.endpoint !== source.url) previous = {};
   const clock = new Date(now).toISOString();
   const base = { id: source.id, feed: source.organization, endpoint: source.url, requests: 0 };
   const validCache = Array.isArray(previous.items) && now - Date.parse(previous.lastSuccess || '') <= maxCachedAgeHours * 3600000;
@@ -71,14 +72,14 @@ export async function collectSource(source, previous = {}, { now, request, limit
         contentVerifiedAt: clock,
         contentFingerprint: createHash('sha256').update(item.title + '\n' + (item.summary || '')).digest('hex') };
     });
-    const state = { items, etag: result.etag || previous.etag || null, lastModified: result.lastModified || previous.lastModified || null,
+    const state = { endpoint:source.url, items, etag: result.etag || previous.etag || null, lastModified: result.lastModified || previous.lastModified || null,
       lastAttempt: clock, lastSuccess: clock, contentVerifiedAt: clock, httpStatus: result.status, failures: 0,
       nextAttempt: new Date(now + source.pollMinutes * 60000).toISOString() };
     return { ...base, requests, ok: true, unchanged: result.status === 304, httpStatus: result.status, count: items.length, items, state };
   } catch (error) {
     const failures = (previous.failures || 0) + 1;
     const delay = Math.max(source.pollMinutes * 60000, error.retryAfterMs || 0, Math.min(6 * 3600000, 30000 * 2 ** Math.min(failures, 9)));
-    const state = { ...previous, lastAttempt: clock, httpStatus: error.status || null, error: error.message, failures, nextAttempt: new Date(now + delay).toISOString() };
+    const state = { ...previous, endpoint:source.url, lastAttempt: clock, httpStatus: error.status || null, error: error.message, failures, nextAttempt: new Date(now + delay).toISOString() };
     const items = validCache ? previous.items : [];
     return { ...base, requests, ok: false, httpStatus: error.status || null, count: items.length, items, error: error.message, state };
   }

@@ -14,7 +14,7 @@ import { join, resolve as resolvePath, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJSON, isoDate, slugify, isAiRelevant } from './lib/util.mjs';
 import { validDate, atomicWrite } from './lib/harvest-safety.mjs';
-import { classifyBeat, tierOf } from './lib/classify.mjs';
+import { classifyCandidate } from './lib/classify.mjs';
 import { isFresh, newsworthy, reviewedLeads, publisherGroup } from './lib/news-quality.mjs';
 import { clusterItems, publisherDiversity } from './lib/cluster.mjs';
 import { scoreCluster, confidenceOf } from './lib/rank.mjs';
@@ -88,29 +88,7 @@ function priorDigestUrls(beforeDate) {
 // under Models on the first run of this pipeline, via the single shared token "open".
 const usable = pool.filter(item => newsworthy(item) && isFresh(item, now, editionRules.lookbackHours));
 
-// An aggregator headline ends in its real publisher: "AWS brings … to India - CNBC TV18".
-// That name is the only part of the entry worth anything here, and it is what makes an
-// aggregator copy countable as corroboration rather than as one more "Google News" item.
-function viaPublisher(item) {
-  const m = /\s[-–—]\s([^-–—]{2,40})$/.exec(String(item.title || ''));
-  return m ? m[1].trim() : null;
-}
-
-const withMeta = [];
-for (const item of usable) {
-  const { tier, blocked, name } = tierOf(item, sourceBook);
-  if (blocked) continue;
-  const beat = item.reviewed && beats.some(b => b.id === item.beat) ? item.beat : classifyBeat(item, beats);
-  if (!beat) continue;
-  // Aggregator redirects stay in the pool as evidence but can never be cited: the URL is an
-  // opaque redirect, not the publisher's own page, and this tier has no model to follow it.
-  // Dropping them outright — which is what happened until now — discarded the only signal
-  // that eleven outlets ran the same story, so every cluster looked single-source and the
-  // digest reported "0 confirmed" on a day with heavily corroborated news.
-  const publisher = item.discoveryOnly ? viaPublisher(item) : name || item.source;
-  if (item.discoveryOnly && !publisher) continue; // no extractable publisher, no evidentiary value
-  withMeta.push({ ...item, tier, publisher, beat, citable: !item.discoveryOnly });
-}
+const withMeta = usable.map(item=>classifyCandidate(item,beats,sourceBook)).filter(Boolean);
 
 const clusters = clusterItems(withMeta)
   // A cluster of nothing but aggregator copies has no headline the digest is allowed to print
