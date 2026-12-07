@@ -7,19 +7,19 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-07T03:32:30.366Z",
+    "updated_at": "2026-12-07T05:49:16.325Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:3a8ea370b3756004cfae72b055181710f130e6947f5a7d60a0cc118eb40bc675",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
-      "title": "ciflow/xpu/208378: [CI][XPU] Stop uploading test artifacts to S3 on XPU runners",
-      "content_text": "<p>XPU runners have no write access to the gha-artifacts S3 bucket, so every<br> S3 upload attempted from XPU test jobs fails. This affects both the<br> upload-test-artifacts action (which tries S3 first, then falls back to GHA)<br> and run_test.py's uploads while tests are running (xml-&gt;json test reports and<br> ad",
-      "date_published": "2026-12-07T03:28:18.000Z",
+      "id": "urn:vission:news:f28955794b250598bd5250e17d0257e7a47e2311b85d4a9216c3b5696073cc1c",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "title": "rust-v0.176.0-alpha.31",
+      "content_text": "<p>Release 0.176.0-alpha.31</p>",
+      "date_published": "2026-12-07T05:27:51.000Z",
       "tags": [
         "wire"
       ],
@@ -28,8 +28,116 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "ciflow/xpu/208378: [CI][XPU] Stop uploading test artifacts to S3 on XPU runners",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
+            "title": "rust-v0.176.0-alpha.31",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:ae6e130f5020a3d3ff782dcd18787580df320833d5d977767446606d197917ef",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208384",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208384",
+      "title": "ciflow/xpu/208384",
+      "content_text": "<p>Update triton-xpu.txt</p>",
+      "date_published": "2026-12-07T04:51:10.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/208384",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208384",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:176057d7c5412e7b4dfde25534b4c0cdd4b837bb24ca922d0d297e017b236c7a",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+      "title": "b13043",
+      "content_text": "<details open=\"\"> <p>common : preserve properties when oneOf or anyOf share schema root (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6827747552\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33897\" data-hovercard-type=\"issue\" data-",
+      "date_published": "2026-12-07T04:47:41.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13043",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7ef221f7e8c9924268ff85bc61f2639097e30d361af6aa76e76be53055266b11",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc4601de9ac04429bf36bfc3d8a7c42ca49396727",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc4601de9ac04429bf36bfc3d8a7c42ca49396727",
+      "title": "trunk/c4601de9ac04429bf36bfc3d8a7c42ca49396727: [CUDAGraph trees] Add XPU backend support (#197866)",
+      "content_text": "<h3>Summary</h3> <p>This PR adds XPU support to Dynamo/Inductor Graph Trees, building on the accelerator backend interfaces landed in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5234916249\" data-permission-text=\"Title is private\" data-url=\"https://github.com/pytorch/pytorch/issue",
+      "date_published": "2026-12-07T04:40:28.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/c4601de9ac04429bf36bfc3d8a7c42ca49396727: [CUDAGraph trees] Add XPU backend support (#197866)",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc4601de9ac04429bf36bfc3d8a7c42ca49396727",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:da04fdddb992fe7cc2248bd6f33cce7f63a5240de340537ca070161db23b2881",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F82785e1af2edb2939031d22cff58abe06e529195",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F82785e1af2edb2939031d22cff58abe06e529195",
+      "title": "trunk/82785e1af2edb2939031d22cff58abe06e529195: [torchtitan hash update] update the pinned torchtitan hash (#208369)",
+      "content_text": "<p>This PR is auto-generated nightly by <a href=\"https://github.com/pytorch/pytorch/blob/main/.github/workflows/nightly.yml\">this action</a>.<br> Update the pinned torchtitan hash.<br> Pull Request resolved: <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6835194995\" data-permission-",
+      "date_published": "2026-12-07T04:40:12.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/82785e1af2edb2939031d22cff58abe06e529195: [torchtitan hash update] update the pinned torchtitan hash (#208369)",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F82785e1af2edb2939031d22cff58abe06e529195",
             "publisher": "PyTorch — releases"
           }
         ],
@@ -44,9 +152,9 @@
       "id": "urn:vission:news:ac04b180cbce6717e8f1565e150691d4c808b9e81aa14611f326dab62c7aece2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
       "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
-      "title": "rust-v0.176.0-alpha.30",
+      "title": "0.176.0-alpha.30",
       "content_text": "<p>Release 0.176.0-alpha.30</p>",
-      "date_published": "2026-12-07T03:17:27.000Z",
+      "date_published": "2026-12-07T04:32:22.000Z",
       "tags": [
         "wire"
       ],
@@ -55,9 +163,63 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "rust-v0.176.0-alpha.30",
+            "title": "0.176.0-alpha.30",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
             "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:3603774637b1245842f710adb8a45eb235146a6f778e278b02fe0a5f52d31b38",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F44abe631842950b0c408d100ae9950ab2c0e841b",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F44abe631842950b0c408d100ae9950ab2c0e841b",
+      "title": "trunk/44abe631842950b0c408d100ae9950ab2c0e841b",
+      "content_text": "<p>[DTensor] Don't sum shard-local embedding grads when scale_grad_by_fr…</p>",
+      "date_published": "2026-12-07T04:28:20.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/44abe631842950b0c408d100ae9950ab2c0e841b",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F44abe631842950b0c408d100ae9950ab2c0e841b",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:14c7df87dba1f4fa8b5103162809dda28fc39547aee919efee5e2a411a895168",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4d633f72441727c9ad732fcd1e29e84a14b46ccd",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4d633f72441727c9ad732fcd1e29e84a14b46ccd",
+      "title": "trunk/4d633f72441727c9ad732fcd1e29e84a14b46ccd",
+      "content_text": "<p>[torch] Fix F.l1_loss silently dropping weight in torch_function disp…</p>",
+      "date_published": "2026-12-07T03:55:05.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/4d633f72441727c9ad732fcd1e29e84a14b46ccd",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4d633f72441727c9ad732fcd1e29e84a14b46ccd",
+            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -85,114 +247,6 @@
             "title": "b13042",
             "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
             "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:de83d453c274871505a25a9415bf253bd23ba635672bc794c6ad2be543d181f0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
-      "title": "ciflow/xpu/207449: Guard 0-byte XPU copy_data in graph capture and tighten COW tests",
-      "content_text": "<p>With COW stream tracking enabled on XPU, lazily cloning a 0-byte XPU<br> tensor inside an XPUGraph capture falls back to eager_clone() because<br> allocation_stream_info(nullptr) returns nullopt. That calls<br> Allocator::clone(nullptr, 0) -&gt; copy_data(nullptr, nullptr, 0), and<br> submitting queue.memcpy(nullptr",
-      "date_published": "2026-12-07T03:11:41.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/207449: Guard 0-byte XPU copy_data in graph capture and tighten COW tests",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:22c9ac3bc68e187b64fa2a8af9b2f1752ae3e6c3acc42618264b67dad422650a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
-      "title": "trunk/186c856b7a68774f495510be1cf2e55344c17009",
-      "content_text": "<p>[AOTAutograd] preserve input identity for functionalized in-place cus…</p>",
-      "date_published": "2026-12-07T03:08:16.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/186c856b7a68774f495510be1cf2e55344c17009",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f42ebe130d131378be73e0d32269ba648da1c2ee885a15b49eea8a7ba76eb138",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
-      "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
-      "content_text": "<p>This reverts commit <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/pytorch/pytorch/commit/27bf3a6ed2f6435eeafa88275be8c360e6cc9787/hovercard\" href=\"https://github.com/pytorch/pytorch/commit/27bf3a6ed2f6435eeafa88275be8c360e6cc9787\"><tt>27bf3a6</tt></a>.</p> <p>Reverted <a ",
-      "date_published": "2026-12-07T02:46:52.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ac714c85069511fb466f4b1ed0e49b3613a8d07879ab61068a2f2ec57f8e8da6",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
-      "title": "ciflow/xpu/201815",
-      "content_text": "<p>recover files</p>",
-      "date_published": "2026-12-07T02:44:39.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/201815",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -365,33 +419,6 @@
       }
     },
     {
-      "id": "urn:vission:news:5c236233b6a1d0b3107c556ce4198d6a72bce3507d5a5ec02cce4000a1797acf",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
-      "title": "b13037",
-      "content_text": "<details open=\"\"> <p>CUDA: speed up im2col when IC<em>KH</em>KW is small (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6810002689\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33791\" data-hovercard-type=\"pull_request\" data-hovercar",
-      "date_published": "2026-12-06T22:51:47.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13037",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:adab1dde732770b769c6bb89b55a895b9775e4e2fae24512fe4465d1f0e1d0d4",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
       "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
@@ -527,33 +554,6 @@
       }
     },
     {
-      "id": "urn:vission:news:4dc6722a16c79973d7f006c7e0d7a184722dfa904bf0ff3f088bbec4b719d00b",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
-      "title": "0.176.0-alpha.26",
-      "content_text": "<p>Release 0.176.0-alpha.26</p>",
-      "date_published": "2026-12-06T18:35:08.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.176.0-alpha.26",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:74b224db8787672bbc5ce17a57701126e45428de8a166c36313acc01c0931954",
       "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
       "external_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
@@ -625,33 +625,6 @@
             "title": "YouTube is demonetizing AI music",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
             "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:39b3a4e7529ab553ebdb5d397b6f875059f5872b5ff8aa2c884b8faa93d19a91",
-      "url": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-      "external_url": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-      "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-      "content_text": "Researchers in China have identified a vast, previously unknown reserve of tungsten – one of the world’s most strategically important yet overlooked metals, with applications ranging from artificial intelligence (AI) chips to advanced weapons. Confirmation of the world-class tungsten belt straddling northern Jiangxi an",
-      "date_published": "2026-12-06T12:00:11.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-            "url": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-            "publisher": "SCMP — China"
           }
         ],
         "editorial": null,
