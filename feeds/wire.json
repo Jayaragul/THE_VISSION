@@ -7,12 +7,336 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-06T23:50:20.097Z",
+    "updated_at": "2026-12-07T03:32:30.366Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:3a8ea370b3756004cfae72b055181710f130e6947f5a7d60a0cc118eb40bc675",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
+      "title": "ciflow/xpu/208378: [CI][XPU] Stop uploading test artifacts to S3 on XPU runners",
+      "content_text": "<p>XPU runners have no write access to the gha-artifacts S3 bucket, so every<br> S3 upload attempted from XPU test jobs fails. This affects both the<br> upload-test-artifacts action (which tries S3 first, then falls back to GHA)<br> and run_test.py's uploads while tests are running (xml-&gt;json test reports and<br> ad",
+      "date_published": "2026-12-07T03:28:18.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/208378: [CI][XPU] Stop uploading test artifacts to S3 on XPU runners",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208378",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:ac04b180cbce6717e8f1565e150691d4c808b9e81aa14611f326dab62c7aece2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "title": "rust-v0.176.0-alpha.30",
+      "content_text": "<p>Release 0.176.0-alpha.30</p>",
+      "date_published": "2026-12-07T03:17:27.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "rust-v0.176.0-alpha.30",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:077cbd4d8698033caeb64b0d5a2e1578d78215295ecc11e0eba7e4103523a8ae",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+      "title": "b13042",
+      "content_text": "<details open=\"\"> <p>Pin host experts when MOE cache is enabled with -lm auto (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6769223705\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33612\" data-hovercard-type=\"pull_request\" data-hov",
+      "date_published": "2026-12-07T03:17:09.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13042",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:de83d453c274871505a25a9415bf253bd23ba635672bc794c6ad2be543d181f0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
+      "title": "ciflow/xpu/207449: Guard 0-byte XPU copy_data in graph capture and tighten COW tests",
+      "content_text": "<p>With COW stream tracking enabled on XPU, lazily cloning a 0-byte XPU<br> tensor inside an XPUGraph capture falls back to eager_clone() because<br> allocation_stream_info(nullptr) returns nullopt. That calls<br> Allocator::clone(nullptr, 0) -&gt; copy_data(nullptr, nullptr, 0), and<br> submitting queue.memcpy(nullptr",
+      "date_published": "2026-12-07T03:11:41.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/207449: Guard 0-byte XPU copy_data in graph capture and tighten COW tests",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207449",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:22c9ac3bc68e187b64fa2a8af9b2f1752ae3e6c3acc42618264b67dad422650a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
+      "title": "trunk/186c856b7a68774f495510be1cf2e55344c17009",
+      "content_text": "<p>[AOTAutograd] preserve input identity for functionalized in-place cus…</p>",
+      "date_published": "2026-12-07T03:08:16.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/186c856b7a68774f495510be1cf2e55344c17009",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F186c856b7a68774f495510be1cf2e55344c17009",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:f42ebe130d131378be73e0d32269ba648da1c2ee885a15b49eea8a7ba76eb138",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
+      "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
+      "content_text": "<p>This reverts commit <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/pytorch/pytorch/commit/27bf3a6ed2f6435eeafa88275be8c360e6cc9787/hovercard\" href=\"https://github.com/pytorch/pytorch/commit/27bf3a6ed2f6435eeafa88275be8c360e6cc9787\"><tt>27bf3a6</tt></a>.</p> <p>Reverted <a ",
+      "date_published": "2026-12-07T02:46:52.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:ac714c85069511fb466f4b1ed0e49b3613a8d07879ab61068a2f2ec57f8e8da6",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
+      "title": "ciflow/xpu/201815",
+      "content_text": "<p>recover files</p>",
+      "date_published": "2026-12-07T02:44:39.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/201815",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b9448a852a08380d6245253db3b72c4675d2606ea757b60a248a364e477afc88",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "title": "0.176.0-alpha.29",
+      "content_text": "<p>Release 0.176.0-alpha.29</p>",
+      "date_published": "2026-12-07T02:14:16.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.176.0-alpha.29",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:37fce2860926818c268ea9bcc45c50153dbd249da49c78ce04985fadb3397e67",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+      "external_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+      "title": "langchain-core==1.9.2",
+      "content_text": "<p>Changes since langchain-core==1.9.1</p> <p>release(core): 1.9.2 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6835372028\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42297\" data-hovercard-type=\"pull_request\" data-hovercard-",
+      "date_published": "2026-12-07T02:05:34.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "langchain-core==1.9.2",
+            "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+            "publisher": "LangChain — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:682c7ba655216f8d750d811a7e78373d600150e4acbec435516beb43ab855024",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+      "title": "b13041",
+      "content_text": "<details open=\"\"> <p>server: fix for templates dropping media marker (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6832721221\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33933\" data-hovercard-type=\"pull_request\" data-hovercard-ur",
+      "date_published": "2026-12-07T00:14:40.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13041",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:69a191d00ea96322f979a8b8946fef7f2736aeafdc04238dc919ba7e1cc60064",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "title": "0.176.0-alpha.28",
+      "content_text": "<p>Release 0.176.0-alpha.28</p>",
+      "date_published": "2026-12-07T00:05:27.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.176.0-alpha.28",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:cc3c5bc5abdedd070d9c4f789cd52f76768c27d9166074e7e66d0e88ec05fc84",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "title": "b13040",
+      "content_text": "<details open=\"\"> <p>server : add named tool support for anthropic (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6832558692\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33931\" data-hovercard-type=\"pull_request\" data-hovercard-url=",
+      "date_published": "2026-12-06T23:56:13.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13040",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:e59fcb699ad5d08064ec415c236648708a150037d66d7e6f7f8f206cdd7927ef",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
@@ -41,33 +365,6 @@
       }
     },
     {
-      "id": "urn:vission:news:69a191d00ea96322f979a8b8946fef7f2736aeafdc04238dc919ba7e1cc60064",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
-      "title": "rust-v0.176.0-alpha.28",
-      "content_text": "<p>Release 0.176.0-alpha.28</p>",
-      "date_published": "2026-12-06T22:56:18.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "rust-v0.176.0-alpha.28",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:5c236233b6a1d0b3107c556ce4198d6a72bce3507d5a5ec02cce4000a1797acf",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
       "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
@@ -84,87 +381,6 @@
           {
             "title": "b13037",
             "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:bcef367e09cf9e41ba943f870cb70b486f255cc10e3879be06c5200eb73005e2",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72017a466d80ebaa0a4f3f86034e25cef5b34a72",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72017a466d80ebaa0a4f3f86034e25cef5b34a72",
-      "title": "trunk/72017a466d80ebaa0a4f3f86034e25cef5b34a72: [DTensor] Respect positional keepdim in logsumexp sharding (#207574)",
-      "content_text": "<p>Fixing proper parsing if keepdim for logsumexp<br> Pull Request resolved: <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6750308481\" data-permission-text=\"Title is private\" data-url=\"https://github.com/pytorch/pytorch/issues/207574\" data-hovercard-type=\"pull_request\" data-hoverca",
-      "date_published": "2026-12-06T22:43:37.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/72017a466d80ebaa0a4f3f86034e25cef5b34a72: [DTensor] Respect positional keepdim in logsumexp sharding (#207574)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72017a466d80ebaa0a4f3f86034e25cef5b34a72",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4dcd4f792f96d82e200758ae93ca12a20c2ae0d849e5a73bb06d4730962e699e",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
-      "title": "b13036",
-      "content_text": "<details open=\"\"> <p>cuda : fuse 3-op SIGMOID -&gt; SCALE -&gt; DSV4_HC_POST for qwen4exp (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6795527997\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33707\" data-hovercard-type=\"pull_reque",
-      "date_published": "2026-12-06T22:38:01.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13036",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:d0a74edfa420a9ac31e743aaf456b650c362edf7e7561ea3ed33f026b54cbdc3",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
-      "title": "b13035",
-      "content_text": "<details open=\"\"> <p>HIP: implement a dpp path for warp_prefix_inclusive_sum (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6555133734\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/32867\" data-hovercard-type=\"pull_request\" data-hove",
-      "date_published": "2026-12-06T22:19:51.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13035",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
             "publisher": "llama.cpp — releases"
           }
         ],
@@ -220,87 +436,6 @@
             "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
             "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
             "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:72c7d7e2272010a9cf79e02724520704074e47d69228860ee96aabfa8fa318ed",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F14120cee7445ee2fbcff0538ad593ca6a5807095",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F14120cee7445ee2fbcff0538ad593ca6a5807095",
-      "title": "trunk/14120cee7445ee2fbcff0538ad593ca6a5807095",
-      "content_text": "<p>Revert \"[dynamo] Add object.<strong>format</strong> to VariableTracker.tp_methods …</p>",
-      "date_published": "2026-12-06T21:37:06.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/14120cee7445ee2fbcff0538ad593ca6a5807095",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F14120cee7445ee2fbcff0538ad593ca6a5807095",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:cc3c5bc5abdedd070d9c4f789cd52f76768c27d9166074e7e66d0e88ec05fc84",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
-      "title": "b13040",
-      "content_text": "<p>server : add named tool support for anthropic (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6832558692\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33931\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/llama.c",
-      "date_published": "2026-12-06T20:56:35.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13040",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e8f7493281ebc260387e933acff119b20be6cb2b58065b385df213c361be0c4c",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
-      "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
-      "content_text": "<p>Port of CPython's object___format___impl: str(obj) for an empty spec,<br> TypeError otherwise.</p> <p>Known issue: test_user_override fails. A plain object subclass with its own<br> <strong>format</strong> is shadowed by the base tp_methods entry, because<br> UserDefinedObjectVariable only checks for overrides when ",
-      "date_published": "2026-12-06T20:36:53.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -554,168 +689,6 @@
       }
     },
     {
-      "id": "urn:vission:news:bdbab2ce5b277571a5b7d52a6181ed6d27bb46143111b89310dd514632d5d319",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-      "external_url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-      "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-      "content_text": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered brokerage KGI. In its 2027 Global Market Outlook released at a press briefing in Hong Kong last week, KGI p",
-      "date_published": "2026-12-06T09:00:10.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-            "publisher": "SCMP — China"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4d0ef9872b27b74be11ad2e8081b2ad3381b523a7d5b03981c51e2af1e4ebbf5",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796563251",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796563251",
-      "title": "viable/strict/1796563251: [MPS] Add device in torch.equal for MPS before early returns (#208165)",
-      "content_text": "<p>Fixes <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6793734959\" data-permission-text=\"Title is private\" data-url=\"https://github.com/pytorch/pytorch/issues/208103\" data-hovercard-type=\"issue\" data-hovercard-url=\"/pytorch/pytorch/issues/208103/hovercard\" href=\"https://github.com/",
-      "date_published": "2026-12-06T08:20:23.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "viable/strict/1796563251: [MPS] Add device in torch.equal for MPS before early returns (#208165)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796563251",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:8ad569ca8367cf2bd385237b0bd94b3a6fe355a7f68722aebc215aee6a120bf7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
-      "title": "0.176.0-alpha.25",
-      "content_text": "<p>Release 0.176.0-alpha.25</p>",
-      "date_published": "2026-12-06T07:37:08.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.176.0-alpha.25",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ba3d08f8bfbe131f555bbd97031671bc0a02c7de9c0fc64446f2c014ef907a20",
-      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-      "external_url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-      "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
-      "content_text": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online systems amid a wave of AI-driven cyberattacks. Personal details of more than 75,000 ",
-      "date_published": "2026-12-06T06:00:35.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
-            "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-            "publisher": "SCMP — China"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ad4678c00166dbf4d144d76d3b591915472e43a9f30356153cf5e8aa206eb34c",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
-      "title": "0.176.0-alpha.24",
-      "content_text": "<p>Release 0.176.0-alpha.24</p>",
-      "date_published": "2026-12-06T04:50:57.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.176.0-alpha.24",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:b667f0b5d55298da9b190e710f89cfbd6f79ba2bffda03504ac2bbfb2a180598",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F815f7902dcb796702cbcdc3aa115353aaee3eb98",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F815f7902dcb796702cbcdc3aa115353aaee3eb98",
-      "title": "trunk/815f7902dcb796702cbcdc3aa115353aaee3eb98: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
-      "content_text": "<p>This PR is auto-generated nightly by <a href=\"https://github.com/pytorch/pytorch/blob/main/.github/workflows/nightly.yml\">this action</a>.<br> Update the pinned torchtitan hash.<br> Pull Request resolved: <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6819732341\" data-permission-",
-      "date_published": "2026-12-06T04:35:48.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/815f7902dcb796702cbcdc3aa115353aaee3eb98: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F815f7902dcb796702cbcdc3aa115353aaee3eb98",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "external_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -868,33 +841,6 @@
             "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
             "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
             "publisher": "METR"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "external_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "content_text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "date_published": "2026-12-05T00:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-            "publisher": "Anthropic"
           }
         ],
         "editorial": null,
