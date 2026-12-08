@@ -20,6 +20,8 @@ Wire remains a six-hour fallback and now also builds the digest from its collect
 
 ## Fault recovery
 
+The archive validator exits naturally with `process.exitCode` so Linux pipes can drain all diagnostics before completion. Its archive test reads the structured `--report` result rather than relying on a console summary. A regression test sends more than 64 KiB through a deliberately slow pipe and checks complete output and exit status for both passing and failing input. Keep this test in the shared suite used by Verify, Digest and Wire; forcing an exit after bulk logging can intermittently block publication even when archive data is valid.
+
 A timeout covers headers and body. Response size is capped at 8 MiB. Requests retry transient errors with bounded exponential delay. Short Retry-After values are honored. Longer rate-limit waits are persisted for later runs. Permanent HTTP failures do not retry immediately. Concurrency is six sources. Failed sources retain cached items for at most 24 hours, remain marked failing and do not count as successful responses. An empty successful feed is distinct from an error. Publication gates still require fresh selected content and sufficient healthy sources.
 
 Inspect `health.html`, `generated/feed-health.json`, `generated/source-verification.json` and Actions logs. Warning logs flag a candidate-count collapse below half the preceding same-day collection or a duplicate ratio above 60%. Existing health/publisher failure reporting remains configured. A stale cached candidate pool cannot pass the fresh-publication gate. Source failures may still leave a useful partial edition if coverage thresholds pass.

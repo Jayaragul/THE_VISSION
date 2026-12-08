@@ -16,8 +16,9 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
-import { readdirSync } from 'node:fs';
+import { execFileSync, spawn } from 'node:child_process';
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { join, dirname } from 'node:path';
 
@@ -25,16 +26,46 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 function runValidate(args) {
   try {
-    return { code: 0, out: execFileSync('node', ['tools/validate.mjs', ...args], { cwd: ROOT, encoding: 'utf8' }) };
+    return { code: 0, out: execFileSync(process.execPath, ['tools/validate.mjs', ...args], { cwd: ROOT, encoding: 'utf8', timeout: 30000 }) };
   } catch (e) {
     return { code: e.status ?? 1, out: `${e.stdout || ''}${e.stderr || ''}` };
   }
 }
 
-test('the archive carries no hard errors — the gate condition for publishing', () => {
-  const { code, out } = runValidate([]);
+test('the archive carries no hard errors — the gate condition for publishing', t => {
+  const directory = mkdtempSync(join(tmpdir(), 'vission-gate-'));
+  t.after(() => rmSync(directory, { recursive: true, force: true }));
+  const reportPath = join(directory, 'archive.json');
+  const { code, out } = runValidate(['--report', reportPath]);
   assert.equal(code, 0, `archive has errors:\n${out}`);
-  assert.match(out, /0 error\(s\)/);
+  const report = JSON.parse(readFileSync(reportPath, 'utf8'));
+  assert.equal(report.totalErrors, 0);
+  assert.ok(report.results.length > 0);
+});
+
+test('validator drains large diagnostics to a slow pipe before returning its exit status', { timeout: 30000 }, async () => {
+  // Exceed pipe capacity deliberately: process.exit() used to truncate this output
+  // intermittently on Linux runners, including the final archive summary.
+  for (const invalid of [false, true]) {
+    const target = invalid ? 'generated/does-not-exist.json' : 'generated/2026-08-17.json';
+    const count = 1024;
+    const child = spawn(process.execPath, ['tools/validate.mjs', ...Array(count).fill(target)], { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'] });
+    let output = '';
+    let errors = '';
+    child.stderr.setEncoding('utf8').on('data', chunk => { errors += chunk; });
+    const completed = new Promise((resolve, reject) => {
+      child.once('error', reject);
+      child.once('close', (code, signal) => resolve({ code, signal }));
+    });
+    await new Promise(resolve => setTimeout(resolve, 150));
+    child.stdout.setEncoding('utf8').on('data', chunk => { output += chunk; });
+    const result = await completed;
+    assert.equal(result.signal, null, errors);
+    assert.equal(result.code, invalid ? 1 : 0, errors);
+    assert.ok(Buffer.byteLength(output) > 64 * 1024, 'exercise output beyond pipe capacity');
+    assert.equal(output.split(invalid ? 'error   ' : 'note    beat "india"').length - 1, count);
+    assert.match(output.trimEnd().split('\n').at(-1), new RegExp(`${count} edition\\(s\\) · ${invalid ? count : 0} error\\(s\\)`));
+  }
 });
 
 test('a beat or story-count shortfall is a note, never a blocking warning', () => {

@@ -642,4 +642,7 @@ if (REPORT) {
   console.log(`  report written to ${REPORT}`);
 }
 
-process.exit(failed ? 1 : 0);
+// stdout is asynchronous when piped on Linux (including Actions and child-process
+// tests). A forced exit can discard queued diagnostics and the final summary.
+// Preserve the gate's status while letting Node drain the output naturally.
+process.exitCode = failed ? 1 : 0;
