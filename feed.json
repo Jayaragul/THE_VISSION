@@ -7,43 +7,43 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-10T04:39:44.353Z",
+    "updated_at": "2026-12-10T20:18:25.571Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:e4763cf45753e0467eecda62da83ecd5aac6853cd70895d13ccd1f0ea980e19b",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "external_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "content_text": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "date_published": "2026-12-09T17:50:19.000Z",
+      "id": "urn:vission:news:a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "external_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "content_text": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
+      "date_published": "2026-12-10T19:29:32.000Z",
       "tags": [
-        "agents"
+        "models"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "title": "Google’s new Gemini transcription models are built right into the app",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "agents",
-          "eventType": "capability_update",
+          "topic": "models",
+          "eventType": "model_release",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [
             {
-              "signal": "developer capability",
-              "evidence": "launches"
+              "signal": "model announcement",
+              "evidence": "launching"
             }
           ],
           "technicalPriority": true
@@ -62,9 +62,9 @@
             "technicalSignificance": 1,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.75,
-            "urgency": 0.509802423611111,
-            "recency": 0.8496707060185185,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9886822106481481,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -80,10 +80,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-09T17:50:19.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "originalPublishedAt": "2026-12-10T19:29:32.000Z",
+          "modifiedAt": "2026-12-10T19:46:23.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -91,12 +91,89 @@
       }
     },
     {
-      "id": "urn:vission:news:0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "external_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "title": "AI’s Jevons paradox may be losing steam",
-      "content_text": "AI’s Jevons paradox may be losing steam",
-      "date_published": "2026-12-09T20:04:30.000Z",
+      "id": "urn:vission:news:71a5793fe4088fc5128895e56912b75e12155be846446c8a53a7ed1206ef012c",
+      "url": "https://arxiv.org/abs/2612.14376",
+      "external_url": "https://arxiv.org/abs/2612.14376",
+      "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "content_text": "KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "inference"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.14376",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "inference",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "KV-Cache"
+            }
+          ],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3846235686728394,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e5c3bd4e51752b65c3780bf8c888b8e9ccfdd962198aaccc9b7a385d3daad2be",
+      "url": "https://arxiv.org/abs/2612.15467",
+      "external_url": "https://arxiv.org/abs/2612.15467",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "content_text": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks.",
+      "date_published": "2026-12-09T00:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -105,10 +182,10 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "AI’s Jevons paradox may be losing steam",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-            "tier": 2
+            "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.15467",
+            "tier": 1
           }
         ],
         "editorial": {
@@ -136,8 +213,8 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.880731662808642,
-            "sourceQuality": 0.6666666666666667,
+            "recency": 0.3846235686728394,
+            "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
@@ -152,10 +229,231 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-09T20:04:30.000Z",
+          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e2574f4f985b77ae0d6402e07f4c36997ff0cf6613e2b35d55458b45f9a15693",
+      "url": "https://arxiv.org/abs/2612.15336",
+      "external_url": "https://arxiv.org/abs/2612.15336",
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "content_text": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.15336",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3846235686728394,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:f2a99213ecef7159b68ef1d368b4ec211cec4e3bb52222d6149389a70ffa32af",
+      "url": "https://arxiv.org/abs/2612.13254",
+      "external_url": "https://arxiv.org/abs/2612.13254",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "content_text": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.13254",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "Coding Agents"
+            }
+          ],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3846235686728394,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:c7a986ace0087ef90ae5f048d81f78a6bf8803a1a85ec0a7d19a631083ed96ab",
+      "url": "https://arxiv.org/abs/2612.14234",
+      "external_url": "https://arxiv.org/abs/2612.14234",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "content_text": "Vision-language-action (VLA) policies follow instructions reliably on training scenes.",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.14234",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3846235686728394,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -208,7 +506,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.6019122183641976,
+            "recency": 0.3846235686728394,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -227,7 +525,7 @@
           "originalPublishedAt": "2026-12-09T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -235,34 +533,34 @@
       }
     },
     {
-      "id": "urn:vission:news:42e1ad9df6598ecd4e28dc352f049ec29e7c3c2599c8db38e5e1c1f224f83d7d",
-      "url": "https://arxiv.org/abs/2612.12957",
-      "external_url": "https://arxiv.org/abs/2612.12957",
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-      "content_text": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent.",
-      "date_published": "2026-12-08T00:00:00.000Z",
+      "id": "urn:vission:news:545a388b131acfbb4866a741e719f58fc72075666410a65a5d731acb4489a1cf",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "content_text": "See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "date_published": "2026-12-10T17:02:23.000Z",
       "tags": [
-        "research"
+        "agents"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.12957",
+            "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
+          "topic": "agents",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -275,31 +573,31 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.26857888503086413,
+            "recency": 0.9546197106481481,
             "sourceQuality": 1,
             "novelty": 1,
-            "publisherDiversity": 1,
+            "publisherDiversity": 0.5,
             "uncorroboratedFirstParty": false,
             "penalties": {},
-            "categoryBoost": 0.06
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 1
+            "sourceCount": 4
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-08T00:00:00.000Z",
+          "originalPublishedAt": "2026-12-10T17:02:23.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -356,8 +654,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 1,
-            "urgency": 0.5385593680555555,
-            "recency": 0.8975989467592592,
+            "urgency": 0.40818617824074066,
+            "recency": 0.6803102970679011,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -376,7 +674,7 @@
           "originalPublishedAt": "2026-12-09T21:17:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -384,39 +682,34 @@
       }
     },
     {
-      "id": "urn:vission:news:463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "external_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "content_text": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "date_published": "2026-12-08T19:44:47.000Z",
+      "id": "urn:vission:news:19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "external_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "content_text": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "date_published": "2026-12-10T16:39:55.000Z",
       "tags": [
-        "models"
+        "agents"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-            "publisher": "Ars Technica",
-            "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+            "title": "Instinct brings its AI agent to Google Messages with RCS support",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "models",
-          "eventType": "model_release",
+          "topic": "agents",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "model announcement",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": true
+          "evidence": [],
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -429,18 +722,18 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5428342862654321,
+            "recency": 0.9494190933641975,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
-            "categoryBoost": 0.1
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -450,10 +743,82 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-08T19:44:47.000Z",
+          "originalPublishedAt": "2026-12-10T16:39:55.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:53b868b47d1e959c21582fc9ccfc618876f343cd3f91a48f24efe219b021c28c",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "content_text": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time.",
+      "date_published": "2026-12-10T19:11:01.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9843959452160493,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T19:11:01.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -511,7 +876,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5046899961419753,
+            "recency": 0.2874013464506172,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -530,7 +895,7 @@
           "originalPublishedAt": "2026-12-08T17:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -538,89 +903,12 @@
       }
     },
     {
-      "id": "urn:vission:news:26ece94cbe695666abeb43cdae7c65e9f7556f06abc77b4bd746afb823428938",
-      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
-      "external_url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
-      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
-      "content_text": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet.",
-      "date_published": "2026-12-07T17:00:57.000Z",
-      "tags": [
-        "inference"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
-            "publisher": "Meta",
-            "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "inference",
-          "eventType": "capability_update",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "developer capability",
-              "evidence": "introducing"
-            }
-          ],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.17157657021604933,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0.1
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-07T17:00:57.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-07T18:13:21.565Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:cc946d5da96a6baae780d6ec3540726de968493da3d6409ed31317775de2b133",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-      "content_text": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-      "date_published": "2026-12-07T15:11:00.000Z",
+      "id": "urn:vission:news:413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "external_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "content_text": "The Open Data Behind Nemotron Models",
+      "date_published": "2026-12-10T19:15:09.000Z",
       "tags": [
         "models"
       ],
@@ -629,25 +917,20 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-            "tier": 1
+            "title": "The Open Data Behind Nemotron Models",
+            "publisher": "Hugging Face hosted author",
+            "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+            "tier": 3
           }
         ],
         "editorial": {
           "topic": "models",
-          "eventType": "model_release",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "model announcement",
-              "evidence": "available"
-            }
-          ],
-          "technicalPriority": true
+          "evidence": [],
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -659,19 +942,19 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.75,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0.08767510879629627,
-            "recency": 0.14612518132716046,
-            "sourceQuality": 1,
-            "novelty": 0,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.9853527353395062,
+            "sourceQuality": 0.33333333333333337,
+            "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
+            "uncorroboratedFirstParty": false,
             "penalties": {},
-            "categoryBoost": 0.1
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -681,10 +964,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-07T15:11:00.000Z",
+          "originalPublishedAt": "2026-12-10T19:15:09.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-08T03:39:12.096Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -737,7 +1020,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.26857888503086413,
+            "recency": 0.05129023533950616,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -756,372 +1039,7 @@
           "originalPublishedAt": "2026-12-08T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:062e67b158215a231f76e8a36f922fcab890fc6b35e54acbc128247a4a91475c",
-      "url": "https://arxiv.org/abs/2612.12225",
-      "external_url": "https://arxiv.org/abs/2612.12225",
-      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-      "content_text": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging.",
-      "date_published": "2026-12-08T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.12225",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.26857888503086413,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T09:09:04.934Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:59dbd0bbbeb5ae9877965621f3159f9e9cd99b195e8d08593f817705ba97b75e",
-      "url": "https://arxiv.org/abs/2612.12434",
-      "external_url": "https://arxiv.org/abs/2612.12434",
-      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-      "content_text": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function.",
-      "date_published": "2026-12-08T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.12434",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.26857888503086413,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T09:09:04.934Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:a212671f81bc5283c7b67386b61837ec4a700429a50e1076b252a2246956a5c5",
-      "url": "https://arxiv.org/abs/2612.13358",
-      "external_url": "https://arxiv.org/abs/2612.13358",
-      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "content_text": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "date_published": "2026-12-08T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.13358",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.26857888503086413,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T13:41:59.935Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c5cb875ea43b34f993afde6ef92c781e4b806224cfb11c10503852b26b0e135c",
-      "url": "https://allenai.org/blog/weather-downscaling",
-      "external_url": "https://allenai.org/blog/weather-downscaling",
-      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-      "content_text": "Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain, trained only on weather stations.",
-      "date_published": "2026-12-07T08:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-            "publisher": "Ai2",
-            "url": "https://allenai.org/blog/weather-downscaling",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "model_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "model announcement",
-              "evidence": "Introducing"
-            }
-          ],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0.027813997685185155,
-            "recency": 0.046356662808641924,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0.1
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-07T08:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-07T18:13:21.565Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "external_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "content_text": "Google has launched its own breed of cute little AI helpers.",
-      "date_published": "2026-12-09T14:30:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.8,
-            "technicalSignificance": 0.75,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.75,
-            "urgency": 0.48198066435185183,
-            "recency": 0.8033011072530865,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T14:30:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1179,7 +1097,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9165534220679012,
+            "recency": 0.7449052044753086,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 0.5,
@@ -1198,7 +1116,7 @@
           "originalPublishedAt": "2026-12-09T22:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1206,34 +1124,34 @@
       }
     },
     {
-      "id": "urn:vission:news:3732a53de78f535df0a4fbe576c2f4977b80803cb72c3699431697de8fefe7bb",
-      "url": "https://arxiv.org/abs/2508.19308",
-      "external_url": "https://arxiv.org/abs/2508.19308",
-      "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
-      "content_text": "arXiv:2508.19308v1 Announce Type: cross Abstract: Infant cry detection is a crucial component of baby care system.",
-      "date_published": "2026-12-09T05:00:00.000Z",
+      "id": "urn:vission:news:83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "external_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "content_text": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "date_published": "2026-12-10T09:18:08.000Z",
       "tags": [
-        "research"
+        "compute"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2508.19308",
-            "tier": 1
+            "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+            "publisher": "Hugging Face hosted author",
+            "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+            "tier": 3
           }
         ],
         "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
+          "topic": "infrastructure",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -1246,20 +1164,18 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.671356662808642,
-            "sourceQuality": 1,
+            "recency": 0.8471544328703704,
+            "sourceQuality": 0.33333333333333337,
             "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
-            "penalties": {
-              "paperCrosslist": 0.2
-            },
-            "categoryBoost": 0.06
+            "penalties": {},
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1269,27 +1185,14 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": null,
+          "originalPublishedAt": "2026-12-10T09:18:08.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T09:09:04.934Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
-        "research": {
-          "status": "cross-listed-preprint",
-          "originalPublishedAt": null,
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2508.19308v1 Announce Type: cross Abstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a time-frequency recurrent neural network for adaptive denoising. The overall framework of the method is structured as a multi-scale convolutional recurrent neural network, which is enhanced by efficient spatial attention mechanism and contrast-aware channel attention module, and acquire local and global information from the input feature of log Mel-spectrogram. Multiple public datasets are adopted to create a diverse and representative dataset, and environmental corruption techniques are used to generate the noisy samples encountered in real-world scenarios. Results show that our method exceeds many state-of-the-art methods in accuracy, F1-score, and complexity under various signal-to-noise ratio conditions. The code is at https://github.com/fhfjsd1/ICD_MMSP.",
-          "institution": null,
-          "problem": null,
-          "method": null,
-          "datasets": null,
-          "results": null,
-          "limitations": null
-        },
-        "independently_fact_checked": false,
-        "research_announcement_type": "cross",
-        "date_kind": "category_listing"
+        "research": null,
+        "independently_fact_checked": false
       }
     },
     {
@@ -1338,7 +1241,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.851842773919753,
+            "recency": 0.634554124228395,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1357,7 +1260,7 @@
           "originalPublishedAt": "2026-12-09T17:59:42.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1410,7 +1313,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.851819625771605,
+            "recency": 0.6345309760802469,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1429,7 +1332,7 @@
           "originalPublishedAt": "2026-12-09T17:59:36.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1482,7 +1385,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8380233294753087,
+            "recency": 0.6207346797839506,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1501,7 +1404,7 @@
           "originalPublishedAt": "2026-12-09T17:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1509,12 +1412,156 @@
       }
     },
     {
-      "id": "urn:vission:news:8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "external_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "content_text": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "date_published": "2026-12-09T19:11:23.000Z",
+      "id": "urn:vission:news:0bbebf97f25c5bdcc83835f873b36ba623277344ebdbf4e586ece089e664ef89",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "external_url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "content_text": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "date_published": "2026-12-10T14:00:00.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.2,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.2,
+            "urgency": 0,
+            "recency": 0.9124013464506173,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T14:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:446eb411de6aa7c5f2d99b24b0ac95a5294154c281157ac9f94e0bcbb535d083",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "external_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "content_text": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "date_published": "2026-12-10T17:25:57.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+            "publisher": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.9600749575617284,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T17:25:57.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2f2294c7a403b140e3aa81b8cb513acb844f6222cb67cab385439a0305349f30",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "external_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "content_text": "Panos Panay hints at smart glasses and various form factors.",
+      "date_published": "2026-12-10T19:48:22.000Z",
       "tags": [
         "business"
       ],
@@ -1523,9 +1570,81 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+            "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+            "publisher": "Ars Technica",
+            "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0.5958250671296296,
+            "recency": 0.9930417785493827,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T19:48:22.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7e5563f60e0ebe3ea86d1bfa5235ed596d7ac843ae743cae85d29638addcdbc5",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "external_url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "content_text": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "date_published": "2026-12-10T14:00:00.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
             "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+            "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
             "tier": 2
           }
         ],
@@ -1550,11 +1669,11 @@
           "signals": {
             "developerRelevance": 0.15,
             "technicalSignificance": 1,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
             "substance": 1,
             "urgency": 0,
-            "recency": 0.8684361381172839,
+            "recency": 0.9124013464506173,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1566,14 +1685,590 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 2
+            "sourceCount": 1
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-09T19:11:23.000Z",
+          "originalPublishedAt": "2026-12-10T14:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:5beef147a7815df463331e9ff574e0580ad763415a5c3aeb5afd9fcac7b3d8d2",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "external_url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "content_text": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
+      "date_published": "2026-12-10T17:00:35.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+            "publisher": "NVIDIA",
+            "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9542030439814815,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T17:00:35.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e6f68e2a408f541f804d2f85f718ddba13f45d9d9e0fa2008e1e5bdd61791350",
+      "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+      "external_url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+      "title": "AI Feature Films Test the Limits of Model Consistency",
+      "content_text": "So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself.",
+      "date_published": "2026-12-09T16:33:29.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "AI Feature Films Test the Limits of Model Consistency",
+            "publisher": "IEEE Spectrum",
+            "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.6145965625,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T16:33:29.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "external_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "content_text": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "robotics"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+            "publisher": "Hugging Face editorial",
+            "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "robotics",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.7179569020061729,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:f077a696d1648fe989829e6ca4a6e972de93ad55ecdf4dc530059fb8721d2ee5",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "external_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "content_text": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "date_published": "2026-12-09T21:48:56.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.6876173958333334,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-09T21:48:56.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:618740f7d330b29b971c1746648e0029a5d22c8e91f9db24440ab9d754853dd7",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "external_url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "title": "Is Nvidia Too Big to Fail?",
+      "content_text": "Is Nvidia Too Big to Fail?",
+      "date_published": "2026-12-10T19:58:19.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Is Nvidia Too Big to Fail?",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9953450192901234,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T19:58:19.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "external_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "content_text": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "date_published": "2026-12-10T18:49:39.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Gemini in Chrome can now automatically apply saved AI skills",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9794499575617284,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T18:49:39.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2429e960b374bd4994c9eb3c5d1f0a05afdc7186a282008eebd5019678779f63",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "external_url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "content_text": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "date_published": "2026-12-10T18:38:50.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.976946099537037,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T18:38:50.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b734a0c6d28a13e4969217055b822199f2596ae13ceda2246daa39f06b1121a7",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+      "title": "Nvidia’s Huang makes third Capitol Hill appearance in 2 weeks, this time in secret",
+      "content_text": "Nvidia’s Huang makes third Capitol Hill appearance in 2 weeks, this time in secret",
+      "date_published": "2026-12-10T16:42:26.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Nvidia’s Huang makes third Capitol Hill appearance in 2 weeks, this time in secret",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9500016550925926,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T16:42:26.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1626,7 +2321,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.6019122183641976,
+            "recency": 0.3846235686728394,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1645,7 +2340,228 @@
           "originalPublishedAt": "2026-12-09T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-09T13:41:59.935Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b81c7d7e7fb1535155fce326c809157d00c31e70663eb76ab5f84a773617a95d",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "content_text": "See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+      "date_published": "2026-12-10T20:12:17.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9985780439814815,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T20:12:17.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b96a9d99af8cd62c5e40c110087f7450d870bae83e6bfbb422d7ee7bf8ea2bdb",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+      "title": "OpenAI Codex 0.176.0",
+      "content_text": "OpenAI Codex 0.176.0",
+      "date_published": "2026-12-10T19:55:03.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "0.176.0",
+            "publisher": "OpenAI Codex",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "feature_release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "feature_release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9945888464506173,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T19:55:03.000Z",
+          "modifiedAt": "2026-12-10T19:55:03.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:69803a7e14d1fd8b737904ca4fbe119df763fa3a700d24d079bb42f0cf3b6e79",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "external_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "title": "Towards safer frontier AI development: our first technical best practices",
+      "content_text": "Our first version of technical best practices cover monitoring, transparency on AI R&D acceleration and risk documentation for high-stakes activities.",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Towards safer frontier AI development: our first technical best practices",
+            "publisher": "UK AI Security Institute",
+            "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7179569020061729,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1698,7 +2614,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8692463233024691,
+            "recency": 0.6519576736111111,
             "sourceQuality": 0.33333333333333337,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1717,7 +2633,7 @@
           "originalPublishedAt": "2026-12-09T19:14:53.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1725,33 +2641,38 @@
       }
     },
     {
-      "id": "urn:vission:news:8882e17e5281daf1073eb501d1cc3f1a6730bc670cc70aaf4d23e64ccd6ec7f4",
-      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-      "content_text": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.",
-      "date_published": "2026-12-08T19:17:05.000Z",
+      "id": "urn:vission:news:44f74ecbf70b8d2e19187356b02de9b92ddaadee4b2588735a9fe23d4498b66d",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+      "external_url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+      "title": "LangGraph langgraph-checkpoint-sqlite==3.2.0",
+      "content_text": "LangGraph langgraph-checkpoint-sqlite==3.2.0",
+      "date_published": "2026-12-10T17:30:16.000Z",
       "tags": [
-        "agents"
+        "devtools"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+            "title": "langgraph-checkpoint-sqlite==3.2.0",
+            "publisher": "LangGraph",
+            "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "agents",
-          "eventType": "report",
+          "topic": "devtools",
+          "eventType": "feature_release",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [],
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "feature_release"
+            }
+          ],
           "technicalPriority": false
         },
         "ranking": {
@@ -1764,17 +2685,17 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
             "urgency": 0,
-            "recency": 0.5364222492283951,
+            "recency": 0.9610741859567902,
             "sourceQuality": 1,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
+            "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -1782,14 +2703,14 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 2
+            "sourceCount": 1
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-08T19:17:05.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "originalPublishedAt": "2026-12-10T17:30:16.000Z",
+          "modifiedAt": "2026-12-10T17:30:16.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1797,33 +2718,38 @@
       }
     },
     {
-      "id": "urn:vission:news:94a91d120c02cd9704b8efc7ea3566709b651d9592760fc624860559b488b0c2",
-      "url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
-      "external_url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
-      "title": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
-      "content_text": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
-      "date_published": "2026-12-10T04:38:04.000Z",
+      "id": "urn:vission:news:486359ea70cbadfa43fb75f73b444267fae53d471dfb1342c2f7928830d517d2",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+      "external_url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+      "title": "LangGraph langgraph-checkpoint-postgres==3.3.0",
+      "content_text": "LangGraph langgraph-checkpoint-postgres==3.3.0",
+      "date_published": "2026-12-10T17:27:22.000Z",
       "tags": [
-        "society"
+        "devtools"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
-            "tier": 2
+            "title": "langgraph-checkpoint-postgres==3.3.0",
+            "publisher": "LangGraph",
+            "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+            "tier": 1
           }
         ],
         "editorial": {
-          "topic": "society",
-          "eventType": "report",
+          "topic": "devtools",
+          "eventType": "feature_release",
           "eligible": true,
-          "leadEligible": false,
+          "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [],
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "feature_release"
+            }
+          ],
           "technicalPriority": false
         },
         "ranking": {
@@ -1837,88 +2763,16 @@
           },
           "signals": {
             "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9996128356481482,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-10T04:38:04.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T04:39:40.344Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:55fc62274a1356a0525e3e3a1a252933384ff8741dbcaef62340fb4e801c4a0e",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "content_text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "date_published": "2026-12-09T23:19:04.000Z",
-      "tags": [
-        "society"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-            "publisher": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "society",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
             "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.5,
+            "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9257702430555556,
-            "sourceQuality": 0.6666666666666667,
+            "recency": 0.9604028896604938,
+            "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
+            "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -1930,10 +2784,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-09T23:19:04.000Z",
-          "modifiedAt": "2026-12-09T23:19:04.000Z",
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "originalPublishedAt": "2026-12-10T17:27:22.000Z",
+          "modifiedAt": "2026-12-10T17:27:22.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -1941,12 +2795,12 @@
       }
     },
     {
-      "id": "urn:vission:news:f2e34e5922eabc2cde92296c13ccce35930d6a16d6dc1fde6a53fa143e97d649",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
-      "external_url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
-      "title": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
-      "content_text": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
-      "date_published": "2026-12-09T22:10:58.000Z",
+      "id": "urn:vission:news:fe7494778d33e4592c0fdf858d528ed2ca2a22af390fd9a2064c680024ac0d27",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "external_url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "content_text": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature.",
+      "date_published": "2026-12-10T17:00:00.000Z",
       "tags": [
         "compute"
       ],
@@ -1955,10 +2809,10 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
-            "tier": 2
+            "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+            "publisher": "NVIDIA",
+            "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+            "tier": 1
           }
         ],
         "editorial": {
@@ -1981,12 +2835,156 @@
           },
           "signals": {
             "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.954068013117284,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T17:00:00.000Z",
+          "modifiedAt": "2026-12-09T23:51:07.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:942db8bd41e96f8cd77a30f24530e072c04801fbe29869c5377f6bcbf90fec07",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "external_url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "content_text": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions.",
+      "date_published": "2026-12-10T17:00:00.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+            "publisher": "NVIDIA",
+            "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.954068013117284,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T17:00:00.000Z",
+          "modifiedAt": "2026-12-10T17:01:50.000Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:77dff21f49ba8ae0c3193247b2aa00e63eff4b50269ae9a4c8fe7d722e070c1d",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust",
+      "external_url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust",
+      "title": "News leaders call for empathy and fact-checking as AI and cyber threats hit trust",
+      "content_text": "News leaders call for empathy and fact-checking as AI and cyber threats hit trust",
+      "date_published": "2026-12-10T11:05:55.000Z",
+      "tags": [
+        "society"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "News leaders call for empathy and fact-checking as AI and cyber threats hit trust",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "society",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
             "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9100063541666666,
+            "recency": 0.8721042785493827,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2002,10 +3000,231 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-09T22:10:58.000Z",
+          "originalPublishedAt": "2026-12-10T11:05:55.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:4457066178c461b974ffaa96317e2c4869bd6895fef1f1ef1240ed813837f2bd",
+      "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "external_url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+      "content_text": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+      "date_published": "2026-12-10T10:42:05.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.15,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.8665873032407407,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T10:42:05.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:4c5faf7bc46229e1df8c56af00a53c3b229d9d77f13374deca0a765b32aba3ad",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "external_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "content_text": "It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "date_published": "2026-12-10T08:00:00.000Z",
+      "tags": [
+        "robotics"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "robotics",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "Robots"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.829068013117284,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T08:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b3a4803816d3775dc55356232a150244e6640667203d1237172fc5ebf50febf2",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1",
+      "title": "Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers",
+      "content_text": "Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "inference"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1",
+            "tier": 4
+          }
+        ],
+        "editorial": {
+          "topic": "inference",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7179569020061729,
+            "sourceQuality": 0,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-10T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2058,7 +3277,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8971591319444444,
+            "recency": 0.6798704822530863,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2077,7 +3296,7 @@
           "originalPublishedAt": "2026-12-09T21:15:28.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2130,7 +3349,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8935788850308641,
+            "recency": 0.6762902353395062,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2149,84 +3368,7 @@
           "originalPublishedAt": "2026-12-09T21:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:85987c88dd6fab756d6a9480159e9d6d73aa2b928fc6652afb5be5b2723e07e5",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
-      "external_url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
-      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
-      "content_text": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
-      "date_published": "2026-12-10T00:16:51.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "lawmakers"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9391460146604939,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-10T00:16:51.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2279,7 +3421,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6019122183641976,
+            "recency": 0.3846235686728394,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2298,79 +3440,7 @@
           "originalPublishedAt": "2026-12-09T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-09T13:41:59.935Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:95fd07b4fd9f4402998a70c4a44bb0d138e9b2ae45ec00f6fc815ae2cb48b229",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
-      "external_url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
-      "title": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
-      "content_text": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
-      "date_published": "2026-12-09T17:24:13.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.8436290393518519,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T17:24:13.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2423,7 +3493,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8088759529320988,
+            "recency": 0.5915873032407408,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2442,7 +3512,7 @@
           "originalPublishedAt": "2026-12-09T14:54:05.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2495,7 +3565,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8623481751543209,
+            "recency": 0.645059525462963,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2514,7 +3584,7 @@
           "originalPublishedAt": "2026-12-09T18:45:05.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2572,7 +3642,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8589338233024691,
+            "recency": 0.6416451736111111,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2591,79 +3661,7 @@
           "originalPublishedAt": "2026-12-09T18:30:20.000Z",
           "modifiedAt": "2026-12-09T18:30:20.000Z",
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:93dd2e8fc7ed9ea8ef4de799ed3058dff1f155ae53b17c774ae3d6c96c9ac8c8",
-      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "external_url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "title": "New Data Center Demos an Energy-Saving Mode",
-      "content_text": "New Data Center Demos an Energy-Saving Mode",
-      "date_published": "2026-12-09T14:00:01.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "New Data Center Demos an Energy-Saving Mode",
-            "publisher": "IEEE Spectrum",
-            "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7963605208333333,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T14:00:01.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2716,7 +3714,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8519122183641975,
+            "recency": 0.6346235686728395,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2735,79 +3733,7 @@
           "originalPublishedAt": "2026-12-09T18:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:464207c09d786f709d2dadf2c8ac29bf53df3dd99aa1e507dbee12b1ea84c7ca",
-      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "external_url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "content_text": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame.",
-      "date_published": "2026-12-09T11:45:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.765106662808642,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T11:45:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T13:41:59.935Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -2860,7 +3786,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8241344405864197,
+            "recency": 0.6068457908950617,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2879,79 +3805,7 @@
           "originalPublishedAt": "2026-12-09T16:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:5683b32d4c7afcb943025c785eb85c53c443e590ad57e2f09c0d151811534efe",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "external_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "content_text": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health.",
-      "date_published": "2026-12-08T18:23:01.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-            "publisher": "NVIDIA",
-            "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.5239068171296297,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T18:23:01.000Z",
-          "modifiedAt": "2026-12-08T18:23:10.000Z",
-          "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3009,7 +3863,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.48471314429012347,
+            "recency": 0.2674244945987654,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3028,7 +3882,7 @@
           "originalPublishedAt": "2026-12-08T15:33:42.000Z",
           "modifiedAt": "2026-12-08T19:47:53.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3036,326 +3890,33 @@
       }
     },
     {
-      "id": "urn:vission:news:d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "external_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "title": "How much water and electricity does AI use?",
-      "content_text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-      "date_published": "2026-12-09T09:00:00.000Z",
+      "id": "urn:vission:news:1db277e961ee58c48959dd2d6f040c68c36218fc96a87856774f91f426561a6d",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "external_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "content_text": "Researchers are best equipped to solve the problems that have long stumped their fields.",
+      "date_published": "2026-12-07T22:09:17.000Z",
       "tags": [
-        "agents"
+        "research"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "How much water and electricity does AI use?",
-            "publisher": "OpenAI",
-            "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+            "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+            "publisher": "NVIDIA",
+            "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "agents",
+          "topic": "research",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.7269122183641976,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T09:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0237307d9d5de5ce2b444873c5e337656757d621e912937cd3f87499e97bd6c9",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "external_url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "content_text": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "date_published": "2026-12-09T22:45:59.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.15,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9181120640432099,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T22:45:59.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:dbc7803a362370d6a00cd4c7a7bc38e7b8a3c5cf8729a442cb82a54125f641cd",
-      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "external_url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "title": "Just how shady is Trump’s Nvidia stock?",
-      "content_text": "Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure.",
-      "date_published": "2026-12-09T21:00:00.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Just how shady is Trump’s Nvidia stock?",
-            "publisher": "The Verge",
-            "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.15,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.8935788850308641,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T21:00:00.000Z",
-          "modifiedAt": "2026-12-09T20:54:12.000Z",
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:d597b0ae3437f07ee90746df2c647681f87350167f6e7c392e030ebdb38bfec2",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "title": "How CentralSquare builds and tests software with AI-driven development",
-      "content_text": "Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
-      "date_published": "2026-12-08T19:52:51.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "How CentralSquare builds and tests software with AI-driven development",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.5447015702160494,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T19:52:51.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:d8e657b2dcb0d0d273a373406ee71bd0ed4a87354c7bcb5cc65c90749e39d230",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-      "external_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-      "title": "Transformers Release v5.27.0",
-      "content_text": "Transformers Release v5.27.0",
-      "date_published": "2026-12-07T17:05:26.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Release v5.27.0",
-            "publisher": "Transformers",
-            "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "feature_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "feature_release"
-            }
-          ],
           "technicalPriority": false
         },
         "ranking": {
@@ -3374,7 +3935,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.17261437885802478,
+            "recency": 0.02566137731481477,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3390,10 +3951,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-07T17:05:26.000Z",
-          "modifiedAt": "2026-12-07T17:05:26.000Z",
-          "firstDiscoveredAt": "2026-12-07T18:13:21.565Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "originalPublishedAt": "2026-12-07T22:09:17.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-08T03:39:12.096Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3401,28 +3962,28 @@
       }
     },
     {
-      "id": "urn:vission:news:007e22ecd4c3d2e0ff5715a0ef24846041093927e38769f72a24ad039d6f3a5c",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "external_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "content_text": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "date_published": "2026-12-07T14:00:55.000Z",
+      "id": "urn:vission:news:8dbd635e98f1a35c29d262f9913380e057a02cd653404782ca8ebc60adf7e4d7",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1?rss=1",
+      "title": "Neural implementation of conceptual convergence in face-to-face dialogue",
+      "content_text": "However, this view neglects the referential flexibility and contextual dependency that characterize natural human interaction, where meanings are negotiated on the fly.",
+      "date_published": "2026-12-10T00:00:00.000Z",
       "tags": [
-        "agents"
+        "research"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-            "publisher": "Meta",
-            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-            "tier": 1
+            "title": "Neural implementation of conceptual convergence in face-to-face dialogue",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1?rss=1",
+            "tier": 4
           }
         ],
         "editorial": {
-          "topic": "agents",
+          "topic": "research",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -3440,17 +4001,17 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.25,
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.25,
+            "substance": 0.5,
             "urgency": 0,
-            "recency": 0.12990218750000004,
-            "sourceQuality": 1,
-            "novelty": 0,
+            "recency": 0.7179569020061729,
+            "sourceQuality": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
+            "uncorroboratedFirstParty": false,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -3462,82 +4023,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-07T14:00:55.000Z",
+          "originalPublishedAt": "2026-12-10T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-07T18:13:21.565Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:a4ddf02701cd92298cd312be5e2f73c90a3dac590fb009a4336446ba261f60c2",
-      "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-      "external_url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-      "content_text": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
-      "date_published": "2026-12-09T12:00:00.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7685788850308642,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T12:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-09T13:41:59.935Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3590,7 +4079,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.33802332947530855,
+            "recency": 0.12073467978395058,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3609,156 +4098,7 @@
           "originalPublishedAt": "2026-12-08T05:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T14:55:59.571Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:5fdb781397083e5d6697fbd464bf32f05652decbc9b65d8517216c5ce6a96229",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771891v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771891v1?rss=1",
-      "title": "Decoding neural dynamics of respiratory interoception",
-      "content_text": "Interoception, the sensing and the perception of signals from within the body, is central to homeostasis, emotion, and mental health.",
-      "date_published": "2026-12-09T00:00:00.000Z",
-      "tags": [
-        "inference"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Decoding neural dynamics of respiratory interoception",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771891v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "inference",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.6019122183641976,
-            "sourceQuality": 0,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-10T02:11:56.012Z",
-          "contentVerifiedAt": "2026-12-10T02:11:56.012Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ef941f27734bd4e9bad559398360d0fd4d19e5b5876c435a3019192495eec426",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "title": "OpenAI Codex 0.175.0",
-      "content_text": "OpenAI Codex 0.175.0",
-      "date_published": "2026-12-09T01:56:07.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "0.175.0",
-            "publisher": "OpenAI Codex",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "feature_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "feature_release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.6287910763888889,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-09T01:56:07.000Z",
-          "modifiedAt": "2026-12-09T01:56:07.000Z",
-          "firstDiscoveredAt": "2026-12-09T01:19:30.839Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3816,7 +4156,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.5818427739197531,
+            "recency": 0.36455412422839506,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3835,7 +4175,7 @@
           "originalPublishedAt": "2026-12-08T22:33:18.000Z",
           "modifiedAt": "2026-12-08T22:33:18.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -3888,7 +4228,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.26857888503086413,
+            "recency": 0.05129023533950616,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3907,79 +4247,7 @@
           "originalPublishedAt": "2026-12-08T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:bae26c1bd09141cf3da51b150ad6b5e5d5fcced343ef954fb45a638637ba24ad",
-      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "external_url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "content_text": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts.",
-      "date_published": "2026-12-08T17:00:00.000Z",
-      "tags": [
-        "security"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "security",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.5046899961419753,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-08T17:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4037,7 +4305,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.48732502700617286,
+            "recency": 0.2700363773148148,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4056,7 +4324,7 @@
           "originalPublishedAt": "2026-12-08T15:44:59.000Z",
           "modifiedAt": "2026-12-08T15:44:59.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4114,7 +4382,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.485936138117284,
+            "recency": 0.2686474884259259,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4133,7 +4401,7 @@
           "originalPublishedAt": "2026-12-08T15:38:59.000Z",
           "modifiedAt": "2026-12-08T15:38:59.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4191,7 +4459,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.48592456404320983,
+            "recency": 0.26863591435185186,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4210,7 +4478,7 @@
           "originalPublishedAt": "2026-12-08T15:38:56.000Z",
           "modifiedAt": "2026-12-08T15:38:56.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4268,7 +4536,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4859129899691358,
+            "recency": 0.2686243402777778,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4287,7 +4555,7 @@
           "originalPublishedAt": "2026-12-08T15:38:53.000Z",
           "modifiedAt": "2026-12-08T15:38:53.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4345,7 +4613,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.48590141589506175,
+            "recency": 0.26861276620370367,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4364,7 +4632,7 @@
           "originalPublishedAt": "2026-12-08T15:38:50.000Z",
           "modifiedAt": "2026-12-08T15:38:50.000Z",
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4417,7 +4685,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.43525326774691353,
+            "recency": 0.21796461805555556,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4436,7 +4704,7 @@
           "originalPublishedAt": "2026-12-08T12:00:02.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T14:55:59.571Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4494,7 +4762,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.42319694058641977,
+            "recency": 0.20590829089506169,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4513,7 +4781,7 @@
           "originalPublishedAt": "2026-12-08T11:07:57.000Z",
           "modifiedAt": "2026-12-08T11:07:57.000Z",
           "firstDiscoveredAt": "2026-12-08T03:39:12.096Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
@@ -4566,7 +4834,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.3796899961419753,
+            "recency": 0.1624013464506172,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4585,156 +4853,7 @@
           "originalPublishedAt": "2026-12-08T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-08T22:57:38.323Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:bc74c95d74d2bc90312deae8668f959464ad103ad131f94aa0d4136a1cea6111",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
-      "external_url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
-      "title": "LangGraph langgraph-cli==0.5.0",
-      "content_text": "LangGraph langgraph-cli==0.5.0",
-      "date_published": "2026-12-07T14:57:46.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "langgraph-cli==0.5.0",
-            "publisher": "LangGraph",
-            "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "feature_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "feature_release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.1430619097222222,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-07T14:57:46.000Z",
-          "modifiedAt": "2026-12-07T14:57:46.000Z",
-          "firstDiscoveredAt": "2026-12-07T18:13:21.565Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:47e5c7aaf421757c6612053c41ad2e5c5768a58011f3ea205d1e60d6173f8c45",
-      "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-      "external_url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-      "title": "Brazil Bets on Building Its Own AI Capabilities",
-      "content_text": "Brazil is the leader in Latin America when it comes to AI computing capacity.",
-      "date_published": "2026-12-07T14:00:01.000Z",
-      "tags": [
-        "business"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Brazil Bets on Building Its Own AI Capabilities",
-            "publisher": "IEEE Spectrum",
-            "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "business",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.12969385416666668,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-07T14:00:01.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-07T14:16:18.325Z",
-          "contentVerifiedAt": "2026-12-10T04:39:40.344Z",
+          "contentVerifiedAt": "2026-12-10T20:18:20.321Z",
           "eventDate": null
         },
         "research": null,
