@@ -7,17 +7,314 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-13T07:59:08.925Z",
+    "updated_at": "2026-12-13T20:47:00.583Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:2d41a3d20d700bca00eee0977090452d314a41d0c8d596c4a49b1a839117f123",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7e3f1a702a6070ecc09f59463cdd85c02011e663",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7e3f1a702a6070ecc09f59463cdd85c02011e663",
-      "title": "trunk/7e3f1a702a6070ecc09f59463cdd85c02011e663",
+      "id": "urn:vission:news:147ee710fd9342b7d31e5f34bbe64e2f4d3cb2177c86ce8b8c548d040d7f4c81",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "external_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Claude users’ biggest request is AI safety",
+      "content_text": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date_published": "2026-12-13T19:33:17.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Claude users’ biggest request is AI safety",
+            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+            "publisher": "TechCrunch"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:3a08db5bba24055b4c9cabaac5c9f4aeefab4b63f63d5388f530aeab3a9931b1",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+      "title": "b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+      "content_text": "<ul> <li>CUDA: FA mask scan reads a mask shared by every sequence</li> </ul> <p>flash_attn_mask_to_KV_max stepped through the mask by sequence*nb[3]<br> while the attention kernels read it at (sequence % ne33)*nb[3]. With<br> one mask shared by several Q sequences (mask-&gt;ne[3] == 1,<br> Q-&gt;ne[3] &gt; 1) the scan ",
+      "date_published": "2026-12-13T19:17:19.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:d1508a864f911566911d92fdb3934f46e69d4ee88950a6e7b482f93e2cfe327a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F320f7180c5bcec8e205b8b47c0d33c4154698540",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F320f7180c5bcec8e205b8b47c0d33c4154698540",
+      "title": "trunk/320f7180c5bcec8e205b8b47c0d33c4154698540: [dynamo] Match CPython's argument binding error messages (#208117)",
+      "content_text": "<p>This change was authored with an AI assistant (Claude Code).</p> <p>Co-Authored-By: Claude Opus 5.5 <a href=\"mailto:noreply@anthropic.com\">noreply@anthropic.com</a><br> Pull Request resolved: <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6794714980\" data-permission-text=\"Title i",
+      "date_published": "2026-12-13T16:10:07.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/320f7180c5bcec8e205b8b47c0d33c4154698540: [dynamo] Match CPython's argument binding error messages (#208117)",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F320f7180c5bcec8e205b8b47c0d33c4154698540",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:fe62abe3d5b398971490af3b4516d15dfd1672773a724751e5d4a3edd893e8a3",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70c4ec4fbd068ea142f06fea3892e870f6e2ca5e",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70c4ec4fbd068ea142f06fea3892e870f6e2ca5e",
+      "title": "trunk/70c4ec4fbd068ea142f06fea3892e870f6e2ca5e",
+      "content_text": "<p>[dynamo] Match CPython's errors for bad calls to hasattr, staticmetho…</p>",
+      "date_published": "2026-12-13T16:10:07.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/70c4ec4fbd068ea142f06fea3892e870f6e2ca5e",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70c4ec4fbd068ea142f06fea3892e870f6e2ca5e",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:971d119cee29b8a05899679ca7d6c48d1e4057045b86449681d43ea5945c9a8b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797193446",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797193446",
+      "title": "viable/strict/1797193446: [dynamo] Check every except tuple entry before matching (#208166)",
+      "content_text": "<p><code>except (ValueError, 42):</code> raised no TypeError under Dynamo when a<br> ValueError was raised. check_if_exc_matches validated and matched each<br> tuple entry in the same loop, so it returned on the ValueError match<br> before it reached 42. CPython's _PyEval_CheckExceptTypeValid validates<br> the whole tu",
+      "date_published": "2026-12-13T16:10:07.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "viable/strict/1797193446: [dynamo] Check every except tuple entry before matching (#208166)",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797193446",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:5c4642ceada790708415cc2771f459cc18f915618aaa810f9985530756ea3960",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "external_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "content_text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date_published": "2026-12-13T16:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "There’s more to the AI viking slop that’s circulating the internet",
+            "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+            "publisher": "TechCrunch"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2cc31cfc788505769965b190674e694224b2089110d869e4d665be2cedbb4a46",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "external_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "content_text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date_published": "2026-12-13T15:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "publisher": "TechCrunch"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:a6126056e5388ab95900928e57f581bf0ae21f5bbaadebfe4b46421a0b8f8e76",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "external_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "content_text": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "date_published": "2026-12-13T11:30:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+            "publisher": "WIRED"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:61836c17e6424ef7c5807dff9f6e1840b70f54c00c2417c780823197f3ee71a5",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation",
+      "external_url": "https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation",
+      "title": "Lonely, tired and confiding in AI: youngsters struggle with sleep, isolation",
+      "content_text": "Nearly half of Hong Kong youngsters feel lonely while three in four say they do not get enough sleep, a large-scale survey has found. The survey, released by the Chinese YMCA of Hong Kong on Sunday, found that 49.2 per cent of respondents sometimes or often felt socially isolated. Some said they lacked companionship, f",
+      "date_published": "2026-12-13T11:17:50.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Lonely, tired and confiding in AI: youngsters struggle with sleep, isolation",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7698eefa2620f01267fd7a2924b804f0985a1b4128694bda19f73eaee2b32116",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+      "title": "trunk/70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+      "content_text": "<p>Revert \"[aotautograd] Save the caller's tensor for inputs the backwar…</p>",
+      "date_published": "2026-12-13T08:19:24.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e72338733140e2f1e05d475212265d2217e5a06be2bb59b1f32530a7179a2cfb",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+      "external_url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+      "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+      "content_text": "The Hong Kong government has ordered all bureaus and departments to list their encrypted assets, and started preparing to adopt post-quantum cryptography (PQC) amid growing global warnings over AI-driven cyberthreats. Secretary for Innovation, Technology and Industry Sun Dong said on Sunday that the government would al",
+      "date_published": "2026-12-13T08:08:49.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:beba43b814b9886d0834798a44d290aff040b1c4d471fcda9607835985c410d4",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130",
+      "title": "viable/strict/1797159130",
       "content_text": "<p>Revert \"[inductor] Rewrite GEMMs on a copied strided activation into …</p>",
       "date_published": "2026-12-13T06:16:54.000Z",
       "tags": [
@@ -28,62 +325,8 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "trunk/7e3f1a702a6070ecc09f59463cdd85c02011e663",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7e3f1a702a6070ecc09f59463cdd85c02011e663",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:19df8c4fcb90632bdc803ab84835386349eb35b6419ad570ac670014bcff4921",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2",
-      "title": "trunk/b172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2: [RecordFunction] Don't uncount a thread twice at thread exit (#207237)",
-      "content_text": "<h2>Linked issue or supporting maintainer</h2> <p>Part of <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2629615012\" data-permission-text=\"Title is private\" data-url=\"https://github.com/pytorch/pytorch/issues/139500\" data-hovercard-type=\"issue\" data-hovercard-url=\"/pytorch/pytorch/i",
-      "date_published": "2026-12-13T04:33:46.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/b172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2: [RecordFunction] Don't uncount a thread twice at thread exit (#207237)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4f74e5458af617e290b864f7637d6152078a0a4687349c34ddf7a2ce718a713a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8",
-      "title": "trunk/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
-      "content_text": "<p>This PR is auto-generated nightly by <a href=\"https://github.com/pytorch/pytorch/blob/main/.github/workflows/nightly.yml\">this action</a>.<br> Update the pinned torchtitan hash.<br> Pull Request resolved: <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6973347244\" data-permission-",
-      "date_published": "2026-12-13T04:30:11.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8",
+            "title": "viable/strict/1797159130",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130",
             "publisher": "PyTorch — releases"
           }
         ],
@@ -112,60 +355,6 @@
             "title": "b13235",
             "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
             "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0c0e907e09e0f822037154fbc8599074adcc68eedc9aeb0c56c08e0f99c9c812",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209368",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209368",
-      "title": "ciflow/torchtitan/209368",
-      "content_text": "<p>[FlexGEMM] Document flex_scaled_grouped_mm epilogues; test interleave…</p>",
-      "date_published": "2026-12-13T01:22:19.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/torchtitan/209368",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209368",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1644c54bc0dbcb89d1d940eb215bdb3d2bff5c53dd00e542a7d020a4a59654b9",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-      "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-      "content_text": "<p>[dynamo] Record a traced source for every read served from the side e…</p>",
-      "date_published": "2026-12-13T00:46:45.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -419,33 +608,6 @@
       }
     },
     {
-      "id": "urn:vission:news:a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "content_text": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the i",
-      "date_published": "2026-12-12T12:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "AI fan films have none of their low-budget predecessors’ human charm",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-            "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:e6c7cc9fc2ba7bb1578c5286dbb1ab4d3e649b808ca47e77cebd4af8374b625f",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
       "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
@@ -554,6 +716,33 @@
       }
     },
     {
+      "id": "urn:vission:news:040b855dc74fecc557e1e00e56ff5a83898926e4f1a4c5b36f78fc8a9c417063",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1",
+      "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+      "content_text": "Abstract: Background Human temporal bone (hTB) histology enables clinical-pathological correlation, yet three-dimensional (3D) quantitative analyses are constrained by labor-intensive manual segmentation. CODA/CODAvision is an open-source pipeline combining deep-learning segmentation with serial-image registration to r",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1",
+            "publisher": "bioRxiv neuroscience"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
       "id": "urn:vission:news:c1307e7a2a70d1caa638927003cdf2e26657623a6b5e289897ec7a149ffce718",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1",
       "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1",
@@ -570,6 +759,33 @@
           {
             "title": "Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study",
             "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1",
+            "publisher": "bioRxiv neuroscience"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b96eb215f72f67ab98cfa62e17565897bad31750fed778d9897c413917faf916",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772944v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772944v1?rss=1",
+      "title": "A neural clock underlying an auditory memory",
+      "content_text": "Songbirds acquire their songs through a process reminiscent of speech acquisition in humans; juveniles form a memory of an adult tutor's song and gradually refine their own vocalizations to produce a song imitation. However, the mechanisms underlying the formation of this memory and its recall during vocal practice are",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "A neural clock underlying an auditory memory",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772944v1?rss=1",
             "publisher": "bioRxiv neuroscience"
           }
         ],
@@ -706,384 +922,6 @@
             "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
             "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
             "publisher": "Ars Technica"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "external_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "content_text": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "date_published": "2026-12-11T20:57:05.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:2e704767775667bc5bfcb6d9bd785bae3896cd0ec991ef8693228aa9fea00f85",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "title": "v2.1.346",
-      "content_text": "<h2>What's changed</h2> <ul> <li>Added <code>sandbox.allowNewRepositories</code> for macOS: with it on, sandboxed commands can clone or create git repositories inside your project</li> <li>Added a warning to <code>claude plugin uninstall</code> and <code>/plugin</code> when a plugin's saved options or secrets may not h",
-      "date_published": "2026-12-11T19:54:56.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "v2.1.346",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-            "publisher": "Claude Code — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f810fa430d5859888031acebe6d6c0c4799488ab254ea13cfa69e6ebb1be82f6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
-      "title": "rust-v0.177.2",
-      "content_text": "<p>Release 0.177.2</p>",
-      "date_published": "2026-12-11T19:32:44.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "rust-v0.177.2",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "external_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "content_text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date_published": "2026-12-11T19:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Introducing GPT‑6.3 Astra",
-            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-            "publisher": "OpenAI"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c2dff0e6c705d5552711f49843d2c67fb68243ba3f3c923c993eda8eb4db68bb",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-      "content_text": "<p>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complet",
-      "date_published": "2026-12-11T18:54:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-            "publisher": "AWS — What’s New"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:7cfc5b5c51c0087ec1324527e336140a604c1cfbae5f0e59df2f158eac1e2b06",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "external_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "content_text": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "date_published": "2026-12-11T18:35:40.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-            "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0ccddec4cba8231cf3eacac846bf02542aa3c12d01df58897286eaa5960ee566",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "external_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "content_text": "Health & Bioscience",
-      "date_published": "2026-12-11T17:00:02.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "10 years: From a landmark paper to one million AI eye screenings",
-            "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-            "publisher": "Google Research"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:52c776ddcb75fd0a5b73a3b876027ba3188163e85875e80edb4888ab22ac0da6",
-      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-      "external_url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-      "content_text": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-      "date_published": "2026-12-11T16:50:02.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-            "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-            "publisher": "WIRED"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:707e1fa2e1e8b6301e10ff8d095b9fd16ccd13a5726f1dbcc4dea93f0cff6839",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "content_text": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your",
-      "date_published": "2026-12-11T16:12:47.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-            "publisher": "AWS — Machine Learning"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:b827c50a7456b365e039a8d82ded704d85b8d25d3b4d5d35c2ceca9a6443e2dd",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "external_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "content_text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "date_published": "2026-12-11T16:10:27.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c7e5fbfad4d2aeeec2058b4e2079615b438523b4c3de45a53384658b5c9fa5ca",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "external_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "title": "v0.40.22",
-      "content_text": "<h2>Conversation paging</h2> <p>Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.</p> <p>Pagin",
-      "date_published": "2026-12-11T15:53:01.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "v0.40.22",
-            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-            "publisher": "Ollama — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c15bef7450e2c4bc4043ee24988f027fb5e4162ab0ac505a771ba69a332f5fa6",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-      "external_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-      "title": "Patch release v5.27.1",
-      "content_text": "<h1>Patch release v5.27.1</h1> <p>This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:</p> <ul> <li>Keep the Inkling 2 Loop message gates' down_proj out of quantization (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6796557866\" data-permiss",
-      "date_published": "2026-12-11T15:39:17.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Patch release v5.27.1",
-            "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-            "publisher": "Transformers — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f99708335c4c3e94a6de9159f928f1931cea406cb172aa3b615b448321abf04b",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-      "external_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-      "title": "langchain-mistralai==1.2.1",
-      "content_text": "<p>Changes since langchain-mistralai==1.2.0</p> <p>release(mistralai): 1.2.1 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6947303411\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42402\" data-hovercard-type=\"pull_request\" data-",
-      "date_published": "2026-12-11T15:17:22.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "langchain-mistralai==1.2.1",
-            "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-            "publisher": "LangChain — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0dc7315e27f72312e4a9b6d973cf08c622f41830c38246679b7c004ea416e05e",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "external_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "content_text": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s",
-      "date_published": "2026-12-11T13:10:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-            "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-            "publisher": "MIT Technology Review"
           }
         ],
         "editorial": null,
