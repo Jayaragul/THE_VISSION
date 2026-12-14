@@ -1,0 +1,1839 @@
+{
+  "$schema": "../../schema/digest.schema.json",
+  "edition": {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-14T12:01:46.352Z",
+    "itemCount": 26
+  },
+  "items": [
+    {
+      "id": "2026-12-14-the-answer-is-always-first-and-that-is-where-small-models-ar",
+      "slug": "the-answer-is-always-first-and-that-is-where-small-models-ar",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "f040891740837b45335322c4",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9023674691358025,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "authors": [
+        "Janghoon Lee (Redrob)"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads the request from one that always names the first candidate. Either would score well. We tested this by moving the correct tool through every list position. Four open-weight models, Qwen3-0.6B to Qwen3-4B, were evaluated on the 200 English requests that have a correct tool, once under free decoding and once restricted to the listed answers. However, the models do not fail in this way. With the correct tool last, they name the first-listed tool at most 7.5% of the time. The effect runs the other way: accuracy is lowest when the correct tool comes first, and moving it off the top raises accuracy in 7 of 8 model and decoding combinations, by as much as 23.3 points (95% CI [17.9, 28.6]) for Qwen3-0.6B. At the first position the models both name no tool more often and name correct tools less often, in 6 of them. The released ordering understates tool selection rather than inflating it. Permuting the tools barely changes how often a model declines to answer, but our design cannot say whether abstention is sensitive to position: the no-tool option stayed where the benchmark puts it, and a flat rate is what we would expect either way. Position effects elsewhere have been reported to favor the first option (Sun et al., 2025; Sneh et al., 2025). Here it is the worst one. Whether a model favors the top of the list or is penalized by it cannot be carried over from another model.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17348",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-agentic-intelligence-at-the-edge-lifecycles-orchestration-an",
+      "slug": "agentic-intelligence-at-the-edge-lifecycles-orchestration-an",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "0b2ebc8a543835478410bd5a",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9023674691358025,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+      "authors": [
+        "Suhib Bani Melhem, Muhammed Golec, Abdulmalik Alwarafy, Yaser Khamayseh"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.18928v1 Announce Type: new Abstract: Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities, lifecycle stages, orchestration strategies, edge-specific constraints, resilience mechanisms, and evaluation approaches are analyzed in relation to research questions. Based on this analysis, a lifecycle-driven taxonomy is presented that structures agentic intelligence across seven lifecycle phases: instantiation, deployment, runtime operation, adaptation, migration, resilience and recovery, and retirement. Furthermore, the impact of constraints such as edge-based latency, energy limitations, and intermittent connectivity on agentic decision cycles is highlighted. Finally, the open research gaps in scalable orchestration, constraint-aware autonomy, and reliable governance are summarized by identifying limitations in current evaluation practices. Overall, this provides a reference for future research into understanding agentic intelligence design and operation in edge environments, and highlights research gaps.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "excerpt": "arXiv:2612.18928v1 Announce Type: new Abstract: Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18928",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-a-tau-a-a-benchmark-for-multi-agent-interaction-in-agentic-e",
+      "slug": "a-tau-a-a-benchmark-for-multi-agent-interaction-in-agentic-e",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "8afcb45be8273c310936a486",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9023674691358025,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "A$\\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "authors": [
+        "Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu, Quan Shi, Aaron Courville, Christopher Pal, Siva Reddy, Laurent Charlin, Victor Barres, Emiliano Penaloza"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-14T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.19026v1 Announce Type: new Abstract: Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$\\tau$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "A$\\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19026",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-decision-span-a-schedule-independent-measure-of-decision-tim",
+      "slug": "decision-span-a-schedule-independent-measure-of-decision-tim",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "2eaa2f0e9bf785a0cfa235f2",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9023674691358025,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {
+            "paperCrosslist": 0.2
+          },
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": null,
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Decision Span: A Schedule-Independent Measure of Decision Time for LLM Agent Systems",
+      "authors": [
+        "Swarna Kamal Paul"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "cross",
+      "research": {
+        "status": "cross-listed-preprint",
+        "originalPublishedAt": null,
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.17436v1 Announce Type: cross Abstract: Comparing LLM agent systems (a serial tool loop, a parallel ensemble, an orchestrator, or a decentralized swarm) needs a resource axis. Wall-clock time folds in scheduling and hardware, while total tokens, call counts, and dollar cost measure work, not time, scoring 100 calls in parallel like 100 in series. We formalize Decision Span (DS): the output-token-weighted longest path through an agent system's generation DAG, up to the action that commits to the environment. As a span it credits parallelism (branches count as max, not a sum) and charges serial depth; measured in decode steps it is schedule-independent, and it reads only the text flowing between calls, so it fits any architecture. DS separates a decision's span T (its time axis) from compute work W, with P=W/T a parallelism index; we ground it in sequential-decision theory (SPRT/DDM). On MATH-500 with a fixed model, DS draws a distinction cost metrics cannot: parallel breadth (selfconsistency) reaches the same accuracy as serial depth at 4.4x lower T without more work, and a genuine multi-agent orchestrator beats self-consistency under a DS budget on fan-out tasks, while a single agent is preferable only at unbounded budget. The work-optimal shape and the time-optimal shape differ, and only a span metric distinguishes them.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.807,
+      "sources": [
+        {
+          "title": "Decision Span: A Schedule-Independent Measure of Decision Time for LLM Agent Systems",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17436",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-deep-learning-based-detection-of-prompt-injection-attacks-in",
+      "slug": "deep-learning-based-detection-of-prompt-injection-attacks-in",
+      "beat": "security",
+      "editorial": {
+        "topic": "security",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "Prompt Injection"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "e38102f8af3c4566fe427620",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9023674691358025,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {
+            "paperCrosslist": 0.2
+          },
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": null,
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Deep Learning-Based Detection of Prompt Injection Attacks in Turkish Inputs",
+      "authors": [
+        "Sule Yilmaz, Ahmet Faruk Bilgin, Berkay Ozcam, Muhammed Ali Aydin"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "cross",
+      "research": {
+        "status": "cross-listed-preprint",
+        "originalPublishedAt": null,
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.17434v1 Announce Type: cross Abstract: Large Language Models (LLMs) are increasingly deployed across critical domains such as software development, education, healthcare, finance, and cybersecurity. However, their rapid adoption has introduced novel security risks, particularly prompt injection attacks, in which adversarial inputs are used to manipulate system instructions and bypass safety mechanisms. While existing detection studies have predominantly focused on English-language datasets, Turkish-language cybersecurity resources remain scarce, and direct translation methods often compromise the semantic integrity of technical terminology in morphologically rich languages such as Turkish. To address these gaps, this study proposes a data-driven detection methodology that evaluates seven model configurations. These configurations combine TF-IDF and BERT-based vectorization strategies with classical classifiers (Logistic Regression, XGBoost, CatBoost) as well as a fine-tuned Transformer model for detecting prompt injection attacks in Turkish natural language inputs. A hybrid Turkish dataset consisting of 3,096 samples, comprising 1,570 malicious and 1,526 benign prompts, was constructed by combining open-source datasets, platform-based web scraping from Reddit and Discord, and synthetic generation methods. To mitigate semantic degradation during translation, a novel technical term masking algorithm was developed, which identifies cybersecurity-specific terms and preserves them through controlled substitution prior to multilingual translation. The fine-tuned BERTurk (dbmdz/bert-base-turkish-cased) model achieved a mean accuracy of 95.57% and a mean F1-score of 95.59% under 5-fold cross-validation, consistent with the 95.37% F1-score obtained on the held-out test set.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.807,
+      "sources": [
+        {
+          "title": "Deep Learning-Based Detection of Prompt Injection Attacks in Turkish Inputs",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17434",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-forensic-analysis-reveals-chip-origins-of-open-weight-ai-mod",
+      "slug": "forensic-analysis-reveals-chip-origins-of-open-weight-ai-mod",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "model_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "model announcement",
+            "evidence": "Open-Weight"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "275c095c9d741d5e3f9b0ec8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0.21642279629629632,
+          "recency": 0.3607046604938272,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-12T14:00:01.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T18:59:30.329Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "excerpt": "chip firms must consider whether their buyers might allow remote access to clients in China or Russia.",
+      "publishedAt": "2026-12-12T14:00:01.000Z",
+      "confidence": "single-source",
+      "score": 0.789,
+      "sources": [
+        {
+          "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+          "publisher": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-openai-gpt-6-3-astra-is-generally-available-on-amazon-bedroc",
+      "slug": "openai-gpt-6-3-astra-is-generally-available-on-amazon-bedroc",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "model_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "model announcement",
+            "evidence": "available"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "c2dff0e6c705d5552711f498",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0.05725381481481479,
+          "recency": 0.095423024691358,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T18:54:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "publishedAt": "2026-12-11T18:54:00.000Z",
+      "confidence": "single-source",
+      "score": 0.786,
+      "sources": [
+        {
+          "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "slug": "introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "capability_update",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "developer capability",
+            "evidence": "Introducing"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "707e1fa2e1e8b6301e10ff8d",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0.03486261111111115,
+          "recency": 0.05810435185185192,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T16:12:47.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "confidence": "single-source",
+      "score": 0.778,
+      "sources": [
+        {
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-10-years-from-a-landmark-paper-to-one-million-ai-eye-screeni",
+      "slug": "10-years-from-a-landmark-paper-to-one-million-ai-eye-screeni",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "0ccddec4cba8231cf3eacac8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.06904185185185185,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T17:00:02.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "publishedAt": "2026-12-11T17:00:02.000Z",
+      "confidence": "single-source",
+      "score": 0.74,
+      "sources": [
+        {
+          "title": "10 years: From a landmark paper to one million AI eye screenings",
+          "publisher": "Google Research",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
+      "slug": "doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
+      "beat": "business",
+      "editorial": {
+        "topic": "business",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "833f860e6b5bed5137037dcb",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.75,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0,
+          "recency": 0.9718119135802469,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T10:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.686,
+      "sources": [
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-ai-agents-can-edit-a-simulated-biological-brain-connectome",
+      "slug": "ai-agents-can-edit-a-simulated-biological-brain-connectome",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "0f5ab6f062b5b6ded1868ab9",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.832923024691358,
+          "sourceQuality": 0,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "AI agents can edit a simulated biological brain connectome",
+      "excerpt": "Complete wiring diagrams (connectomes) of biological brains are becoming available, and they can be turned into computer simulations.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.658,
+      "sources": [
+        {
+          "title": "AI agents can edit a simulated biological brain connectome",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1?rss=1",
+          "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-is-your-ai-employee-struggling-try-saying-i-love-you",
+      "slug": "is-your-ai-employee-struggling-try-saying-i-love-you",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "45275b2ddb943cd985a3b24f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9926452469135802,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T11:30:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "confidence": "single-source",
+      "score": 0.64,
+      "sources": [
+        {
+          "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-hong-kong-turns-to-ai-to-speed-up-genetic-testing-for-high-r",
+      "slug": "hong-kong-turns-to-ai-to-speed-up-genetic-testing-for-high-r",
+      "beat": "society",
+      "editorial": {
+        "topic": "society",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "34befe9675c7132f3492dbcd",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9608281172839506,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T09:12:33.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents",
+      "publishedAt": "2026-12-14T09:12:33.000Z",
+      "confidence": "single-source",
+      "score": 0.634,
+      "sources": [
+        {
+          "title": "Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-can-china-and-the-us-make-progress-on-ai-guard-rails-at-the",
+      "slug": "can-china-and-the-us-make-progress-on-ai-guard-rails-at-the",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "regulation"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "8faf08275dbaa21e4822881c",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.930164537037037,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T07:00:05.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+      "excerpt": "In the last of a four-part series, Vincent Chow examines whether AI regulation will feature on the agenda in the wake of global cyberattacks.",
+      "publishedAt": "2026-12-14T07:00:05.000Z",
+      "confidence": "single-source",
+      "score": 0.615,
+      "sources": [
+        {
+          "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-claude-users-biggest-request-is-ai-safety",
+      "slug": "claude-users-biggest-request-is-ai-safety",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "147ee710fd9342b7d31e5f34",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7711830555555556,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-13T19:33:17.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-13T20:46:55.962Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Claude users’ biggest request is AI safety",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "confidence": "single-source",
+      "score": 0.513,
+      "sources": [
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-neural-speech-tracking-across-adulthood-effects-of-backgroun",
+      "slug": "neural-speech-tracking-across-adulthood-effects-of-backgroun",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "215271b7ce0708798785051a",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.832923024691358,
+          "sourceQuality": 0,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-14T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities",
+      "excerpt": "Neural speech tracking (NST) reflects how ongoing neural activity follows specific features of continuous speech.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.508,
+      "sources": [
+        {
+          "title": "Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773544v1?rss=1",
+          "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-researchers-found-that-video-games-like-tetris-can-hinder-ai",
+      "slug": "researchers-found-that-video-games-like-tetris-can-hinder-ai",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "2cc31cfc788505769965b190",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.707923024691358,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-13T15:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-13T20:46:55.962Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "confidence": "confirmed",
+      "score": 0.5,
+      "sources": [
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "tier": 2
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-i-tried-google-s-nano-banana-3-and-ai-s-editing-era-is-offic",
+      "slug": "i-tried-google-s-nano-banana-3-and-ai-s-editing-era-is-offic",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "a6126056e5388ab95900928e",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.659311913580247,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-13T11:30:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-13T20:46:55.962Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "confidence": "single-source",
+      "score": 0.474,
+      "sources": [
+        {
+          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to",
+      "slug": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "lawmakers"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "fc7346e1d133e05a00a138df",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.4162563580246913,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-12T18:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T18:59:30.329Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.429,
+      "sources": [
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-c",
+      "slug": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-c",
+      "beat": "business",
+      "editorial": {
+        "topic": "business",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "b827c50a7456b365e039a8d8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.15,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 1,
+          "urgency": 0,
+          "recency": 0.0575642283950617,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T16:10:27.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "confidence": "single-source",
+      "score": 0.416,
+      "sources": [
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-serve-more-shoppers-at-once-scale-your-retail-ai-assistant-w",
+      "slug": "serve-more-shoppers-at-once-scale-your-retail-ai-assistant-w",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "4f06ba59d7e646f622a46c55",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.1467964814814815,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T22:35:56.000Z",
+        "modifiedAt": "2026-12-11T22:36:00.000Z",
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers.",
+      "publishedAt": "2026-12-11T22:35:56.000Z",
+      "confidence": "single-source",
+      "score": 0.359,
+      "sources": [
+        {
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "publisher": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-it-s-time-for-nvidia-to-grow-up-for-better-or-worse",
+      "slug": "it-s-time-for-nvidia-to-grow-up-for-better-or-worse",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "52c776ddcb75fd0a5b73a3b8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.06672703703703697,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T16:50:02.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "excerpt": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
+      "publishedAt": "2026-12-11T16:50:02.000Z",
+      "confidence": "single-source",
+      "score": 0.355,
+      "sources": [
+        {
+          "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-spacex-is-building-a-64-foot-wall-around-its-data-center-wil",
+      "slug": "spacex-is-building-a-64-foot-wall-around-its-data-center-wil",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "a2eb26cd40fb67a781207ce2",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.12391453703703703,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T20:57:05.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "confidence": "single-source",
+      "score": 0.354,
+      "sources": [
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-introducing-gpt-6-3-astra",
+      "slug": "introducing-gpt-6-3-astra",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "c530ccf1893932c2fbedac9b",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0.05808714814814819,
+          "recency": 0.09681191358024699,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-11T19:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-12T03:47:16.403Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Introducing GPT‑6.3 Astra",
+      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.349,
+      "sources": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-three-dimensional-microanatomical-reconstruction-of-the-huma",
+      "slug": "three-dimensional-microanatomical-reconstruction-of-the-huma",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "040b855dc74fecc557e1e00e",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.1662563580246913,
+          "sourceQuality": 0,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-12T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-13T20:46:55.962Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+      "excerpt": "Abstract: Background Human temporal bone (hTB) histology enables clinical-pathological correlation, yet three-dimensional (3D) quantitative analyses are constrained by labor-intensive manual segmentation.",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.275,
+      "sources": [
+        {
+          "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1",
+          "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-a-neural-clock-underlying-an-auditory-memory",
+      "slug": "a-neural-clock-underlying-an-auditory-memory",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "b96eb215f72f67ab98cfa62e",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.1662563580246913,
+          "sourceQuality": 0,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-12T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-13T20:46:55.962Z",
+        "contentVerifiedAt": "2026-12-14T12:01:30.285Z",
+        "eventDate": null
+      },
+      "title": "A neural clock underlying an auditory memory",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.275,
+      "sources": [
+        {
+          "title": "A neural clock underlying an auditory memory",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772944v1?rss=1",
+          "tier": 4
+        }
+      ]
+    }
+  ]
+}
