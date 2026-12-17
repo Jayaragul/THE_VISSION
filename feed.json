@@ -7,12 +7,169 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-17T04:21:11.188Z",
+    "updated_at": "2026-12-17T10:06:24.340Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:aa62c3a2e125ec1980cf15eb8cdf0b143d4dc6cd5b60d119c97e9fcc32f4df0f",
+      "url": "https://arxiv.org/abs/2612.26261",
+      "external_url": "https://arxiv.org/abs/2612.26261",
+      "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+      "content_text": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+      "date_published": "2026-12-17T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.26261",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.929072762345679,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-17T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-17T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.26261v1 Announce Type: new Abstract: Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:68b386b7e11d65ec91f5dd8d72ad7c36a11fd561349821a9a17f0973ccc7d238",
+      "url": "https://arxiv.org/abs/2612.26190",
+      "external_url": "https://arxiv.org/abs/2612.26190",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "content_text": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.26190",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5262949845679012,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-16T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:e3fb13156f94a4118183c09eafe9552437c89dd5fa42b5f7568782c74bd318dd",
       "url": "https://arxiv.org/abs/2612.25599",
@@ -59,7 +216,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5938071450617284,
+            "recency": 0.5138952932098766,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -78,7 +235,7 @@
           "originalPublishedAt": "2026-12-15T23:06:26.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -131,7 +288,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2728735030864198,
+            "recency": 0.19296165123456788,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -150,7 +307,7 @@
           "originalPublishedAt": "2026-12-15T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -158,11 +315,11 @@
       }
     },
     {
-      "id": "urn:vission:news:99957f3ad2288e58b3ba52f77cbe143b33c3957900d5a360c41c4bd1c0b2abf3",
-      "url": "https://arxiv.org/abs/2612.25078",
-      "external_url": "https://arxiv.org/abs/2612.25078",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "content_text": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured.",
+      "id": "urn:vission:news:c957f6adc2b71fca3090aa350ec680a4756e1e79e00e944daca9dea5d85f5d86",
+      "url": "https://arxiv.org/abs/2612.23913",
+      "external_url": "https://arxiv.org/abs/2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "content_text": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
       "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "research"
@@ -172,9 +329,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+            "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.25078",
+            "url": "https://arxiv.org/abs/2612.23913",
             "tier": 1
           }
         ],
@@ -203,7 +360,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2728735030864198,
+            "recency": 0.19296165123456788,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -221,152 +378,8 @@
         "timestamps": {
           "originalPublishedAt": "2026-12-15T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:37166cc7478bca7871d9b3940e5bfafbf9440256b976f3f84dee30894bc42fda",
-      "url": "https://arxiv.org/abs/2612.24939",
-      "external_url": "https://arxiv.org/abs/2612.24939",
-      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-      "content_text": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes.",
-      "date_published": "2026-12-15T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.24939",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2728735030864198,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-15T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:964fb0eadb7c90854a51b89939b7cf6a97c4d696701e41350166db82d04bd49f",
-      "url": "https://arxiv.org/abs/2612.25075",
-      "external_url": "https://arxiv.org/abs/2612.25075",
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "content_text": "We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly.",
-      "date_published": "2026-12-15T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Theta: A Foundation Model of Neural Networks",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.25075",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2728735030864198,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-15T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -424,7 +437,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.19975236111111117,
+            "recency": 0.11984050925925926,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -443,7 +456,7 @@
           "originalPublishedAt": "2026-12-14T18:44:07.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -502,7 +515,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2728735030864198,
+            "recency": 0.19296165123456788,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 0.5,
@@ -521,7 +534,7 @@
           "originalPublishedAt": "2026-12-15T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -574,7 +587,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.882487700617284,
+            "recency": 0.8025758487654321,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 0.6666666666666666,
@@ -593,79 +606,7 @@
           "originalPublishedAt": "2026-12-16T19:53:32.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:18c4d44b746c5f8c78752765e2e6d63fafeb1df0921ef37c22e5f05a4c900921",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "external_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "content_text": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "date_published": "2026-12-15T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-            "publisher": "Anthropic",
-            "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.6852731944444445,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-15T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -718,7 +659,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.981249274691358,
+            "recency": 0.9013374228395061,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -737,7 +678,7 @@
           "originalPublishedAt": "2026-12-17T03:00:11.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -789,8 +730,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
-            "urgency": 0.5359648425925926,
-            "recency": 0.893274737654321,
+            "urgency": 0.4880177314814815,
+            "recency": 0.8133628858024692,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -809,7 +750,7 @@
           "originalPublishedAt": "2026-12-16T20:40:08.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -862,7 +803,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8944012808641976,
+            "recency": 0.8144894290123457,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -881,7 +822,7 @@
           "originalPublishedAt": "2026-12-16T20:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T23:04:42.458Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -934,7 +875,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.606206836419753,
+            "recency": 0.5262949845679012,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -953,7 +894,7 @@
           "originalPublishedAt": "2026-12-16T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1006,7 +947,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8361412500000001,
+            "recency": 0.7562293981481482,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1025,7 +966,7 @@
           "originalPublishedAt": "2026-12-16T16:33:19.000Z",
           "modifiedAt": "2026-12-16T18:36:51.000Z",
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1078,7 +1019,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5026343055555555,
+            "recency": 0.42272245370370376,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1097,7 +1038,7 @@
           "originalPublishedAt": "2026-12-15T16:32:34.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1150,7 +1091,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8924375462962963,
+            "recency": 0.8125256944444444,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1169,7 +1110,7 @@
           "originalPublishedAt": "2026-12-16T20:36:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1222,7 +1163,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.49584418209876546,
+            "recency": 0.41593233024691356,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1241,7 +1182,79 @@
           "originalPublishedAt": "2026-12-15T16:00:00.000Z",
           "modifiedAt": "2026-12-15T22:56:08.000Z",
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:69620c192843ae7c87a0e6a1b3dcdcefbc24cd64411f28c72edb50188a2081fb",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "external_url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "content_text": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "date_published": "2026-12-17T10:00:00.000Z",
+      "tags": [
+        "society"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "society",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9985172067901235,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-17T10:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1294,7 +1307,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8284290586419754,
+            "recency": 0.7485172067901235,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1313,7 +1326,7 @@
           "originalPublishedAt": "2026-12-16T16:00:00.000Z",
           "modifiedAt": "2026-12-16T02:12:10.000Z",
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1321,28 +1334,28 @@
       }
     },
     {
-      "id": "urn:vission:news:83a9bdcfc8db6c465a136195540dd0d43546c73234eb795c1d950bc1b290894e",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-      "external_url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "content_text": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "date_published": "2026-12-16T05:16:27.000Z",
+      "id": "urn:vission:news:ae3d9de5f0b57572b28fbd1614ae14076c42969bec3a07103e7601b376d4b378",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "external_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "content_text": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "date_published": "2026-12-17T09:40:09.000Z",
       "tags": [
-        "agents"
+        "science"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-            "publisher": "Meta",
-            "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-            "tier": 1
+            "title": "These 10 charts show what changed in AI in 2026",
+            "publisher": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+            "tier": 2
           }
         ],
         "editorial": {
-          "topic": "agents",
+          "topic": "science",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -1360,17 +1373,17 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.4076754907407407,
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0.4076754907407407,
-            "recency": 0.6794591512345679,
-            "sourceQuality": 1,
-            "novelty": 0,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.993922299382716,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
+            "uncorroboratedFirstParty": false,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -1382,10 +1395,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-16T05:16:27.000Z",
+          "originalPublishedAt": "2026-12-17T09:40:09.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1438,7 +1451,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8453272067901234,
+            "recency": 0.7654153549382716,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1457,7 +1470,7 @@
           "originalPublishedAt": "2026-12-16T17:13:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1510,7 +1523,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8423179475308642,
+            "recency": 0.7624060956790123,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1529,7 +1542,223 @@
           "originalPublishedAt": "2026-12-16T17:00:00.000Z",
           "modifiedAt": "2026-12-15T21:44:47.000Z",
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "external_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "content_text": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "date_published": "2026-12-17T00:21:58.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.8647131944444444,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 2
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-17T00:21:58.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:83a9bdcfc8db6c465a136195540dd0d43546c73234eb795c1d950bc1b290894e",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "external_url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "content_text": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "date_published": "2026-12-16T05:16:27.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+            "publisher": "Meta",
+            "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.3597283796296296,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0.3597283796296296,
+            "recency": 0.599547299382716,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-16T05:16:27.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:5be2d4e124fe9de03b2827cf53b8fbf8c06744d9824f6f93f50e69cd5571fc73",
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
+      "external_url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
+      "title": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
+      "content_text": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
+      "date_published": "2026-12-17T07:32:08.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9642888117283951,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-17T07:32:08.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1582,7 +1811,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9555972685185186,
+            "recency": 0.8756854166666667,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1601,7 +1830,7 @@
           "originalPublishedAt": "2026-12-17T01:09:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1609,101 +1838,29 @@
       }
     },
     {
-      "id": "urn:vission:news:7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "external_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "content_text": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "date_published": "2026-12-17T00:21:58.000Z",
+      "id": "urn:vission:news:c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "external_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "content_text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "date_published": "2026-12-17T04:53:24.000Z",
       "tags": [
-        "research"
+        "business"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "title": "How Higgsfield built a fast-growing business around AI video",
             "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "research",
+          "topic": "business",
           "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9446250462962963,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-17T00:21:58.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e973cbe34dd97f57ed24360324f967caefeb18a225115f0639eb0228f1b7adbe",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
-      "external_url": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
-      "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
-      "content_text": "Beijing ‘not ready’ for AI guard rails talks: analysts",
-      "date_published": "2026-12-17T00:27:02.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
           "eligible": true,
           "leadEligible": false,
           "reason": "eligible attributed event",
@@ -1726,7 +1883,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9457978858024692,
+            "recency": 0.9275449845679012,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1742,10 +1899,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-17T00:27:02.000Z",
+          "originalPublishedAt": "2026-12-17T04:53:24.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1803,7 +1960,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9422176388888889,
+            "recency": 0.8623057870370371,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1822,7 +1979,79 @@
           "originalPublishedAt": "2026-12-17T00:11:34.000Z",
           "modifiedAt": "2026-12-17T00:11:34.000Z",
           "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "external_url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "content_text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "PerfectTed is making AI everyone’s advantage",
+            "publisher": "OpenAI",
+            "url": "https://openai.com/business/customer-stories/perfectted",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.8596283179012345,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-17T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1875,7 +2104,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8610640895061729,
+            "recency": 0.781152237654321,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1894,7 +2123,7 @@
           "originalPublishedAt": "2026-12-16T18:20:59.000Z",
           "modifiedAt": "2026-12-16T20:13:54.000Z",
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1902,28 +2131,28 @@
       }
     },
     {
-      "id": "urn:vission:news:6ce50a98bfff59cdc9173e352277d46661344932a1d80e960f8148100f1482bf",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
-      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
-      "title": "US police chase uncovers US$200 million worth of stolen Nvidia chips",
-      "content_text": "Officers in Ontario, California, pulled over the truck on a freeway a week ago, according to police in Fontana.",
-      "date_published": "2026-12-16T19:48:16.000Z",
+      "id": "urn:vission:news:7368f3e3be9959c53cd09acff9e02fbac94d0cd31afad5be299f28112b1840f9",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "external_url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "title": "Introducing AI @ Work",
+      "content_text": "For more than 125 years, we’ve been writing about the ways technology is changing the world.",
+      "date_published": "2026-12-16T10:00:00.000Z",
       "tags": [
-        "compute"
+        "research"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "US police chase uncovers US$200 million worth of stolen Nvidia chips",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
+            "title": "Introducing AI @ Work",
+            "publisher": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "infrastructure",
+          "topic": "research",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -1942,14 +2171,14 @@
           },
           "signals": {
             "developerRelevance": 0.4,
-            "technicalSignificance": 0.75,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.75,
-            "urgency": 0,
-            "recency": 0.8812685648148149,
+            "substance": 0.5,
+            "urgency": 0.39911032407407404,
+            "recency": 0.6651838734567901,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -1963,10 +2192,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-16T19:48:16.000Z",
+          "originalPublishedAt": "2026-12-16T10:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -1974,38 +2203,33 @@
       }
     },
     {
-      "id": "urn:vission:news:4e1a4fa38797159a87caa3caaa70497908385a519d197c8d8a35a1def1775a75",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-      "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-      "content_text": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-      "date_published": "2026-12-16T20:13:58.000Z",
+      "id": "urn:vission:news:09d78653b9ae421fc0d1d564787f6d8a8e1363321b54feac9c499d06403f234e",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1?rss=1",
+      "title": "Calibrating a brain foundation model to individual viewers",
+      "content_text": "Brain foundation models predict stimulus-evoked neural responses across individuals, but their capacity for personalization remains poorly understood.",
+      "date_published": "2026-12-16T00:00:00.000Z",
       "tags": [
-        "policy"
+        "models"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-            "tier": 2
+            "title": "Calibrating a brain foundation model to individual viewers",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1?rss=1",
+            "tier": 4
           }
         ],
         "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
+          "topic": "models",
+          "eventType": "report",
           "eligible": true,
-          "leadEligible": false,
+          "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "court"
-            }
-          ],
+          "evidence": [],
           "technicalPriority": false
         },
         "ranking": {
@@ -2018,15 +2242,15 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.75,
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.75,
+            "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8872176388888889,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
+            "recency": 0.5262949845679012,
+            "sourceQuality": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -2040,10 +2264,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-16T20:13:58.000Z",
+          "originalPublishedAt": "2026-12-16T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2096,7 +2320,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.8536991203703703,
+            "recency": 0.7737872685185185,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2115,7 +2339,7 @@
           "originalPublishedAt": "2026-12-16T17:49:10.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2168,7 +2392,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.8515502006172839,
+            "recency": 0.7716383487654321,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2187,7 +2411,7 @@
           "originalPublishedAt": "2026-12-16T17:39:53.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2245,7 +2469,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.45343291666666674,
+            "recency": 0.37352106481481473,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2264,7 +2488,7 @@
           "originalPublishedAt": "2026-12-15T13:00:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T13:38:04.404Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2317,7 +2541,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.17587118827160486,
+            "recency": 0.09595933641975307,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2336,79 +2560,7 @@
           "originalPublishedAt": "2026-12-14T17:00:57.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1be054a2f30f3a305e21dede7993fce38f75fcbeaeb5c3c603d2cd9af8ad2823",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "external_url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "content_text": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "date_published": "2026-12-15T10:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.8,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4117623919753086,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-15T10:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2466,7 +2618,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.15482180555555558,
+            "recency": 0.07490995370370379,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2485,7 +2637,7 @@
           "originalPublishedAt": "2026-12-14T15:30:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2538,7 +2690,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.606206836419753,
+            "recency": 0.5262949845679012,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2557,7 +2709,7 @@
           "originalPublishedAt": "2026-12-16T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T03:16:51.819Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2610,7 +2762,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4107052932098765,
+            "recency": 0.3307934413580247,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2629,84 +2781,7 @@
           "originalPublishedAt": "2026-12-15T09:55:26.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:fbae1bb278ce51c48b0b81267f21438f7cd2ac943af1891ea600c9464877e117",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "external_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "content_text": "State AGs say they don’t need new laws to rein in frontier AI",
-      "date_published": "2026-12-16T20:48:54.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "State AGs say they don’t need new laws to rein in frontier AI",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "lawmakers"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.8953040586419754,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-16T20:48:54.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T23:04:42.458Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2764,7 +2839,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.828436774691358,
+            "recency": 0.7485249228395061,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2783,7 +2858,7 @@
           "originalPublishedAt": "2026-12-16T16:00:02.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2836,7 +2911,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.884825663580247,
+            "recency": 0.804913811728395,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2855,79 +2930,7 @@
           "originalPublishedAt": "2026-12-16T20:03:38.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f253bb86f613ba9ef71042c606d7bf1702accb929cb6aaa94234a8c210b4a93b",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378368/i-dont-drink-iced-milk-tea-alice-mak-debunks-ai-images-her-dining-alone",
-      "external_url": "https://www.scmp.com/news/hong-kong/society/article/3378368/i-dont-drink-iced-milk-tea-alice-mak-debunks-ai-images-her-dining-alone",
-      "title": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
-      "content_text": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
-      "date_published": "2026-12-16T14:56:18.000Z",
-      "tags": [
-        "society"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/hong-kong/society/article/3378368/i-dont-drink-iced-milk-tea-alice-mak-debunks-ai-images-her-dining-alone",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "society",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.813683688271605,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-16T14:56:18.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -2980,7 +2983,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8423179475308642,
+            "recency": 0.7624060956790123,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2999,7 +3002,7 @@
           "originalPublishedAt": "2026-12-16T17:00:00.000Z",
           "modifiedAt": "2026-12-15T20:27:03.000Z",
           "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3052,7 +3055,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7694012808641976,
+            "recency": 0.6894894290123457,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3071,7 +3074,7 @@
           "originalPublishedAt": "2026-12-16T11:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3124,7 +3127,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5230779783950618,
+            "recency": 0.44316612654320986,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3143,7 +3146,7 @@
           "originalPublishedAt": "2026-12-15T18:00:53.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3196,7 +3199,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4842469598765432,
+            "recency": 0.4043351080246914,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3215,7 +3218,7 @@
           "originalPublishedAt": "2026-12-15T15:13:08.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3268,7 +3271,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7659290586419754,
+            "recency": 0.6860172067901235,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3287,7 +3290,7 @@
           "originalPublishedAt": "2026-12-16T11:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3340,7 +3343,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7589846141975309,
+            "recency": 0.6790727623456789,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3359,7 +3362,7 @@
           "originalPublishedAt": "2026-12-16T11:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3417,7 +3420,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.7574414043209876,
+            "recency": 0.6775295524691358,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3436,156 +3439,7 @@
           "originalPublishedAt": "2026-12-16T10:53:20.000Z",
           "modifiedAt": "2026-12-16T10:53:20.000Z",
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c5aed2515ead2fc7092c451c6090e6f043c2401bda821ff636ecf9265ba4827e",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "external_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "title": "3 things we learned from 60 million AI interactions",
-      "content_text": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
-      "date_published": "2026-12-15T14:00:00.000Z",
-      "tags": [
-        "business"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "3 things we learned from 60 million AI interactions",
-            "publisher": "Google",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "business",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4673179475308642,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-15T14:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:a373acac624b945f3de5b31eecc98096805071fd79554992bb2eca1b76f1660d",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-      "external_url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-      "title": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
-      "content_text": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
-      "date_published": "2026-12-16T07:44:31.000Z",
-      "tags": [
-        "inference"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "proto-v0.7.0: vllm-proto 0.7.0",
-            "publisher": "vLLM",
-            "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "inference",
-          "eventType": "feature_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "feature_release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.7137338425925925,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-16T07:44:31.000Z",
-          "modifiedAt": "2026-12-16T07:44:31.000Z",
-          "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3644,10 +3498,10 @@
             "corroboration": 0.3333333333333333,
             "substance": 0,
             "urgency": 0,
-            "recency": 0.9129197993827161,
+            "recency": 0.9527301697530864,
             "sourceQuality": 1,
             "novelty": 0,
-            "publisherDiversity": 0.25,
+            "publisherDiversity": 0.14285714285714285,
             "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
@@ -3656,14 +3510,163 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 4
+            "sourceCount": 7
           }
         },
         "timestamps": {
           "originalPublishedAt": "2026-12-16T16:00:35.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:c5aed2515ead2fc7092c451c6090e6f043c2401bda821ff636ecf9265ba4827e",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "external_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "content_text": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
+      "date_published": "2026-12-15T14:00:00.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "3 things we learned from 60 million AI interactions",
+            "publisher": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3874060956790123,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-15T14:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:a373acac624b945f3de5b31eecc98096805071fd79554992bb2eca1b76f1660d",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "external_url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "title": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
+      "content_text": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
+      "date_published": "2026-12-16T07:44:31.000Z",
+      "tags": [
+        "inference"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "proto-v0.7.0: vllm-proto 0.7.0",
+            "publisher": "vLLM",
+            "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "inference",
+          "eventType": "feature_release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "feature_release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.6338219907407407,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-16T07:44:31.000Z",
+          "modifiedAt": "2026-12-16T07:44:31.000Z",
+          "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3716,7 +3719,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5342932561728395,
+            "recency": 0.4543814043209876,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3735,7 +3738,7 @@
           "originalPublishedAt": "2026-12-15T18:49:20.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3793,7 +3796,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.5820401697530864,
+            "recency": 0.5021283179012346,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3812,7 +3815,7 @@
           "originalPublishedAt": "2026-12-15T22:15:36.000Z",
           "modifiedAt": "2026-12-15T22:15:36.000Z",
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3865,7 +3868,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7776728858024691,
+            "recency": 0.6977610339506173,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3884,7 +3887,7 @@
           "originalPublishedAt": "2026-12-16T12:20:44.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -3942,7 +3945,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.39788121913580243,
+            "recency": 0.31796936728395064,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3961,7 +3964,7 @@
           "originalPublishedAt": "2026-12-15T09:00:02.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -4019,7 +4022,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3896289043209876,
+            "recency": 0.30971705246913583,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4038,79 +4041,7 @@
           "originalPublishedAt": "2026-12-15T08:24:23.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "external_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "content_text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "date_published": "2026-12-14T10:00:00.000Z",
-      "tags": [
-        "business"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-            "publisher": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "business",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.75,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.75,
-            "urgency": 0,
-            "recency": 0.07842905864197525,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-14T10:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-14T12:01:30.285Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -4163,7 +4094,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.3839846141975308,
+            "recency": 0.30407276234567904,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4182,7 +4113,7 @@
           "originalPublishedAt": "2026-12-15T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -4240,7 +4171,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2732091512345679,
+            "recency": 0.193297299382716,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4259,7 +4190,7 @@
           "originalPublishedAt": "2026-12-15T00:01:27.000Z",
           "modifiedAt": "2026-12-15T00:01:27.000Z",
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -4317,7 +4248,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.25185112654320985,
+            "recency": 0.17193927469135806,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4336,7 +4267,7 @@
           "originalPublishedAt": "2026-12-14T22:29:11.000Z",
           "modifiedAt": "2026-12-14T22:29:11.000Z",
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
@@ -4393,8 +4324,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.17580945987654317,
-            "recency": 0.17580945987654317,
+            "urgency": 0.09589760802469138,
+            "recency": 0.09589760802469138,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4413,7 +4344,7 @@
           "originalPublishedAt": "2026-12-14T17:00:41.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-          "contentVerifiedAt": "2026-12-17T04:21:06.955Z",
+          "contentVerifiedAt": "2026-12-17T10:06:18.175Z",
           "eventDate": null
         },
         "research": null,
