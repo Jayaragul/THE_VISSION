@@ -2,10 +2,91 @@
   "$schema": "../../schema/digest.schema.json",
   "edition": {
     "date": "2026-12-17",
-    "generatedAt": "2026-12-17T16:37:55.806Z",
-    "itemCount": 62
+    "generatedAt": "2026-12-17T20:49:00.348Z",
+    "itemCount": 71
   },
   "items": [
+    {
+      "id": "2026-12-17-mistral-thinks-its-new-open-weight-ai-models-are-cheap-enoug",
+      "slug": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enoug",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "model_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "model announcement",
+            "evidence": "Open-Weight"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "ccb8759d8535adf6f134d0e4",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 1,
+          "corroboration": 1,
+          "substance": 0.75,
+          "urgency": 0.5862491944444445,
+          "recency": 0.9770819907407408,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 0.5,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 6
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:42:51.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "excerpt": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "publishedAt": "2026-12-17T18:42:51.000Z",
+      "confidence": "confirmed",
+      "score": 1,
+      "sources": [
+        {
+          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+          "tier": 2
+        },
+        {
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "tier": 2
+        }
+      ],
+      "corroboratedBy": [
+        "BigGo Finance",
+        "TOKENPOST"
+      ]
+    },
     {
       "id": "2026-12-17-geoverdict-image-geolocalization-as-dynamic-evidential-argum",
       "slug": "geoverdict-image-geolocalization-as-dynamic-evidential-argum",
@@ -36,7 +117,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8384421064814815,
+          "recency": 0.7803227314814815,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -55,7 +136,7 @@
         "originalPublishedAt": "2026-12-17T05:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
@@ -78,7 +159,7 @@
       },
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.994,
+      "score": 0.983,
       "sources": [
         {
           "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
@@ -118,7 +199,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6591365509259259,
+          "recency": 0.601017175925926,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -137,7 +218,7 @@
         "originalPublishedAt": "2026-12-16T16:05:24.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
@@ -150,7 +231,7 @@
       "excerpt": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search.",
       "publishedAt": "2026-12-16T16:05:24.000Z",
       "confidence": "single-source",
-      "score": 0.958,
+      "score": 0.947,
       "sources": [
         {
           "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
@@ -190,7 +271,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6287121682098766,
+          "recency": 0.5705927932098765,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -209,7 +290,7 @@
         "originalPublishedAt": "2026-12-16T13:53:58.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Implicit Neural Tokenizers",
@@ -225,7 +306,7 @@
       "excerpt": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
       "publishedAt": "2026-12-16T13:53:58.000Z",
       "confidence": "single-source",
-      "score": 0.952,
+      "score": 0.941,
       "sources": [
         {
           "title": "Implicit Neural Tokenizers",
@@ -265,7 +346,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.43566432870370375,
+          "recency": 0.37754495370370367,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -284,7 +365,7 @@
         "originalPublishedAt": "2026-12-16T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
@@ -305,7 +386,7 @@
       "sourceKind": "paper",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.914,
+      "score": 0.902,
       "sources": [
         {
           "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
@@ -345,7 +426,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.423264637345679,
+          "recency": 0.365145262345679,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -364,7 +445,7 @@
         "originalPublishedAt": "2026-12-15T23:06:26.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
@@ -378,7 +459,7 @@
       "excerpt": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers.",
       "publishedAt": "2026-12-15T23:06:26.000Z",
       "confidence": "single-source",
-      "score": 0.911,
+      "score": 0.9,
       "sources": [
         {
           "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
@@ -389,11 +470,11 @@
       ]
     },
     {
-      "id": "2026-12-17-from-baseline-to-best-model-customizing-and-hosting-models-w",
-      "slug": "from-baseline-to-best-model-customizing-and-hosting-models-w",
-      "beat": "models",
+      "id": "2026-12-17-agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-par",
+      "slug": "agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-par",
+      "beat": "agents",
       "editorial": {
-        "topic": "models",
+        "topic": "agents",
         "eventType": "report",
         "eligible": true,
         "leadEligible": true,
@@ -401,7 +482,7 @@
         "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "77bfa96f58260a9b65a2e42a",
+      "eventId": "368d2d90054fc91898fcbc68",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -412,16 +493,16 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 0.8,
+          "developerRelevance": 1,
           "technicalSignificance": 0.5,
           "communityInterest": 0.6666666666666666,
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9917291435185185,
+          "recency": 0.9681853858024692,
           "sourceQuality": 1,
           "novelty": 1,
-          "publisherDiversity": 0.6666666666666666,
+          "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0
@@ -430,32 +511,26 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 3
+          "sourceCount": 2
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-17T16:02:12.000Z",
+        "originalPublishedAt": "2026-12-17T18:31:34.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI.",
-      "publishedAt": "2026-12-17T16:02:12.000Z",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "excerpt": "Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
       "confidence": "single-source",
-      "score": 0.807,
+      "score": 0.852,
       "sources": [
         {
-          "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+          "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
           "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-          "tier": 1
-        },
-        {
-          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
           "tier": 1
         }
       ]
@@ -490,7 +565,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9912198842592592,
+          "recency": 0.9331005092592592,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -509,85 +584,20 @@
         "originalPublishedAt": "2026-12-17T16:00:00.000Z",
         "modifiedAt": "2026-12-17T00:01:23.000Z",
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
       "excerpt": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration.",
       "publishedAt": "2026-12-17T16:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.79,
+      "score": 0.778,
       "sources": [
         {
           "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
           "publisher": "NVIDIA",
           "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
           "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-who-s-responsible-for-what-an-ai-agent-does-with-your-money",
-      "slug": "who-s-responsible-for-what-an-ai-agent-does-with-your-money",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "40dbfac25aab41f7b3a42e2a",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.956497662037037,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T13:30:00.000Z",
-        "modifiedAt": "2026-12-16T22:15:17.000Z",
-        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "confidence": "single-source",
-      "score": 0.783,
-      "sources": [
-        {
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-          "publisher": "The Verge",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "tier": 2
         }
       ]
     },
@@ -621,7 +631,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9426589274691358,
+          "recency": 0.8845395524691358,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -640,19 +650,85 @@
         "originalPublishedAt": "2026-12-17T12:30:13.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
       "publishedAt": "2026-12-17T12:30:13.000Z",
       "confidence": "single-source",
-      "score": 0.78,
+      "score": 0.769,
       "sources": [
         {
           "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
           "publisher": "South China Morning Post",
           "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
           "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "slug": "ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "1b1bd7951f14b2287b68538e",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9469893981481482,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T17:00:00.000Z",
+        "modifiedAt": "2026-12-16T22:54:13.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "excerpt": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.769,
+      "sources": [
+        {
+          "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+          "publisher": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+          "tier": 1
         }
       ]
     },
@@ -686,7 +762,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.935699050925926,
+          "recency": 0.8775796759259259,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -705,13 +781,13 @@
         "originalPublishedAt": "2026-12-17T12:00:09.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T12:14:49.204Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
       "publishedAt": "2026-12-17T12:00:09.000Z",
       "confidence": "single-source",
-      "score": 0.779,
+      "score": 0.767,
       "sources": [
         {
           "title": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
@@ -751,7 +827,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9929174151234568,
+          "recency": 0.9347980401234568,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 0.5,
@@ -770,14 +846,14 @@
         "originalPublishedAt": "2026-12-17T16:07:20.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Where to split large models across GPU nodes, Part 1: Training",
       "excerpt": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network.",
       "publishedAt": "2026-12-17T16:07:20.000Z",
       "confidence": "single-source",
-      "score": 0.778,
+      "score": 0.766,
       "sources": [
         {
           "title": "Where to split large models across GPU nodes, Part 1: Training",
@@ -823,7 +899,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9912198842592592,
+          "recency": 0.9331005092592592,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -842,88 +918,18 @@
         "originalPublishedAt": "2026-12-17T16:00:00.000Z",
         "modifiedAt": "2026-12-17T16:06:12.000Z",
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
       "publishedAt": "2026-12-17T16:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.777,
+      "score": 0.766,
       "sources": [
         {
           "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
           "publisher": "NVIDIA",
           "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-          "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-re-invent-2026-recap-control-ai-costs-and-govern-agent-fleet",
-      "slug": "re-invent-2026-recap-control-ai-costs-and-govern-agent-fleet",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "capability_update",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "developer capability",
-            "evidence": "launches"
-          }
-        ],
-        "technicalPriority": true
-      },
-      "eventId": "694d603f1aae50d78e5fb9c7",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.029209853395061658,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0.1
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-14T18:44:07.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "publishedAt": "2026-12-14T18:44:07.000Z",
-      "confidence": "single-source",
-      "score": 0.773,
-      "sources": [
-        {
-          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
           "tier": 1
         }
       ]
@@ -960,7 +966,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.10233099537037027,
+          "recency": 0.04421162037037041,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.5,
@@ -979,14 +985,14 @@
         "originalPublishedAt": "2026-12-15T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Anthropic Economic Index data release: December 2026",
       "excerpt": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time.",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.747,
+      "score": 0.736,
       "sources": [
         {
           "title": "Anthropic Economic Index data release: December 2026",
@@ -1032,7 +1038,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.768997662037037,
+          "recency": 0.710878287037037,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1051,19 +1057,91 @@
         "originalPublishedAt": "2026-12-17T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.745,
+      "score": 0.734,
       "sources": [
         {
           "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "publisher": "Hugging Face editorial",
           "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
           "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-from-baseline-to-best-model-customizing-and-hosting-models-w",
+      "slug": "from-baseline-to-best-model-customizing-and-hosting-models-w",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "77bfa96f58260a9b65a2e42a",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.8,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9336097685185185,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 0.5,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T16:02:12.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI.",
+      "publishedAt": "2026-12-17T16:02:12.000Z",
+      "confidence": "single-source",
+      "score": 0.716,
+      "sources": [
+        {
+          "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+          "tier": 1
+        },
+        {
+          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "tier": 1
         }
       ]
     },
@@ -1097,8 +1175,77 @@
           "corroboration": 0.6666666666666666,
           "substance": 1,
           "urgency": 0,
-          "recency": 0.9773309953703704,
+          "recency": 0.9444739660493827,
           "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 0.5,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 4
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T15:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "excerpt": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.71,
+      "sources": [
+        {
+          "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+          "tier": 2
+        }
+      ],
+      "corroboratedBy": [
+        "Unite.AI"
+      ]
+    },
+    {
+      "id": "2026-12-17-mistral-5-nano-and-flash",
+      "slug": "mistral-5-nano-and-flash",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "d2c5683a0005f2549e5fdba8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.973173811728395,
+          "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
@@ -1113,22 +1260,90 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-17T15:00:00.000Z",
+        "originalPublishedAt": "2026-12-17T12:00:06.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
-      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-      "excerpt": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "title": "Mistral 5. Nano and Flash",
+      "publishedAt": "2026-12-17T12:00:06.000Z",
       "confidence": "single-source",
-      "score": 0.716,
+      "score": 0.703,
       "sources": [
         {
-          "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+          "title": "Mistral 5. Nano and Flash",
+          "publisher": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "tier": 1
+        }
+      ],
+      "corroboratedBy": [
+        "KarloBag.eu"
+      ]
+    },
+    {
+      "id": "2026-12-17-california-cops-arrest-cargo-thieves-accused-of-stealing-nvi",
+      "slug": "california-cops-arrest-cargo-thieves-accused-of-stealing-nvi",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "f9519bed6417cde002b28800",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.75,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0,
+          "recency": 0.9450526697530864,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T16:51:38.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "excerpt": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "publishedAt": "2026-12-17T16:51:38.000Z",
+      "confidence": "single-source",
+      "score": 0.693,
+      "sources": [
+        {
+          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
           "tier": 2
         }
       ]
@@ -1163,7 +1378,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7119451929012346,
+          "recency": 0.6538258179012346,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.6666666666666666,
@@ -1182,13 +1397,13 @@
         "originalPublishedAt": "2026-12-16T19:53:32.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
       "publishedAt": "2026-12-16T19:53:32.000Z",
       "confidence": "single-source",
-      "score": 0.701,
+      "score": 0.689,
       "sources": [
         {
           "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
@@ -1231,7 +1446,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.9634459645061728,
+          "recency": 0.9053265895061728,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1250,14 +1465,14 @@
         "originalPublishedAt": "2026-12-17T14:00:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "excerpt": "It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak.",
       "publishedAt": "2026-12-17T14:00:01.000Z",
       "confidence": "single-source",
-      "score": 0.697,
+      "score": 0.685,
       "sources": [
         {
           "title": "Could Hardwired Hardware Pause Frontier AI Development?",
@@ -1268,11 +1483,11 @@
       ]
     },
     {
-      "id": "2026-12-17-uc-berkeley-professor-launches-platform-to-help-academics-pr",
-      "slug": "uc-berkeley-professor-launches-platform-to-help-academics-pr",
-      "beat": "research",
+      "id": "2026-12-17-fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "slug": "fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "beat": "infrastructure",
       "editorial": {
-        "topic": "research",
+        "topic": "infrastructure",
         "eventType": "report",
         "eligible": true,
         "leadEligible": true,
@@ -1280,7 +1495,7 @@
         "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "c493ceb3c8f92aa2d9bc7107",
+      "eventId": "53ac09fdf54f9e72a289a27c",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -1291,15 +1506,147 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 0.8,
-          "technicalSignificance": 0.75,
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
-          "substance": 0.75,
-          "urgency": 0.43363933796296295,
-          "recency": 0.7227322299382716,
-          "sourceQuality": 0.6666666666666667,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.960878287037037,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:00:00.000Z",
+        "modifiedAt": "2026-12-17T17:15:10.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "excerpt": "Domain-specific workflows need decisions that reflect their own categories and criteria.",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.684,
+      "sources": [
+        {
+          "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "publisher": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-into-the-omniverse-how-developers-turn-ideas-into-simulation",
+      "slug": "into-the-omniverse-how-developers-turn-ideas-into-simulation",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "5beef147a7815df463331e9f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9471244290123457,
+          "sourceQuality": 1,
           "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T17:00:35.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
+      "publishedAt": "2026-12-17T17:00:35.000Z",
+      "confidence": "single-source",
+      "score": 0.669,
+      "sources": [
+        {
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "publisher": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-sm",
+      "slug": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-sm",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "a4b671a4dff51c5c75ce5ac2",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9876568364197531,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1313,21 +1660,546 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-16T20:40:08.000Z",
+        "originalPublishedAt": "2026-12-17T19:55:41.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "publishedAt": "2026-12-16T20:40:08.000Z",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "publishedAt": "2026-12-17T19:55:41.000Z",
       "confidence": "single-source",
-      "score": 0.649,
+      "score": 0.639,
       "sources": [
         {
-          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
           "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-howard-lutnick-tells-senators-the-nvidia-scandal-is-everyone",
+      "slug": "howard-lutnick-tells-senators-the-nvidia-scandal-is-everyone",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "2cc0edba25fa895af79aa413",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9832895524691359,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T19:36:49.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "excerpt": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "publishedAt": "2026-12-17T19:36:49.000Z",
+      "confidence": "single-source",
+      "score": 0.638,
+      "sources": [
+        {
+          "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "slug": "lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "ea46a6670cc52a498bb18b1e",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9790187191358025,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T19:18:22.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "publishedAt": "2026-12-17T19:18:22.000Z",
+      "confidence": "single-source",
+      "score": 0.637,
+      "sources": [
+        {
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-people-are-going-viral-turning-gpt-6-3-astra-into-a-surveill",
+      "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveill",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "5b22c120811876226d9e1e6f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9731776697530864,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:53:08.000Z",
+        "modifiedAt": "2026-12-17T20:01:21.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "confidence": "single-source",
+      "score": 0.636,
+      "sources": [
+        {
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ai-insiders-want-to-audit-frontier-labs-using-you-guessed-it",
+      "slug": "ai-insiders-want-to-audit-frontier-labs-using-you-guessed-it",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "fb5dccb09bc4c3fd8a411ded",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9646167129629629,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:16:09.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "excerpt": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "publishedAt": "2026-12-17T18:16:09.000Z",
+      "confidence": "single-source",
+      "score": 0.635,
+      "sources": [
+        {
+          "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-you-can-use-claude-to-dictate-text-in-other-apps-and-website",
+      "slug": "you-can-use-claude-to-dictate-text-in-other-apps-and-website",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "26bf876358f1e7adae816e23",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9637525154320987,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:12:25.000Z",
+        "modifiedAt": "2026-12-17T18:38:15.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "confidence": "single-source",
+      "score": 0.634,
+      "sources": [
+        {
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-claude-will-now-let-you-trigger-tasks-and-write-emails-by-vo",
+      "slug": "claude-will-now-let-you-trigger-tasks-and-write-emails-by-vo",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "0cdb6ac63772f77f75a71661",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9609091512345679,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:00:08.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "confidence": "single-source",
+      "score": 0.634,
+      "sources": [
+        {
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-suno-s-new-spin-feature-lets-users-remix-ai-music-without-wr",
+      "slug": "suno-s-new-spin-feature-lets-users-remix-ai-music-without-wr",
+      "beat": "security",
+      "editorial": {
+        "topic": "security",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "e055e1d5833a77a77b73889a",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9539338425925926,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T17:30:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "excerpt": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "publishedAt": "2026-12-17T17:30:00.000Z",
+      "confidence": "single-source",
+      "score": 0.632,
+      "sources": [
+        {
+          "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "slug": "anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "beat": "science",
+      "editorial": {
+        "topic": "science",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "2c7b0626cba381ef8fce740d",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9469893981481482,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T17:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "excerpt": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.631,
+      "sources": [
+        {
+          "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "tier": 2
         }
       ]
@@ -1362,7 +2234,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9822538348765432,
+          "recency": 0.9241344598765432,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1381,19 +2253,85 @@
         "originalPublishedAt": "2026-12-17T15:21:16.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
       "publishedAt": "2026-12-17T15:21:16.000Z",
       "confidence": "single-source",
-      "score": 0.638,
+      "score": 0.626,
       "sources": [
         {
           "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
           "publisher": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-signal-s-meredith-whittaker-warns-ai-could-end-private-messa",
+      "slug": "signal-s-meredith-whittaker-warns-ai-could-end-private-messa",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "5fecc9d7a6dd8665369bab59",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9192116203703704,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T15:00:00.000Z",
+        "modifiedAt": "2026-12-17T19:13:08.000Z",
+        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.626,
+      "sources": [
+        {
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
           "tier": 2
         }
       ]
@@ -1428,7 +2366,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7238587731481482,
+          "recency": 0.6657393981481481,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1447,19 +2385,384 @@
         "originalPublishedAt": "2026-12-16T20:45:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T23:04:42.458Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "publishedAt": "2026-12-16T20:45:00.000Z",
       "confidence": "single-source",
-      "score": 0.636,
+      "score": 0.625,
       "sources": [
         {
           "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
           "publisher": "WIRED",
           "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
           "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-2-6-0",
+      "slug": "2-6-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "d74c0cfa1117f41e896cf958",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9748559104938271,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T19:00:23.000Z",
+        "modifiedAt": "2026-12-17T19:00:23.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "2.6.0",
+      "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "project": "MCP TypeScript SDK",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T19:00:23.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "2.6.0",
+          "publisher": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-modelcontextprotocol-client-2-6-0",
+      "slug": "modelcontextprotocol-client-2-6-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "139583f87e39203519794754",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9727224228395062,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:51:10.000Z",
+        "modifiedAt": "2026-12-17T18:51:10.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "@modelcontextprotocol/client@2.6.0",
+      "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "project": "MCP TypeScript SDK",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T18:51:10.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "@modelcontextprotocol/client@2.6.0",
+          "publisher": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fclient%402.6.0",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-modelcontextprotocol-codemod-2-6-0",
+      "slug": "modelcontextprotocol-codemod-2-6-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "04986888163395fe162849ea",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9727108487654321,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:51:07.000Z",
+        "modifiedAt": "2026-12-17T18:51:07.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "@modelcontextprotocol/codemod@2.6.0",
+      "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "project": "MCP TypeScript SDK",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T18:51:07.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "@modelcontextprotocol/codemod@2.6.0",
+          "publisher": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.6.0",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-modelcontextprotocol-core-2-6-0",
+      "slug": "modelcontextprotocol-core-2-6-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "e1c78d6d921a1c35ec27a2f9",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9726877006172839,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:51:01.000Z",
+        "modifiedAt": "2026-12-17T18:51:01.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "@modelcontextprotocol/core@2.6.0",
+      "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "project": "MCP TypeScript SDK",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T18:51:01.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "@modelcontextprotocol/core@2.6.0",
+          "publisher": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.6.0",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-modelcontextprotocol-server-legacy-2-6-0",
+      "slug": "modelcontextprotocol-server-legacy-2-6-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "78a414287d327e108bb56c0b",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9726645524691357,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T18:50:55.000Z",
+        "modifiedAt": "2026-12-17T18:50:55.000Z",
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "@modelcontextprotocol/server-legacy@2.6.0",
+      "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "project": "MCP TypeScript SDK",
+      "sourceKind": "release",
+      "publishedAt": "2026-12-17T18:50:55.000Z",
+      "confidence": "single-source",
+      "score": 0.624,
+      "sources": [
+        {
+          "title": "@modelcontextprotocol/server-legacy@2.6.0",
+          "publisher": "MCP TypeScript SDK",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.6.0",
+          "tier": 1
         }
       ]
     },
@@ -1493,7 +2796,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9461002854938272,
+          "recency": 0.8879809104938272,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1512,14 +2815,14 @@
         "originalPublishedAt": "2026-12-17T12:45:05.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
       "excerpt": "Catch up on the SCMP’s reporting on the 2026 G20 summit in Miami and its potential implications.",
       "publishedAt": "2026-12-17T12:45:05.000Z",
       "confidence": "single-source",
-      "score": 0.631,
+      "score": 0.619,
       "sources": [
         {
           "title": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
@@ -1559,7 +2862,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9375933410493827,
+          "recency": 0.8794739660493827,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1578,13 +2881,13 @@
         "originalPublishedAt": "2026-12-17T12:08:20.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T12:14:49.204Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
       "publishedAt": "2026-12-17T12:08:20.000Z",
       "confidence": "single-source",
-      "score": 0.629,
+      "score": 0.618,
       "sources": [
         {
           "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
@@ -1624,7 +2927,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.721895038580247,
+          "recency": 0.663775663580247,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1643,151 +2946,20 @@
         "originalPublishedAt": "2026-12-16T20:36:31.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
       "excerpt": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation.",
       "publishedAt": "2026-12-16T20:36:31.000Z",
       "confidence": "single-source",
-      "score": 0.624,
+      "score": 0.612,
       "sources": [
         {
           "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
           "publisher": "Amazon Web Services",
           "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
           "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-build-your-next-ai-project-using-open-models-on-nvidia-jetso",
-      "slug": "build-your-next-ai-project-using-open-models-on-nvidia-jetso",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "0afcac3005121d92c1d9ef33",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.8,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.657886550925926,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T16:00:00.000Z",
-        "modifiedAt": "2026-12-16T02:12:10.000Z",
-        "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "excerpt": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.623,
-      "sources": [
-        {
-          "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-          "publisher": "NVIDIA",
-          "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-          "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-these-couples-therapists-think-ai-can-help-solve-your-relati",
-      "slug": "these-couples-therapists-think-ai-can-help-solve-your-relati",
-      "beat": "society",
-      "editorial": {
-        "topic": "society",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "69620c192843ae7c87a0e6a1",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.907886550925926,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T10:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.623,
-      "sources": [
-        {
-          "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-          "tier": 2
         }
       ]
     },
@@ -1821,7 +2993,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9032916435185185,
+          "recency": 0.8451722685185186,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1840,14 +3012,14 @@
         "originalPublishedAt": "2026-12-17T09:40:09.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "These 10 charts show what changed in AI in 2026",
       "excerpt": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
       "publishedAt": "2026-12-17T09:40:09.000Z",
       "confidence": "single-source",
-      "score": 0.622,
+      "score": 0.611,
       "sources": [
         {
           "title": "These 10 charts show what changed in AI in 2026",
@@ -1892,7 +3064,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9264629398148148,
+          "recency": 0.8683435648148148,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1911,13 +3083,13 @@
         "originalPublishedAt": "2026-12-17T11:20:15.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T12:14:49.204Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Hong Kong gathers views on ads and AI for broadcasters to ease burdens",
       "publishedAt": "2026-12-17T11:20:15.000Z",
       "confidence": "single-source",
-      "score": 0.614,
+      "score": 0.603,
       "sources": [
         {
           "title": "Hong Kong gathers views on ads and AI for broadcasters to ease burdens",
@@ -1928,11 +3100,11 @@
       ]
     },
     {
-      "id": "2026-12-17-making-agentic-artifact-distribution-more-secure-with-verifi",
-      "slug": "making-agentic-artifact-distribution-more-secure-with-verifi",
-      "beat": "agents",
+      "id": "2026-12-17-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
+      "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
+      "beat": "inference",
       "editorial": {
-        "topic": "agents",
+        "topic": "inference",
         "eventType": "report",
         "eligible": true,
         "leadEligible": true,
@@ -1940,7 +3112,7 @@
         "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "72803fcbe3840937a7cec576",
+      "eventId": "c638315df903e1efcbdc18ac",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -1951,15 +3123,15 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 1,
+          "developerRelevance": 0.4,
           "technicalSignificance": 0.25,
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.6717754398148148,
+          "recency": 0.8219893981481481,
           "sourceQuality": 1,
-          "novelty": 0,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": true,
           "penalties": {},
@@ -1973,155 +3145,23 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-16T17:00:00.000Z",
-        "modifiedAt": "2026-12-15T21:44:47.000Z",
-        "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "originalPublishedAt": "2026-12-17T08:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts.",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "excerpt": "Ai2 research lead Christopher Clark explains how he ported Molmo 3’s pointing and segmentation heads to vLLM and how inference infrastructure shapes model design.",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.614,
+      "score": 0.594,
       "sources": [
         {
-          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-          "publisher": "NVIDIA",
-          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "publisher": "Ai2",
+          "url": "https://allenai.org/blog/molmo3-vllm",
           "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-meta-s-muse-can-now-make-images-and-videos-so-brace-for-holi",
-      "slug": "meta-s-muse-can-now-make-images-and-videos-so-brace-for-holi",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "cde4124590239b2ed0556b1d",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.7850547608024692,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T01:09:22.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "confidence": "single-source",
-      "score": 0.599,
-      "sources": [
-        {
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "slug": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "beat": "business",
-      "editorial": {
-        "topic": "business",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "c15a5e33bf07a7d9bd87fc4d",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8369143287037037,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T04:53:24.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "excerpt": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "confidence": "single-source",
-      "score": 0.597,
-      "sources": [
-        {
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-          "tier": 2
         }
       ]
     },
@@ -2150,12 +3190,12 @@
         },
         "signals": {
           "developerRelevance": 1,
-          "technicalSignificance": 0.3053499861111111,
+          "technicalSignificance": 0.2704783611111111,
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
-          "urgency": 0.3053499861111111,
-          "recency": 0.5089166435185185,
+          "urgency": 0.2704783611111111,
+          "recency": 0.45079726851851853,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2174,13 +3214,13 @@
         "originalPublishedAt": "2026-12-16T05:16:27.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "publishedAt": "2026-12-16T05:16:27.000Z",
       "confidence": "single-source",
-      "score": 0.595,
+      "score": 0.574,
       "sources": [
         {
           "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
@@ -2225,7 +3265,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.7716751311728395,
+          "recency": 0.7135557561728395,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2244,7 +3284,7 @@
         "originalPublishedAt": "2026-12-17T00:11:34.000Z",
         "modifiedAt": "2026-12-17T00:11:34.000Z",
         "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "v2.17.0",
@@ -2253,7 +3293,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T00:11:34.000Z",
       "confidence": "single-source",
-      "score": 0.584,
+      "score": 0.572,
       "sources": [
         {
           "title": "v2.17.0",
@@ -2293,7 +3333,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.768997662037037,
+          "recency": 0.710878287037037,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2312,14 +3352,14 @@
         "originalPublishedAt": "2026-12-17T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "PerfectTed is making AI everyone’s advantage",
       "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.583,
+      "score": 0.571,
       "sources": [
         {
           "title": "PerfectTed is making AI everyone’s advantage",
@@ -2359,7 +3399,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6060076929012346,
+          "recency": 0.5478883179012346,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2378,86 +3418,20 @@
         "originalPublishedAt": "2026-12-16T12:15:53.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "publishedAt": "2026-12-16T12:15:53.000Z",
       "confidence": "single-source",
-      "score": 0.563,
+      "score": 0.551,
       "sources": [
         {
           "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
           "publisher": "Ars Technica",
           "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
           "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions",
-      "slug": "nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "352ed589f222e4a77dd8224b",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.3245532175925926,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T16:00:00.000Z",
-        "modifiedAt": "2026-12-15T22:56:08.000Z",
-        "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "excerpt": "Every step an AI agent takes comes with small judgment calls.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.544,
-      "sources": [
-        {
-          "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-          "publisher": "NVIDIA",
-          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-          "tier": 1
         }
       ]
     },
@@ -2491,7 +3465,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.43566432870370375,
+          "recency": 0.37754495370370367,
           "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2510,14 +3484,14 @@
         "originalPublishedAt": "2026-12-16T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Calibrating a brain foundation model to individual viewers",
       "excerpt": "Brain foundation models predict stimulus-evoked neural responses across individuals, but their capacity for personalization remains poorly understood.",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.529,
+      "score": 0.517,
       "sources": [
         {
           "title": "Calibrating a brain foundation model to individual viewers",
@@ -2557,7 +3531,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.6831566126543209,
+          "recency": 0.625037237654321,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2576,14 +3550,14 @@
         "originalPublishedAt": "2026-12-16T17:49:10.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
       "publishedAt": "2026-12-16T17:49:10.000Z",
       "confidence": "single-source",
-      "score": 0.528,
+      "score": 0.517,
       "sources": [
         {
           "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
@@ -2628,7 +3602,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.28289040895061723,
+          "recency": 0.22477103395061726,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2647,14 +3621,14 @@
         "originalPublishedAt": "2026-12-15T13:00:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-15T13:38:04.404Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
       "excerpt": "Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income.",
       "publishedAt": "2026-12-15T13:00:01.000Z",
       "confidence": "single-source",
-      "score": 0.498,
+      "score": 0.487,
       "sources": [
         {
           "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
@@ -2694,7 +3668,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.31066432870370375,
+          "recency": 0.25254495370370367,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2713,14 +3687,14 @@
         "originalPublishedAt": "2026-12-15T15:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "How scientists really use AI, according to new data",
       "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
       "publishedAt": "2026-12-15T15:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.491,
+      "score": 0.48,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -2765,7 +3739,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.768997662037037,
+          "recency": 0.710878287037037,
           "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2784,19 +3758,85 @@
         "originalPublishedAt": "2026-12-17T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.483,
+      "score": 0.471,
       "sources": [
         {
           "title": "PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells",
           "publisher": "biorxiv.org",
           "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772945v1?rss=1",
           "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-russia-lured-foreigners-to-fight-in-ukraine-using-silicon-va",
+      "slug": "russia-lured-foreigners-to-fight-in-ukraine-using-silicon-va",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "57d64e86778ee493779490b6",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.6385557561728394,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-16T18:47:34.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
+        "eventDate": null
+      },
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "confidence": "single-source",
+      "score": 0.469,
+      "sources": [
+        {
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "tier": 2
         }
       ]
     },
@@ -2830,7 +3870,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.43566432870370375,
+          "recency": 0.37754495370370367,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2849,13 +3889,13 @@
         "originalPublishedAt": "2026-12-16T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.479,
+      "score": 0.467,
       "sources": [
         {
           "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
@@ -2895,7 +3935,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.2401627854938272,
+          "recency": 0.1820434104938271,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2914,13 +3954,13 @@
         "originalPublishedAt": "2026-12-15T09:55:26.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Gemini Decision 2: A frontier decision model",
       "publishedAt": "2026-12-15T09:55:26.000Z",
       "confidence": "single-source",
-      "score": 0.477,
+      "score": 0.466,
       "sources": [
         {
           "title": "Gemini Decision 2: A frontier decision model",
@@ -2965,7 +4005,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6578942669753086,
+          "recency": 0.5997748919753086,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2984,14 +4024,14 @@
         "originalPublishedAt": "2026-12-16T16:00:02.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "excerpt": "As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code .",
       "publishedAt": "2026-12-16T16:00:02.000Z",
       "confidence": "single-source",
-      "score": 0.473,
+      "score": 0.462,
       "sources": [
         {
           "title": "The Solution to AI Slop Code May Be Formal Verification",
@@ -3031,7 +4071,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.7144413348765433,
+          "recency": 0.6563219598765432,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.5,
@@ -3050,13 +4090,13 @@
         "originalPublishedAt": "2026-12-16T20:03:38.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "publishedAt": "2026-12-16T20:03:38.000Z",
       "confidence": "single-source",
-      "score": 0.472,
+      "score": 0.46,
       "sources": [
         {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -3099,7 +4139,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.35253547067901225,
+          "recency": 0.2944160956790124,
           "sourceQuality": 0.33333333333333337,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3118,84 +4158,19 @@
         "originalPublishedAt": "2026-12-15T18:00:53.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "publishedAt": "2026-12-15T18:00:53.000Z",
       "confidence": "single-source",
-      "score": 0.462,
+      "score": 0.451,
       "sources": [
         {
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
           "publisher": "Hugging Face hosted author",
           "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "tier": 3
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-meta-s-big-data-center-push-is-off-to-a-rocky-start",
-      "slug": "meta-s-big-data-center-push-is-off-to-a-rocky-start",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "523904be08cd528df785f9f2",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5988587731481482,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T11:45:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "publishedAt": "2026-12-16T11:45:00.000Z",
-      "confidence": "single-source",
-      "score": 0.461,
-      "sources": [
-        {
-          "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-          "tier": 2
         }
       ]
     },
@@ -3229,7 +4204,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0,
           "urgency": 0,
-          "recency": 0.970398125,
+          "recency": 0.91227875,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.3333333333333333,
@@ -3248,13 +4223,13 @@
         "originalPublishedAt": "2026-12-16T16:00:35.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "confidence": "single-source",
-      "score": 0.461,
+      "score": 0.449,
       "sources": [
         {
           "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -3303,7 +4278,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.3137044521604939,
+          "recency": 0.25558507716049383,
           "sourceQuality": 0.33333333333333337,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3322,150 +4297,19 @@
         "originalPublishedAt": "2026-12-15T15:13:08.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "publishedAt": "2026-12-15T15:13:08.000Z",
       "confidence": "single-source",
-      "score": 0.454,
+      "score": 0.443,
       "sources": [
         {
           "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
           "publisher": "Hugging Face hosted author",
           "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
           "tier": 3
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-argentina-and-the-us-sign-a-technology-prosperity-deal-focus",
-      "slug": "argentina-and-the-us-sign-a-technology-prosperity-deal-focus",
-      "beat": "business",
-      "editorial": {
-        "topic": "business",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "06f0aedf5ce627d8d1f373e8",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.595386550925926,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T11:30:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-      "publishedAt": "2026-12-16T11:30:00.000Z",
-      "confidence": "single-source",
-      "score": 0.448,
-      "sources": [
-        {
-          "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-i-didn-t-betray-anyone-mira-murati-on-building-an-openai-com",
-      "slug": "i-didn-t-betray-anyone-mira-murati-on-building-an-openai-com",
-      "beat": "business",
-      "editorial": {
-        "topic": "business",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "a10aedbb63a56b4ade70368f",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5884421064814815,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T11:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "excerpt": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.447,
-      "sources": [
-        {
-          "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-          "tier": 2
         }
       ]
     },
@@ -3499,7 +4343,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.2967754398148148,
+          "recency": 0.23865606481481483,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3518,14 +4362,14 @@
         "originalPublishedAt": "2026-12-15T14:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "3 things we learned from 60 million AI interactions",
       "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
       "publishedAt": "2026-12-15T14:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.439,
+      "score": 0.427,
       "sources": [
         {
           "title": "3 things we learned from 60 million AI interactions",
@@ -3572,7 +4416,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.5431913348765431,
+          "recency": 0.48507195987654317,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3591,7 +4435,7 @@
         "originalPublishedAt": "2026-12-16T07:44:31.000Z",
         "modifiedAt": "2026-12-16T07:44:31.000Z",
         "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "proto-v0.7.0: vllm-proto 0.7.0",
@@ -3600,79 +4444,13 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-16T07:44:31.000Z",
       "confidence": "single-source",
-      "score": 0.438,
+      "score": 0.426,
       "sources": [
         {
           "title": "proto-v0.7.0: vllm-proto 0.7.0",
           "publisher": "vLLM",
           "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
           "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra",
-      "slug": "wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "aa74797187b444ee2bed8152",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.3637507484567901,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T18:49:20.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "excerpt": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "publishedAt": "2026-12-15T18:49:20.000Z",
-      "confidence": "single-source",
-      "score": 0.414,
-      "sources": [
-        {
-          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-          "publisher": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-          "tier": 2
         }
       ]
     },
@@ -3711,7 +4489,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.41149766203703697,
+          "recency": 0.353378287037037,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3730,7 +4508,7 @@
         "originalPublishedAt": "2026-12-15T22:15:36.000Z",
         "modifiedAt": "2026-12-15T22:15:36.000Z",
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "0.178.0",
@@ -3740,7 +4518,7 @@
       "excerpt": "New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured.",
       "publishedAt": "2026-12-15T22:15:36.000Z",
       "confidence": "single-source",
-      "score": 0.411,
+      "score": 0.4,
       "sources": [
         {
           "title": "0.178.0",
@@ -3780,7 +4558,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6071303780864198,
+          "recency": 0.5490110030864197,
           "sourceQuality": 0.33333333333333337,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3799,13 +4577,13 @@
         "originalPublishedAt": "2026-12-16T12:20:44.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "Hugging Face Memo Series",
       "publishedAt": "2026-12-16T12:20:44.000Z",
       "confidence": "single-source",
-      "score": 0.401,
+      "score": 0.389,
       "sources": [
         {
           "title": "Hugging Face Memo Series",
@@ -3850,7 +4628,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.22733871141975315,
+          "recency": 0.16921933641975306,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3869,89 +4647,18 @@
         "originalPublishedAt": "2026-12-15T09:00:02.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "publishedAt": "2026-12-15T09:00:02.000Z",
       "confidence": "single-source",
-      "score": 0.387,
+      "score": 0.376,
       "sources": [
         {
           "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
           "publisher": "IEEE Spectrum",
           "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-ai-taught-robots-to-think-now-they-need-to-learn-to-move",
-      "slug": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
-      "beat": "robotics",
-      "editorial": {
-        "topic": "robotics",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "robots"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "47e14c38dd52abbe647223c2",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.21908639660493834,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T08:24:23.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough.",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "confidence": "single-source",
-      "score": 0.385,
-      "sources": [
-        {
-          "title": "AI taught robots to think. Now they need to learn to move.",
-          "publisher": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
           "tier": 2
         }
       ]
@@ -3986,7 +4693,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.21344210648148154,
+          "recency": 0.15532273148148146,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4005,13 +4712,13 @@
         "originalPublishedAt": "2026-12-15T08:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "How Meesho lets AI clear low-risk pull requests",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.372,
+      "score": 0.36,
       "sources": [
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -4056,7 +4763,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.10266664351851851,
+          "recency": 0.044547268518518535,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4075,7 +4782,7 @@
         "originalPublishedAt": "2026-12-15T00:01:27.000Z",
         "modifiedAt": "2026-12-15T00:01:27.000Z",
         "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "langchain==1.7.0",
@@ -4084,7 +4791,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-15T00:01:27.000Z",
       "confidence": "single-source",
-      "score": 0.35,
+      "score": 0.338,
       "sources": [
         {
           "title": "langchain==1.7.0",
@@ -4129,7 +4836,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.08130861882716056,
+          "recency": 0.023189243827160477,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4148,7 +4855,7 @@
         "originalPublishedAt": "2026-12-14T22:29:11.000Z",
         "modifiedAt": "2026-12-14T22:29:11.000Z",
         "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
+        "contentVerifiedAt": "2026-12-17T20:48:55.882Z",
         "eventDate": null
       },
       "title": "langgraph-checkpoint==4.4.0",
@@ -4157,83 +4864,12 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-14T22:29:11.000Z",
       "confidence": "single-source",
-      "score": 0.345,
+      "score": 0.334,
       "sources": [
         {
           "title": "langgraph-checkpoint==4.4.0",
           "publisher": "LangGraph",
           "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
-          "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-exploring-ai-assisted-privacy-vulnerability-discovery",
-      "slug": "exploring-ai-assisted-privacy-vulnerability-discovery",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "Privacy"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "fe727507a0ffe3ad7eb3a46e",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0.005266952160493887,
-          "recency": 0.005266952160493887,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-14T17:00:41.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-17T16:37:50.631Z",
-        "eventDate": null
-      },
-      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-      "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against.",
-      "publishedAt": "2026-12-14T17:00:41.000Z",
-      "confidence": "single-source",
-      "score": 0.318,
-      "sources": [
-        {
-          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-          "publisher": "Meta",
-          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
           "tier": 1
         }
       ]
