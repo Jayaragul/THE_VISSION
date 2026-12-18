@@ -7,12 +7,498 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-17T21:43:25.805Z",
+    "updated_at": "2026-12-18T00:38:33.500Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:972eb2ca86f6494ed9d8cc57498318c85e6638cac40981ea82c5bb46fdcd0713",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210096",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210096",
+      "title": "ciflow/trunk/210096: Raise timeouts in fail-fast with_comms regression test",
+      "content_text": "<p>The regression test sets a 30 s per-test join timeout for the child run and a 60 s timeout for the whole child process. A run under GPU load took 52 s, which was close to the 60 s outer limit. A slow rank can also take about 18 s to reach its failing assertion, leaving little margin against the 30 s per-test limit. ",
+      "date_published": "2026-12-18T00:24:12.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/trunk/210096: Raise timeouts in fail-fast with_comms regression test",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210096",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:cfd1104a8f08de47ea25c4f18849a32bf858d849d8484aa01661b8037164d9be",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+      "title": "b13448",
+      "content_text": "<p>model : support built-in MTP for NemoChonk (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7091146217\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35052\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/llama.cpp/",
+      "date_published": "2026-12-18T00:21:20.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13448",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2e9d6e553b7214c4aea55e2249b3135b33116f898e65ded97814d660ff2bbf90",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "title": "ciflow/trunk/203998",
+      "content_text": "<p>update vllm commit hash</p>",
+      "date_published": "2026-12-18T00:20:26.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/trunk/203998",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:80e236882987f21ff7a38ba4f16811ac7d64b91623cdb88902911a58b24041df",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209990",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209990",
+      "title": "ciflow/torchtitan/209990",
+      "content_text": "<p>update torchtitan commit hash</p>",
+      "date_published": "2026-12-18T00:20:23.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/torchtitan/209990",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209990",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2ca2e5dedfdc20dd999f31ffbf589b17f9c48dd1717e5cf28317e5420c0d0e10",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209990",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209990",
+      "title": "ciflow/trunk/209990",
+      "content_text": "<p>update torchtitan commit hash</p>",
+      "date_published": "2026-12-18T00:20:23.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/trunk/209990",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209990",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:43cb5ccad5f2ec3cc50919378807f28d32d2ddd69db86905d021bad0f67e912d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210138",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210138",
+      "title": "ciflow/trunk/210138",
+      "content_text": "<p>update triton commit hash</p>",
+      "date_published": "2026-12-18T00:18:55.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/trunk/210138",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210138",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:0cb8377f4e9063fb56caf226651a6fc67043c68a804a0b639c97ccdc9065c24b",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+      "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+      "content_text": "<p>A GGUF with PLE integers rounded during conversion (e.g. through bf16)<br> passes the row-count check but makes heads read each other's rows.<br> Fail at load time instead of running with degraded quality.</p> <p>Assisted-by: Claude Opus 5.5</p>",
+      "date_published": "2026-12-17T23:58:35.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2ebb6b302b78412bf63f48ecc7b8c8a1eb53ea37940e871be5453fe6cb75dd4e",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+      "external_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+      "title": "langchain-openai==1.8.11",
+      "content_text": "<p>Changes since langchain-openai==1.8.10</p> <p>release(openai): 1.8.11 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7089606914\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42522\" data-hovercard-type=\"pull_request\" data-hove",
+      "date_published": "2026-12-17T23:52:10.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "langchain-openai==1.8.11",
+            "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+            "publisher": "LangChain — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:fceabfe70e34b6329aeb34d044e5f4fa9bfbdc6010d785d423036b2013a345fa",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "external_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "title": "v0.40.24",
+      "content_text": "<h2>MolmoWeb2</h2> <p>Ai2's <a href=\"https://ollama.com/library/molmoweb2\" rel=\"nofollow\">molmoweb2</a> is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.</p> <div class=\"snippet-clipboard-content notranslate po",
+      "date_published": "2026-12-17T23:35:45.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "v0.40.24",
+            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+            "publisher": "Ollama — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:80fcf795a4d49beecca313b491fb10aa87f1f677e6b21040f4bfd064d375c041",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+      "title": "b13446: app: llama serve now uses service mode (#34350)",
+      "content_text": "<ul> <li> <p>app: llama serve now uses service mode</p> </li> <li> <p>nits from 34328</p> </li> <li> <p>nits: shorter msg</p> </li> <li> <p>app: llama serve waits for the unload on Ctrl+C</p> </li> <li> <p>app, server: llama serve holds its model through the log stream</p> </li> </ul> <p>Proposal on top of the service ",
+      "date_published": "2026-12-17T23:34:08.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13446: app: llama serve now uses service mode (#34350)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e329d83fa782d5c299062b265ce2a79bd6f975068d6507c3e109b66ae0bd2db3",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+      "external_url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+      "title": "v2.17.1",
+      "content_text": "<h2><a href=\"https://github.com/google/adk-python/compare/v2.17.0...v2.17.1\">2.17.1</a> (2026-12-17)</h2> <h3>Highlights</h3> <p>This release improves model observability and compatibility by propagating session IDs to LiteLLM proxies and expanding support for unversioned Gemini model names.</p> <ul> <li><strong>Models",
+      "date_published": "2026-12-17T23:22:02.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "v2.17.1",
+            "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+            "publisher": "Google ADK — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:9dd315e7d2693f6e315781879314314f33383fe740cc932a7ae7d6fb86f0463f",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+      "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+      "content_text": "<ul> <li> <p>server: allow shared-prefix prompt across slots</p> </li> <li> <p>ability to \"mark split point\" for shared-prefix prompts</p> </li> <li> <p>server : reuse checkpoints from slots past the shared prefix</p> </li> <li> <p>server : test prompt sharing with multi-turn conversations</p> </li> <li> <p>llama : rea",
+      "date_published": "2026-12-17T23:19:45.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:fdbc306787800d20483975eb01f11ab469877de395aa67e2b135086e7cf13e3b",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "title": "0.179.0",
+      "content_text": "<h2>New Features</h2> <ul> <li>Press <code>Ctrl+X</code> then <code>o</code> to hide both sidebars and focus on the conversation without losing your draft. (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7009865624\" data-permission-text=\"Title is private\" data-url=\"https://github.co",
+      "date_published": "2026-12-17T22:54:28.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.179.0",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "external_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "content_text": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "date_published": "2026-12-17T22:51:03.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+            "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+            "publisher": "Hugging Face — blog"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:35b54e5f8243a43ebd6e7e37ef933cc2ea0d0983a1f1626453c9abd2888b1977",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "external_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "content_text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "date_published": "2026-12-17T22:16:36.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+            "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+            "publisher": "TechCrunch"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:919f4910ee52e574e859d27bbdcb28871660a7f0adacd9adf6a1daf8294239be",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378535/jacky-liang-murder-case-g20-deals-nvidia-probe-7-us-china-relations-reads",
+      "external_url": "https://www.scmp.com/news/china/diplomacy/article/3378535/jacky-liang-murder-case-g20-deals-nvidia-probe-7-us-china-relations-reads",
+      "title": "Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads",
+      "content_text": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. Draft G20 text drops US trade push opposed by China, Brazil, developing nations A draft of the G20 leaders’ decla",
+      "date_published": "2026-12-17T22:01:44.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3378535/jacky-liang-murder-case-g20-deals-nvidia-probe-7-us-china-relations-reads",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:eca54c438946db64a2cffe0761b83ba39f88f98bcec77da5082409aa0283e1dc",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "title": "0.180.0-alpha.3",
+      "content_text": "<p>Release 0.180.0-alpha.3</p>",
+      "date_published": "2026-12-17T21:45:47.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.180.0-alpha.3",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "external_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "content_text": "OpenAI canceled plans to unveil the gadget this year.",
+      "date_published": "2026-12-17T21:45:45.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+            "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+            "publisher": "Ars Technica"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:5a1adaca8e6dc7330f258df685f95e38c1c1ae3e31592dc8e1fcf24dc4d2266a",
       "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
@@ -112,6 +598,33 @@
             "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
             "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
             "publisher": "TechCrunch"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:d69cdbde3651b61c2b5a6a9007ff3d706c8cc4cb5dd40db1884e9ca720945201",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
+      "title": "b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)",
+      "content_text": "<p>Assisted-by: Claude</p>",
+      "date_published": "2026-12-17T20:29:46.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
+            "publisher": "llama.cpp — releases"
           }
         ],
         "editorial": null,
@@ -257,33 +770,6 @@
       }
     },
     {
-      "id": "urn:vission:news:808acf29cd40247392f0453b92490b4c5e350553e152384c2f46ef385c94968c",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-      "title": "b13435",
-      "content_text": "<details open=\"\"> <p>common : add --moe-cache-fit to pick the MoE cache arguments (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6924276043\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34318\" data-hovercard-type=\"pull_request\" data",
-      "date_published": "2026-12-17T19:09:48.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13435",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:d74c0cfa1117f41e896cf95848c53b1dd3288263ce2316bcba8b1182a321463b",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
       "external_url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
@@ -328,33 +814,6 @@
             "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
             "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1a8d3ec6ae55cde725b037ff595bf40e7296278eee7b5af73cce3d48585f7303",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "title": "b13433",
-      "content_text": "<details open=\"\"> <p>models: add Aion Instruct support (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6898150667\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34205\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/l",
-      "date_published": "2026-12-17T18:53:03.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13433",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-            "publisher": "llama.cpp — releases"
           }
         ],
         "editorial": null,
@@ -527,33 +986,6 @@
       }
     },
     {
-      "id": "urn:vission:news:c6e30482fdcec9cfc9d4888097f7d814c542de8ad43061beb257316a5683c44f",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-      "title": "b13432",
-      "content_text": "<details open=\"\"> <p>cuda, ggml : fix compiler warnings (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7049842308\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34896\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/",
-      "date_published": "2026-12-17T18:34:30.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13432",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:368d2d90054fc91898fcbc68e395db55cacef589acd95d544c4c0adf6a6e968e",
       "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
       "external_url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
@@ -652,438 +1084,6 @@
             "title": "You can use Claude to dictate text in other apps and websites now",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
             "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "external_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "content_text": "Claude can also now live translate a conversation with another person",
-      "date_published": "2026-12-17T18:00:08.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Claude will now let you trigger tasks and write emails by voice",
-            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:faadf24298c21ef8eda283f4fb84bae6c32eb133b37aec71afedf2f4becfc9d8",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-      "content_text": "<p>Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI",
-      "date_published": "2026-12-17T18:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-            "publisher": "AWS — What’s New"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:53ac09fdf54f9e72a289a27c03eb6d2f9c8bdc7eb57e84eec89410b7f148d6a6",
-      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "external_url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-      "content_text": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
-      "date_published": "2026-12-17T18:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-            "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-            "publisher": "NVIDIA — Developer"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:eca54c438946db64a2cffe0761b83ba39f88f98bcec77da5082409aa0283e1dc",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "title": "rust-v0.180.0-alpha.3",
-      "content_text": "<p>Release 0.180.0-alpha.3</p>",
-      "date_published": "2026-12-17T17:53:51.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "rust-v0.180.0-alpha.3",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:aa3ea7c82288f40e244339912818b950fc062b702529ca273e6ab92a878b17c6",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "external_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "content_text": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "date_published": "2026-12-17T17:42:57.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-            "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:5beef147a7815df463331e9ff574e0580ad763415a5c3aeb5afd9fcac7b3d8d2",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "external_url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "content_text": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, invest",
-      "date_published": "2026-12-17T17:00:35.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-            "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-            "publisher": "NVIDIA"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1b1bd7951f14b2287b68538e353d621b2540ecabee201701e84033eca83096b6",
-      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-      "external_url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-      "content_text": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
-      "date_published": "2026-12-17T17:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-            "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-            "publisher": "NVIDIA — Developer"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:2c7b0626cba381ef8fce740d47a2b43841607ad5d57626f1a32cd69d8755c131",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "external_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "content_text": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "date_published": "2026-12-17T17:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-            "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-            "publisher": "WIRED"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f9519bed6417cde002b288002a96e3607086849d92941a1bb7f421d6a1310092",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "external_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "content_text": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "date_published": "2026-12-17T16:51:38.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-            "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-            "publisher": "Ars Technica"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:2fdc32967491e2edfc9a8cda149b5ce11529e93acb8bc7b8f55b6d1685e11854",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
-      "title": "b13438",
-      "content_text": "<p>server: realtime text deltas hold back an incomplete UTF-8 character …</p>",
-      "date_published": "2026-12-17T16:16:24.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13438",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:08b3e15d10146f16ed3d4e5dba466afb35db5e387a4b384fb1b61e2c0b4362b7",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
-      "title": "b13437",
-      "content_text": "<p>model: merge qkv_gate and ssm_beta_alpha for qwen35moe as well (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7077487159\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35001\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"",
-      "date_published": "2026-12-17T16:13:37.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13437",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ac09c0cdcee745b296303835b815e0cc2f3e15990a28a5e72ad588b729a644b7",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-      "title": "Where to split large models across GPU nodes, Part 1: Training",
-      "content_text": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the ",
-      "date_published": "2026-12-17T16:07:20.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Where to split large models across GPU nodes, Part 1: Training",
-            "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-            "publisher": "AWS — Machine Learning"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:41b3cfc5604a7ac8223fefee8ea693ff5b5da7ac37d690a61fd44f306593cacc",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "content_text": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill",
-      "date_published": "2026-12-17T16:07:06.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Where to split large models across GPU nodes, Part 2: Inference",
-            "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-            "publisher": "AWS — Machine Learning"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:77bfa96f58260a9b65a2e42ab5e4bf060997b24f89b5fbaafc0379c31d10fa2c",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "content_text": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting fea",
-      "date_published": "2026-12-17T16:02:12.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-            "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-            "publisher": "AWS — Machine Learning"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:cb959f09b36c6194fec1d8924fdf69357ca2d9c5bdc95c25b465f08ed443c22c",
-      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-      "external_url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-      "content_text": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
-      "date_published": "2026-12-17T16:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-            "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-            "publisher": "NVIDIA — Developer"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:85036cfe373b9faf2c7ee2de14a8019a967abf7c3e7371c6c1af4d9b6b90aa93",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-      "external_url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-      "content_text": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
-      "date_published": "2026-12-17T16:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-            "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-            "publisher": "NVIDIA — Developer"
           }
         ],
         "editorial": null,
