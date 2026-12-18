@@ -1,7 +1,263 @@
 {
-  "generatedAt": "2026-12-18T05:56:46.158Z",
+  "generatedAt": "2026-12-18T11:54:33.967Z",
   "lookbackHours": 72,
   "items": [
+    {
+      "id": "2026-12-18-autoggo-llm-driven-auto-discovery-of-guidance-graph-for-life",
+      "slug": "autoggo-llm-driven-auto-discovery-of-guidance-graph-for-life",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "a5b8d9b511350f7eeeddd525",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9040356211419753,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+      "authors": [
+        "Yulun Zhang, Yimin Tang, Erdem B{\\i}y{\\i}k, Sven Koenig, Jiaoyang Li"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.27881v1 Announce Type: new Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \\emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "excerpt": "arXiv:2612.27881v1 Announce Type: new Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals.",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27881",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "arXiv:2612.27881v1 Announce Type: new Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals.",
+      "href": "https://arxiv.org/abs/2612.27881"
+    },
+    {
+      "id": "2026-12-18-fair-alloc-a-trajectory-level-audit-of-fairness-in-feedback",
+      "slug": "fair-alloc-a-trajectory-level-audit-of-fairness-in-feedback",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "5fc0cfc63bc3da17f658ee31",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9040356211419753,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "authors": [
+        "Mingjie Bi, Haiyan Feng, Yuqiao Du, Huacong Tang, Junjie Liao, Yipeng Kang, Fangwei Zhong, Zhou Ziheng"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.28372v1 Announce Type: new Abstract: Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocation games: Stakeholder-Feedback Negotiation examines allocation revision within episodes, while Fairness Learning traces adaptation over game cycles under feedback, sanctions, reflection, and history. It separately measures allocation plans comparing traditional equality and contribution alignment, as well as acceptance, redistribution, and moral-profile fidelity. We find that feedback does not produce a uniform fairness improvement: acceptance is consistently associated with contribution alignment across backbones, but not with equality. Aggregate outcomes are also insufficient, as recipient composition can change by 4-16 points while total transfer remains nearly constant. Finally, neither agent architecture nor moral profiles provide LLM backbone-invariant fairness guarantees; prompted priorities are not always enacted or retained. These results show that fairness in adaptive LLM-based multi-agent systems is a closed-loop behavioral property that must be audited over full decision trajectory.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28372",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2612.28372"
+    },
+    {
+      "id": "2026-12-18-pluribusbench-can-ai-agents-competently-represent-your-inter",
+      "slug": "pluribusbench-can-ai-agents-competently-represent-your-inter",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "ed4b3997fd66d9a8ebd24cbf",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9040356211419753,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "authors": [
+        "Alan Zhu, Joseph E. Gonzalez"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-18T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.29306v1 Announce Type: new Abstract: LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different preferences negotiate in real-time to reach consensus. Evaluating six LMs across 3,600 games, we find that agents are not competent at representing user interests. Agents prompted to maximize reward can be exploited by strategically prompted agents that achieve up to 76% higher reward. Moreover, agents do not truly understand strategic prompts: when all agents are strategically prompted, global reward collapses by up to 84%. Further analysis including more prompts reveals sensitivity to framing and a bias toward early proposals that can be exploited by non-AI programmatic agents. While more recent models appear more robust, older \"weaker\" models still beat them in some settings. Finally, we explore mechanisms and self-play prompt optimization for mitigating these failures. We release all logs, comprising over 700,000 agent actions and 89M generated tokens.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29306",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2612.29306"
+    },
     {
       "id": "2026-12-18-thinking-machines-launches-its-real-time-ai-model-in-limited",
       "slug": "thinking-machines-launches-its-real-time-ai-model-in-limited",
@@ -36,8 +292,8 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
-          "urgency": 0.5632843564814815,
-          "recency": 0.9388072608024691,
+          "urgency": 0.5135903541666667,
+          "recency": 0.8559839236111111,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -56,17 +312,17 @@
         "originalPublishedAt": "2026-12-18T01:32:25.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "publishedAt": "2026-12-18T01:32:25.000Z",
       "confidence": "single-source",
-      "score": 1,
+      "score": 0.988,
       "sources": [
         {
-          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
           "publisher": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
           "tier": 2
@@ -77,8 +333,8 @@
       "href": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     },
     {
-      "id": "2026-12-18-geoverdict-image-geolocalization-as-dynamic-evidential-argum",
-      "slug": "geoverdict-image-geolocalization-as-dynamic-evidential-argum",
+      "id": "2026-12-18-expert-reviewed-benchmark-and-domain-specialized-llm-for-sub",
+      "slug": "expert-reviewed-benchmark-and-domain-specialized-llm-for-sub",
       "beat": "research",
       "editorial": {
         "topic": "research",
@@ -89,7 +345,7 @@
         "evidence": [],
         "technicalPriority": true
       },
-      "eventId": "aa62c3a2e125ec1980cf15eb",
+      "eventId": "444c12f6bb6b1014ee83355f",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -106,92 +362,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.653525625,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
-        "eventDate": null
-      },
-      "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
-      "authors": [
-        "Hongling Pan, Ruoxuan Wang, Hao Tong, Yuhui Lin, Yuhang Zhao, Kaidong Wu, Xiang Jing, Ying Zhang"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-17T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.26261v1 Announce Type: new Abstract: Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.857,
-      "sources": [
-        {
-          "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.26261",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "",
-      "href": "https://arxiv.org/abs/2612.26261"
-    },
-    {
-      "id": "2026-12-18-memory-enables-continual-improvement-of-biomedical-ai-agents",
-      "slug": "memory-enables-continual-improvement-of-biomedical-ai-agents",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "bac7a8d35c8eb59e9eb3f439",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.15214831018518515,
+          "recency": 0.7576042939814815,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -207,47 +378,47 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-15T16:54:03.000Z",
+        "originalPublishedAt": "2026-12-17T18:27:25.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "repository": "https://github.com/sambalshikhar/WelllLogBench",
       "authors": [
-        "Chen Jin",
-        "Kexin Xu",
-        "Hossein A. Rahmani",
-        "Mozhgan Saeidi",
-        "Colleen McGregor",
-        "Chloe Hyun-Jung Lee",
-        "David Fawkner-Corbett",
-        "Chaeeun Lee",
-        "Meng Zhou",
-        "Liqun Zhao",
-        "Jamie Albert Park",
-        "Yishu Malhotra"
+        "Sambal Shikhar",
+        "Lee Ming Xiang",
+        "Zhaksylyk Kabashev",
+        "Jean Lahoud",
+        "Sandesh Bharadwaj",
+        "Sunil Kumar Sahu",
+        "Onkar Pandit",
+        "Martin Takáč",
+        "Rao Muhammad Anwer",
+        "Federico Castanedo",
+        "Hisham Cholakkal"
       ],
       "sourceKind": "paper",
-      "excerpt": "However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience.",
-      "publishedAt": "2026-12-15T16:54:03.000Z",
+      "excerpt": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.",
+      "publishedAt": "2026-12-17T18:27:25.000Z",
       "confidence": "single-source",
-      "score": 0.857,
+      "score": 0.978,
       "sources": [
         {
-          "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
           "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.24873",
+          "url": "https://arxiv.org/abs/2612.29327",
           "tier": 1
         }
       ],
       "desk": "research",
-      "summary": "However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience.",
-      "href": "https://arxiv.org/abs/2612.24873"
+      "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.",
+      "href": "https://arxiv.org/abs/2612.29327"
     },
     {
-      "id": "2026-12-18-websearchactions-harnessing-site-search-endpoints-for-agenti",
-      "slug": "websearchactions-harnessing-site-search-endpoints-for-agenti",
+      "id": "2026-12-18-generative-verification-of-evolving-code-states-for-early-fe",
+      "slug": "generative-verification-of-evolving-code-states-for-early-fe",
       "beat": "research",
       "editorial": {
         "topic": "research",
@@ -258,7 +429,7 @@
         "evidence": [],
         "technicalPriority": true
       },
-      "eventId": "9a2c39817b5c87293c99beae",
+      "eventId": "90ebbe3f552ddd4a8e52c21b",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -275,9 +446,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.4742200694444444,
+          "recency": 0.7494600038580247,
           "sourceQuality": 1,
-          "novelty": 0,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -291,116 +462,44 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-16T16:05:24.000Z",
+        "originalPublishedAt": "2026-12-17T17:52:14.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "repository": "https://github.com/mazihan880/CodeVerifier",
       "authors": [
-        "Michael Dinzinger",
-        "Saber Zerhoudi",
-        "Michael Granitzer"
+        "Zihan Ma",
+        "Taolin Zhang",
+        "Jiahao Wang",
+        "Shudong Liu",
+        "Jiashuai Liu",
+        "Yifei Li",
+        "Zhuoyi Lin",
+        "Minnan Luo"
       ],
       "sourceKind": "paper",
-      "excerpt": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search.",
-      "publishedAt": "2026-12-16T16:05:24.000Z",
+      "excerpt": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches.",
+      "publishedAt": "2026-12-17T17:52:14.000Z",
       "confidence": "single-source",
-      "score": 0.822,
+      "score": 0.977,
       "sources": [
         {
-          "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+          "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
           "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.26861",
+          "url": "https://arxiv.org/abs/2612.29253",
           "tier": 1
         }
       ],
       "desk": "research",
-      "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search.",
-      "href": "https://arxiv.org/abs/2612.26861"
+      "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches.",
+      "href": "https://arxiv.org/abs/2612.29253"
     },
     {
-      "id": "2026-12-18-implicit-neural-tokenizers",
-      "slug": "implicit-neural-tokenizers",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "1c3e1a7104c4a0ddc7623d1a",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.4437956867283951,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T13:53:58.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
-        "eventDate": null
-      },
-      "title": "Implicit Neural Tokenizers",
-      "repository": "https://github.com/bminixhofer/implicit-neural-tokenizers",
-      "authors": [
-        "Benjamin Minixhofer",
-        "Clara Meister",
-        "Omer Goldman",
-        "Anna Korhonen",
-        "Edoardo M. Ponti"
-      ],
-      "sourceKind": "paper",
-      "excerpt": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
-      "publishedAt": "2026-12-16T13:53:58.000Z",
-      "confidence": "single-source",
-      "score": 0.815,
-      "sources": [
-        {
-          "title": "Implicit Neural Tokenizers",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.26601",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
-      "href": "https://arxiv.org/abs/2612.26601"
-    },
-    {
-      "id": "2026-12-18-china-s-coming-ai-powered-smart-rifle-could-cut-sniper-train",
-      "slug": "china-s-coming-ai-powered-smart-rifle-could-cut-sniper-train",
+      "id": "2026-12-18-will-china-s-ai-powered-smart-rifle-cut-sniper-training-from",
+      "slug": "will-china-s-ai-powered-smart-rifle-cut-sniper-training-from",
       "beat": "research",
       "editorial": {
         "topic": "research",
@@ -428,7 +527,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.9731321064814815,
+          "recency": 0.8903087692901235,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -447,17 +546,17 @@
         "originalPublishedAt": "2026-12-18T04:00:42.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
-      "title": "China’s coming AI-powered smart rifle could cut sniper training from a decade to days",
+      "title": "Will China’s AI-powered smart rifle cut sniper training from a decade to days?",
       "excerpt": "But that will change, as a defence contractor’s smart rifle cuts training time to weeks, if not days.",
       "publishedAt": "2026-12-18T04:00:42.000Z",
       "confidence": "single-source",
-      "score": 0.799,
+      "score": 0.782,
       "sources": [
         {
-          "title": "China’s coming AI-powered smart rifle could cut sniper training from a decade to days",
+          "title": "Will China’s AI-powered smart rifle cut sniper training from a decade to days?",
           "publisher": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/military/article/3378558/chinas-coming-ai-powered-smart-rifle-could-cut-sniper-training-decade-days",
           "tier": 2
@@ -468,19 +567,24 @@
       "href": "https://www.scmp.com/news/china/military/article/3378558/chinas-coming-ai-powered-smart-rifle-could-cut-sniper-training-decade-days"
     },
     {
-      "id": "2026-12-18-videofoundry-a-self-evolving-agentic-data-engine-for-scalabl",
-      "slug": "videofoundry-a-self-evolving-agentic-data-engine-for-scalabl",
-      "beat": "research",
+      "id": "2026-12-18-china-turns-to-ai-to-fight-fraud-deep-fakes-as-scammers-expl",
+      "slug": "china-turns-to-ai-to-fight-fraud-deep-fakes-as-scammers-expl",
+      "beat": "security",
       "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
+        "topic": "security",
+        "eventType": "report",
         "eligible": true,
         "leadEligible": true,
         "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "exploit"
+          }
+        ],
+        "technicalPriority": false
       },
-      "eventId": "68b386b7e11d65ec91f5dd8d",
+      "eventId": "5b902fc07948d43d93e0c6b4",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -491,19 +595,19 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.9387887075617284,
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.2507478472222222,
-          "sourceQuality": 1,
-          "novelty": 0,
+          "urgency": 0.9387887075617284,
+          "recency": 0.9387887075617284,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
-          "categoryBoost": 0.06
+          "categoryBoost": 0
         },
         "grouping": {
           "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -513,42 +617,27 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-16T00:00:00.000Z",
+        "originalPublishedAt": "2026-12-18T07:30:08.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "repository": "https://github.com/mlvlab/VideoFoundry",
-      "authors": [
-        "Seohyun Lee",
-        "Dohwan Ko",
-        "Jihwan Park",
-        "Jinyoung Park",
-        "Sihyeon Kim",
-        "Joonmyung Choi",
-        "Jaewon Chu",
-        "Heera Kim",
-        "Noo-ri Kim",
-        "Minho Kim",
-        "Hyunwoo J. Kim"
-      ],
-      "sourceKind": "paper",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+      "publishedAt": "2026-12-18T07:30:08.000Z",
       "confidence": "single-source",
-      "score": 0.777,
+      "score": 0.739,
       "sources": [
         {
-          "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.26190",
-          "tier": 1
+          "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+          "tier": 2
         }
       ],
-      "desk": "research",
+      "desk": "security",
       "summary": "",
-      "href": "https://arxiv.org/abs/2612.26190"
+      "href": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
     },
     {
       "id": "2026-12-18-agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-par",
@@ -580,7 +669,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8413882793209877,
+          "recency": 0.7585649421296297,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -599,14 +688,14 @@
         "originalPublishedAt": "2026-12-17T18:31:34.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
       "excerpt": "Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
       "publishedAt": "2026-12-17T18:31:34.000Z",
       "confidence": "single-source",
-      "score": 0.727,
+      "score": 0.71,
       "sources": [
         {
           "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
@@ -618,6 +707,74 @@
       "desk": "agents",
       "summary": "Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
       "href": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+    },
+    {
+      "id": "2026-12-18-you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-cle",
+      "slug": "you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-cle",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "241d674875939a31edbbe825",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.75,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0,
+          "recency": 0.9804245100308642,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T10:30:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "publishedAt": "2026-12-18T10:30:00.000Z",
+      "confidence": "single-source",
+      "score": 0.7,
+      "sources": [
+        {
+          "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
     },
     {
       "id": "2026-12-18-north-korean-hackers-take-record-us-8-billion-in-crypto-as-a",
@@ -649,7 +806,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.959108186728395,
+          "recency": 0.876284849537037,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -668,13 +825,13 @@
         "originalPublishedAt": "2026-12-18T03:00:07.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "North Korean hackers take record US$8 billion in crypto as AI fuels huge heists",
       "publishedAt": "2026-12-18T03:00:07.000Z",
       "confidence": "single-source",
-      "score": 0.683,
+      "score": 0.667,
       "sources": [
         {
           "title": "North Korean hackers take record US$8 billion in crypto as AI fuels huge heists",
@@ -717,7 +874,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.806812662037037,
+          "recency": 0.723989324845679,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.6666666666666666,
@@ -736,14 +893,14 @@
         "originalPublishedAt": "2026-12-17T16:02:12.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
       "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI.",
       "publishedAt": "2026-12-17T16:02:12.000Z",
       "confidence": "single-source",
-      "score": 0.67,
+      "score": 0.653,
       "sources": [
         {
           "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
@@ -792,7 +949,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.6951922916666666,
+          "recency": 0.6123689544753086,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -811,14 +968,14 @@
         "originalPublishedAt": "2026-12-17T08:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
       "excerpt": "Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.",
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.668,
+      "score": 0.652,
       "sources": [
         {
           "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
@@ -861,7 +1018,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5270287114197532,
+          "recency": 0.444205374228395,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -880,13 +1037,13 @@
         "originalPublishedAt": "2026-12-16T19:53:32.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
       "publishedAt": "2026-12-16T19:53:32.000Z",
       "confidence": "single-source",
-      "score": 0.664,
+      "score": 0.647,
       "sources": [
         {
           "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
@@ -898,6 +1055,149 @@
       "desk": "agents",
       "summary": "",
       "href": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    },
+    {
+      "id": "2026-12-18-20-best-books-about-technology-ai-and-sci-fi-picked-by-wired",
+      "slug": "20-best-books-about-technology-ai-and-sci-fi-picked-by-wired",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "fc26aec2f3e52c95ed16b778",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9873689544753086,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 0.5,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T11:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them.",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.639,
+      "sources": [
+        {
+          "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+          "tier": 2
+        },
+        {
+          "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+          "publisher": "WIRED",
+          "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them.",
+      "href": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/"
+    },
+    {
+      "id": "2026-12-18-the-shocking-methane-math-of-the-data-center-boom",
+      "slug": "the-shocking-methane-math-of-the-data-center-boom",
+      "beat": "inference",
+      "editorial": {
+        "topic": "inference",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "89e318dead23de8079510543",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9734800655864198,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T10:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "The shocking methane math of the data center boom",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.636,
+      "sources": [
+        {
+          "title": "The shocking methane math of the data center boom",
+          "publisher": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "tier": 2
+        }
+      ],
+      "desk": "inference",
+      "summary": "",
+      "href": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
       "id": "2026-12-18-cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt",
@@ -929,7 +1229,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8063034027777778,
+          "recency": 0.7234800655864198,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -948,14 +1248,14 @@
         "originalPublishedAt": "2026-12-17T16:00:00.000Z",
         "modifiedAt": "2026-12-17T00:01:23.000Z",
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
       "excerpt": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration.",
       "publishedAt": "2026-12-17T16:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.653,
+      "score": 0.636,
       "sources": [
         {
           "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
@@ -967,6 +1267,142 @@
       "desk": "compute",
       "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration.",
       "href": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+    },
+    {
+      "id": "2026-12-18-over-40-000-workers-to-get-free-ai-courses-under-rebranded-r",
+      "slug": "over-40-000-workers-to-get-free-ai-courses-under-rebranded-r",
+      "beat": "society",
+      "editorial": {
+        "topic": "society",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "f90e2638598db2f5cf755fa8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9574345408950617,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T08:50:41.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "Over 40,000 workers to get free AI courses under rebranded retraining body",
+      "publishedAt": "2026-12-18T08:50:41.000Z",
+      "confidence": "single-source",
+      "score": 0.633,
+      "sources": [
+        {
+          "title": "Over 40,000 workers to get free AI courses under rebranded retraining body",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378608/over-40000-workers-get-free-ai-courses-under-rebranded-retraining-body",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378608/over-40000-workers-get-free-ai-courses-under-rebranded-retraining-body"
+    },
+    {
+      "id": "2026-12-18-ai-talking-toys-land-on-us-retailers-naughty-list-for-sex-ch",
+      "slug": "ai-talking-toys-land-on-us-retailers-naughty-list-for-sex-ch",
+      "beat": "society",
+      "editorial": {
+        "topic": "society",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "263474526935766a9997e7f7",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9416320717592592,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-18T07:42:25.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "AI talking toys land on US retailers’ naughty list for sex chats, dangerous advice",
+      "publishedAt": "2026-12-18T07:42:25.000Z",
+      "confidence": "single-source",
+      "score": 0.63,
+      "sources": [
+        {
+          "title": "AI talking toys land on US retailers’ naughty list for sex chats, dangerous advice",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice"
     },
     {
       "id": "2026-12-18-amazon-connect-customer-now-provides-visibility-into-ai-agen",
@@ -998,7 +1434,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8340811805555556,
+          "recency": 0.7512578433641975,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1017,13 +1453,13 @@
         "originalPublishedAt": "2026-12-17T18:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T21:43:22.028Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
       "publishedAt": "2026-12-17T18:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.646,
+      "score": 0.629,
       "sources": [
         {
           "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
@@ -1066,7 +1502,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8203273225308642,
+          "recency": 0.7375039853395062,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1085,14 +1521,14 @@
         "originalPublishedAt": "2026-12-17T17:00:35.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
       "publishedAt": "2026-12-17T17:00:35.000Z",
       "confidence": "single-source",
-      "score": 0.643,
+      "score": 0.627,
       "sources": [
         {
           "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -1135,7 +1571,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8201922916666666,
+          "recency": 0.7373689544753086,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1154,14 +1590,14 @@
         "originalPublishedAt": "2026-12-17T17:00:00.000Z",
         "modifiedAt": "2026-12-16T22:54:13.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
       "excerpt": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals.",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.643,
+      "score": 0.627,
       "sources": [
         {
           "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
@@ -1204,7 +1640,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8063034027777778,
+          "recency": 0.7234800655864198,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1223,13 +1659,13 @@
         "originalPublishedAt": "2026-12-17T16:00:00.000Z",
         "modifiedAt": "2026-12-17T21:44:29.000Z",
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
       "publishedAt": "2026-12-17T16:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.64,
+      "score": 0.624,
       "sources": [
         {
           "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
@@ -1241,216 +1677,6 @@
       "desk": "agents",
       "summary": "",
       "href": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
-    },
-    {
-      "id": "2026-12-18-xi-trump-private-dinner-at-g20-chinese-student-s-ai-solve-cl",
-      "slug": "xi-trump-private-dinner-at-g20-chinese-student-s-ai-solve-cl",
-      "beat": "society",
-      "editorial": {
-        "topic": "society",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "519db907d707d6424dde1a47",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.9764731558641976,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-18T04:15:08.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
-      "excerpt": "If you would like to see more of our reporting, please consider subscribing.",
-      "publishedAt": "2026-12-18T04:15:08.000Z",
-      "confidence": "single-source",
-      "score": 0.637,
-      "sources": [
-        {
-          "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
-          "tier": 2
-        }
-      ],
-      "desk": "society",
-      "summary": "If you would like to see more of our reporting, please consider subscribing.",
-      "href": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights"
-    },
-    {
-      "id": "2026-12-18-us-lawmaker-warns-american-ai-giants-need-to-be-regulated-as",
-      "slug": "us-lawmaker-warns-american-ai-giants-need-to-be-regulated-as",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "lawmaker"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "dbc4bdc1cae3b460f5fb5605",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.6666666666666666,
-          "corroboration": 0.6666666666666666,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.9494515509259259,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 2
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-18T02:18:24.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "US lawmaker warns American AI giants need to be regulated as much as China",
-      "publishedAt": "2026-12-18T02:18:24.000Z",
-      "confidence": "single-source",
-      "score": 0.636,
-      "sources": [
-        {
-          "title": "US lawmaker warns American AI giants need to be regulated as much as China",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378544/us-lawmaker-warns-american-ai-giants-need-be-regulated-much-china",
-          "tier": 2
-        }
-      ],
-      "desk": "policy",
-      "summary": "",
-      "href": "https://www.scmp.com/news/china/diplomacy/article/3378544/us-lawmaker-warns-american-ai-giants-need-be-regulated-much-china"
-    },
-    {
-      "id": "2026-12-18-alibaba-s-happywan-model-powers-ai-revenue-as-chinese-tech-g",
-      "slug": "alibaba-s-happywan-model-powers-ai-revenue-as-chinese-tech-g",
-      "beat": "business",
-      "editorial": {
-        "topic": "business",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "9a2a58b5b1026028d3090aee",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.9931436805555556,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-18T05:27:09.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-      "publishedAt": "2026-12-18T05:27:09.000Z",
-      "confidence": "single-source",
-      "score": 0.628,
-      "sources": [
-        {
-          "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-          "tier": 2
-        }
-      ],
-      "desk": "business",
-      "summary": "",
-      "href": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
     },
     {
       "id": "2026-12-18-mistral-5-nano-and-flash",
@@ -1482,7 +1708,7 @@
           "corroboration": 1,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.995821149691358,
+          "recency": 0.9129978125,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.19047619047619047,
@@ -1501,13 +1727,13 @@
         "originalPublishedAt": "2026-12-17T12:00:06.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Mistral 5. Nano and Flash",
       "publishedAt": "2026-12-17T12:00:06.000Z",
       "confidence": "confirmed",
-      "score": 0.624,
+      "score": 0.608,
       "sources": [
         {
           "title": "Mistral 5. Nano and Flash",
@@ -1570,7 +1796,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9456359645061728,
+          "recency": 0.8628126273148148,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1589,14 +1815,14 @@
         "originalPublishedAt": "2026-12-18T02:01:55.000Z",
         "modifiedAt": "2026-12-18T02:01:55.000Z",
         "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
       "publishedAt": "2026-12-18T02:01:55.000Z",
       "confidence": "single-source",
-      "score": 0.618,
+      "score": 0.602,
       "sources": [
         {
           "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -1644,7 +1870,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9434947608024692,
+          "recency": 0.8606714236111112,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1663,7 +1889,7 @@
         "originalPublishedAt": "2026-12-18T01:52:40.000Z",
         "modifiedAt": "2026-12-18T01:52:40.000Z",
         "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Google ADK v1.40.0",
@@ -1672,7 +1898,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-18T01:52:40.000Z",
       "confidence": "single-source",
-      "score": 0.618,
+      "score": 0.601,
       "sources": [
         {
           "title": "v1.40.0",
@@ -1720,7 +1946,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9022447608024691,
+          "recency": 0.8194214236111111,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1739,7 +1965,7 @@
         "originalPublishedAt": "2026-12-17T22:54:28.000Z",
         "modifiedAt": "2026-12-17T22:54:28.000Z",
         "firstDiscoveredAt": "2026-12-18T00:38:06.829Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "OpenAI Codex 0.179.0",
@@ -1748,7 +1974,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T22:54:28.000Z",
       "confidence": "single-source",
-      "score": 0.61,
+      "score": 0.593,
       "sources": [
         {
           "title": "0.179.0",
@@ -1760,79 +1986,6 @@
       "desk": "devtools",
       "summary": "",
       "href": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
-    },
-    {
-      "id": "2026-12-18-grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa",
-      "slug": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "lawsuit"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "35b54e5f8243a43ebd6e7e37",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8934793287037037,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T22:16:36.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-18T00:38:06.829Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "confidence": "single-source",
-      "score": 0.608,
-      "sources": [
-        {
-          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-          "tier": 2
-        }
-      ],
-      "desk": "policy",
-      "summary": "",
-      "href": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
       "id": "2026-12-18-discrete-neural-coding-of-visual-stimuli-in-the-kemeny-rank",
@@ -1864,7 +2017,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5840811805555555,
+          "recency": 0.5012578433641977,
           "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1890,7 +2043,7 @@
       "excerpt": "Rank-based neural representation has been suggested as a method for encoding sensory information.",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.608,
+      "score": 0.592,
       "sources": [
         {
           "title": "Discrete Neural Coding of Visual Stimuli in the Kemeny Rank Space",
@@ -1933,7 +2086,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5840811805555555,
+          "recency": 0.5012578433641977,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1952,13 +2105,13 @@
         "originalPublishedAt": "2026-12-17T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.608,
+      "score": 0.592,
       "sources": [
         {
           "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -1970,6 +2123,79 @@
       "desk": "research",
       "summary": "",
       "href": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "id": "2026-12-18-grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa",
+      "slug": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "lawsuit"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "35b54e5f8243a43ebd6e7e37",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.8106559915123457,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-17T22:16:36.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-18T00:38:06.829Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
+        "eventDate": null
+      },
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "publishedAt": "2026-12-17T22:16:36.000Z",
+      "confidence": "single-source",
+      "score": 0.591,
+      "sources": [
+        {
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "tier": 2
+        }
+      ],
+      "desk": "policy",
+      "summary": "",
+      "href": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
       "id": "2026-12-18-my-ai-agents-are-starting-to-anticipate-my-needs-and-i-m-sca",
@@ -2001,7 +2227,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5389422916666666,
+          "recency": 0.4561189544753087,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2020,13 +2246,13 @@
         "originalPublishedAt": "2026-12-16T20:45:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T23:04:42.458Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "publishedAt": "2026-12-16T20:45:00.000Z",
       "confidence": "single-source",
-      "score": 0.599,
+      "score": 0.583,
       "sources": [
         {
           "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
@@ -2074,7 +2300,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8458558719135802,
+          "recency": 0.7630325347222222,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2093,7 +2319,7 @@
         "originalPublishedAt": "2026-12-17T18:50:52.000Z",
         "modifiedAt": "2026-12-17T18:50:52.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "MCP TypeScript SDK @modelcontextprotocol/server@2.6.0",
@@ -2102,7 +2328,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T18:50:52.000Z",
       "confidence": "single-source",
-      "score": 0.598,
+      "score": 0.582,
       "sources": [
         {
           "title": "@modelcontextprotocol/server@2.6.0",
@@ -2150,7 +2376,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8301344212962963,
+          "recency": 0.7473110841049382,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2169,14 +2395,14 @@
         "originalPublishedAt": "2026-12-17T17:42:57.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
       "publishedAt": "2026-12-17T17:42:57.000Z",
       "confidence": "single-source",
-      "score": 0.595,
+      "score": 0.579,
       "sources": [
         {
           "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -2188,74 +2414,6 @@
       "desk": "policy",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
       "href": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-    },
-    {
-      "id": "2026-12-18-methodological-guidelines-for-reproducible-empirical-researc",
-      "slug": "methodological-guidelines-for-reproducible-empirical-researc",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "c6d3b18592fa2f44e5bd0d08",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.2507478472222222,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-16T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
-        "eventDate": null
-      },
-      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.592,
-      "sources": [
-        {
-          "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
-          "publisher": "Nature",
-          "url": "https://www.nature.com/articles/s42256-026-01355-0",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "",
-      "href": "https://www.nature.com/articles/s42256-026-01355-0"
     },
     {
       "id": "2026-12-18-these-ai-slop-grifters-are-posting-fake-celeb-gossip-and-peo",
@@ -2287,7 +2445,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.747275625,
+          "recency": 0.664452287808642,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2306,14 +2464,14 @@
         "originalPublishedAt": "2026-12-17T11:45:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T12:14:49.204Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
       "excerpt": "WIRED talked to two Nigerian students behind these fake news accounts.",
       "publishedAt": "2026-12-17T11:45:00.000Z",
       "confidence": "single-source",
-      "score": 0.591,
+      "score": 0.575,
       "sources": [
         {
           "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
@@ -2356,7 +2514,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.986909112654321,
+          "recency": 0.904085775462963,
           "sourceQuality": 0.33333333333333337,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2375,13 +2533,13 @@
         "originalPublishedAt": "2026-12-18T05:00:13.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "publishedAt": "2026-12-18T05:00:13.000Z",
       "confidence": "single-source",
-      "score": 0.589,
+      "score": 0.572,
       "sources": [
         {
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -2424,7 +2582,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7229700694444444,
+          "recency": 0.6401467322530865,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -2443,13 +2601,13 @@
         "originalPublishedAt": "2026-12-17T10:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
       "publishedAt": "2026-12-17T10:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.586,
+      "score": 0.57,
       "sources": [
         {
           "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
@@ -2492,7 +2650,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.47297006944444453,
+          "recency": 0.3901467322530865,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2511,14 +2669,14 @@
         "originalPublishedAt": "2026-12-16T16:00:00.000Z",
         "modifiedAt": "2026-12-17T19:12:21.000Z",
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
       "excerpt": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.586,
+      "score": 0.57,
       "sources": [
         {
           "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
@@ -2561,7 +2719,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.818255563271605,
+          "recency": 0.7354322260802469,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2580,14 +2738,14 @@
         "originalPublishedAt": "2026-12-17T16:51:38.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
       "excerpt": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
       "publishedAt": "2026-12-17T16:51:38.000Z",
       "confidence": "single-source",
-      "score": 0.568,
+      "score": 0.551,
       "sources": [
         {
           "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
@@ -2630,7 +2788,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.7785294830246914,
+          "recency": 0.6957061458333333,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2649,14 +2807,14 @@
         "originalPublishedAt": "2026-12-17T14:00:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "excerpt": "It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak.",
       "publishedAt": "2026-12-17T14:00:01.000Z",
       "confidence": "single-source",
-      "score": 0.56,
+      "score": 0.543,
       "sources": [
         {
           "title": "Could Hardwired Hardware Pause Frontier AI Development?",
@@ -2698,8 +2856,8 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
-          "urgency": 0.19440009722222223,
-          "recency": 0.3240001620370371,
+          "urgency": 0.1447060949074074,
+          "recency": 0.24117682484567904,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2718,13 +2876,13 @@
         "originalPublishedAt": "2026-12-16T05:16:27.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "publishedAt": "2026-12-16T05:16:27.000Z",
       "confidence": "single-source",
-      "score": 0.544,
+      "score": 0.527,
       "sources": [
         {
           "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
@@ -2767,7 +2925,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8608597299382716,
+          "recency": 0.7780363927469136,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2786,13 +2944,13 @@
         "originalPublishedAt": "2026-12-17T19:55:41.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "publishedAt": "2026-12-17T19:55:41.000Z",
       "confidence": "single-source",
-      "score": 0.531,
+      "score": 0.514,
       "sources": [
         {
           "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -2835,7 +2993,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8740078780864198,
+          "recency": 0.7911845408950617,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2854,13 +3012,13 @@
         "originalPublishedAt": "2026-12-17T20:52:29.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T21:43:22.028Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "publishedAt": "2026-12-17T20:52:29.000Z",
       "confidence": "single-source",
-      "score": 0.516,
+      "score": 0.5,
       "sources": [
         {
           "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -2872,75 +3030,6 @@
       "desk": "compute",
       "summary": "",
       "href": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-    },
-    {
-      "id": "2026-12-18-howard-lutnick-tells-senators-the-nvidia-scandal-is-everyone",
-      "slug": "howard-lutnick-tells-senators-the-nvidia-scandal-is-everyone",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "2cc0edba25fa895af79aa413",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8564924459876543,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T19:36:49.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "excerpt": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "publishedAt": "2026-12-17T19:36:49.000Z",
-      "confidence": "single-source",
-      "score": 0.513,
-      "sources": [
-        {
-          "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-          "tier": 2
-        }
-      ],
-      "desk": "compute",
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "href": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
     },
     {
       "id": "2026-12-18-lg-announces-ai-sidekick-software-for-its-2027-monitors",
@@ -2972,7 +3061,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.852221612654321,
+          "recency": 0.7693982754629629,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2991,14 +3080,14 @@
         "originalPublishedAt": "2026-12-17T19:18:22.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
       "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "publishedAt": "2026-12-17T19:18:22.000Z",
       "confidence": "single-source",
-      "score": 0.512,
+      "score": 0.496,
       "sources": [
         {
           "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
@@ -3041,7 +3130,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8463805632716049,
+          "recency": 0.7635572260802469,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3060,13 +3149,13 @@
         "originalPublishedAt": "2026-12-17T18:53:08.000Z",
         "modifiedAt": "2026-12-18T00:37:57.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "publishedAt": "2026-12-17T18:53:08.000Z",
       "confidence": "single-source",
-      "score": 0.511,
+      "score": 0.494,
       "sources": [
         {
           "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -3078,75 +3167,6 @@
       "desk": "models",
       "summary": "",
       "href": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-    },
-    {
-      "id": "2026-12-18-ai-insiders-want-to-audit-frontier-labs-using-you-guessed-it",
-      "slug": "ai-insiders-want-to-audit-frontier-labs-using-you-guessed-it",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "fb5dccb09bc4c3fd8a411ded",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8378196064814815,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-17T18:16:09.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "excerpt": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "publishedAt": "2026-12-17T18:16:09.000Z",
-      "confidence": "single-source",
-      "score": 0.509,
-      "sources": [
-        {
-          "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-          "tier": 2
-        }
-      ],
-      "desk": "models",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "href": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
     },
     {
       "id": "2026-12-18-2-6-0",
@@ -3183,7 +3203,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8480588040123457,
+          "recency": 0.7652354668209876,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3202,7 +3222,7 @@
         "originalPublishedAt": "2026-12-17T19:00:23.000Z",
         "modifiedAt": "2026-12-17T19:00:23.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "MCP TypeScript SDK 2.6.0",
@@ -3211,7 +3231,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T19:00:23.000Z",
       "confidence": "single-source",
-      "score": 0.499,
+      "score": 0.482,
       "sources": [
         {
           "title": "2.6.0",
@@ -3259,7 +3279,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8459253163580247,
+          "recency": 0.7631019791666667,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3278,7 +3298,7 @@
         "originalPublishedAt": "2026-12-17T18:51:10.000Z",
         "modifiedAt": "2026-12-17T18:51:10.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "MCP TypeScript SDK @modelcontextprotocol/client@2.6.0",
@@ -3287,7 +3307,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T18:51:10.000Z",
       "confidence": "single-source",
-      "score": 0.498,
+      "score": 0.482,
       "sources": [
         {
           "title": "@modelcontextprotocol/client@2.6.0",
@@ -3335,7 +3355,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8459137422839507,
+          "recency": 0.7630904050925926,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3354,7 +3374,7 @@
         "originalPublishedAt": "2026-12-17T18:51:07.000Z",
         "modifiedAt": "2026-12-17T18:51:07.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "MCP TypeScript SDK @modelcontextprotocol/codemod@2.6.0",
@@ -3363,7 +3383,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T18:51:07.000Z",
       "confidence": "single-source",
-      "score": 0.498,
+      "score": 0.482,
       "sources": [
         {
           "title": "@modelcontextprotocol/codemod@2.6.0",
@@ -3411,7 +3431,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8458905941358025,
+          "recency": 0.7630672569444444,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3430,7 +3450,7 @@
         "originalPublishedAt": "2026-12-17T18:51:01.000Z",
         "modifiedAt": "2026-12-17T18:51:01.000Z",
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "MCP TypeScript SDK @modelcontextprotocol/core@2.6.0",
@@ -3439,7 +3459,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T18:51:01.000Z",
       "confidence": "single-source",
-      "score": 0.498,
+      "score": 0.482,
       "sources": [
         {
           "title": "@modelcontextprotocol/core@2.6.0",
@@ -3482,7 +3502,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.4982401311728395,
+          "recency": 0.41541679398148146,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3501,14 +3521,14 @@
         "originalPublishedAt": "2026-12-16T17:49:10.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
       "publishedAt": "2026-12-16T17:49:10.000Z",
       "confidence": "single-source",
-      "score": 0.491,
+      "score": 0.475,
       "sources": [
         {
           "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
@@ -3551,7 +3571,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7183751620370371,
+          "recency": 0.6355518248456791,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3570,14 +3590,14 @@
         "originalPublishedAt": "2026-12-17T09:40:09.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "These 10 charts show what changed in AI in 2026",
       "excerpt": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
       "publishedAt": "2026-12-17T09:40:09.000Z",
       "confidence": "single-source",
-      "score": 0.485,
+      "score": 0.469,
       "sources": [
         {
           "title": "These 10 charts show what changed in AI in 2026",
@@ -3620,7 +3640,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.6951922916666666,
+          "recency": 0.6123689544753086,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3639,14 +3659,14 @@
         "originalPublishedAt": "2026-12-17T08:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "excerpt": "Ai2 research lead Christopher Clark explains how he ported Molmo 3’s pointing and segmentation heads to vLLM and how inference infrastructure shapes model design.",
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.468,
+      "score": 0.452,
       "sources": [
         {
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -3694,7 +3714,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.0979739274691358,
+          "recency": 0.015150590277777654,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3713,14 +3733,14 @@
         "originalPublishedAt": "2026-12-15T13:00:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-15T13:38:04.404Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
       "excerpt": "Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income.",
       "publishedAt": "2026-12-15T13:00:01.000Z",
       "confidence": "single-source",
-      "score": 0.461,
+      "score": 0.445,
       "sources": [
         {
           "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
@@ -3768,7 +3788,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.5867586496913579,
+          "recency": 0.5039353125000001,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3787,7 +3807,7 @@
         "originalPublishedAt": "2026-12-17T00:11:34.000Z",
         "modifiedAt": "2026-12-17T00:11:34.000Z",
         "firstDiscoveredAt": "2026-12-17T03:16:51.819Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Google ADK v2.17.0",
@@ -3796,7 +3816,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-17T00:11:34.000Z",
       "confidence": "single-source",
-      "score": 0.447,
+      "score": 0.43,
       "sources": [
         {
           "title": "v2.17.0",
@@ -3839,7 +3859,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.5840811805555555,
+          "recency": 0.5012578433641977,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3858,14 +3878,14 @@
         "originalPublishedAt": "2026-12-17T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "PerfectTed is making AI everyone’s advantage",
       "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.446,
+      "score": 0.429,
       "sources": [
         {
           "title": "PerfectTed is making AI everyone’s advantage",
@@ -3908,7 +3928,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.511758649691358,
+          "recency": 0.42893531249999994,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3927,14 +3947,14 @@
         "originalPublishedAt": "2026-12-16T18:47:34.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
       "publishedAt": "2026-12-16T18:47:34.000Z",
       "confidence": "single-source",
-      "score": 0.444,
+      "score": 0.427,
       "sources": [
         {
           "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -3977,7 +3997,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.2507478472222222,
+          "recency": 0.16792451003086428,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -3996,13 +4016,13 @@
         "originalPublishedAt": "2026-12-16T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-18T03:40:38.405Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.442,
+      "score": 0.425,
       "sources": [
         {
           "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
@@ -4014,74 +4034,6 @@
       "desk": "science",
       "summary": "",
       "href": "https://www.nature.com/articles/s42256-026-01344-3"
-    },
-    {
-      "id": "2026-12-18-gemini-decision-2-a-frontier-decision-model",
-      "slug": "gemini-decision-2-a-frontier-decision-model",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "5efddc4eda891ef0d9d48ba7",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.8,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.05524630401234576,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T09:55:26.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "Gemini Decision 2: A frontier decision model",
-      "publishedAt": "2026-12-15T09:55:26.000Z",
-      "confidence": "single-source",
-      "score": 0.44,
-      "sources": [
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "publisher": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "",
-      "href": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     {
       "id": "2026-12-18-the-solution-to-ai-slop-code-may-be-formal-verification",
@@ -4118,7 +4070,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.4729777854938271,
+          "recency": 0.39015444830246915,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4137,14 +4089,14 @@
         "originalPublishedAt": "2026-12-16T16:00:02.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "excerpt": "As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code .",
       "publishedAt": "2026-12-16T16:00:02.000Z",
       "confidence": "single-source",
-      "score": 0.436,
+      "score": 0.42,
       "sources": [
         {
           "title": "The Solution to AI Slop Code May Be Formal Verification",
@@ -4187,7 +4139,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.5295248533950617,
+          "recency": 0.4467015162037037,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.5,
@@ -4206,13 +4158,13 @@
         "originalPublishedAt": "2026-12-16T20:03:38.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T20:41:44.713Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "publishedAt": "2026-12-16T20:03:38.000Z",
       "confidence": "single-source",
-      "score": 0.435,
+      "score": 0.419,
       "sources": [
         {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -4227,75 +4179,6 @@
       "desk": "models",
       "summary": "",
       "href": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-    },
-    {
-      "id": "2026-12-18-ai-use-is-accelerating-so-is-the-gap-between-companies",
-      "slug": "ai-use-is-accelerating-so-is-the-gap-between-companies",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "297804c941d40c1c012f72d7",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.0007478472222222088,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T06:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.429,
-      "sources": [
-        {
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "tier": 1
-        }
-      ],
-      "desk": "agents",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-      "href": "https://openai.com/index/enterprise-ai-in-2027"
     },
     {
       "id": "2026-12-18-chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-co",
@@ -4327,7 +4210,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.42109121141975303,
+          "recency": 0.3382678742283951,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4346,14 +4229,14 @@
         "originalPublishedAt": "2026-12-16T12:15:53.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "publishedAt": "2026-12-16T12:15:53.000Z",
       "confidence": "single-source",
-      "score": 0.426,
+      "score": 0.409,
       "sources": [
         {
           "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -4396,7 +4279,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0,
           "urgency": 0,
-          "recency": 0.7854816435185186,
+          "recency": 0.7026583063271605,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 0.3333333333333333,
@@ -4415,13 +4298,13 @@
         "originalPublishedAt": "2026-12-16T16:00:35.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "confidence": "single-source",
-      "score": 0.424,
+      "score": 0.407,
       "sources": [
         {
           "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -4473,7 +4356,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.12878797067901226,
+          "recency": 0.04596463348765434,
           "sourceQuality": 0.33333333333333337,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4492,13 +4375,13 @@
         "originalPublishedAt": "2026-12-15T15:13:08.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "publishedAt": "2026-12-15T15:13:08.000Z",
       "confidence": "single-source",
-      "score": 0.417,
+      "score": 0.401,
       "sources": [
         {
           "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -4541,7 +4424,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.11185895833333337,
+          "recency": 0.029035621141975332,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4560,14 +4443,14 @@
         "originalPublishedAt": "2026-12-15T14:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "3 things we learned from 60 million AI interactions",
       "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
       "publishedAt": "2026-12-15T14:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.402,
+      "score": 0.385,
       "sources": [
         {
           "title": "3 things we learned from 60 million AI interactions",
@@ -4617,7 +4500,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.3582748533950617,
+          "recency": 0.2754515162037037,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4636,7 +4519,7 @@
         "originalPublishedAt": "2026-12-16T07:44:31.000Z",
         "modifiedAt": "2026-12-16T07:44:31.000Z",
         "firstDiscoveredAt": "2026-12-16T08:18:42.974Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
@@ -4645,7 +4528,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-16T07:44:31.000Z",
       "confidence": "single-source",
-      "score": 0.401,
+      "score": 0.384,
       "sources": [
         {
           "title": "proto-v0.7.0: vllm-proto 0.7.0",
@@ -4688,7 +4571,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.42221389660493835,
+          "recency": 0.3393905594135802,
           "sourceQuality": 0.33333333333333337,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4707,13 +4590,13 @@
         "originalPublishedAt": "2026-12-16T12:20:44.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T16:04:36.298Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "Hugging Face Memo Series",
       "publishedAt": "2026-12-16T12:20:44.000Z",
       "confidence": "single-source",
-      "score": 0.364,
+      "score": 0.347,
       "sources": [
         {
           "title": "Hugging Face Memo Series",
@@ -4756,7 +4639,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.1257478472222222,
+          "recency": 0.04292451003086428,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -4775,14 +4658,14 @@
         "originalPublishedAt": "2026-12-15T15:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
+        "contentVerifiedAt": "2026-12-18T11:53:50.145Z",
         "eventDate": null
       },
       "title": "How scientists really use AI, according to new data",
       "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
       "publishedAt": "2026-12-15T15:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.354,
+      "score": 0.338,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -4794,147 +4677,6 @@
       "desk": "agents",
       "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
       "href": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-    },
-    {
-      "id": "2026-12-18-how-tarsbot-is-moving-embodied-ai-from-demonstrations-to-fac",
-      "slug": "how-tarsbot-is-moving-embodied-ai-from-demonstrations-to-fac",
-      "beat": "robotics",
-      "editorial": {
-        "topic": "robotics",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "Embodied AI"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "8ba9e3582c13b8190e0457ec",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.042422229938271716,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T09:00:02.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-15T11:29:29.678Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "publishedAt": "2026-12-15T09:00:02.000Z",
-      "confidence": "single-source",
-      "score": 0.35,
-      "sources": [
-        {
-          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-          "publisher": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-          "tier": 2
-        }
-      ],
-      "desk": "robotics",
-      "summary": "",
-      "href": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
-    },
-    {
-      "id": "2026-12-18-how-meesho-lets-ai-clear-low-risk-pull-requests",
-      "slug": "how-meesho-lets-ai-clear-low-risk-pull-requests",
-      "beat": "devtools",
-      "editorial": {
-        "topic": "devtools",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "4e8d7ac29fe69b03c9dcc68b",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.028525624999999888,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-15T08:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-16T05:15:16.100Z",
-        "contentVerifiedAt": "2026-12-18T05:56:41.510Z",
-        "eventDate": null
-      },
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.335,
-      "sources": [
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "tier": 1
-        }
-      ],
-      "desk": "devtools",
-      "summary": "",
-      "href": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     }
   ]
 }
