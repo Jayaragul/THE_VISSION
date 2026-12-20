@@ -7,12 +7,89 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-20T08:45:58.630Z",
+    "updated_at": "2026-12-20T11:30:12.707Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "external_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "content_text": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "date_published": "2026-12-18T16:33:45.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+            "publisher": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "model_release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "model announcement",
+              "evidence": "available"
+            }
+          ],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
+            "substance": 0.5,
+            "urgency": 0.5271627152777778,
+            "recency": 0.878604525462963,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.1
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 2
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-18T16:33:45.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:ccb8759d8535adf6f134d0e40a526b4e4418e2c4cfef190f8bb6f30bce3eab71",
       "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
@@ -63,8 +140,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.75,
-            "urgency": 0.5498341898148148,
-            "recency": 0.9163903163580247,
+            "urgency": 0.5270238263888889,
+            "recency": 0.8783730439814815,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 0.6666666666666666,
@@ -83,84 +160,7 @@
           "originalPublishedAt": "2026-12-17T18:42:51.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "external_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "content_text": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "date_published": "2026-12-18T16:33:45.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-            "publisher": "Ars Technica",
-            "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "model_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "model announcement",
-              "evidence": "available"
-            }
-          ],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0.264968449074074,
-            "recency": 0.4416140817901234,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.1
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T16:33:45.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -217,8 +217,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
-            "urgency": 0.13978326388888887,
-            "recency": 0.23297210648148148,
+            "urgency": 0.11697290046296298,
+            "recency": 0.1949548341049383,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -237,7 +237,7 @@
           "originalPublishedAt": "2026-12-18T01:32:25.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -290,7 +290,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.13459247685185183,
+            "recency": 0.09657520447530865,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -362,7 +362,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.12644818672839508,
+            "recency": 0.0884309143518518,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -434,7 +434,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.1001133101851851,
+            "recency": 0.062096037808641924,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -506,7 +506,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.082019174382716,
+            "recency": 0.04400190200617282,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -578,7 +578,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.9617298225308641,
+            "recency": 0.923712550154321,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -597,7 +597,7 @@
           "originalPublishedAt": "2026-12-20T06:00:39.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T08:45:53.905Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -650,7 +650,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8240677854938272,
+            "recency": 0.7860505131172839,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -669,79 +669,7 @@
           "originalPublishedAt": "2026-12-19T20:05:57.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T20:34:11.415Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "external_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "content_text": "Expanding our safeguards on AI research",
-      "date_published": "2026-12-18T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Expanding our safeguards on AI research",
-            "publisher": "Anthropic",
-            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.569291550925926,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-19T03:36:39.783Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -794,7 +722,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.46556084104938267,
+            "recency": 0.4275435686728395,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -813,7 +741,79 @@
           "originalPublishedAt": "2026-12-18T18:17:12.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b0948ff7c98dbaa8b93d51237fc0f43dc19e0bbe0446beb0417fcdcad78b1a3e",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "external_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "content_text": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens.",
+      "date_published": "2026-12-20T10:30:00.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.986062087191358,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-20T10:30:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-20T11:30:08.770Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -866,7 +866,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9199319830246914,
+            "recency": 0.8819147106481482,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -885,7 +885,7 @@
           "originalPublishedAt": "2026-12-20T03:00:05.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T03:19:06.956Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -938,7 +938,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.878269174382716,
+            "recency": 0.8402519020061728,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -957,7 +957,7 @@
           "originalPublishedAt": "2026-12-20T00:00:06.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T02:25:13.462Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1010,7 +1010,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8436202546296296,
+            "recency": 0.8056029822530865,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1029,7 +1029,7 @@
           "originalPublishedAt": "2026-12-17T12:00:06.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1082,7 +1082,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4688748842592593,
+            "recency": 0.4308576118827161,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1159,7 +1159,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.44769047067901235,
+            "recency": 0.40967319830246907,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1178,7 +1178,7 @@
           "originalPublishedAt": "2026-12-18T17:00:00.000Z",
           "modifiedAt": "2026-12-17T18:54:41.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1231,7 +1231,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.3713015817901234,
+            "recency": 0.3332843094135802,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1250,7 +1250,7 @@
           "originalPublishedAt": "2026-12-18T11:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1303,7 +1303,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2115793595679012,
+            "recency": 0.17356208719135802,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1322,7 +1322,79 @@
           "originalPublishedAt": "2026-12-18T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "external_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "content_text": "Expanding our safeguards on AI research",
+      "date_published": "2026-12-18T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Expanding our safeguards on AI research",
+            "publisher": "Anthropic",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.17356208719135802,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-18T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-19T03:36:39.783Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1375,7 +1447,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2115793595679012,
+            "recency": 0.17356208719135802,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1394,7 +1466,7 @@
           "originalPublishedAt": "2026-12-18T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T01:20:24.278Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1447,7 +1519,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.44629000771604943,
+            "recency": 0.40827273533950625,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1466,7 +1538,7 @@
           "originalPublishedAt": "2026-12-18T16:53:57.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1519,7 +1591,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.10046824845679003,
+            "recency": 0.062450976080246856,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1538,7 +1610,7 @@
           "originalPublishedAt": "2026-12-17T16:00:00.000Z",
           "modifiedAt": "2026-12-17T00:01:23.000Z",
           "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1591,7 +1663,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.832752199074074,
+            "recency": 0.7947349266975309,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1610,7 +1682,7 @@
           "originalPublishedAt": "2026-12-19T20:43:28.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T23:35:16.622Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1663,7 +1735,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.13555312499999994,
+            "recency": 0.09753585262345688,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1682,7 +1754,7 @@
           "originalPublishedAt": "2026-12-17T18:31:34.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1735,7 +1807,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.12824602623456782,
+            "recency": 0.09022875385802465,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1754,7 +1826,7 @@
           "originalPublishedAt": "2026-12-17T18:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T21:43:22.028Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1806,8 +1878,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.2867253935185185,
-            "recency": 0.47787565586419756,
+            "urgency": 0.2639150300925926,
+            "recency": 0.4398583834876544,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1826,7 +1898,7 @@
           "originalPublishedAt": "2026-12-18T19:10:24.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1879,7 +1951,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.11449216820987651,
+            "recency": 0.07647489583333333,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1898,7 +1970,7 @@
           "originalPublishedAt": "2026-12-17T17:00:35.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-10T20:18:20.321Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -1951,7 +2023,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.11435713734567898,
+            "recency": 0.0763398649691358,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1970,7 +2042,7 @@
           "originalPublishedAt": "2026-12-17T17:00:00.000Z",
           "modifiedAt": "2026-12-16T22:54:13.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2023,7 +2095,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.10046824845679003,
+            "recency": 0.062450976080246856,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2042,7 +2114,7 @@
           "originalPublishedAt": "2026-12-17T16:00:00.000Z",
           "modifiedAt": "2026-12-17T21:44:29.000Z",
           "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2100,7 +2172,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.5170230324074074,
+            "recency": 0.47900576003086426,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2119,7 +2191,7 @@
           "originalPublishedAt": "2026-12-18T21:59:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T22:01:01.231Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2172,7 +2244,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7532460262345679,
+            "recency": 0.7152287538580246,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2191,7 +2263,79 @@
           "originalPublishedAt": "2026-12-19T15:00:00.000Z",
           "modifiedAt": "2026-12-20T00:06:08.000Z",
           "firstDiscoveredAt": "2026-12-19T16:25:48.899Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "external_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "content_text": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "date_published": "2026-12-18T16:00:00.000Z",
+      "tags": [
+        "society"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "OpenAI adds live video chat to ChatGPT",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "society",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.6319417168209877,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 0.6666666666666666,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 3
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-18T16:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2244,7 +2388,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7393571373456791,
+            "recency": 0.7013398649691358,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2263,7 +2407,7 @@
           "originalPublishedAt": "2026-12-19T14:00:00.000Z",
           "modifiedAt": "2026-12-19T00:45:16.000Z",
           "firstDiscoveredAt": "2026-12-19T16:25:48.899Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2316,7 +2460,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6976904706790124,
+            "recency": 0.6596731983024691,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2335,7 +2479,7 @@
           "originalPublishedAt": "2026-12-19T11:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T11:23:28.218Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2388,7 +2532,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.35741269290123456,
+            "recency": 0.3193954205246913,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2407,7 +2551,7 @@
           "originalPublishedAt": "2026-12-18T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2460,7 +2604,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5449126929012345,
+            "recency": 0.5068954205246914,
             "sourceQuality": 0,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2532,7 +2676,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5449126929012345,
+            "recency": 0.5068954205246914,
             "sourceQuality": 0,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2610,7 +2754,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.44777534722222223,
+            "recency": 0.40975807484567905,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2629,7 +2773,7 @@
           "originalPublishedAt": "2026-12-18T17:00:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2687,7 +2831,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5005685570987655,
+            "recency": 0.4625512847222222,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2706,79 +2850,7 @@
           "originalPublishedAt": "2026-12-18T20:48:26.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "external_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "content_text": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "date_published": "2026-12-18T16:00:00.000Z",
-      "tags": [
-        "society"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "OpenAI adds live video chat to ChatGPT",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "society",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4338015817901234,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T16:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2831,7 +2903,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4895384645061729,
+            "recency": 0.4515211921296296,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2850,7 +2922,7 @@
           "originalPublishedAt": "2026-12-18T20:00:47.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2903,7 +2975,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.48472750771604944,
+            "recency": 0.44671023533950616,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2922,7 +2994,7 @@
           "originalPublishedAt": "2026-12-18T19:40:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -2980,7 +3052,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.44989726080246906,
+            "recency": 0.4118799884259259,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2999,7 +3071,7 @@
           "originalPublishedAt": "2026-12-18T17:09:32.000Z",
           "modifiedAt": "2026-12-18T17:09:32.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3052,7 +3124,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.07269432870370374,
+            "recency": 0.03467705632716056,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3071,7 +3143,7 @@
           "originalPublishedAt": "2026-12-17T14:00:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-17T16:37:50.631Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3124,7 +3196,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3782460262345678,
+            "recency": 0.34022875385802465,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3143,7 +3215,7 @@
           "originalPublishedAt": "2026-12-18T12:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T12:50:24.659Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3201,7 +3273,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4354142361111112,
+            "recency": 0.3973969637345679,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3220,85 +3292,7 @@
           "originalPublishedAt": "2026-12-18T16:06:58.000Z",
           "modifiedAt": "2026-12-18T16:06:58.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:fc26aec2f3e52c95ed16b77823c3156f2ebe976585de6ea8291be6df224bd322",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "external_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "content_text": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them.",
-      "date_published": "2026-12-18T11:00:00.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-            "tier": 2
-          },
-          {
-            "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.364357137345679,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 0.5,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T11:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3351,7 +3345,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.35046824845679003,
+            "recency": 0.31245097608024686,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3370,7 +3364,7 @@
           "originalPublishedAt": "2026-12-18T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3422,8 +3416,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.1936142824074074,
-            "recency": 0.32269047067901235,
+            "urgency": 0.17080391898148142,
+            "recency": 0.28467319830246907,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3442,7 +3436,7 @@
           "originalPublishedAt": "2026-12-18T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3500,7 +3494,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.23765960648148143,
+            "recency": 0.19964233410493826,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3519,7 +3513,7 @@
           "originalPublishedAt": "2026-12-18T01:52:40.000Z",
           "modifiedAt": "2026-12-18T01:52:40.000Z",
           "firstDiscoveredAt": "2026-12-18T03:40:38.405Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3572,7 +3566,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2115793595679012,
+            "recency": 0.17356208719135802,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3591,7 +3585,7 @@
           "originalPublishedAt": "2026-12-18T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T01:20:24.278Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3649,7 +3643,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.19640960648148154,
+            "recency": 0.15839233410493825,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3668,7 +3662,7 @@
           "originalPublishedAt": "2026-12-17T22:54:28.000Z",
           "modifiedAt": "2026-12-17T22:54:28.000Z",
           "firstDiscoveredAt": "2026-12-18T00:38:06.829Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3726,7 +3720,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14222364969135803,
+            "recency": 0.10420637731481486,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3745,7 +3739,7 @@
           "originalPublishedAt": "2026-12-17T19:00:23.000Z",
           "modifiedAt": "2026-12-17T19:00:23.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3803,7 +3797,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14009016203703706,
+            "recency": 0.10207288966049377,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3822,7 +3816,7 @@
           "originalPublishedAt": "2026-12-17T18:51:10.000Z",
           "modifiedAt": "2026-12-17T18:51:10.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3880,7 +3874,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14007858796296302,
+            "recency": 0.10206131558641962,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3899,7 +3893,7 @@
           "originalPublishedAt": "2026-12-17T18:51:07.000Z",
           "modifiedAt": "2026-12-17T18:51:07.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -3957,7 +3951,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14005543981481483,
+            "recency": 0.10203816743827154,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3976,7 +3970,7 @@
           "originalPublishedAt": "2026-12-17T18:51:01.000Z",
           "modifiedAt": "2026-12-17T18:51:01.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -4034,7 +4028,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14003229166666664,
+            "recency": 0.10201501929012347,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4053,7 +4047,7 @@
           "originalPublishedAt": "2026-12-17T18:50:55.000Z",
           "modifiedAt": "2026-12-17T18:50:55.000Z",
           "firstDiscoveredAt": "2026-12-17T20:48:55.882Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
@@ -4106,7 +4100,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.28107395833333326,
+            "recency": 0.2430566859567901,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -4125,79 +4119,7 @@
           "originalPublishedAt": "2026-12-18T05:00:13.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ae3d9de5f0b57572b28fbd1614ae14076c42969bec3a07103e7601b376d4b378",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "external_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "content_text": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
-      "date_published": "2026-12-17T09:40:09.000Z",
-      "tags": [
-        "science"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "These 10 charts show what changed in AI in 2026",
-            "publisher": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "science",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.01254000771604935,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-17T09:40:09.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-17T10:06:18.175Z",
-          "contentVerifiedAt": "2026-12-20T08:45:53.905Z",
+          "contentVerifiedAt": "2026-12-20T11:30:08.770Z",
           "eventDate": null
         },
         "research": null,
