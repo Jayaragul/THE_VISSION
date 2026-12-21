@@ -7,12 +7,442 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-21T03:40:50.400Z",
+    "updated_at": "2026-12-21T08:57:46.375Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:01f83d5462b2625a7f80e6bb60a19293518f0ee883b2d412289c7b0a7fc23d05",
+      "url": "https://arxiv.org/abs/2612.30585",
+      "external_url": "https://arxiv.org/abs/2612.30585",
+      "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+      "content_text": "This raises a fundamental question of what should be shared across agents and what should remain agent-specific.",
+      "date_published": "2026-12-21T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.30585",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9449599729938272,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.30585v1 Announce Type: new Abstract: Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the same adaptation parameters or separate their adaptations entirely, creating a tension between parameter reuse and individual adaptation. To this end, we propose Agent-Specific Parameter-Efficient Core Tuning (ASPECT), which separates shared task-aligned adaptation structure from agent-specific parameter updates. ASPECT constructs a shared adaptation space from task calibration data and assigns each agent a compact private core within this space. This design allows agents to reuse common task structure while retaining distinct parameter adaptations and workflow-level coordination. Extensive experiments on Math and Code tasks demonstrate that ASPECT achieves a stronger performance--parameter efficiency trade-off than representative parameter-sharing baselines, with over 90% fewer trainable parameters. Our code is available at https://github.com/MaoMaoLYJ/ASPECT.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:6e5ed0b3440b2cbde031953be496c5f4b6df0f60c72d02f100f7b49c4d2b76cb",
+      "url": "https://arxiv.org/abs/2612.30988",
+      "external_url": "https://arxiv.org/abs/2612.30988",
+      "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+      "content_text": "arXiv:2612.30988v1 Announce Type: new Abstract: Supply chain disruption recovery requires timely coordination among firms with partial information.",
+      "date_published": "2026-12-21T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.30988",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.9449599729938272,
+            "recency": 0.9449599729938272,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.30988v1 Announce Type: new Abstract: Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and decision aids with guardrails) against a rule-based benchmark using 192 disruption cases. Baseline LLM agents incur higher operating costs than the benchmark. The setting with decision aids reduces cost-inefficient recoveries but increases missed recovery opportunities. Guardrails reduce costs relative to decision aids alone, but identifying the least-cost recovery package remains challenging. This highlights the importance of information acquisition and action constraints.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:6c4febf0a330ec3463cee010d6ae0b46c9e0563a4d0b8bc6d49a6f891bcccbec",
+      "url": "https://arxiv.org/abs/2612.30254",
+      "external_url": "https://arxiv.org/abs/2612.30254",
+      "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+      "content_text": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+      "date_published": "2026-12-21T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.30254",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9449599729938272,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.30254v1 Announce Type: new Abstract: When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it remains unclear how they can help decision makers design, observe and evaluate interventions and quantify the effects that emerge. We present Parallax, a framework for studying interventions through LLM agent simulations of hybrid social settings, in which a rule-based environment determines the consequences of actions while agents, each taking the role of an individual, act and communicate in natural language. Parallax replays each intervention across many worlds with identical starting conditions. Parallel runs give a distribution of outcomes for quantitative comparison, while each world's record of actions and conversations helps reveal qualitative phenomena of interest to intervention designers. Our system also supports intervention discovery: a discovery agent mines the simulation records for any shortcomings and suggests new interventions to address them. We developed Parallax with organizational leaders and subject-matter experts (SMEs) through an exploratory case study of encouraging AI adoption within an organization, in which we compared six configurations. In this case study, human-designed interventions raised average AI use, but manual work persisted among some workers. Intervention discovery related these holdouts to concerns about their own professional reputation and to peer alignment, and in response proposed a team-centred reward. Combined with a human-designed time incentive, the proposed intervention gave the highest simulated rate of returning to AI after an incident, 72% against 30% with no incentive. Rather than producing forecasts, Parallax assists SMEs in developing interventions for complex social systems.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:1118ce33e6292df67cc4450cf74f2424efff5d8664cf38337d41882a75522fc9",
+      "url": "https://arxiv.org/abs/2612.29539",
+      "external_url": "https://arxiv.org/abs/2612.29539",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "content_text": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "date_published": "2026-12-21T05:00:00.000Z",
+      "tags": [
+        "robotics"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.29539",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "robotics",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "Robot"
+            }
+          ],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9449599729938272,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.29539v1 Announce Type: new Abstract: Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training. Given a task instruction and a stage description, the model synthesizes an anchor comprising multi-view images and the robot's proprioceptive state. A frozen copy of the model generates short rollouts from these anchors, allowing replay to start at any task stage without first generating the preceding trajectory. Only task instructions and stage descriptions are retained from earlier tasks. The updated model trains on these rollouts alongside new demonstrations, prioritizing stages where its action predictions diverge most from those of the frozen model. Across all four LIBERO suites, STAGE-WAM reduces forgetting relative to full-episode replay under the same training budget while achieving comparable success on new tasks. Our experiments demonstrate a significant increase in success rates for previously learned tasks, from 8.9% to 70.4% on LIBERO-Long and from 71.8% to 93.6% on LIBERO-Object. Experiments with a Franka robot arm confirm the transfer of these results to real-world tasks. Code and models are available at https://youssef-ghallab.github.io/STAGE-WAM.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:869509f433237b9b7bf837b1a847aa6540579822e3b0b0fc7f330bcdfaf2d3e0",
+      "url": "https://arxiv.org/abs/2612.29497",
+      "external_url": "https://arxiv.org/abs/2612.29497",
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "content_text": "Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies.",
+      "date_published": "2026-12-21T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.29497",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9449599729938272,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-21T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.29497v1 Announce Type: new Abstract: Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no complete solution emerges within budget, the agent ranks unresolved gaps and generates RL training environments to learn end-to-end bridge policies. The resulting skills are composed to execute the full task. We evaluate EdgeRunner on two simulated tasks across a tabletop arm and a Unitree G1 humanoid, where it achieves performance comparable to or better than that achieved by a human expert. Our experiments show that programmatic exploration guides agents toward targeted RL subproblems. We further demonstrate sim-to-real transfer of the learned skills in a long-horizon whole-body loco-manipulation task.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
     {
       "id": "urn:vission:news:079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
@@ -63,8 +493,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.3923532407407407,
-            "recency": 0.6539220679012345,
+            "urgency": 0.3483347800925926,
+            "recency": 0.5805579668209877,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -83,7 +513,151 @@
           "originalPublishedAt": "2026-12-18T16:33:45.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:4e0105150e8a1963f0cef6695740f7177e759aa5d8eb6e5f31840dc0a4af96e0",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+      "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+      "content_text": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+      "date_published": "2026-12-21T04:58:58.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.944720775462963,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T04:58:58.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:99bce913082eeac4ca029ea2148bcf77515e0781fbc79e6822b9919ac8f1e8b0",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+      "external_url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+      "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+      "content_text": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+      "date_published": "2026-12-21T06:00:10.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9588874421296296,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T06:00:10.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -136,7 +710,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9773672839506173,
+            "recency": 0.9040031828703704,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -155,7 +729,79 @@
           "originalPublishedAt": "2026-12-21T02:03:04.000Z",
           "modifiedAt": "2026-12-21T02:08:49.000Z",
           "firstDiscoveredAt": "2026-12-21T02:09:30.492Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7881947adf64652cb40e3f18bba72080576c04b73dba3463ea3796df25e13808",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+      "external_url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+      "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+      "content_text": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+      "date_published": "2026-12-21T05:47:46.000Z",
+      "tags": [
+        "compute"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "infrastructure",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9560170717592592,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-21T05:47:46.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-21T08:57:41.956Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -208,7 +854,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9627685185185185,
+            "recency": 0.8894044174382716,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -227,238 +873,7 @@
           "originalPublishedAt": "2026-12-21T01:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T02:09:30.492Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:07fe48b2c19bec9706f9ff527c295a78040c72e9a7a737c46e50a1d1c9381752",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208267",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208267",
-      "title": "PyTorch ciflow/xpu/208267",
-      "content_text": "PyTorch ciflow/xpu/208267",
-      "date_published": "2026-12-21T02:56:30.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/208267",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208267",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.9897361111111111,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T02:56:30.000Z",
-          "modifiedAt": "2026-12-21T02:56:30.000Z",
-          "firstDiscoveredAt": "2026-12-21T03:40:46.055Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:51a98974ec9032c1bcdd2ce1fce8f6d4ef18a87e5e2963498c8ff6d42650c729",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206551",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206551",
-      "title": "PyTorch ciflow/xpu/206551",
-      "content_text": "PyTorch ciflow/xpu/206551",
-      "date_published": "2026-12-21T02:22:53.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/206551",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206551",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.981954475308642,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T02:22:53.000Z",
-          "modifiedAt": "2026-12-21T02:22:53.000Z",
-          "firstDiscoveredAt": "2026-12-21T03:40:46.055Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:2911ad23f3c462f60b9cbed3324c8b4a339ea4f0d075c5f3ebe8a9c40946d369",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209843",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209843",
-      "title": "PyTorch ciflow/xpu/209843: Update",
-      "content_text": "PyTorch ciflow/xpu/209843: Update",
-      "date_published": "2026-12-21T01:38:20.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/209843: Update",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209843",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.9716419753086419,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T01:38:20.000Z",
-          "modifiedAt": "2026-12-21T01:38:20.000Z",
-          "firstDiscoveredAt": "2026-12-21T02:09:30.492Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -511,7 +926,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5613680555555556,
+            "recency": 0.48800395447530864,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -530,88 +945,7 @@
           "originalPublishedAt": "2026-12-19T20:05:57.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T20:34:11.415Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:08956654d04753045bd72fa460f9e478e47288adee8d142118646ef57dcdebd5",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206855",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206855",
-      "title": "PyTorch ciflow/xpu/206855: Update on \"[Test][XPU] Enable missing core tests on XPU\"",
-      "content_text": "PyTorch ciflow/xpu/206855: Update on \"[Test][XPU] Enable missing core tests on XPU\"",
-      "date_published": "2026-12-21T03:25:36.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/206855: Update on \"[Test][XPU] Enable missing core tests on XPU\"",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206855",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            },
-            {
-              "signal": "topic context",
-              "evidence": "state as of 2026"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.9964722222222222,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T03:25:36.000Z",
-          "modifiedAt": "2026-12-21T03:25:36.000Z",
-          "firstDiscoveredAt": "2026-12-21T03:40:46.055Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -664,7 +998,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.935037037037037,
+            "recency": 0.8616729359567901,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -683,79 +1017,7 @@
           "originalPublishedAt": "2026-12-20T23:00:12.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T02:09:30.492Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "external_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "content_text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-      "date_published": "2026-12-18T08:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Introducing GPT-Live-1.2 with full-duplex video",
-            "publisher": "OpenAI",
-            "url": "https://openai.com/index/introducing-gpt-live-1-2",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0.3699319444444445,
-            "recency": 0.6165532407407408,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T08:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -808,7 +1070,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.841287037037037,
+            "recency": 0.7679229359567902,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -827,7 +1089,7 @@
           "originalPublishedAt": "2026-12-19T20:43:28.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T23:35:16.622Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -880,7 +1142,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9211712962962963,
+            "recency": 0.8478071952160494,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -899,7 +1161,7 @@
           "originalPublishedAt": "2026-12-20T22:00:18.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T22:52:53.417Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -952,7 +1214,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.20617515432098765,
+            "recency": 0.13281105324074072,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -971,7 +1233,7 @@
           "originalPublishedAt": "2026-12-18T18:31:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T02:09:30.492Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1024,7 +1286,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.20286111111111116,
+            "recency": 0.12949701003086422,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1043,7 +1305,7 @@
           "originalPublishedAt": "2026-12-18T18:17:12.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1101,7 +1363,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.18499074074074073,
+            "recency": 0.1116266396604938,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1120,79 +1382,7 @@
           "originalPublishedAt": "2026-12-18T17:00:00.000Z",
           "modifiedAt": "2026-12-17T18:54:41.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:b5099625e890c0b9f3058c2ca106577fc0398d77b56ec171212f5ac814f4191f",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-      "content_text": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-      "date_published": "2026-12-20T17:31:13.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.858883487654321,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-20T17:31:13.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-20T19:21:19.038Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1245,7 +1435,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.1086018518518519,
+            "recency": 0.03523775077160485,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1264,7 +1454,7 @@
           "originalPublishedAt": "2026-12-18T11:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1317,7 +1507,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7820393518518518,
+            "recency": 0.708675250771605,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1336,7 +1526,7 @@
           "originalPublishedAt": "2026-12-20T11:59:15.000Z",
           "modifiedAt": "2026-12-20T11:59:15.000Z",
           "firstDiscoveredAt": "2026-12-20T14:54:16.007Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1389,7 +1579,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7613796296296296,
+            "recency": 0.6880155285493827,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1408,7 +1598,7 @@
           "originalPublishedAt": "2026-12-20T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T11:30:08.770Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1461,7 +1651,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.1835902777777778,
+            "recency": 0.11022617669753088,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1480,7 +1670,7 @@
           "originalPublishedAt": "2026-12-18T16:53:57.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1538,7 +1728,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.2543233024691358,
+            "recency": 0.18095920138888888,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1557,7 +1747,7 @@
           "originalPublishedAt": "2026-12-18T21:59:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T22:01:01.231Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1610,7 +1800,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4905462962962963,
+            "recency": 0.4171821952160494,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1629,7 +1819,7 @@
           "originalPublishedAt": "2026-12-19T15:00:00.000Z",
           "modifiedAt": "2026-12-20T23:34:02.000Z",
           "firstDiscoveredAt": "2026-12-19T16:25:48.899Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1682,7 +1872,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.47665740740740736,
+            "recency": 0.40329330632716043,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1701,7 +1891,7 @@
           "originalPublishedAt": "2026-12-19T14:00:00.000Z",
           "modifiedAt": "2026-12-19T00:45:16.000Z",
           "firstDiscoveredAt": "2026-12-19T16:25:48.899Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1754,7 +1944,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.43499074074074073,
+            "recency": 0.3616266396604938,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1773,7 +1963,7 @@
           "originalPublishedAt": "2026-12-19T11:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-19T11:23:28.218Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1826,7 +2016,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.09471296296296294,
+            "recency": 0.021348861882716008,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1845,7 +2035,7 @@
           "originalPublishedAt": "2026-12-18T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1898,7 +2088,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.1850756172839506,
+            "recency": 0.11171151620370379,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1917,7 +2107,7 @@
           "originalPublishedAt": "2026-12-18T17:00:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -1975,7 +2165,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.23786882716049385,
+            "recency": 0.1645047260802469,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1994,7 +2184,7 @@
           "originalPublishedAt": "2026-12-18T20:48:26.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2047,7 +2237,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.22683873456790116,
+            "recency": 0.15347463348765433,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2066,7 +2256,7 @@
           "originalPublishedAt": "2026-12-18T20:00:47.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2119,7 +2309,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2220277777777777,
+            "recency": 0.1486636766975309,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2138,7 +2328,7 @@
           "originalPublishedAt": "2026-12-18T19:40:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2190,8 +2380,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.12910555555555556,
-            "recency": 0.21517592592592594,
+            "urgency": 0.0850870949074074,
+            "recency": 0.141811824845679,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2210,7 +2400,7 @@
           "originalPublishedAt": "2026-12-18T19:10:24.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T21:30:29.021Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2268,7 +2458,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.18719753086419755,
+            "recency": 0.11383342978395061,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2287,7 +2477,7 @@
           "originalPublishedAt": "2026-12-18T17:09:32.000Z",
           "modifiedAt": "2026-12-18T17:09:32.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2340,7 +2530,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.11554629629629631,
+            "recency": 0.04218219521604938,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2359,7 +2549,7 @@
           "originalPublishedAt": "2026-12-18T12:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T12:50:24.659Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2417,7 +2607,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.17271450617283945,
+            "recency": 0.09935040509259252,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2436,7 +2626,7 @@
           "originalPublishedAt": "2026-12-18T16:06:58.000Z",
           "modifiedAt": "2026-12-18T16:06:58.000Z",
           "firstDiscoveredAt": "2026-12-18T17:16:19.477Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2495,7 +2685,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.10165740740740736,
+            "recency": 0.028293306327160428,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 0.5,
@@ -2514,7 +2704,7 @@
           "originalPublishedAt": "2026-12-18T11:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2567,7 +2757,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.08776851851851852,
+            "recency": 0.014404417438271588,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2586,84 +2776,7 @@
           "originalPublishedAt": "2026-12-18T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-18T11:53:50.145Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:42a0e857cb313029df8ac155b46132154998f860bbb7ebf50acec363f1824923",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-      "content_text": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-      "date_published": "2026-12-18T08:00:00.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "regulated"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.05999074074074073,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T08:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-19T01:20:24.278Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2716,7 +2829,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.28221296296296294,
+            "recency": 0.208848861882716,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2735,7 +2848,7 @@
           "originalPublishedAt": "2026-12-19T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T08:45:53.905Z",
-          "contentVerifiedAt": "2026-12-21T02:09:30.492Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
@@ -2788,7 +2901,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.28221296296296294,
+            "recency": 0.208848861882716,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2807,79 +2920,7 @@
           "originalPublishedAt": "2026-12-19T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T08:45:53.905Z",
-          "contentVerifiedAt": "2026-12-21T02:09:30.492Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "external_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "content_text": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "date_published": "2026-12-18T05:00:13.000Z",
-      "tags": [
-        "security"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-            "publisher": "Hugging Face hosted author",
-            "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-            "tier": 3
-          }
-        ],
-        "editorial": {
-          "topic": "security",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.018374228395061754,
-            "sourceQuality": 0.33333333333333337,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-18T05:00:13.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-18T05:56:41.510Z",
-          "contentVerifiedAt": "2026-12-21T03:40:46.055Z",
+          "contentVerifiedAt": "2026-12-21T08:57:41.956Z",
           "eventDate": null
         },
         "research": null,
