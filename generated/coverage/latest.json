@@ -1,22 +1,412 @@
 {
   "version": 1,
-  "harvestedAt": "2026-12-20T22:52:57.928Z",
+  "harvestedAt": "2026-12-21T02:09:40.081Z",
   "counts": {
-    "classification-failed": 56,
-    "editorially-ineligible": 42,
-    "relevance-excluded": 491,
-    "no-citable-event": 155,
-    "promoted": 37,
-    "promoted-with-related-sources": 12,
-    "date-ineligible": 519
+    "editorially-ineligible": 35,
+    "promoted": 34,
+    "relevance-excluded": 495,
+    "no-citable-event": 159,
+    "classification-failed": 50,
+    "promoted-with-related-sources": 10,
+    "date-ineligible": 531
   },
   "metrics": {
-    "collected": 1312,
-    "events": 43,
-    "promoted": 43,
-    "duplicateURLsRemoved": 25
+    "collected": 1314,
+    "events": 39,
+    "promoted": 39,
+    "duplicateURLsRemoved": 24
   },
   "rows": [
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207873",
+      "title": "ciflow/trunk/207873: Merge origin/main into xieofxie-vector-lgamma-regression",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "sourceId": "source-008",
+      "stage": "promoted",
+      "score": 0.7413610486111112,
+      "beat": "models",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378775/china-teachers-removed-posts-after-filming-scolding-student-taking-extra-rice",
+      "title": "China teachers removed from posts after filming, scolding student for taking extra rice",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last",
+      "title": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+      "title": "rust-v0.180.0-alpha.14",
+      "sourceId": "source-040",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2343eec39647d425d4619143d45835ef25edce63",
+      "title": "trunk/2343eec39647d425d4619143d45835ef25edce63: [XPU] Add missing XPU API entries to Dynamo trace rules (#206803)",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209843",
+      "title": "ciflow/xpu/209843: Update",
+      "sourceId": "source-042",
+      "stage": "promoted",
+      "score": 0.6277159868827161,
+      "beat": "devtools",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fca9dfb0abab0ce3b40cf89923a486644972de92c",
+      "title": "trunk/ca9dfb0abab0ce3b40cf89923a486644972de92c",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210436",
+      "title": "ciflow/torchtitan/210436: Match the Python 3.15 __index__ error message in the test",
+      "sourceId": "source-042",
+      "stage": "promoted",
+      "score": 0.6273988572530864,
+      "beat": "devtools",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210436",
+      "title": "ciflow/trunk/210436: Match the Python 3.15 __index__ error message in the test",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmNjdy1aQUVpcE9ob1B5Uy1FaTFzTlEteS1mQVUxWDNPM0x1Rlk4TUI3SFlNajdIT3ZkcmRGV0FNdDRBbmw5NHNqU0JIYzRVdHlSMFFVbDhVWGx3SWIyekJobG5aSkhpRVZpdUlHV1lHTUZCQ0I2YnVJb2JGdFVDckNiRU1PNDFGSVA0d0huZlhWWU01azJqVU9qWXBGc2RRaWU4VGFpZ0xEZTBuMy1hY1ZlTmpOcjJRNDNiOFhFZGtoVkc0eWFndWVkeWs0X1R6OHA4eVNSc2Rnb2RlWUNITGF4OE5FY2FBd1NiTjB3dEFOU1ZuSlc5ekJKVmMtcHhndjFjbzBB?oc=5",
+      "title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days? - TechRadar",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+      "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "sourceId": "source-007",
+      "stage": "promoted",
+      "score": 0.6384412955246914,
+      "beat": "india",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fad0ef2065d6ad2babf418fb556098c96118c1aa4",
+      "title": "trunk/ad0ef2065d6ad2babf418fb556098c96118c1aa4",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TNkxyTkRPcTB4LTN0MHVhM3k5ZmtvRFNIUWxCQk11TWNMNmpRVkZPWTQ1UUwzVThsS1d3X1dvVE1aVmViNHlMRl9NMVJVUDlfSFpiWg?oc=5",
+      "title": "November Venture Investment: ₩351.7 Billion; 15 Startups Raised More Than ₩10 Billion, Capturing 76% - 코리아스타트업포스트",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IV0RKU0pVdThlb29PUzFsVlp2TmRSQ3ZKVmJ4OFcxektydnk2MDNyNHNNaWJDZk1MU2duYjBEcHM5X0NDSEo2N0paaFc2dGcwb0o3VDlvUFRLVjc1ZXJELWN0RTNRZXQ1eHQyNXdxZ1FRS1k4RVJ2ZFF30gGOAUFVX3lxTE5keDc4MTROZjRmMVFCemNFWWhXSVFHYUJEQVFMa0Q4NFZacUtWLXhWUlJ0aTlZclBpdUFHYXl6Q0VJSHY5YVFWUkJKUnl2bXJSdjU3S2xXYUdKa3dsZHNDY3FPbGtOaWR0eDNkV3IzWlJ5UVZndnBJWGwzT1lMMXdtb2M4UDdJdWVtYTdGemc?oc=5",
+      "title": "AWS powers Insta360's AI video editing in about 1 minute - Chosunbiz",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "title": "0.180.0-alpha.13",
+      "sourceId": "source-040",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclFYUU9jTmdJUGFST3dVa21abEQ0R09lZGFrSkFGcmkzcHN0Yy1fRTVpeGJ2Z0Yzb3NGcUptZVUwYWpMUDc4endvVE1jNFR5a3l6blZfb0hib28xcS1IbjN3RzJmWVU1NVh6NDlQVE1hQWx1RHVyVVA0NDJIZTlUQWNkNVg5QXVkZGJTVzYwbHFmclhWSzVuWVJJSQ?oc=5",
+      "title": "Mistral's new models developed with Nvidia lead open-weight rankings outside China - digitimes",
+      "sourceId": "google-news:Mistral AI model release",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+      "title": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+      "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3lXbnlaQlB2bHFTQUR5Zng0SFlOa0tTTjhicUxzMk5xNU8tMjVXLUpudHE0ZTktVVNtMHJFMUFaUEVmT2lMYW1OTGt0eEY5RlZJalMyRDh3TGZIS1pfcEhUc2NrS2xfWGFHT3dYRnNzd05iYjhkNnlEZkRWbVNNVTE3T3hyY0ZscEdORzc0S05UN1R1bkhmN0FJU05HVURCaXdCZVlENHNOQkJqRGkxWGxVMUpVTFpqamJhNVRhZ3FVTEpnUVdlT2ZydVN3dU9CZWZneNIB2gFBVV95cUxQNi1wQU5DVGZtVVNyUENMMjJyZlA3UXlzcjZ6ZVBMRVRBR0l0UVlSUEk3QVhsVkdRdW0ybGtNUUFLeGFCX1g4S2Z2d0lIQ24yYmhsSnpGTVFJYWpGWDdxQTd1eWpYWHY5QmVMRWNGR3poTlIwalRVeHczZnhsYnJHQmtlZDR0UDdGTEJ5Qi1LQjdscWY1eEdOOHBpRDZZdXBjS3Q5bDZhUFFKa3RoZzlyS0VDVGQydDZuR2JhaTRKeWg5ck8tWXB5YlpzRWYtcVZWM2l5aDRud0NTQQ?oc=5",
+      "title": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital - The Economic Times",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ybXBxRVVhWFVtVWFoNFMzYXJ1ZThJUy1EOG80VVZ6NFNsS0tlcFcwSlRmV0lBSG1oV0gzVm5wOG1oRVZDbW4xeUxvVDBpWTRsb3o1QXBaSlZaMmdoV0NIejVfUkFYYTZJWnBOSXd2THc4NEEzM0drMw?oc=5",
+      "title": "LionsBot Raises $84.4M Series B2 From Freudenberg - TechnoSports Media Group",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "title": "ciflow/trunk/203998",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210518",
+      "title": "ciflow/torchtitan/210518",
+      "sourceId": "source-042",
+      "stage": "promoted",
+      "score": 0.6242499375,
+      "beat": "devtools",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210518",
+      "title": "ciflow/trunk/210518",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+      "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+      "title": "Time to act: can Singapore get Asean trading with itself?",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa01wc2MtN0t0TWtuWEZ2RG55RVJmNV9CX05oRVRHdGN6QU9JblVocVN4b2NRYjNoS3I5TFhPUkN0VnhfTmRJbV9rVm1sck8yWExHNG1FQ0lrOXZoNGNPTzAtTXpWX1F2N1B5dVM5WGJ4TzFLZUk2a3RrQXdhakQyQ0V5ckJENmVRWDZfb1plcHl3bTZqWlF5NXBmb1VGazFkeDRzOQ?oc=5",
+      "title": "Dalpha raises $35M Series A to build AI that predicts human behaviour - Dealroom",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/world/europe/article/3378783/two-saudi-diplomats-fled-uk-after-police-received-rape-allegations-reports",
+      "title": "2 ‘Saudi diplomats’ fled UK after police received rape allegations: reports",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFZKZXM4dlFYcG91ZHJCTWdCQjgzejRTRlgzMkl0V1cyQ0RHLUNqXzN2VmhfRmNFRlJ4Zm1VSFJlZFJQMHF5SjZWYTg0MlpMMlE0MUdKYl9fOElBMVQ5WUJYMld1V0VabGZqRlNNR2VjWVZ4UHpRTkJ1RzZaRXd2QmNJaHBMZUxu?oc=5",
+      "title": "Tenable adds Mistral model choice to Hexa AI platform - IT Brief UK",
+      "sourceId": "google-news:Mistral AI model release",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWVJ3VGthR0NvQnBhSkdKdElud0E5TkFURThodmlya1d2dlIzUmhXVHVYY2JQNG1sSVcwQW9wbXpoMTJON0tZN3B0SXA2clV2enpnRkhfMGo5QzhmRVFkMDVuSF9NLVhoVHA5WktKN2xmdGxkYzh4RVJtMUVEWHRkQ2w2eWZYUFYzbzVHVFVsU3F5cGQ3S1hMVVljVGJreE9WS1VTOFNWalNqcGRFeFo2SGo0SXVfcFk2cGpmMzZlTVdyeDhycGU4a1MySTA1WHhDWlZPS1V0emNBLXgtai1PWGdZONIBswFBVV95cUxOclY0OWE1Q2IxOFNSSVNKa0Q4eGU2dFhfRkJRX1Fpdmw4cW1ZTzdMZXVva3J0b3phSVVxSFUyTk9MNGcxaWRWd0FKdkJhRzVGYVJDYml0NmRpWlYtRnpZcGRIVXhNVkpfejExQVhYSHFGanZTZU9yQ0NWSjZQczVVS1JLdldyZU9sbW0xMk1PcU1FTk13UWJiVEpsYV9TcWR1WE12RXpEZkpSNmZvQU0ybEJwVQ?oc=5",
+      "title": "Google DeepMind researcher Neel Nanda resigns over AI safety pace - TechGig",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMU10ZGR4ak1XUW1PLWUtNXFYQWRFRGJRVS0xaVhIeG01czdGOWZhNEVlaERhS3NyRXA1SWtPSldsYUlCLVZCT24tU1ZZZEhFZVZsWTJVbUJiSmJPMzFLMlcxbjdxSWxBRkZrMXB5czJ5UWFlZ3Jvei1GcWdnRU95THRsUWdrZUdXQ0VwZWo1YURuUQ?oc=5",
+      "title": "DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B - Unite.AI",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWpJdTlBdTBCMjhYUXo1Q05kUWNXRVM3WDI5VnJmUWVFVjNQLXlCUl92MENSSi1VTm1fMHpUVThaM3MtTGZDcElpaVdoUmdNYzRIeVN5RHVPQU5aWFB1ODQ1WF9YZDloanQyYlVWVzdjY3RlbG1ONzJibzlMeFEtLVh5OWV0RDRtamtQX0hZWEpqV2ZLQ2xfMWZCUnc?oc=5",
+      "title": "Hercules raises A$62m Series A to challenge enterprise SaaS - Quasa.io",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcTFHLWc3TWs1SlE0OFNaaHJUTHZMS1ZyNzFhTW5NRGp6UC1NQXhmeHVlX3J1bzZwZ3ZNbTlKRzdFajVJaDR4M1owVGk3LXVzdjFyS0toZW8taDFNaUQ1MEJfenhadzZBT1VYUXZGZXZSWk9I?oc=5",
+      "title": "Meta Says Muse Glimmer 1.5 Runs Coding Agents on 32GB - Emergent",
+      "sourceId": "google-news:Mistral AI model release",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTZlRXpZR2xtWFBwTTgzYktFMWlYZU85bkx1T282NFV1UEhIcjhFM3BpdklkZjFfV1NVcWVIaGJWZjJQWnJlbnRsWnp0aEtOcFE1bTdMQ2xlUWtZNUI2Sk9pdUF1S3NqaEU2d0VoUG45R1ZENDBabWYzYm5QNVlBU1hUTVlQeDFBa3FMY29QSEU?oc=5",
+      "title": "Yongin Uses AI to Streamline Pet Registration - Seoul Economic Daily",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5",
+      "title": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at $20.6 billion valuation - Billionaires.Africa",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2xCejRrTWUwVURKd0ZiQTZPc3JTb1N5U0JrMFhGOVVUOVNWdm9tNVdMQVhHLWFOcGFsNXVaenVoNGJ0QnlOSmVuU1dsVWxIRGRTYjBZd1BjWjhRUU5wUGhaUUFUeWRIbUZlOW5mUTRIN3RDVVQtb285aUVOTjFyMm5OMG1Pb3BlR3ZUYkxORQ?oc=5",
+      "title": "AWS vs Azure vs Google Cloud: 28% vs 21% vs 14% Share - shattered.io",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWhaUlRBcU53LUFkRHNWU28yZ2dfcEt1cXE4WllSV2lNX0VibG5IRHEtNGNpSXo3YThOQm1Ock12bDZ4Q3RRd1RVWDRncTB0OXd2VEdGWjJMUHpJY0NsWVNKX3BwRVVnZ2FLWGJkZjZTdEZrbXZfdVpXUDBRT3FLVjB4YndnalRnZUxoYWU5SzVhdS1KSXIxWHdHMWk3TVhPYWYzUU1GWVdiLVlGUmRDUzVPX0hlMTZla3A5R2h3?oc=5",
+      "title": "Baidu (NasdaqGS:BIDU) Gets US Approval For H200 Chip Exports Despite Pentagon Listing - Simply Wall St",
+      "sourceId": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+      "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+      "sourceId": "source-013",
+      "stage": "promoted",
+      "score": 0.6203949992283951,
+      "beat": "business",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/principals-forum/article/3378639/principals-forum-unites-school-leaders-strengthen-youth-wellbeing-ai-driven-era",
+      "title": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFlrMjBkTHdXNWdVbnJPdUo3Tl9PVERjUElWTklzdkhaYXR6RXlhaW42aGFlV19HRE9lS0dTU3ZkcFlCOEtCbWN0bUpZa1UxbmFCc3I2eFJxRXRBVi1FbEJ5MjlPMXg3cjdVa0tJY2ptU3FHWlRGdGNVdEtDWHoyQ28yQ0xrdjVCaktqSUFBVVBoRGptY0dVN3NHc21XVW45a2c?oc=5",
       "title": "Amazon Plans 20,000 AI Glasses for Drivers as Wearable AI Gains Momentum - Coinpaper",
@@ -45,6 +435,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUJRLUF6eFRySDViNEdKaVh2bzU1Y21EbFdvSTloMHFoNjB3ajJrRHpCU1BBMXp3eHRkM1dGV3pEeVFoTnJKRmFNVi1va1J2cmVCMzVzRmpBQUN0U1NDQ0NocUh0SnlxcjB2NGhJc3JHWGo5T1pfQks1WGo1Q3UtajlrdzlFUVRwMzQ3cDVNd292NkUzdnhlbTA0ZXUxQjIwN0ZSVG13?oc=5",
+      "title": "AI Security Tools: 5 Platforms, Mostly Quote-Only - shattered.io",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
       "title": "b13559",
       "sourceId": "source-035",
@@ -54,9 +453,9 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2xCejRrTWUwVURKd0ZiQTZPc3JTb1N5U0JrMFhGOVVUOVNWdm9tNVdMQVhHLWFOcGFsNXVaenVoNGJ0QnlOSmVuU1dsVWxIRGRTYjBZd1BjWjhRUU5wUGhaUUFUeWRIbUZlOW5mUTRIN3RDVVQtb285aUVOTjFyMm5OMG1Pb3BlR3ZUYkxORQ?oc=5",
-      "title": "AWS vs Azure vs Google Cloud: 28% vs 21% vs 14% Share - shattered.io",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWRKeTFkdzcwRFU0UFZOSWE3TkhsYXZReTlwYmJJQ0pxTDdKYVliSkZZbWVEZ3hwbEstR2RLd3RNSXYyMDA2U3dqTlQtS3N5RXJJaTJEN2ZibWlOSHFVTDM0eGxTU29PWV9qXzJma19YV2huSy0tT1ZNSjk0Q1hvRTJDaG11djFq?oc=5",
+      "title": "Albanese government releases new scam prevention rules - Ticker News",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
@@ -99,6 +498,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5",
+      "title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs - VentureBeat",
+      "sourceId": "google-news:Mistral AI model release",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmZtMTRXZzc1OWE2RjBsRWV0NkxzUmZ5dkVTaUhDVkYwWVNsUlV3MVRJTVpFMUxQSkY1ODlpNmZzekx0b0tmWUpWYXJCNE9uTDN3X3lRNVVJckhFYk82dVBJSmczM295d2prbllsWjZfc1pKbEF3aVpvVEtDOVRnYXV3VVUzQWJFQWRubmEwYU54dw?oc=5",
       "title": "Anthropic Restricts Claude AI Research as Nvidia and Musk Push Back - BBN Times",
       "sourceId": "google-news:Anthropic Claude announcement",
@@ -112,7 +520,7 @@
       "title": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
       "sourceId": "source-013",
       "stage": "promoted",
-      "score": 0.639228450617284,
+      "score": 0.530121851080247,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -149,24 +557,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F048804c98d8c5c4b10377dd4543b7f9e8fd960ae",
-      "title": "trunk/048804c98d8c5c4b10377dd4543b7f9e8fd960ae",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4409f5a05bbfdc5d46d48cd64608d401fd08fb6a",
-      "title": "trunk/4409f5a05bbfdc5d46d48cd64608d401fd08fb6a: [dynamo] Call __ror__ for a reflected | on a typing construct (#210399)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
       "title": "b13557",
       "sourceId": "source-035",
@@ -180,15 +570,6 @@
       "title": "2026 has exposed America as a giant with feet of clay",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnRYUnJISV9FX0NHQzREcS1ndEFXbzFtbDlZblBsYVN3cjlmelNiUGhsQ0pMTnppZTF3ajV3Q0EtN0ZCbHdWa2FjbkVWbWpyZ1IxRVhucHIxN0x0dFNiQ2k5M19oZF9KXzFQb2lWWmluNVVsbDBNLXpCTE82SWdHLW9QY090UlRtZHVFZFBLdlQ2TlhtSTBaM1M2UElEVHJ6Sy10XzI4TGY?oc=5",
-      "title": "Funds in, voice AI firms face reliability test | Business Standard - newspaper - Magzter",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -258,7 +639,7 @@
     },
     {
       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+      "title": "Russian shelling kills 4 as Ukraine attacks landmark Crimea bridge",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
@@ -338,6 +719,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5",
+      "title": "Anthropic to Block Pretraining Research on Next Opus - The Defiant",
+      "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lX2FZUHVyR3ZiZi1jb3ZkUkk2cm5nZWhJdG9vbXplNmtBT3hERThSbGpXUmNBa0VtT1Vsd3hCYzRWVXBsMmhqSXZWSkwyb2FwYXExRS1oaXBLbkNVQ3lHcHAzVmx3MmFvY2x5Sg?oc=5",
       "title": "Timothée Chalamet Urges Government AI Guardrails During ‘SNL’ Finale - azat.tv",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -356,10 +746,10 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN05oWHF1Mnk5NWVWSEZzOFl3dTBlVzdfeG9oNnlRMTRNajByWm5yZU1qSkgxN1dJc0REWmdCaUxGTmdUMUhUQ0pjSHQyYXBpVEZId2dnTndBenpRUHVVTGdOOHREWlpIU2RsR3lRblJWMmJhZVh1Y1RVZFdSOXJYazBBeUQyZGJFRW1r?oc=5",
-      "title": "Google Gemini explained: New features, pricing and how to use it - Latest news from Azerbaijan",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kc05YOHRXNGRwS1pud0JDNW9EbW1MUl91QUNpN1p0MGJ5elk5cGJzUUNCVFpaY19EZ3NNTXplck1pa004VHFYVEtBU2ppSXpwd1hKLXI4bVZKSEwtNWktNXpaVEFRaEJ0UFh4dm5zRUI4Nk5YV1E?oc=5",
+      "title": "Cerebras Stock Jumps as Susquehanna Starts Coverage With $150 Target - BigGo Finance",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "relevance-excluded",
       "score": null,
       "beat": null,
       "grouping": null
@@ -395,15 +785,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
       "title": "b13550",
       "sourceId": "source-035",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797805309",
-      "title": "viable/strict/1797805309",
-      "sourceId": "source-042",
       "stage": "editorially-ineligible",
       "score": null,
       "beat": null,
@@ -468,7 +849,7 @@
       "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
       "sourceId": "source-013",
       "stage": "promoted",
-      "score": 0.6142708888888889,
+      "score": 0.5051642893518519,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -476,6 +857,15 @@
         "windowHours": 60,
         "sourceCount": 1
       }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -545,7 +935,7 @@
       "title": "FAA whistleblower says its AI air traffic tool is putting flights at risk - The Next Web",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
       "stage": "promoted-with-related-sources",
-      "score": 0.5399182654320988,
+      "score": 0.5308116658950617,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -553,6 +943,15 @@
         "windowHours": 60,
         "sourceCount": 2
       }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld - TechCrunch",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -681,15 +1080,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXk5azdhbjVtRVV5VTk4R1hnZ2FWMVlmam5QMWYzSHk4ZmZTOGNkcWZiU1VYVnVIbXNOekc2ZS1UMkxNOWtFOV9hNmNsUXpwOFV1Q3p5SXhISEJ2NWFjY3dJYnVMODZNNTNsRXpuVnRwblMteFY5WkFBQUhXTEdPT3pTWWxVX2s?oc=5",
-      "title": "Alphabet's cloud business could overtake Amazon... - Pluang",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
       "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
       "sourceId": "source-013",
@@ -703,6 +1093,15 @@
       "title": "Sonos’ original Ace headphones are a great buy at $120 off",
       "sourceId": "source-008",
       "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5",
+      "title": "Google’s Gemini Decision 2 Targets Faster Multimodal AI Scoring - WeRSM",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -735,24 +1134,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797792782",
-      "title": "viable/strict/1797792782: Fix PackageExporter.all_paths on multi-character module names (#210004)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F43085962b96497c21abfec267375777c49ba5f85",
-      "title": "trunk/43085962b96497c21abfec267375777c49ba5f85",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEU4b2FWWkFyY2VncDB6TXRVOFZ1WmI4NU92eW84eWNTOWtVVlhQOHJla2ZXcXN4YUtZZnl6OFBGenIwMm9ZbzJ0UXl2d0l4Z2VFemVWYThLY2tRM1VEYUM4dlRLRDdXWHlmMWhRLWxxZ25kOHBJOTBneVFNQklWaWRhWUxtU2VGVVpzMUQ3SjdwbEIzOWtOSkJDTHNWdko0Sms5bzFVZzJSVk0?oc=5",
       "title": "Mistral’s 1.24B Clipstral puts image, video and text retrieval in one open-weight model - Forkast News",
       "sourceId": "google-news:Mistral AI model release",
@@ -774,6 +1155,15 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3YWhlWVR4cGFBTE9jdnFIcTFFM0pKaTkyekNSUE83MUZMZXdDbm1qMUItV18tajBYd1dBTTRucDg2RE9pWFRMYVZlb0FRU2VUekZEQWhKZHhQUjY2S1UtbkxaMGhDelVvZDlaUENwTUtOa0lHV1NnTXhn?oc=5",
       "title": "#DeClaude: Anthropic Restricts AI Research, and the Community Revolts - www.trendingtopics.eu",
       "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3Y3T1VVN3Utcll5eVpEUHRPenRScElMVEI4MlJqT1VJbkxnTDVySy1MekJZNVVQZzZmVHRFUnZmWXZ1R2lJSC04NkxRQ1VaX2ZzdnJfVXg5OW1nMUJMS0Via0RRNlVZTUdqb0FGaXI2RmlBZ25fQkVJb2VtWlZwZDRaMjJWN3NvWFhSUEg1OXFTc28xSE0tR1c0QklTYWc?oc=5",
+      "title": "Study warns AI could raise CO2 emissions 11% by 2040 - NewsBytes",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -861,15 +1251,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5",
-      "title": "Anthropic to Block Pretraining Research on Next Opus - The Defiant",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WUld5TFhRTXRVSDhyMHhfS3dneXFrWHp4dWNVUk9SMTE5aEU1eHVNWDNIdHFBNUNGN1EtOUM3V0VFVWpYSjRNa2pRUFdYYWRtZEVHYjU2Tjh5RnlwZ1NqZUpuc3lpbFdldlc4Q0VVX20?oc=5",
       "title": "Google’s Gemini Titanium Finds 100+ Zero-Days in 48 Hours - TechnoSports Media Group",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
@@ -915,11 +1296,20 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03dF9OVFFiLW9GYnA0bUszTXFOS0I4QXVOcE80MElEcTlJdF9ucmV4VTBMcUpUc19wN1dDWURRSHZXNUZBNU9Da3RZMG1wQlFaM2ZvYTdJelpWZmhzRzZ6aXV2WUE0c0tMRlNweE9mMWlEQzdKQ1VYZS1aQQ?oc=5",
+      "title": "Pakistan Announces Urdu AI Model Buraq to Keep Data at Home - TechJuice",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.6114020617283951,
+      "score": 0.5022954621913581,
       "beat": "science",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -927,6 +1317,15 @@
         "windowHours": 60,
         "sourceCount": 1
       }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWWgtckgwaDh6VVNKQ1Z1UHlQaWVTaTU3VGo0T0ZCN1lkU09wMUNvUDdFZVRkTDQ2SldmVG5yc2M0Y2pWWDZxd2p3LUFha2RjS2xza21SRnBicEtjb1dYTmVyUTAyODNKYlZOWFVBRHU5TW9yV0Q1a1N0SlJfaVYxMzJZTHNqWVpuOUZ0N2NoZFpZMUs5M0U1a3QyRHd3QzE0bTVSUDZnTFVxYV9tYkVoamZTREdjX3NwUjBRWF9icWFrOUNhNWs4OURRbWhvWjdmdVBnTEZuaElMeUdPaERqM05KR2w1NkZSc2N4NUdmVkdDODA1R1c1TTFJTUE3ODFMMHZQLWdkU1dNM3hodUVtYXg2QjJQUWViYkJudlM2aXZXTjA5a0hjQnhvRjM4d9IBswJBVV95cUxOSjFKekk4ak9mYmhPM2JlSmliaHdKa25HU3JDaTFFZmZSMjNjTEVwZzM3cjgxUkItbGVWVXZST0dwRWpIS2JkaUxxWWRqR0FNc0hjSExOaW4wT3BvNlNOX3hTQjU0ZWJGdzZnMVdPTnBtQWlsYmludUdSdW4zc3dMaklyVmpDTktkZ09LeG1ZZmhyMEdsVW9sRlQzOTliMjVsRmNLLVdxQTBtNmYxRWJSX2lmaGc3MGliMDZxLWEyV3I4cGd2eXRsRGxLV1BDZW95d01iNUkydWtuSFlTejZpbUNGcmtvRnNvWDhGNDAtcUxMbjdzaE1NcDZIRW80QVVuY0R6akNuampZTDA5V1FDbW9JM3JWM0paeG93RGpjMkhXU05Ddk5HbW1TelMtNm1vb0NJ?oc=5",
+      "title": "Nvidia CEO Jensen Huang is not on Anthropic side on 'Claude ban'; and gets support from Elon Musk, who sa - The Times of India",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
@@ -992,6 +1391,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0hPNkpMZzM0eWR1Qlk1Vmk0TU1RVE56OWoteS1yYjBpM1ZDUm9YRTJLaFk0c1doVWREem04RTV0MXJBa3Fqd3haQzR4NFA1X3JvZFZ4b1BpNmQ3aXdBMnc3QzNjb3BOWXhBeXBUODdYSGRZTjFoeVg3eWlSNWhudXBGdE11bFphYjh5S3lxUXNtaTFVbkFFY0lZQ2tKX2lBODk0NW9sSHFPdi1DYXZTbXFMNU5LUVpXdnlFeFRjNWxrUTh5dU5ONWpFNFJxZEJrR2FiSVg3dHlZaGJPMURLS29DX1hIVmdJWW5hMEM1V09XdTl4SUNodTd3?oc=5",
+      "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries - thecanadianpressnews.ca",
+      "sourceId": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUdFbnlnaEFDczluSjIya19TVmxueU1oNXB1b2dXRmhOWlJob1E2S1UxRDR6Q0F4dG1Vd09rM083MUotcE5TRk1IbVFoc0xfQzBQUkVQTGdzTml1a1VnM3JTQXFuVUJ5M25oWkt0LXhCX3RwcDF3Yi1OU2otT2E2MHVrQTk5akJWenV3VERuR0R4SkhiMzZaX3BoZXFQSVJCMTQ2WkFfZWNPZEtzWkN6bUdaVUFhQm1ULWRDRFh3YnRHVE5PWUVnZVNYQlZ3c2c?oc=5",
       "title": "FG Approves 42 New Digital Reforms for Nigerians — Internet Access, AI Training and Government Services - Nigeria Startup News",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -1041,7 +1449,7 @@
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.6072701172839506,
+      "score": 0.49816351774691353,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1114,27 +1522,9 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797774621",
-      "title": "viable/strict/1797774621",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SQlZHVDg2T2ZYU19aelgxN2M1MjY0Yk9jYmY4cnBSVG1ZazhpUHJ2LVFhdVRXSzFlc2hTMHFpZC0zMHAyLVpjRElHXzF3RDZfTTNBQkhQZUg3aUtfeEs0QnhBS3pTanlOenJSTWg0a09DOFhJ?oc=5",
       "title": "AI Model Economics Index - Superpower Daily",
       "sourceId": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13R3JoZExralc2NWpXS1VLZUduWGV4M2dFTy1ldXZwV1JwMzJIS1FxakhuOWdWNXcyaW5OOGs3YXNIc1E0cEk0NmhnN0Vzb3JfQXFYM0lSdDFaSXpJQUdiOG5FbmRRaGlneTFiNjBpejB0RFJDSzRBSTU3V3FvZw?oc=5",
-      "title": "AI Partnership and Dependency Graph - Superpower Daily",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -1154,15 +1544,6 @@
       "title": "Hong Kong taxi mounts planter in Admiralty; no injuries reported",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ua2lDX25KbGhXUzFacThuUGlUTXZyMEJkRzRwS0lld1VuTG54c2lENXdKNEV3Qm8yVUtYZzh5YXhHcjhLeHZudVFEX3drWVpreW5saHhGLXdUak9RZjlaLXVVOA?oc=5",
-      "title": "Google DeepMind AI security chief resigns, says AI could get out of control within a year because it quickly learns to hide its intentions - dev.ua",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -1303,6 +1684,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2tNcFZBNXNxSnJLM3VYTUM2VzVCZnpka1BJU04xYzJYTFo5MEQ4Nl9kY1Uxdmh4SzhIcUhDSzlwNnJzbjYwc2RmYWRwVm9xc2gzRFRRMnl6a3REZzBuMWQyTVpZX183UVhPVl8wdTUxTnhFT0Nadm95cjBOSGFiUlBYbkdLNV9FZkhianQ1TllMdl9xUWlucjRtd3g0enBDcldzVHk3ZHJ5Y1IwVzMyTjJUQk1BTGE4bnpCUnVaLXRzYV9XWTNUVFR3VkRPUQ?oc=5",
+      "title": "Google Introduces Gemini Helium AI Model, Promises Faster Performance at Lower Cost - Dainik Jagran MP CG",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints",
       "title": "Inflation, tax gap char Japan’s all-you-can-eat barbecue joints",
       "sourceId": "source-013",
@@ -1412,7 +1802,7 @@
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT28xWEphNUdBRnpKLW00akprNEtSMko5TVRTUTdQcy1INHJoa0lHUGRpYnUtX2NuVlRXVjkycXAtU3RsZVFNWUJBR0ozTTBEWXU0eE9UaGJNSnJ5V1dnUlpRX1Z1Zy1kYkw4RWd5TFZKQkdzV1h5ay1yZi12Y05xdXZ5djBVc0Q3SjM1WHVyOVJwcmhKRjhveWtSSFRXb3FnR2c?oc=5",
-      "title": "Anthropic's 270 Biology Conjectures: 4 Have Early Evidence - shattered.io",
+      "title": "Anthropic’s 270 Biology Ideas: Just 4 Have Early Evidence - shattered.io",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
       "score": null,
@@ -1442,7 +1832,7 @@
       "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
       "sourceId": "source-013",
       "stage": "promoted",
-      "score": 0.6487171388888889,
+      "score": 0.5356936103395062,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1472,15 +1862,6 @@
     {
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
       "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3378741/dune-part-3-distributor-apologises-amid-dalai-lama-robe-row",
-      "title": "Did ‘Dune’ distributor apologise over Dalai Lama robe row? BBC retracts report",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
@@ -1524,15 +1905,6 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
-      "title": "What a rare parade invite reveals about India-Sri Lanka ties",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaSFdVbFZUeHhSZzJGdG83M0YwR2V5YVRsbmdPWjhVZmhvQzZweWFENkMxaTFuM2ZuZTFfV0FFQXJFWlhIMXhJY1U5dw?oc=5",
       "title": "Upstage's Solar Mini 4.5 Ranks Second, Ahead of DeepSeek on U.S. Coding Platform - 매일경제",
       "sourceId": "google-news:Mistral AI model release",
@@ -1551,28 +1923,10 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797758428",
-      "title": "viable/strict/1797758428: [torchtitan hash update] update the pinned torchtitan hash (#209990)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWt4TVJGa2JwNEY4WFF6TUVRaHQtYXM2OVI1bnYyLThsX1QzdTNPRFNXX0QwLWhuWEdIclE1S1duMnF4aWdmSm9odWlYUV82T0dXdm5zbVFwdEw1UVBXaDJFMU96dGZoZ2xMTUJPNm55OFk4dE03Nl9GTV9wb3dkVG5CWjRRVVBkUHVDY2lJR05XWW9aOGNqc1dqZUlRYy14VEI3bnhVQQ?oc=5",
       "title": "Government To Question Meta Over WhatsApp Blocking Rival AI Assistants Days Before Muse Launch - Gizbot",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F48626706d05ee2583f04bafe7aa271ccceef27d0",
-      "title": "trunk/48626706d05ee2583f04bafe7aa271ccceef27d0: [dynamo] Support bytearray.reverse() and copy() (#209666)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -1596,45 +1950,9 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378738/dogged-survival-hong-kong-animal-shelter-plans-long-term-stay-after-avoiding-eviction",
-      "title": "Dogged survival: Hong Kong animal shelter plans long-term stay after avoiding eviction",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WX1JqR1RKcnR1b05scmI4RVd1MGFhaTRTQ05aTDhhbmZrQlpLQU5yU2pZeFhKYkFseHowSTgwcFltQ3lqd1pRanFtNzE4QzdTczh3?oc=5",
       "title": "[Korean Startup Weekly News #149] DeepX Draws Eximbank Money, Olix Takes USD 34M and Seoul Gets Its First Driverless Robotaxi - Wowtale",
       "sourceId": "google-news:AI startup funding round raised",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
-      "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
@@ -1668,15 +1986,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797753027",
-      "title": "viable/strict/1797753027",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0FFX1RFYUZUeGU3LXoxUzNNZEVqUWNTQW52ZkNkbjZzUWVKdG9pdmg0MXJpWmh1Nk56Q2hNcFJtZldVeElYaVpXa2NaeUMwSzNPcDdqNjFGRWQ2VHA4OHd0LU8tREwzRy1qZ3A2OV9reVBvbGZTZldlMnNWWUhGNU9nbERXRUptX3k0Z1dTQjlic3F5UGhXRg?oc=5",
       "title": "EV Charging Utilization: 8 Plugs Beat 4, 128,342 kWh - shattered.io",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
@@ -1695,20 +2004,6 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
-      "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-      "sourceId": "source-013",
-      "stage": "promoted",
-      "score": 0.5864406419753087,
-      "beat": "science",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmlydUFzWUVYb3Z5TWRMRFAtZ0lERS1PQzhrbTJETHhLMXNOSDhwNnlBbS1nY2t5Z1FWWkRhNkNFcnQzWWZsbmZvT2oybHF5aHBrN0FjelBVc3RiS1RnWEZLSzVJV1IxUm5yQVZUYzZxcG9sMHZHZlc1b1NoVmpFNWlVN0hHeVB4UEZDaHNwN3YwU0E5djFvVUhtMGMtZTYzY0VZdlpKWVBQV2FBaVFob2JzY20xTmhrUkd3VjdYYw?oc=5",
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models - BusinessGhana",
       "sourceId": "google-news:Mistral AI model release",
@@ -1722,7 +2017,7 @@
       "title": "Google’s Gemini Helium gives month-old Hydrogen an early exit - Digg",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "promoted-with-related-sources",
-      "score": 0.8774452716049382,
+      "score": 0.8683386720679012,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1730,33 +2025,6 @@
         "windowHours": 60,
         "sourceCount": 2
       }
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
-      "title": "Hong Kong feels chill as temperature drops below 0 degrees on Tai Mo Shan",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
     },
     {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmRZNkVUTC1yZkxXOUJadHpYVGZkM1VZYXowcU5CZlB3WHExUlF4WFJtcXQ4OHpVQkwyTlFzcDJKdnRjanhzb2VtbktZcERRNWN0YWZLcXdMRThkbVNwVU1RczBxdXN3eFpBV2JsUGg0QXVEMGNHVGlDVDd3VFRVUExWNEFQblRneWFaeU53?oc=5",
@@ -1903,15 +2171,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797742229",
-      "title": "viable/strict/1797742229",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMXFQN0NqdTJ0THJ5VmlTTHpHNGZYN2oxVUtvQUVtS2xjRjB3aDNiMGxzTW5La1F5U3RnendzaDNrU1ZWemR5N0VFMUdsbkR3RjdNb24ybTZMWXo5enVQNFFVQQ?oc=5",
       "title": "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big Ambitions - Kingy AI",
       "sourceId": "google-news:Mistral AI model release",
@@ -1934,7 +2193,7 @@
       "title": "OpenAI launches GPT-Live-1.2 with full-duplex video and new voices - TechGig",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "promoted-with-related-sources",
-      "score": 0.5449715061728395,
+      "score": 0.5358649066358024,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2011,6 +2270,15 @@
       "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’ - Ynetnews",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WTWptX3VVbFA2aS1PcjhPcWU4cHJfUEJuSi1KUjYtbTUwSXQ3aksyVmZuSFJMQjdYOVRNeFZvaTVKZw?oc=5",
+      "title": "Jack Dorsey wants governments to fund AI access, not hit the brakes - Digg",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2128,7 +2396,7 @@
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "sourceId": "source-007",
       "stage": "promoted-with-related-sources",
-      "score": 0.5399182654320988,
+      "score": 0.5308116658950617,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2138,8 +2406,8 @@
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVFMNDVsWmV2Q2VLbjNWamNWM0tKenVpWmRDNkk4X1d3UnAzei1jUmlWWDRBZFJocTk0STNoVkdsRnhpU2Fjb09YMl83M1pBRUZNLTJHS196SzkxR245Q3EzUmY0bGsxckVFTF91b2JzYVpaNW1PLTctamVrY2lDYWI2ejgwUWR1ZEF6YWNFdkY?oc=5",
-      "title": "Google DeepMind researcher quits over the accelerated pace of AI upgrades: 'if we do not slow down, I am not confident we will notice before it's too late' - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbV8tblhkbWRSdVc4ellIOGJRTHFVTUYzdXFLNlFFS05WUU1MNmp2dGFNQXJhVHI5bUZsbk1hZlJIckhKZE9XNjcxUFhRTkhPSVdXak1NNWZHVDlVWFBaYjJLOTY2ZjZLZHl4LWdjOHBydk5VRjVqZldwYnlsZmNMMzVPYm0xMmdkMUVPMFktMDJPb2dPUVU5eTdOMFNEd3Y4WW5kY1FWd3R2ZkVCeEZmMEMzdHZyc1RKMUNfWFUwLWYwOFk1WWVKZGtyVzJ1UExqb0N4bjhIVHZIcnN1cy1NSlVaUkV4emJoanZVWFpKcU1uVTJjQVF3RXRzMXE2b1Qzd2FsMmgzWjZVVDY0a19CM3EzbTRpa0l1VlhkM2xVZFdyQQ?oc=5",
+      "title": "Google DeepMind researcher quits over the accelerated pace of AI upgrades: 'if we do not slow down, I am not confident we will notice before it's too late' - TechRadar",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "no-citable-event",
       "score": null,
@@ -2196,7 +2464,7 @@
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "promoted-with-related-sources",
-      "score": 0.6339344691358024,
+      "score": 0.6248278695987655,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2210,7 +2478,7 @@
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "sourceId": "source-007",
       "stage": "promoted-with-related-sources",
-      "score": 0.6339344691358024,
+      "score": 0.6248278695987655,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2283,6 +2551,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVpxWS0xU25FQnZBVmUtTlJfTGR0TkxKYUwwY0w1amgzTVdHQzFfaHRtVjZNT1V1UXF5TzNnYXZoMjdTZko0WFU3Y3JJVzE1dlVraldGMjJJQzVELVlPQ01Fc25EWE9jZVZ1clo5MS1FdHI4VDdNVlZjSWNHZFowTno3cjdNR3AwMnZVZnZiWENob3VEc3A2TUtHT04xMXp5WTNMZC1jMDJpeWtUTTZIbUdMVVNCcmhtTi1WejhhcHc2MjR5S1E?oc=5",
+      "title": "💻 Plano IT Openings: Multiple High-Impact Engineering Roles - NewsBreak: Local News & Alerts",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hYkhUQUhnT0t1cDBGOVRYYjQ4THV3dGNtNW5nbHNyTmNPZG1pazh3Z1NSRzAwWk9wd29jWWxhaFRSR1VnSjRXSDhkUHFrVDl4UGRQelBuU0NzdjNBbDZOYzlQclpiMFU2SWM5RWM0dzBPa0JiQmc?oc=5",
       "title": "Anthropic Puts the Brakes on AI Research: Next-Generation Opus to Block Pretraining Research, Major Training Runs Delayed Six Weeks - BigGo Finance",
       "sourceId": "google-news:Anthropic Claude announcement",
@@ -2337,15 +2614,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdmIwazAtNm1EUVZ2T0xuaDhDdHNfVG40WEIzeHN0SXlGZll5dUgyNlRtMlFwOUJnQ0hPQ0VLcnNTMTVydlU4bjhSVEFTMXhWVnN4TUFrZ3p4RkJndUFWMVFkbDAzRGJkNEloTFA4bWU1V3Q0bW1GSFhia054b1BubkR3dUk1c2poclNpeTdCcm9tdTY0eWk3TUJEZ0Mtb2FYdUpJQXBFOHFqQmpsVUhHQzVZeU9mTVhIV1VfYVRhZE8yMFdLQ3pTNHp2SEd2M1lIOEthVjhFQdIB3AFBVV95cUxNaEFOdXRzMWNHU0E2UVViNXJ1SUktQXdQcFJvOWFKNTZ4bnhBekJLaU9zcXBvb0Qwd080aGQ5UTFzY2hYMFRvRXc5eHh6cTFRQllEbnI0TFQ1LWNWRGJKNmtBR0xrOUowNHBEbWRySjRrMjlrMTBjN1VpQ2ZxMDFxVDRjTVFMQWVUbEt3WmxFMlVJX2ZId09NTnh2a0xZMTViaHh0MVJWVXRyeVctajZnTmlqMmlDc2psYnE3UW5DTW9ONjdyUnVsWlB6bmpwMDhxR2JRaUdZWnhJTW5L?oc=5",
-      "title": "Burnham backs UK data centres in 10-year sovereign AI plan - ET Datacenters",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFd1Ym1WT0dDUEYyVmRZZ2RxRGZRWENyeXQ0eUIzZmtqOVJKdlMwRDEydEY2NFNTZVpfM1hsakFQN0xrOUFBUWk0eE9uclBVN091VkNwS1VmZFh2R2hTRlpabWlNSl9vMGQtZlFUU2FXc2N1T04ySkZRSU94ZTVYbl9MVVBNUERmUXlfSVRLRQ?oc=5",
       "title": "Government's goal to make Nepal a country that exports AI and computational power within 5 years - TechPana",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -2359,6 +2627,15 @@
       "title": "The best gadgets to make traveling easier this holiday season",
       "sourceId": "source-007",
       "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zWTdTbXhEeWNvS1BoaDk1Y1p1UGxBY2hqc0RaX3k1VllVaWRLbU1SSlY5VFl4ZXJPUjdUczA4MmJqUWtLNmFiRFU1VFVXYjJpSUdOOTNRYmc5SUVuY2pmVl82dXk1X3VGS2NqQXU0RHo2QmhqTk5hQjVwTQ?oc=5",
+      "title": "Neel Nanda Quits Google DeepMind: the ‘AI Chernobyl’ Warning - INCPak",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2431,24 +2708,6 @@
       "title": "AI Week in Review 26.12.19 - Substack",
       "sourceId": "google-news:Mistral AI model release",
       "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dnBZNDdTVW9yUmdiRUMwWUk1N25GNzNGQWE4Z0VzaUg5SHhXWi1zTnNtTnZPQjEyaXhUM2JIcEJ2ZzVWTTdieThjWEVxaFhKVmhucUh3SGFINEZ2aTRlbmpYdHYwZlIxbEtmTHZ1bTR6WHByVjl1eGZn?oc=5",
-      "title": "NTU pushing AI research agenda - Taipei Times",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wd3dJNlYySW14YjJ6TGlpMVU5MzFqaWtsZXZfYjVwU0t6aFNweG9sR2pBOXBJbmZoX1p3cHBaVUlhZDQ4akdIRjFETFRndXdTc255bkxOdHI5d0FodUtiejhWcVVtR1J5WEJyOUM3eWdmVVA5RnlEYm5kbERGM3c?oc=5",
-      "title": "India to summon Meta over WhatsApp AI policy - TechnoSports Media Group",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2530,7 +2789,7 @@
       "title": "The year AI got better, and the backlash got worse",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.4531034506172839,
+      "score": 0.44399685108024695,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2585,28 +2844,10 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YM2UyTDVPWTFibHNKMzFMY2w2NU1LY1RETWZNS3pQRWJmVDNGRHEwX3dsVmhpdkJBNmdwc2tMRXljal90Z3BNaE1OQ2NzN2pkZzU3VklzOWpHWVNRUzNpU3ZaMA?oc=5",
-      "title": "Go.AI Choji.ai Acquisition: AI Coding Agents Join Go.OS in an Undisclosed Deal - AI Funding Tracker",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNTZDSnJSV0ZKb2VZbFpfS25LVm1PSTJqbE9wY3FLVDdyVVJhclZMSFI4NE1uTkMzQ3NzWHU4U1k2Q1N6WXUwczFGUmtTdEtjaGwtWnVES0xCdG54QkxnSG5nN0tteHh3c0d4bzBnQkF3Y3huaFE?oc=5",
       "title": "Meta Open-Sources 30B Model Muse Glimmer 1.5, Runs on a Single RTX 5090, Intelligence Index Beats Qwen4 - BigGo Finance",
       "sourceId": "google-news:Mistral AI model release",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5",
-      "title": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse - Fortune",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2648,9 +2889,9 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTUxfSWJiclpfT3VLVi1zdHU5M252LWNFODlWWW5EQXdOQkxBOU82NGJEbzhFQTVVNXZtWVlBbDJyYUxSSzljLWpmNXhwNWtwb2s3elRoZElHVFp4MndkbW9ycEF5YlMyb2Exd3BB?oc=5",
-      "title": "Bangladesh-Born Founder’s AI Health Startup Raises $70 Million to Expand Patient Care Tools - International Business Times",
-      "sourceId": "google-news:AI startup funding round raised",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQTTZXa1RWWF9ZVVFLTW11cU0tZGl5MXdMQ3RCN1ZOUFNiNFJwa1lFaW9ZQ1lxZjZuYTV0QkpuclE2cHVxUmtwejBmaUxXYktjZ2dUVHp6UkNXMzhQTmhjQTBhbE1YOUw5RXB6MDcyQ0Zkc3lyZFBMV2hUWlZaZ1E2bGw2cnBwV3d5dFpyQ3FKUmYxN2lwck9rLUVtU1BDMHNpVC1hNjdlZF9vX3ZYREszMXhXZjE5ekpXRlJBR1VwZlJfa2g5Y3VXMEZLWHFWR19BOGtzVTBGWkJ2NEZMMmJ5RlZuLWlqVXNnYmNva1pPb3U1LWpPeTlEOXREbHNIQnBxbER4QWYwdjZLRTRraXBwbjV3MkdPVzFTMTRJLUpwWGZGVW5GU2pRdG1xOHNhVm15Nldn?oc=5",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement - CMS Critic",
+      "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -2670,7 +2911,7 @@
       "title": "Of course AI can’t make GTA VI",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.45032567283950614,
+      "score": 0.4412190733024692,
       "beat": "society",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2698,15 +2939,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmZVc0t3anp0Zi1iMjBzSGZUM1BVZjFweTF1TmY1S05nTllhb0NXMVJpNDZSQndhQmotcXZCbkVoUFBRX0d4VW9rckRKR0s2MzBnY3Bvd2VzLVc2Y2I4YTdHSkk2V2lwWkdKc20zdzVXYmdxdFhiaGNxUGVua29iNnJpSHBGYlpBTDQwWC1kMnlDSE8xSmVTSUVQQUdoY0lDZmJrdlYzOA?oc=5",
-      "title": "Toyota’s Robotics Ambitions: From Factory Floor to Commercialization - AI Insider",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVlVTMDR0VmFab2RkREIyckpzQ3Z2S2Q1VW9fdi05WEJCbER4R08wUnZtY2djMThMNFVfSkhqWG5SOUQtcnplWFVjMTNWcWN3V09pQk9TTXNibVdFcW8yU3lzcThNaEJQeHlka29uUG9IajBQcnhlWEZpQm51QlZCdWg5SW5tQTVxWGxhV0k4UldkaUxRQkNyYjNyeWFRQUxNMzd2YU1GMVdEVGgwRDZSck9xU2kxWUlQSXE5VWdkbUpfRENVeXNlcGt0ZzloS1NfYUZuSmNCMnJCWC0xS2VhZDBpcnAtYXox?oc=5",
       "title": "Meta Releases Muse Glimmer 1.5, an Open-Weights AI Model That Runs Locally - UrduPoint",
       "sourceId": "google-news:Mistral AI model release",
@@ -2725,28 +2957,19 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR2c5NFhCc3o3cmdKcjlNb2c2V3EweG12ZnN6U0tiX1YyRDZsUzVYdjBUZzZRdmN6Q1NMMzd1SUtENEE3c3dmcFZqMTJFU1paUHZ4cW5hV3dDRUVxbEtDWHMwS1o2c0p3eFhWa3FKTl9jUVB0?oc=5",
-      "title": "India Builds 11 Government-Backed AI Models, but Adoption Remains Limited - The 420.in",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+      "title": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
+      "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUQxOTR2Vy1UcXRaQUQ5S3phbHBVOU5IeXZMMFA2Q2JfNXZWNHRPR2N0dkRpQUVvOXNxWWRCZUllSkVZd1pMM3hpZURjanJ6MkIwNlF0UUFXVmdMZF9SS2xVY3VlWVdSNEN2eEhMcVlDSm5qWlJReGNrd1NndkZ2bUkwVmN4OFFCa1FTZDNORUxSbkdrbG1rSVdjWmd3UnpNRV9ZZFBTMjE2YXBxam9xOGw3UmY1bEtOUEtCNmw5UdIBvwFBVV95cUxOVUQxOTR2Vy1UcXRaQUQ5S3phbHBVOU5IeXZMMFA2Q2JfNXZWNHRPR2N0dkRpQUVvOXNxWWRCZUllSkVZd1pMM3hpZURjanJ6MkIwNlF0UUFXVmdMZF9SS2xVY3VlWVdSNEN2eEhMcVlDSm5qWlJReGNrd1NndkZ2bUkwVmN4OFFCa1FTZDNORUxSbkdrbG1rSVdjWmd3UnpNRV9ZZFBTMjE2YXBxam9xOGw3UmY1bEtOUEtCNmw5UQ?oc=5",
-      "title": "Space World Group's Constl lands $60 million equity cheque from 360 ONE Asset - Indian Startup News",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2drNUFzaWdzbDVDdzlub0xDT3lONXRKRFhLZE96WHQwdXZ5VHAxYnVTSkw3VzB2VmVUNW11RlBnVG85VS1YR2dPODhLOUFrQ3N4N3d0RHJTaVJKdjh1My1jT3VaTms0dzdSM204RFpQUHFGWnc5aThDdHZKZUMxWjE2NmR5ajlxOXExQ25IZ0NnYl9waFJHVXlKN3FmaEZkRDdQWE5lYmY1V1dudGZPWVlMZVFoVnZQdWs1aFFsVGJLMTdsTElmLWNORnpKX043bDlkM3pB0gHWAUFVX3lxTE5rZ2s1QXNpZ3NsNUN3OW5vTENPeU41dEpEWEtkT3pYdDB1dnlUcDFidVNKTDdXMHZWZVQ1bXVGUGdUbzlVLVhHZ084OEs5QWtDc3g3d3REclNpUkp2OHUzLWNPdVpOazR3N1IzbThEWlBQcUZadzlpOEN0dkplQzFaMTY2ZHlqOXE5cTFDbkhnQ2diX3BoUkdVeUo3cWZoRmREN1BYTmViZjVXV250Zk9ZWUxlUWhWdlB1azVoUWxUYksxN2xMSWYtY05GekpfTjdsOWQzekE?oc=5",
-      "title": "Kello raises $3.71 million from Peak XV, Kunal Shah to expand its people search engine globally - Indian Startup News",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "relevance-excluded",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1lfUHQzYUJyT3REa0FBZjU0ZXJMNE40MjFGT0M1S0VxMkRLWGY5LXNHQ3p3M050ZEZmNG0xUmoyT1g5bmM3ZHJFQU5Qdjg4UzdSWnB0aTlqOUI1SUxTMnQ2a2xsb3ZWWjBYV2w2QW1xVjIzeEtZMmF2T1FhV2hwem1VRGY4cWtob1dNTGItMlIyOFhWZXNobVhDdXJqLU5raFlNTVpseFZkWGo2TlVSWTJJdjc?oc=5",
+      "title": "Anthropic's research restrictions spark collective backlash in the tech sector! NVIDIA, Elon Musk, and David Sacks join the condemnation. - 富途牛牛",
+      "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2770,28 +2993,10 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanF4cWlNSzZBNEVlbVNJazk3dmFpNUZOZGwtUUUyaFRtSjFqOXNPLXRSVGFacW4xZHZTbkJLUlFwc2FCUF81bmNtSGIzMU9MQWU3R1p2LU1ielRtbThoRVFxMW80OThMTmpKejdBWFRzQmR3X1N2Nmo5U0h4Ql8zdmZ1ZmlXS2w2WEpIYjFjcjZmUF9JWHRRN1A4MWpvY3BabER3NjY3OA?oc=5",
-      "title": "Govt urged to involve youth in developing Uganda’s AI strategy - NewVision.co.ug",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmstQ3JKRG1tZExzRmJUWW1ubFBkT0xJNTQ0UjhzUzJQV2ZJR1JaREp6VXNJX0J3Vnp2dUFOQmFPNDBhSjAwVFNSZkNWMFZmYlcyWjBHTlkxNDQ4ZGJITTVXZjFZNVhUZFd2ZVlvLWFZOFJ3Vm9vRDE4azlqckVfU2tkSDZVQTlKYW5UdlpnS2NLMjJrb244?oc=5",
       "title": "Mistral’s NemoChonks Open Models Are Now The Strongest Outside China - Yahoo Tech",
       "sourceId": "google-news:Mistral AI model release",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "title": "Our favorite Installer things of 2026",
-      "sourceId": "source-008",
-      "stage": "relevance-excluded",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2860,19 +3065,19 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVUtZlBIZU9VczFjTEdoU2E2VW0zSjU3STZpWVJSVDh5N1lRdUtva0RoV3RxUUlZT3pHdGowdlI5SVdRSzlsSE02RktfNUxvZEhzSzJkVHV5RV9HSlB3UnNxSW1PNHhsMFlHbHg3NTFyMEZ1ZXNwLWkzZEU3UnQ3M3ZKaEFuSEdxbmVMbzBMalRBc3A4d3F0QWx3RGgwQQ?oc=5",
-      "title": "Startup wrap: Sully opens Dubai office; Mnzil raises $61.4m - Arab News",
-      "sourceId": "google-news:AI startup funding round raised",
+      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "sourceId": "source-010",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
       "grouping": null
     },
     {
-      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "sourceId": "source-010",
-      "stage": "relevance-excluded",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oWDNiVFB6Nm9WbnduNENVUjhPWF9Jcy1CVHhJbHdmOTVxYWlkejJ2VFVmTjgxOGNreW56MU13YlBudXFoSXNCZTlPSTNySVM2dzFIVXFtSDNGOXhGTjZ0ZXp3?oc=5",
+      "title": "Google unveils coding-focused 'Gemini Helium'… up to 2x faster processing, 30% lower coding costs - 재경일보",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2891,15 +3096,6 @@
       "title": "Google.org launches research fund for AI-generated scientific hypotheses - TechGig",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGVpNjhxVTluYzBjMENiazd3R2ZNaHFPUkhKeW5icVVpdDI4TFZGV3p0OTBtcGpBYnB1ZEF3RGVKak1vOVFCVWk0SlFwcTEwSHlhZW5BR0pwZVlSUGd5RUx5RnV5TEp6bVRjdHdobkhlN3g1TGhER3FzcmdjLUMwX2tXUkRDQ3pRRm1mZlhtX3h1YVota3hldmdMNGYwTEQ2b1hoZk5VU09TVEotU21nNU1ZS3lPMjctVG84dUlR?oc=5",
-      "title": "Anthropic's new restrictions on Claude AI research - KarloBag.eu",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2927,7 +3123,7 @@
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.44199233950617284,
+      "score": 0.43288573996913576,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2937,9 +3133,9 @@
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdEF6UGd5WG9BZWh3QnhWT2k2VnZCRFItWWFSMU1CNkxOcXlKUC1sUkxSR0V6VTRQTnF2LTRkckpHZDQtR1huM1BNYzY5Ukk3WlN6R2Z2MjNIanZFX0JteDhXZmYxUVZUVlhIRUtrOV8zdm85QlBnaXFrZU1XaktZQTBvUlRiQ251c1AxM2NfRU1XT3lTTFYzeVFwOWhraFdIRzlTXzRPUlMwNFU2c1htOUJyWnVrQ2dwa05JMWNjX2hJSjdRanphOVRxOVNQY3ItTWZGZTBUQnFNeHdaYXM2V1dzb3l5LVR4Rmc?oc=5",
-      "title": "\"Time To Boycott Anthropic\": Anthropic Heavily Criticized On X After Announcing It'll Block LLM Research On Future Models For Users - OfficeChai",
-      "sourceId": "google-news:Anthropic Claude announcement",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EQ1FCWWdYV1BiQzh3OEo2TmIyZDlBbEg1NnQ2cVZUcjhlaXl0c0hIVk5sZ0JZdUI1Mmt6NTdUYlFWN1J5WWxzc3JNa0g0OUtxWjlWNUlCbjh1eWkwSzJnYzMtalYwa05zUi11Q1dTUFE4REs5T1l2blZyOVYtQQ?oc=5",
+      "title": "AI Partnership and Dependency Graph - Superpower Daily",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -2950,15 +3146,6 @@
       "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Nasdaq",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3ZUdFFMYXl6WkNkSkdpTXZmMnYwQVFzZE50YzU0UFdCSmpGV1NkNEg2QksyLXhVSXo5U2JwbG03bTRjV1h3UFpKckNVWGpXR3p1STJfTk9CTE9wQkpKUmdnMlBULU9oZU5aaGl2N3BBaGRtekV0YWRuN1FzcmFmckVzWWhHZ041dEVFMGx1OUdLdTlRa0xrNVBWNVc?oc=5",
-      "title": "Unsloth v0.1.939-beta adds Meta Muse Glimmer 1.5 and Mistral 5 Nano - news.lavx.hu",
-      "sourceId": "google-news:Mistral AI model release",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -3009,6 +3196,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGFoSFdLSXF5N3B1MDNadFhRWXhmVWRYYU9IckdXV1c4c3FBSDFaTGRIem9UeUt4QWg5RTZyOHlWYmJGbEZzbHMtTzdRTndnRWlUQXI2a0VDX3ZkVzZjNmhPQnl6V0Q0WTdnMDRRdEVoc0tCOFhOWHV5ckw3XzV0X3JUSURjNlJqcklFSmtkVEVoQWpERDJJb2RlVHFqRnVD?oc=5",
+      "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - The Motley Fool",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2RENkxzSFNmQVhPT0lfS2ZmR184VHlQdkF4akNGVUpvWDJWZWl1Uk95NGh3YmpfQnJnY2lzTUk3aTZ2Tks4WTRpeGRhQW9fYWdGSFFDbTMyOGh4WFRtS3drSVpnSkZ6X2tkeFlyNEdiaTlaVWZnLTlCLVpJM2lYTXNnVGZWeTVMVlNoMmotWQ?oc=5",
       "title": "Google bills its full-duplex voice AI $0.09 a minute, silence included - PPC Land",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
@@ -3022,15 +3218,6 @@
       "title": "Neel Nanda Quits DeepMind: Gemini & AI Warning - theoptimist.news",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemRhVm5mRWFnNUUtcWJEREFUR19wZDdzV1kwR0lscWdaOF9UNXdUMXd2RGdiSE14cDVNVjFqVW1DMF82UkhMVjFkdnNkVFk2TTdNZ3A1V0ZnX3J2d0oyMXJmdVVGTlRfSjRRMWV0QnZtRVFucXlrU21ZZ3ZaQUdHVUk4S1dtLTd2MkhNNWMzMGx5SkRGRk8w0gGXAUFVX3lxTE96ZGFWbmZFYWc1RS1xYkREQVRHX3BkN3NXWTBHSWxxZ1o4X1Q1d1Qxd3ZEZ2JITXhwNU1WMWpVbUMwXzZSSExWMWR2c2RUWTZNN01ncDVXRmdfcnZ3SjIxcmZ1VUZOVF9KNFExZXRCdm1FUW5xeWtTbVlndlpBR0dVSThLV20tN3YySE01YzMwbHlKREZGTzA?oc=5",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall - MarkTechPost",
-      "sourceId": "google-news:Mistral AI model release",
-      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -3054,23 +3241,27 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXJVLW9WeWllUWtodFpUNHpzb3RDdzJRSnJJaW9OaHVpN3YwemJULXo0Y2l4UkRWM2pjdS1KMXhuS0g2bWRremZrUHFNMmI1c09ZdDBMWEpZUHFQZ0ktLUlrRC1DN2JUcmV0QzFIZGtfWnN6bERzZ1dqWGoxVEFBS0dOMTEyNUpDdmc?oc=5",
-      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
-      "sourceId": "google-news:Mistral AI model release",
-      "stage": "promoted-with-related-sources",
-      "score": 0.4531127098765432,
-      "beat": "models",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 2
-      }
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOemc4TUZpeEtjSm9VNXpUMUJNdjU2dUpIUEJjR0JfWXNELURxTUM1QnFSV0piekI3ODlRZTRCclNLcnU2ZzJJU2xIYWFGUk80OFJDYktKM3FVNFVJNl9MNndCZWRIazJIb01CelZuMkZ4dXVlZ2R6LUZrV2QyMm5yUmI3ZDMtNWJzQVR2cHYxZGJoT0JKM2dlR1NzZ3RzZE1lQ2VUUFd0aUh1bTRLOHQyUEYza0VhdGJBTWk2cTRKMmpoYWZNcUZlU1NMSm9IZy1j?oc=5",
+      "title": "Google DeepMind researcher Neel Nanda resigns, warns of ‘AI Chernobyl’ risk - Udayavani",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9td2FaMHZKV1BrcVlTUUNPSmU5ZVdBWVFaN21QdGQ5MlZzTEgwcC05TC01Y1VPaUxWekNQUjZVcGdOTnpNcTZ6OHJNaFhHZjRMMEMwU05OOWVXUTJmaW14Mzh2RQ?oc=5",
       "title": "- Amazon Launches Ergo, Its First Open-Weight AI Model - iTMunch",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm1ETjFLMlZQX1BRZjJMQXJ5d1E2UGZSaEsxcGVxX0pKSmJTajBwcTNCZUc3LXJUdWZxREhRZy12cjJLUVB4c0t0THMwd1didzRKZVA0YmdiRFFPVTRiZ3FlODA1UGhvaGZVT3JnTVhaSzVoLXZUa3JETFA5dDhQZ2VB?oc=5",
+      "title": "Google Launches Gemini Helium for Gemini Agent - remio",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -3095,55 +3286,10 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFlBNTlOZ2ZuNU1RYzZsMEZ5VC14dWRzVHZiUGZXMkxsVl9DTXdVazdXd1VteEVMZ1V3R1Q2bXJjUENzUkU1dmV0VzlydkNWYkE1cEZpUVFrNDRqM2ZfRDBrY3RPMXcxSnVNaE8ydldpaVlrbi1uR2FGemRxS0lsV194alprZ2s4amFDeVpMekppRF94LWdpNE1JQUg1S1NBZHdBbg?oc=5",
-      "title": "Anthropic’s $100M Grants and ANT Stock: 1 Index Unconfirmed - shattered.io",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGxOX0pSWWxzTTRLWkNZTTBadzdpMW5wYl9uNHFSTGtvX1RVR05fRXVCWDJMVVlGNVVTYWNMSGFfOWw0YlgxbGlnTmxVbVY2NXdWUWhEdTBzek1ZXy15djVOOXRjLUtrUDdENzdWSzBZWl8tVXUxTkpMaVkyeV8xS1BaRmxaaUJyZ1JZR1JJQzJTSXhVQXlhaXNXQQ?oc=5",
-      "title": "Neel Nanda leaves Google DeepMind and warns of an AI Chernobyl - Pasquale Pillitteri",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWxweHZrMldEcGVrSGJ2Z3pIZ0JDTGF2QTE5ODVHdGNOQ1lYQUpiRlYyVVBxZXlOcnJvWDdEUm1xaFBacXFBQV9wZUVMZEFrWDhmVks2cEtTMmxPVlRkdXdyWnZvZXhmNjN5S3RCX0NpZmx2Sm50UTJNZEZNZENHeTF1OWdDR0VNV3hUejhNOFdZZGM4R0thc0NaQ0lvM0ktM3BGSEUwMmdMTzlfS0FiX0EyZ1M?oc=5",
-      "title": "EXPLAINED | Can AI Hide What It’s Thinking? Why Neel Nanda Quit Google DeepMind - Open Magazine",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWZKdFRqakFGNHAza1pjYjViNGxMNk1yRnhrOG5KRFpreVFQakNpMFhOZmN4QWNUMlJPRFFCUzU2bnV3Yks2c0dGcm9jU1N2NjRfOUpubDFrcEl2aDhxeG83MHNxM01hYUpsX25MMmxzWHNQUzRZX2Qzc1NfWEFBSnFHd0phZWhvb3l6Y1RQRWk?oc=5",
-      "title": "'AI Chernobyl': Why Neel Nanda Quit Google DeepMind - Open Magazine",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
       "title": "Five Basic Questions About Reward Hacking on METR Tasks",
       "sourceId": "source-002",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
-      "title": "Google Gemini 5 Release Date: What We Know So Far - Fello AI",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -3167,15 +3313,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmdGMjhSYUk0RUtBMXgtNjNkYmhYSDZaVUxNaDQxMW1qaTBNX3pBWXZ1WEZpczJiaU8tZm5MV2VuOW50YlFBZ0J0OUZISUdHRDc5dXg3Y0p2U3IzbmZuUXozSVlaVlBRZzBRUFhqSElFYlRfTU9nWl9WX1dWdmozLUFqRThkQXI0YVZfTUZjd1R2MFJEa1ZWV28yc1pUUQ?oc=5",
-      "title": "Weekend Read | AWS is poised to become a trillion-dollar business! Amazon CEO Andy Jassy details the AI strategy: why invest in Anthropic while also building its own models - 富途牛牛",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
       "title": "rust-v0.180.0-alpha.10",
       "sourceId": "source-040",
@@ -3185,36 +3322,9 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wemtNNjZMYUlRQUpORG1xVlpYU2dnTmNXOEdDemFPTzl6aG9rTDJBUG9zak5Cb1dHZGZv?oc=5",
-      "title": "Gemini Helium Launches as Google’s High-Velocity Agent Model: Coding Speed, Cost Math, and Security Hardening + Video - Howl.link",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUk9CbUw0VVJib3k0VTFBcFBra09QVWYwYW1LM1VCUVhDUmZRWXRFeHhpV0xXQ0dWa0VFSFZUVTNPeEt5M01iR0tSZlNDSFBySmFlMHhGangxT0xVeTVOekY5dk1iSzVOZm5ZNU9GLW5oX25OMzZIUUZHLWtrdw?oc=5",
       "title": "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model - Pandaily",
       "sourceId": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2h4TlVRWl9YMzJoY2F0VzBvYjZCdWZSVWJrZXpPTi1tRWUzQ3UxeDdTZ3pYUTR3Ukc3NXFIdnliWnFnZEcwUlRyclU4dFp2MUkyeGZZaHRGOTlwaWF5bDdyTTBvU2E3bnU0a2N3VXdqcnYybHNNQnNUQUt0NGZ0TG5DS1dXSkdrU1lYeFd6ZjhtcnJSZzZPWXFwZjZEaHFIa2l1Vy1NYWs5Ym5o?oc=5",
-      "title": "Nil Nanda Quits Google DeepMind Over AI Safety Risks - Daily Beirut",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HV2RRLW1ZS0F2eVBTRXlNQzVtTngyb0prODNTRi1WdHpNNEw1QXBiYmtySWVpN3Zud0lvS2tvenVRZXlJUUptaTJiVGEta3ZOanVqZHcyeVZ6NzNyTEJIak5CWlhOZ2xndnlfTzM2dGhYSkt2WXFDUlg3Zw?oc=5",
-      "title": "J.P. Morgan Cuts Nvidia's CoWoS Demand Forecast, 2028 Down 11% - VOCO News",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -3252,42 +3362,6 @@
       "title": "China Is Writing the AI Rulebook - Asociación Almendrón",
       "sourceId": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
       "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGYzcWt5TFdsYm9qNnR5c21US2R1Yzl4YUc5ZW9BRzJHZWl0dC1rTTRWbURoRFBaSFczSWl1MnRtXzhhalpFTTNXeE42b1lPajVQeUFPWlpIc2xzNlZTczlaVzE2eXVGek40MjVELThud0VlRkpfWmtnRUFKTnFfRjZwOGppZjBhZFExWDZDUW9ZcW1YQkJFQlFaSDh3UXprMmNUNQ?oc=5",
-      "title": "Anthropic Brings Zero Data Retention to Third-Party Claude Apps - Security Boulevard",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR25hc3lIS1k0dWhGaktPRHB4SDFxTDZZbmpBWUZmMzQ2OG9sb1lsaU00SjZJZXl6YUhYY0ZlTWlVNVVXcVdQNllzRWFIeERwYTZyd0ZZTmlGRDFlMW9OZkstTnhNUVNHaHp0QzBpMlFYX1NYNFJ6OUNYbmFLTWQwOVNnMjRKY1JCSXAwd2V0M0wxd1N2NXhIZlpSYk9ja01rdGxyTGJXcHNhYnQwejg0UDlaYTVYMER3Z0VTQjgwMFlGOGpGSGhmMFpn?oc=5",
-      "title": "AWS Will End Up “Over $1 Trillion in Annual Revenue,” Says Amazon CEO Andy Jassy. That’s More Than 5x Today - TIKR.com",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12UXpydnppbmZ5TFktTUxTZWxicWtxZ3hUZjlVRmY5d0RSWV9RYmxDZFJyMEF4X19qbGFn?oc=5",
-      "title": "Cisco Systems in 2026: Silicon One and a $9 Billion AI Infrastructure Revenue Forecast - Howl.link",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjNUajNvTXl3RlpNU2hYSkMzYmo3SlpJUTNIb0FuM2pWX0k1dm9pNjY1S090N09sWXAtZVNjaGN3eUN1NUVoQ3FkN2dkajRhcWZPRTV5ajZWa3cwUDBaZUlHUDlHZ3B3Q3dOeFpVVy11a0hEcDRxblJ6MW5pekoxU3NEMEpHZ1c4dEY0cg?oc=5",
-      "title": "Anthropic Updates Prototype to Flag AI Model Swaps - The Defiant",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -3369,7 +3443,7 @@
       "title": "Proactive neural motor-goal representations in a sequential action selection task",
       "sourceId": "source-069",
       "stage": "promoted",
-      "score": 0.4114367839506173,
+      "score": 0.3023301844135802,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3401,7 +3475,7 @@
       "title": "Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory",
       "sourceId": "source-069",
       "stage": "promoted",
-      "score": 0.4114367839506173,
+      "score": 0.3023301844135802,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3442,15 +3516,6 @@
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "sourceId": "source-009",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmxHRnVpazNZU1h1UlExTVpEQTQyTnRNNXFjTWJybVJESlhLa3RpdHlxOFdidlZKN2VzWHEtdEVuME0wTjJxa25EMHlCQzdzZ3lESWU2bm1mOC0wd3hXbGpZN0R1OWxLVERwNmNVLWxyeEJqOTNiLWF3dDZyaWs2TDZ6N1g2OE5JQ2VTemtPNVpPOFFsX2poNzBnSjM?oc=5",
-      "title": "Palantir Stock Surges 40% in a Month as Wall Street Bets on AI Growth - Coinpaper",
-      "sourceId": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -3523,7 +3588,7 @@
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "sourceId": "source-009",
       "stage": "promoted",
-      "score": 0.4558588518518519,
+      "score": 0.4467522523148148,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3555,7 +3620,7 @@
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "sourceId": "source-007",
       "stage": "promoted",
-      "score": 0.39006795679012346,
+      "score": 0.3809613572530864,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3578,7 +3643,7 @@
       "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
       "sourceId": "source-026",
       "stage": "promoted",
-      "score": 0.3878619382716049,
+      "score": 0.3787553387345679,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3601,7 +3666,7 @@
       "title": "Mathematical proof discovery with Gemini",
       "sourceId": "source-062",
       "stage": "promoted",
-      "score": 0.38689974691358026,
+      "score": 0.3777931473765432,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3624,7 +3689,7 @@
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "sourceId": "source-024",
       "stage": "promoted",
-      "score": 0.3855293765432099,
+      "score": 0.3764227770061728,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3656,7 +3721,7 @@
       "title": "Finding communities in a token graph speeds up long-context LLM inference",
       "sourceId": "source-023",
       "stage": "promoted",
-      "score": 0.5337292222222223,
+      "score": 0.5246226226851852,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3670,7 +3735,7 @@
       "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
       "sourceId": "source-024",
       "stage": "promoted",
-      "score": 0.533066413580247,
+      "score": 0.5239598140432099,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3720,7 +3785,7 @@
       "title": "v0.28.0",
       "sourceId": "source-046",
       "stage": "promoted",
-      "score": 0.3799336975308642,
+      "score": 0.3708270979938271,
       "beat": "devtools",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3743,7 +3808,7 @@
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "sourceId": "source-009",
       "stage": "promoted",
-      "score": 0.39200931481481477,
+      "score": 0.3829027152777778,
       "beat": "science",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3766,7 +3831,7 @@
       "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
       "sourceId": "source-015",
       "stage": "promoted",
-      "score": 0.5294923395061729,
+      "score": 0.5203857399691358,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3780,7 +3845,7 @@
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "sourceId": "source-062",
       "stage": "promoted",
-      "score": 0.4792122469135803,
+      "score": 0.4701056473765432,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3794,7 +3859,7 @@
       "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "sourceId": "source-009",
       "stage": "promoted-with-related-sources",
-      "score": 0.8774452716049382,
+      "score": 0.8683386720679012,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3817,7 +3882,7 @@
       "title": "langgraph-prebuilt==1.2.0",
       "sourceId": "source-047",
       "stage": "promoted",
-      "score": 0.3770370925925926,
+      "score": 0.36793049305555553,
       "beat": "devtools",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3834,20 +3899,6 @@
       "score": null,
       "beat": null,
       "grouping": null
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "sourceId": "source-007",
-      "stage": "promoted-with-related-sources",
-      "score": 0.4531127098765432,
-      "beat": "models",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 2
-      }
     },
     {
       "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
@@ -3935,7 +3986,7 @@
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.37810345061728395,
+      "score": 0.3689968510802469,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3949,7 +4000,7 @@
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "sourceId": "source-019",
       "stage": "promoted",
-      "score": 0.5142145617283951,
+      "score": 0.5051079621913581,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3999,7 +4050,7 @@
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "sourceId": "source-010",
       "stage": "promoted-with-related-sources",
-      "score": 0.3753256728395062,
+      "score": 0.3662190733024691,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4013,7 +4064,7 @@
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
       "sourceId": "source-010",
       "stage": "promoted-with-related-sources",
-      "score": 0.3753256728395062,
+      "score": 0.3662190733024691,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4045,7 +4096,7 @@
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.4364367839506173,
+      "score": 0.4273301844135802,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4068,7 +4119,7 @@
       "title": "The shocking methane math of the data center boom",
       "sourceId": "source-011",
       "stage": "promoted",
-      "score": 0.3725478950617284,
+      "score": 0.36344129552469134,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4091,7 +4142,7 @@
       "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
       "sourceId": "source-022",
       "stage": "promoted",
-      "score": 0.44199233950617284,
+      "score": 0.3328857399691358,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4123,7 +4174,7 @@
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "sourceId": "source-019",
       "stage": "promoted-with-related-sources",
-      "score": 0.5449715061728395,
+      "score": 0.5358649066358024,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4146,7 +4197,7 @@
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "sourceId": "source-020",
       "stage": "promoted",
-      "score": 0.308669037037037,
+      "score": 0.2995624375,
       "beat": "security",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4165,33 +4216,19 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
-      "title": "0.180.0-alpha.4",
-      "sourceId": "source-040",
-      "stage": "editorially-ineligible",
+      "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+      "title": "v1.40.0",
+      "sourceId": "source-039",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
     },
     {
-      "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
-      "title": "v1.40.0",
-      "sourceId": "source-039",
-      "stage": "promoted",
-      "score": 0.33748616666666664,
-      "beat": "devtools",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
-    },
-    {
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
       "title": "v0.40.24-rc2",
       "sourceId": "source-036",
-      "stage": "editorially-ineligible",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4200,7 +4237,7 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
       "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
       "sourceId": "source-036",
-      "stage": "editorially-ineligible",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4209,29 +4246,19 @@
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "sourceId": "source-020",
-      "stage": "promoted",
-      "score": 0.49477011728395065,
-      "beat": "agents",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "sourceId": "source-019",
-      "stage": "promoted",
-      "score": 0.3322701172839506,
-      "beat": "devtools",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://openai.com/business/customer-stories/qodo",
@@ -4246,15 +4273,10 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "title": "From better models to faster inference with Etched",
       "sourceId": "source-019",
-      "stage": "promoted",
-      "score": 0.4822701172839506,
-      "beat": "models",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -4269,15 +4291,10 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "title": "Expanding our safeguards on AI research",
       "sourceId": "source-001",
-      "stage": "promoted",
-      "score": 0.4822701172839506,
-      "beat": "research",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772416v1?rss=1",
@@ -4364,7 +4381,7 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774912v1?rss=1",
       "title": "Remote Mild Traumatic Brain Injury and Preliminary Findings of Neurodegenerative Biomarkers and Proteomics in MCI",
       "sourceId": "source-069",
-      "stage": "classification-failed",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4382,15 +4399,10 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1",
       "title": "Free choice modulates the neural dynamics of reward-based learning in humans",
       "sourceId": "source-069",
-      "stage": "promoted",
-      "score": 0.34477011728395063,
-      "beat": "research",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773851v1?rss=1",
@@ -4423,29 +4435,19 @@
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775107v1?rss=1",
       "title": "Behavioral and neural signatures of sense of agency with naturalistic action-outcome contingencies",
       "sourceId": "source-069",
-      "stage": "promoted",
-      "score": 0.34477011728395063,
-      "beat": "research",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775113v1?rss=1",
       "title": "The neural extracellular matrix proteoglycan Brevican links cognitive flexibility and brain structure across human aging",
       "sourceId": "source-069",
-      "stage": "promoted",
-      "score": 0.34477011728395063,
-      "beat": "research",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
+      "stage": "date-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775134v1?rss=1",
@@ -4460,7 +4462,7 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
       "title": "langchain-openai==1.8.11",
       "sourceId": "source-037",
-      "stage": "editorially-ineligible",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4469,7 +4471,7 @@
       "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
       "title": "v2.17.1",
       "sourceId": "source-039",
-      "stage": "editorially-ineligible",
+      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4479,15 +4481,6 @@
       "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
       "sourceId": "source-010",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "title": "0.180.0-alpha.3",
-      "sourceId": "source-040",
-      "stage": "date-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
