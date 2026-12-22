@@ -7,7 +7,7 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-22T21:29:26.642Z",
+    "updated_at": "2026-12-22T22:42:03.860Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
@@ -17,9 +17,9 @@
       "id": "urn:vission:news:32e3365aed1489f0080b7482fa721182f7aa346a4a46edf290d50a80f48b1eed",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
       "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
-      "title": "rust-v0.181.0-alpha.2",
+      "title": "0.181.0-alpha.2",
       "content_text": "<p>Release 0.181.0-alpha.2</p>",
-      "date_published": "2026-12-22T21:16:53.000Z",
+      "date_published": "2026-12-22T22:36:25.000Z",
       "tags": [
         "wire"
       ],
@@ -28,9 +28,90 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "rust-v0.181.0-alpha.2",
+            "title": "0.181.0-alpha.2",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
             "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:c177498574db30e2ca531773f6acb652c53ba1dfca389fa79b05ca2b2452b7d8",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+      "content_text": "<ul> <li>CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf</li> </ul> <p>The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 1",
+      "date_published": "2026-12-22T22:36:01.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:cb03e3445be918e967c0d2abbd7835406d3f7995ee909ca0d8cc3af8062e15e3",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+      "external_url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+      "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+      "content_text": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have forced businesses worldwide to scramble to fortify their encryption before current",
+      "date_published": "2026-12-22T22:00:13.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:8045730627f53b74f167f65bb86c43b701dc7846b3981f864c8fd6305a719ef5",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "content_text": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you ",
+      "date_published": "2026-12-22T21:40:14.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+            "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+            "publisher": "AWS — Machine Learning"
           }
         ],
         "editorial": null,
@@ -355,33 +436,6 @@
             "title": "langgraph==1.3.6",
             "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
             "publisher": "LangGraph — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:88cae1e7601c6d222ed7a211ea78b975332f02285dcff0d722f3530cbc677d68",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
-      "title": "b13630",
-      "content_text": "<details open=\"\"> <p>ui: keep Llama Chat's settings in ~/.config/llama/ui.json (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7004353362\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34711\" data-hovercard-type=\"pull_request\" data-ho",
-      "date_published": "2026-12-22T18:50:13.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13630",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
-            "publisher": "llama.cpp — releases"
           }
         ],
         "editorial": null,
@@ -1013,11 +1067,11 @@
       }
     },
     {
-      "id": "urn:vission:news:461a02f173496a88ffec519f399b45c9cb8ab6c0465cc1f3db4ba62c8112dc30",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "external_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "content_text": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "id": "urn:vission:news:4e500dda649890ce60e4465bb88dc6bc2419d7224b1eca091f665e7363c04214",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "external_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "content_text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
       "date_published": "2026-12-22T08:00:00.000Z",
       "tags": [
         "wire"
@@ -1027,63 +1081,9 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+            "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
             "publisher": "METR"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:fd9f9562ecf164b968996f355e1cd793cf8d7ba46462c6592d0448f6ad272f66",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "external_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "title": "v1.0.0",
-      "content_text": "<h1>SGLang v1.0.0</h1> <p>SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades.</p> <p><strong>What changes when you upgrade</strong></p> <ul> <li><strong>Unsupported settings are rejected.</strong> Settings that SGLang adjus",
-      "date_published": "2026-12-22T07:54:02.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "v1.0.0",
-            "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-            "publisher": "SGLang — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:91b0d7bde00df9334441e22a53fe48f5703491ee6142e63e1e367af50bf26adb",
-      "url": "https://www.scmp.com/news/asia/article/3378970/furore-japan-over-spanish-athlete-ai-supercharged-cyberattacks-7-asia-highlights",
-      "external_url": "https://www.scmp.com/news/asia/article/3378970/furore-japan-over-spanish-athlete-ai-supercharged-cyberattacks-7-asia-highlights",
-      "title": "Furore in Japan over Spanish athlete; AI-supercharged cyberattacks: 7 Asia highlights",
-      "content_text": "We have selected seven stories from the SCMP’s coverage of Asia over the past week that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. ‘Never come back’: Spanish athlete skewered for mocking Japan temple food A Spanish padel p",
-      "date_published": "2026-12-22T07:30:09.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Furore in Japan over Spanish athlete; AI-supercharged cyberattacks: 7 Asia highlights",
-            "url": "https://www.scmp.com/news/asia/article/3378970/furore-japan-over-spanish-athlete-ai-supercharged-cyberattacks-7-asia-highlights",
-            "publisher": "SCMP — China"
           }
         ],
         "editorial": null,
