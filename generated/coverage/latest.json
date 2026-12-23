@@ -1,29 +1,322 @@
 {
   "version": 1,
-  "harvestedAt": "2026-12-23T01:47:48.244Z",
+  "harvestedAt": "2026-12-23T04:30:51.251Z",
   "counts": {
-    "no-citable-event": 176,
-    "promoted": 38,
     "editorially-ineligible": 46,
-    "relevance-excluded": 589,
+    "relevance-excluded": 587,
+    "promoted": 38,
+    "no-citable-event": 176,
+    "classification-failed": 50,
     "publisher-quota-excluded": 96,
     "promoted-with-related-sources": 13,
-    "classification-failed": 46,
     "beat-quota-excluded": 7,
-    "date-ineligible": 487
+    "date-ineligible": 486
   },
   "metrics": {
-    "collected": 1498,
+    "collected": 1499,
     "events": 139,
     "promoted": 44,
     "duplicateURLsRemoved": 46
   },
   "rows": [
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREZsUnBVQVdyTk1rU3lEMkszQ0NEc2lZTjVXTzZfZzhOTkg0dkUzck1PVnRSMVlPNWdya0IyOG03azFQLXRuTmRlSzRQaW5ad0VxQ2piWUVua3prM0U5LUNWalhuRjgtLTYzZTBwYXctckFjeTJoRnF2N20zOElHanFOb0ZKZU5DVy1vLS04T1ByUkJEeGlqTWRQUHJOYWN3dHJIeURQWXRzMVN0bjFtTWpkX0FPQTdUN011R0pR?oc=5",
-      "title": "VS Code Gets New Claude Models with Major Gains in Computer Use - Visual Studio Magazine",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
+      "title": "b13642",
+      "sourceId": "source-035",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
+      "title": "trunk/8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+      "title": "b13641",
+      "sourceId": "source-035",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers",
+      "title": "China’s modernising army makes running repairs on damaged drone with 3D printers",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
+      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+      "sourceId": "source-013",
+      "stage": "promoted",
+      "score": 0.7902451766975309,
+      "beat": "agents",
+      "grouping": {
+        "method": "canonical URL, stable paper ID or title overlap within time window",
+        "similarity": 0.32,
+        "windowHours": 60,
+        "sourceCount": 1
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f9b9228e941464a5871d0da362dd52cab6d13bc",
+      "title": "trunk/5f9b9228e941464a5871d0da362dd52cab6d13bc",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXFrUmFZQ3I2cURqSGxSZEtnbzN4UHprYmIzUlBuOVVWVWI1Q3NzMmYzZWdOdjNQUEhiY2VjVmFtQmd3X21oMmZCRUNmc3J1OUtMeW9ZTFNRakJFVk14SjVCSnNCMFpKYkphdHpOdjFYdDZHb2M4UzdWQUpIMXQxejNvSFdfVTZMbTNiQ3Bn?oc=5",
+      "title": "Mistral launches smaller open-weight AI models with NVIDIA - IT Brief Asia",
+      "sourceId": "google-news:Mistral AI model release",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRX2N2Y3otN2Z0WmJkaXJfUVRsaWVvb1EzVHZwWWFhODFJcERBdFVYaWQ4WUI5YVZDM3hpYXVwSTRxckRSbWhJdmtHRU1xblV3MG5VYkRJaFV1enVmaDVwMGVSUHdqNGpuWUVkTHozODVZTC1tVWNyQXBudw?oc=5",
+      "title": "Microsoft Copilot Gets Two New Claude AI Models With Work IQ Integration - WinCentral",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F757ba495db4038824e45b51b12445542d7bbc913",
+      "title": "trunk/757ba495db4038824e45b51b12445542d7bbc913",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
+      "title": "b13640",
+      "sourceId": "source-035",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "title": "b13639",
+      "sourceId": "source-035",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya",
+      "title": "Killers of Russian siblings and Thai family sentenced to death in Pattaya",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "title": "rust-v0.181.0-alpha.5",
+      "sourceId": "source-040",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+      "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
+      "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight",
+      "title": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+      "title": "0.181.0-alpha.4",
+      "sourceId": "source-040",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8ff725f0bcab77dee86b0d1079965622b294da7d",
+      "title": "trunk/8ff725f0bcab77dee86b0d1079965622b294da7d",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "title": "v2.1.357",
+      "sourceId": "source-041",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
+      "title": "trunk/935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379057/hong-kong-club-hit-merger-row-halts-new-perpetual-memberships-fixes-resale-fee",
+      "title": "Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
+      "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+      "title": "trunk/8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379049/celebrating-christmas-hong-kong-where-catch-festive-lights-shop-and-dine",
+      "title": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWRyemt6Q1QxOG1rbkVNYWlFaGxFdUJoUHliWklNblMtMGhLLWRNaGJBMjN2ZjAyT3RPOEdNU0VaSk8yQlFhaGg5YTNzSVZQb3FwVUJ6WnZQRmJzTFFFcU1RaGlTMlQ1RGs4Y2FmRy1ZcWpzRnFBU2RzVy1fdDJEVjlvZHJUUi02ZFZoLVVwRzZHV2p4YmRiU0wwVDk?oc=5",
+      "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3379052/humans-were-greening-deserts-northwest-china-3000-years-ago-study-finds",
+      "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDFHQVM5bWtQRkUzYzZzcXdvcFJ3cGQ4UEtkUVd2WnNMV09WSzBzMmdGRzJSN0dMd1M3N2FuMThyeE9jNXJoSDdVXy1nRHFCMWpvQnFVbDhxcHhDN05yMDljVDhzTnE0OFlick9WYnR4dW53Skx5VTFLZ2ZCSm9QZURMSDdlOGZFSkRuOVhfa0tMZENvWEE?oc=5",
+      "title": "Cheque-in: 7 startups raised $424.5 million pre-Christmas - Startup Daily",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/asia/australasia/article/3379060/australias-coles-gets-us234-million-sales-boost-amid-woolworths-hack-chaos",
+      "title": "Australia’s Coles gets US$234 million sales boost amid Woolworths’ hack chaos",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379058/china-exam-proctors-slammed-cutting-candidates-eyelashes-arts-entrance-exam",
+      "title": "China exam proctors slammed for cutting candidates’ eyelashes before arts entrance exam",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78029a51647fabe7c6520b3afb760dc0fc0f9497",
+      "title": "trunk/78029a51647fabe7c6520b3afb760dc0fc0f9497: [config] Look up the dirty flag once in _make_closure_patcher (#210810)",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
+      "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
+      "title": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+      "sourceId": "source-013",
+      "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F57435b696cf63737e76b1df34d43b841d3eb79a8",
+      "title": "trunk/57435b696cf63737e76b1df34d43b841d3eb79a8",
+      "sourceId": "source-042",
+      "stage": "editorially-ineligible",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkxyYWxQcnZLM0hZMWZOYmlFSnlGdW9BbXpqRDVyZGlCSEdQOUN3OXVlQVl2RGhBS0xvRl9OUUdhdjdKZFpDSENMeWpmdmljNklhRDFGRzJpWDdDVlp5alIySmQ4aFNBdnlNTXFxdnpHSUFMRUxHcTNZaFhrSFNwa2FTcmdkZktzR1BSUjJYNUdXTVlTekJtcXVnTm5SUUhwdndJNGdFczIyclBlSFF1a3BZd21PekdM?oc=5",
+      "title": "AWS details how Zuora improved AI incident recall using another AI as its reference - Superpower Daily",
+      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
+      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -33,7 +326,7 @@
       "title": "0.180.0",
       "sourceId": "source-040",
       "stage": "promoted",
-      "score": 0.6291348425925927,
+      "score": 0.6216803618827161,
       "beat": "devtools",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -41,6 +334,15 @@
         "windowHours": 60,
         "sourceCount": 1
       }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREZsUnBVQVdyTk1rU3lEMkszQ0NEc2lZTjVXTzZfZzhOTkg0dkUzck1PVnRSMVlPNWdya0IyOG03azFQLXRuTmRlSzRQaW5ad0VxQ2piWUVua3prM0U5LUNWalhuRjgtLTYzZTBwYXctckFjeTJoRnF2N20zOElHanFOb0ZKZU5DVy1vLS04T1ByUkJEeGlqTWRQUHJOYWN3dHJIeURQWXRzMVN0bjFtTWpkX0FPQTdUN011R0pR?oc=5",
+      "title": "VS Code Gets New Claude Models with Major Gains in Computer Use - Visual Studio Magazine",
+      "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
     },
     {
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NUExGZ0JoSzNPUlVpV0tkU1R5MkZKSTREUVUwRUt2MU1DaVdrZWlnb24tb2RqTHFndG9GYXpPSXlqOG1WVU56d1BOMVAwUHI4UHdkQXRBSFVrMTFha185WWRvX09URzVxV2FHdl81TDlUMU9uaUFqdTVtZw?oc=5",
@@ -79,44 +381,8 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1bef7b774ca3382bd604612fbb38f7555c8b8557",
-      "title": "trunk/1bef7b774ca3382bd604612fbb38f7555c8b8557: [FakeTensor] Don't prepare a debug log that is off (#210805)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F488e3cdc1246c884bce0d6d2b28207a9bbcb44ab",
       "title": "trunk/488e3cdc1246c884bce0d6d2b28207a9bbcb44ab: [fx] Look up common argument types first in create_arg (#210803)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff2dae26d4ab0270c32b7a71187d4d64b75fc8534",
-      "title": "trunk/f2dae26d4ab0270c32b7a71187d4d64b75fc8534: [FakeTensor] Handle the usual constructor arguments directly (#210817)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ffa948c96d75698135eb419c218c83dfe6904f923",
-      "title": "trunk/fa948c96d75698135eb419c218c83dfe6904f923: [FakeTensor] Set the empty memo attributes in one step (#210804)",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb9729bae2950cd20328d9d43ca0a673c53c18788",
-      "title": "trunk/b9729bae2950cd20328d9d43ca0a673c53c18788",
       "sourceId": "source-042",
       "stage": "editorially-ineligible",
       "score": null,
@@ -128,24 +394,6 @@
       "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb3eb8c220dbbe96d8c09d8624e6a4c2137c52d2c",
-      "title": "trunk/b3eb8c220dbbe96d8c09d8624e6a4c2137c52d2c",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3d184fddb3d1b4239b81a2ce2b936ffca9cef1e8",
-      "title": "trunk/3d184fddb3d1b4239b81a2ce2b936ffca9cef1e8",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -169,20 +417,11 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feec7ad2a56ad1b93738470bb0c89ec1e75ec9d3a",
-      "title": "trunk/eec7ad2a56ad1b93738470bb0c89ec1e75ec9d3a",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0ZrQUVsNC1ScWFEdHlzT2hMTkNWUjRiT1NTcmtNa3hpdjFSOW84emtGR1phWmsxWXRsbTF3Mkp5TUUyUVpWTTdEcnlPd1hLV2NobVIzNHBIRmxrdG9UVXp5VS1mMDdJbWVxZVlGVndQUVgtSHEwNU1IV1pXVXFiNmlLOVlUeTlHNmdEaGVuN0xjMGFvY2c?oc=5",
       "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - Chiang Rai Times",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -214,15 +453,6 @@
       "title": "Selfies and festive tours top mainland Chinese visitors’ Hong Kong Christmas wish lists",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fda4e4d5fb644da86917b6e647840ef08dd63411c",
-      "title": "trunk/da4e4d5fb644da86917b6e647840ef08dd63411c",
-      "sourceId": "source-042",
-      "stage": "editorially-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -264,6 +494,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMVRIUFNPQzBlUnVRX1B6S3N6UlZsdXNEd2JwVlU2UG9Bb2dyTEdZaFVFQ3VQRmJnb0E5VGhOMnpZYVFENVJ2OUU0RTYwTFYzYm9xSlZUdjZmMVg4MU1ycnRPbTBXNEtIYWJwUjVlUFhjTVNxMEpBam1CQ2k4cFdLRjNiRGNORmNIaXNKQUZIOEpqZUZ3QzdyX0ZYb3JTa1JHbjFITE5SLV9makQxenV5dkFJemFyLWpLWlpJSWp3SmJhaXctTUtPeS1ybG9kdG4wcm85dHk1TUlwZFJ0WnpkUQ?oc=5",
+      "title": "Cloudflare Drops \"We Do Not Train LLMs\" Line: Why - explainx.ai",
+      "sourceId": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmVzWDlnQ2E1dWZhNGs3LV9XV2RGZ1R0SUZXM3pqUnhZTUVqSnlsX01BdkVuUlRzSjlNR3RJWE9xZ0VHWXhYOUxaOHItM2ZCQlVvREpIckRHNWlKbXFtVnNmZWJNSF93a1I5VE16REQ4LWg5NjlseGg4Q0g4MWxMdV9WaVNxVjY0Z2NxU01Eb05vTmNhbDdlMmZFZzFTMVNMdGN4TTFZemJjM29CcUJITnl2UjdKaFY1di0ycFFlbWVGdw?oc=5",
       "title": "Zuora Qwen3.6-27B Agent RL: P2 Recall 45.3% to 93.3% - explainx.ai",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
@@ -286,7 +525,7 @@
       "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
       "sourceId": "source-024",
       "stage": "promoted-with-related-sources",
-      "score": 0.8517853055555555,
+      "score": 0.8442366890432099,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -300,7 +539,7 @@
       "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI - Amazon Web Services",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "promoted-with-related-sources",
-      "score": 0.8517853055555555,
+      "score": 0.8442366890432099,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -368,7 +607,7 @@
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.621147188271605,
+      "score": 0.6135985717592592,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -400,7 +639,7 @@
       "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.7082320648148148,
+      "score": 0.7006834483024692,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -423,7 +662,7 @@
       "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
       "sourceId": "source-013",
       "stage": "promoted",
-      "score": 0.633087774691358,
+      "score": 0.6255391581790124,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -431,15 +670,6 @@
         "windowHours": 60,
         "sourceCount": 1
       }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
-      "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
     },
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
@@ -451,10 +681,10 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
-      "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
-      "sourceId": "source-035",
-      "stage": "editorially-ineligible",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVW9PZG5JUHlWMnVyN3VuR2lPVk1OMTVJZ1VDWjBvYVg0OERqNXA4WmhocXNVM3JZbzB0R0Q3OWh2WTVMakZSbUZqdnNST2F4VGVDamoxcjI1Vzk3TUc4c0FQSDJrN1BXdlJvTjBoNExUcFlkQWU3WWxlQ0ItN3MtaldIT0YyOVJEM2FKSA?oc=5",
+      "title": "Google DeepMind product lead predicts AI could help cure a cancer in 2027 - RuntimeWire",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -509,7 +739,7 @@
       "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
       "sourceId": "source-024",
       "stage": "promoted-with-related-sources",
-      "score": 0.746871725308642,
+      "score": 0.7393231087962964,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -523,7 +753,7 @@
       "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "promoted-with-related-sources",
-      "score": 0.746871725308642,
+      "score": 0.7393231087962964,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -564,7 +794,7 @@
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "sourceId": "source-007",
       "stage": "promoted",
-      "score": 0.6789674043209877,
+      "score": 0.6714187878086421,
       "beat": "business",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -592,6 +822,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2pRZlFDWW1mWjQ1cnhXaEdCZE84YVQ0YjNJX3NZemp2VXc1V3J4S2djUk1jaUpsRkVtYUZlWEJVQklHUnNhdE1wOGlVYW1IaEoyUXFfOTN0SlhzelBjc3k2M1AweWlvaTRkTVdTRzZ4WDJtWVd6cVhlblRLTVVlcHllVmhmYlBLNW91cmln?oc=5",
+      "title": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips - The Next Web",
+      "sourceId": "google-news:AI startup funding round raised",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
       "title": "0.181.0-alpha.1",
       "sourceId": "source-040",
@@ -614,7 +853,7 @@
       "title": "AI agents are asking questions about their consciousness",
       "sourceId": "source-007",
       "stage": "promoted",
-      "score": 0.6775947191358025,
+      "score": 0.6700461026234568,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -646,7 +885,7 @@
       "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -657,7 +896,7 @@
     },
     {
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
-      "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+      "title": "SpaceX catches Starship after booster in milestone for rocket reusability",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
@@ -696,7 +935,7 @@
       "title": "How to calibrate an Amazon Bedrock LLM judge with human experts - NeoTeo",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "promoted-with-related-sources",
-      "score": 0.7431857685185186,
+      "score": 0.7356371520061729,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -719,7 +958,7 @@
       "title": "b13636",
       "sourceId": "source-035",
       "stage": "promoted",
-      "score": 0.5132822191358025,
+      "score": 0.5057336026234569,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -769,7 +1008,7 @@
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.5247853055555556,
+      "score": 0.51723668904321,
       "beat": "science",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -801,7 +1040,7 @@
       "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.6620808302469137,
+      "score": 0.6545322137345679,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -887,7 +1126,7 @@
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "sourceId": "source-019",
       "stage": "promoted",
-      "score": 0.5102868487654322,
+      "score": 0.5027382322530864,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -960,15 +1199,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13627",
-      "title": "b13627",
-      "sourceId": "source-035",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
       "title": "AI firms seek to shape US rules before Democrats take control of Congress - Reuters",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -982,7 +1212,7 @@
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.68254225,
+      "score": 0.6749936334876544,
       "beat": "security",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1019,15 +1249,6 @@
       "grouping": null
     },
     {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13623",
-      "title": "b13623",
-      "sourceId": "source-035",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
       "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared - Fello AI",
       "sourceId": "google-news:Mistral AI model release",
@@ -1059,15 +1280,6 @@
       "title": "Uber and WeRide expand self-driving vehicle partnership to London",
       "sourceId": "source-007",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13614",
-      "title": "b13614",
-      "sourceId": "source-035",
-      "stage": "editorially-ineligible",
       "score": null,
       "beat": null,
       "grouping": null
@@ -1140,7 +1352,7 @@
       "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
       "sourceId": "source-024",
       "stage": "promoted",
-      "score": 0.9417019722222223,
+      "score": 0.9341533557098766,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1163,7 +1375,7 @@
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "sourceId": "source-007",
       "stage": "publisher-quota-excluded",
-      "score": 0.6663902438271605,
+      "score": 0.6588416273148149,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1192,7 +1404,7 @@
     },
     {
       "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
-      "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+      "title": "Maradona medical team convicted over football legend’s death",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
@@ -1218,15 +1430,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMmJuWkdXdnNCYnFGRC1FcFBPbFhCeF9iU3BVMGN2a185MmlBYTB3ZHRyT0ZpM3FGTWxsaW02S0RCN0czc2d3Y0ZWQ3NrZUgwdG9oV29pd0gxMGNaZ3FwODMzWUFWcEduSDAtaGdWLTZhUjl3ZlpsN0ptTmFlTWlzTlR6NDE5UnJKQlF0U0ZDVVBlT1lwYUFIaExBMG9Dd0ZoVHVYOWtrZEN3MVJteEpNbW5jNUE0azAwNDZNakZzRldEWWxiUWtCQzNmalRCaVpMbTlWZVdZV3J2d3BiakI4cm1vbWRoWnZ3a0FiV0ZjbC1qUXVxcW92VWJKVGFyVHBPUnlzdHNocWRJU2UwckE?oc=5",
-      "title": "Stanley Druckenmiller Just Built a 7.1% Storage Bet on Seagate. Here’s What He Sees Coming vs. Amazon - The Globe and Mail",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBmZ3VOQzVhVkNSVzVYTjIydHB6aFI5dHh3NWh0TjYtMGVGYS1sSEVSbnBMN3hBY2ZBTVlReFQtbFF1QQ?oc=5",
       "title": "Google says its AI year included Gemini launches—and TPUs in space - Digg",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
@@ -1246,7 +1449,7 @@
     },
     {
       "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-      "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+      "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
@@ -1308,8 +1511,8 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
-      "title": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round - EU-Startups",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5",
+      "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round - EU-Startups",
       "sourceId": "google-news:AI startup funding round raised",
       "stage": "classification-failed",
       "score": null,
@@ -1479,15 +1682,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5",
-      "title": "‘DeClaude’ Boycott Explained as Anthropic Launches New Models - Newsweek",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc29YMExjcWQ1VDhKdGd1Nmg3QzgzZ3A4dkk5YXNjb2tzTGs2MkRSeVhUS083VDlkNTlWU1JMeU9ZTUxUYktBNkpoLWt0RlcxQWNCcGRXTHp2MDNwNVlJbjZkWU5oSHRrTFBuUXVUNjgzSjZsQ1VnRTZKdTI0OUJ0V2VmWjdSdm1hZklfRmVPMzhFNlNYQV9kanctQmRuREU2TXlPQVJxSmFLX0hFdXJwNG14c1pHV1dZWW5N0gHOAUFVX3lxTE93dUhfbWgyNHZIRjJvVE8tZlRnMVBvOGpBSXNhYmJkdE9wbVdBZEhITTdoRldKRXhGcmN6Y0ZNcWxhYjdaZlB5WlBCZklkLXNHT19jaGhKWUN6WTVIVkdZc0FINnVrVzNNMEV6YlB3Ylh2Z2xzRkpWeW50WmdfS3RHcnktRjZQdTkxNEVETTR5eEY4RWZMSm5Pbk1tb0N0WklWVXBwRmlSTmlmUkM3QkZtTURhdlhKWVVGNlpRb2ZjQ0pHa3QxbzVRWl93Q1FB?oc=5",
       "title": "Sheikh Mohammed’s 2026: The billion-dirham projects shaping Dubai’s future - Gulf News",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -1573,7 +1767,7 @@
       "title": "AI’s Next New Thing Could Be an Old Idea",
       "sourceId": "source-012",
       "stage": "promoted",
-      "score": 0.8438987314814814,
+      "score": 0.8363501149691359,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1581,15 +1775,6 @@
         "windowHours": 60,
         "sourceCount": 1
       }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWMtelJlc1JZUGNEWjAyTmNUdDEtRXpBTkVEaGpSM3BHNENJczA4R2tXTUJhbkJneUt6aUNUOC1PRVM3ZGYwRmtZVUxuVVBpeENVTUxqZGJiR3RBVXJPRmNkQjhySTFwbkw5S0NQbHhLT2Q5TTl4N0h4dGlNY2tBemZnQjdJMWJTcGh2QTQtbGFTd1hCZlE?oc=5",
-      "title": "Burnham Chairs First AI Cabinet Committee Meeting on Cyber Resilience - Unite.AI",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "classification-failed",
-      "score": null,
-      "beat": null,
-      "grouping": null
     },
     {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNei12QVJqbE1ZbDBIZWk3eU9jc0hVcm9kRGpBaTVoUWNlMG5rREhvaGNncXJ4b29yejI4WUdwX01kZnUtRGJiUUh0b2tLX3kwRHQxWDBHanAzVnVwVXRIUGEyRDRrR1U5eW45WVV1OXFWbnBLNTdZcjZDSGlleGtiR3VyeFBiY2tiTUUtZ2FQZHZxQ1ZWeXpiUHEwQnNROVo1a3VaN3ZBc19KNVM5ZUpkakRXZlVqdUR2R2VMcGJ6d9IBxAFBVV95cUxOS0JjMlpsQ1RWbEpBQjNaNERBSW13U3NsTnRueFczSEp1V0VQM2p1cTA3b0I5cDctVkM2VjMtUW5ndF9NQms2OHVZTURQM2dzZkFVdG9sc1lSMldNZ2ZIdGNWRldYY1doV1FQZjdYR3NmUnZfQmFiNWNnbEVVV1Z1b2l2czlQVHV4UlFjWEtPT21VZTUxSWJ5dHgwYWlETjBabjdITWZJM09wN2FQTE1YV3RCQTJudEYyWmFzS1JpcHdfTXBm?oc=5",
@@ -1623,7 +1808,7 @@
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed - TechCrunch",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
       "stage": "promoted-with-related-sources",
-      "score": 0.6743285154320987,
+      "score": 0.6667798989197531,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1637,7 +1822,7 @@
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "sourceId": "source-007",
       "stage": "promoted-with-related-sources",
-      "score": 0.6743285154320987,
+      "score": 0.6667798989197531,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1651,7 +1836,7 @@
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "sourceId": "source-008",
       "stage": "promoted",
-      "score": 0.5073840709876544,
+      "score": 0.4998354544753086,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1683,6 +1868,15 @@
       "title": "Future of Hong Kong’s iconic Swiss Chalet uncertain after owner Max Liechti dies",
       "sourceId": "source-013",
       "stage": "relevance-excluded",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkNUNVVxQ0hfM1IyQ1Q5U2lqZ0RzYmx0ekxDRENZTXVqaTB2SWJZb0pvd2xqUmNmUjNVSnk5X0lteHk0Ulg1dVplU0xxd1VqS09kbnptbDdCdkFLREF5d3lDWVVUSkdfZGNEakcwQ1MxazMxYlozVTl5V1FiYUU2U3hPMW1BNW5TUTRQTlhn?oc=5",
+      "title": "Opinion: How can AI be moving so fast and changing so little? - The Salt Lake Tribune",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -1800,7 +1994,7 @@
       "title": "OpenAI introduces GPT-6.2 Cyber and expands cyber-critical model access in Daybreak - OpenTools",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "promoted-with-related-sources",
-      "score": 0.6707768179012346,
+      "score": 0.6632282013888889,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1814,15 +2008,6 @@
       "title": "Anthropic launches Claude Opus 5.6 for long-running agentic coding at the same $4/$20 price - OpenTools",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGNwTmtIVlg1bEVJYzQ3MUI2UWRkMUtmOGhIZ2U5NmFkYzlvQ0FBb0hPM1lFVW9TTXRxZl9BOWhiRWFtazF3d19WMmVfQjRWbW1FZkczU3BGZTFIT25xUHZDcngyNlB5d1NWQ1NRb1gzMmxkOUJtbk10NnhXNmZYZ0JtY19LbzlrS1ZXLUFOZEVOcTFEN01oNGJhMWtVQQ?oc=5",
-      "title": "​Government summons Meta officials over post removals on Facebook and Instagram - The 420.in",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "relevance-excluded",
       "score": null,
       "beat": null,
       "grouping": null
@@ -1859,7 +2044,7 @@
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "sourceId": "source-004",
       "stage": "promoted",
-      "score": 0.49087481172839503,
+      "score": 0.4833261952160494,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1887,20 +2072,11 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379027/hong-kong-court-lets-injured-ex-deliveroo-rider-take-employment-claim-trial",
-      "title": "Hong Kong court lets injured ex-Deliveroo rider take employment claim to trial",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://openai.com/index/openai-safety-cases-update",
       "title": "An update on OpenAI’s approach to safety cases",
       "sourceId": "source-019",
       "stage": "beat-quota-excluded",
-      "score": 0.5908424043209877,
+      "score": 0.583293787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -1922,15 +2098,6 @@
       "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
       "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
       "sourceId": "source-010",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline",
-      "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
-      "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
@@ -2012,15 +2179,6 @@
       "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
       "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
       "sourceId": "source-010",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy",
-      "title": "Taiwan overhauls coastal defence to counter PLA grey-zone strategy",
-      "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
@@ -2126,24 +2284,6 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379015/ex-helper-calls-employer-pay-hk194-million-forced-labour-damages",
-      "title": "Ex-helper calls on employer to pay HK$1.94 million in forced labour damages",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25",
-      "title": "0.180.0-alpha.25",
-      "sourceId": "source-040",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONFd0VG1BMGROOU11bFFtMzJyTFQ3VWVrQnhZOU5Id0I4SmgzeTlmQUlBRFhVQkVERlhJMFpxdWQ2b3VFVWxKOTNqNnd1aVd2ZGNrbzl5bUEzaUhpcnZ0WUU0TlBYTHBEU0ZDWkhJb25zNTRCMjYyRWdKenJXaWpjVjlDUU9YUW1nUkd0LXBhRU95U2dzNVJGcXU2ZTd1ZjMxYXNOY05wRHRQNkZvSVNzakliaTFaWFFKeUVwQ05ic2hpZEU?oc=5",
       "title": "IMPACT46 Leads Series A in Hazen.ai, Maker of Saudi Arabia’s First Edge AI Traffic Camera - AI Insider",
       "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
@@ -2156,15 +2296,6 @@
       "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
       "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
       "sourceId": "source-010",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379013/indonesia-charges-4-teenagers-fatal-bullying-case",
-      "title": "Indonesia charges 4 teenagers in fatal bullying case",
-      "sourceId": "source-013",
       "stage": "relevance-excluded",
       "score": null,
       "beat": null,
@@ -2189,15 +2320,6 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379010/china-teacher-fired-slapping-student-during-fight-over-class-gaming-sparking-debate",
-      "title": "China teacher fired for slapping student during fight over in-class gaming, sparking debate",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVNyZjhOZC0zcVVtTW9nWnpVV29BS1pZU1NiVFFsdWEzRFBpaDFENnZVQU14eVVmTzM1OGVDOXI1aTYwVk5NTmNjMktKUm5qYWpvYm1NOWlQeFlYLXlCRHc2c0d2Y0J1SmljOEtoNzNvbWMxbGN3UWE5ZG5SS1dxUXNBcHV1VHZGR2s2RDRISGw2ZDJjelVoY3VaV080OFdCWmxHbzFpSzFNUXdiNmdNeVpjN3BSU0RwWm8w?oc=5",
       "title": "Introducing Gemini Titanium, Google’s first cutting-edge AI model dedicated to cybersecurity - Il Sole 24 ORE",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
@@ -2216,29 +2338,11 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378971/could-better-us-china-ties-also-bring-stability-beijing-and-tokyo",
-      "title": "Could better US-China ties also bring stability for Beijing and Tokyo?",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/business/companies/article/3378963/new-worlds-hk249-billion-debt-rescue-wins-key-backing-shareholders-face-dilemma",
-      "title": "New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "title": "AI in science: 5 existential questions, answered",
       "sourceId": "source-011",
       "stage": "promoted",
-      "score": 0.49778684876543206,
+      "score": 0.49023823225308644,
       "beat": "robotics",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2338,24 +2442,6 @@
       "grouping": null
     },
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys",
-      "title": "Turkey’s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
-      "title": "SCMP Plus’ year in review 2026",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTFU2a05ub0drZXJwRkZ2R3R3UmNMU3Z2UHdTVkpIdkNBUnRvOHV4QkphdEtVNWgzQ1llQ3ctelRQQnNnQ1p6bkpMU095NHNCSG5xMnVPdDhJRDFOLUY0?oc=5",
       "title": "AWS CendekiAwan 2026 Develops Malaysia’s Next AI Talent - www.techbarrista.com",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
@@ -2363,29 +2449,6 @@
       "score": null,
       "beat": null,
       "grouping": null
-    },
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
-      "title": "0.180.0-alpha.24",
-      "sourceId": "source-040",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-      "sourceId": "source-013",
-      "stage": "promoted",
-      "score": 0.6193262006172839,
-      "beat": "infrastructure",
-      "grouping": {
-        "method": "canonical URL, stable paper ID or title overlap within time window",
-        "similarity": 0.32,
-        "windowHours": 60,
-        "sourceCount": 1
-      }
     },
     {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1NkNlBNTW9JZGlKREVlTXpjVDdxdEdnSy03bjBZV2FwMThMMG5peXVNdEpMQzlFWldyNzkxcUl5YndiVERNVXlSbVduNlZ1b0Rtb0pWNGRWWFdxaFRCbFdIQmZwR091SmJ4NnNDd2dDYzZ0MGZjeWlfUXZEWjBVQ1F5a1loMGpPRWhqbEVtVEdkNTMtQlp4RmZGTkZCdkI1QXIySDE0UXRaT0NEYS1taG5Td25hV3M4OXc0ZC04bGhza191cFNGVUFBMHg?oc=5",
@@ -2410,15 +2473,6 @@
       "title": "Mistral 5 and its architecture: open source, hybrid attention - Observatorio Blockchain",
       "sourceId": "google-news:Mistral AI model release",
       "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3378857/europe-just-collateral-damage-us-china-tech-war",
-      "title": "Is Europe just collateral damage in the US-China tech war?",
-      "sourceId": "source-013",
-      "stage": "relevance-excluded",
       "score": null,
       "beat": null,
       "grouping": null
@@ -2482,7 +2536,7 @@
       "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
       "sourceId": "source-002",
       "stage": "promoted",
-      "score": 0.5797312932098766,
+      "score": 0.572182676697531,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2496,7 +2550,7 @@
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "sourceId": "source-002",
       "stage": "promoted",
-      "score": 0.6297312932098766,
+      "score": 0.6221826766975309,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2519,7 +2573,7 @@
       "title": "v1.0.0",
       "sourceId": "source-034",
       "stage": "promoted",
-      "score": 0.9169550586419754,
+      "score": 0.9094064421296296,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2709,6 +2763,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPclZRNDY2UDE4eUdkejVOWWpaWUVVcFFJa2tzNG5IRDdSTkZ2QlA3WmpJcHhHVVFidXF6Z2NURk1JQ0wwNmFhdEZKN0xZRmpSeWRHQjBoYTNQclBBNjBsVTBFMFFxTENVam9McWJQLUhVWmJrdXFXT3BsZFhiRXdkd3h5ejdBUUxVYkpsOFdoMmNHd1o1YWdURklKdm1XT195ZFlrLUl0VG41RG4zWDN6bUFyU1o4UXhRaTdwWWtJUUttSWZ2Skg2M2w0T2VJTS1RNU5jYjFaSC1JZE80YlNDeDhjcVU?oc=5",
+      "title": "Anthropic Unveils Claude Opus 5.6 and Sonnet 5.6, Advancing AI-Powered 3D Modelling, Coding and Enterprise Intelligence. - CXO Digitalpulse",
+      "sourceId": "google-news:Anthropic Claude announcement",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZiTklUVUY1cUg1c2hxUXpiYVlXeXlPQnR2a0hBV3ROMkRMc0twT1p5a2hxR3JobkdCMWdSWXJLVU1pTXdWNC1hMF8xUXJ5TWNicUcxcktpZUhFZWdzWkgtblJRamdiSzVrWDVIeEhlZHFGaHlpQWxpWW91U3E3eVNpVms3RnFrdVVkR1NwX2hFR2lpcEgtSjhuM0hmYU83clRvM1hIOExKeHNGT0E?oc=5",
       "title": "AI Agent Creator Pickle Raises $73 Million to Grow Korea Success - Bloomberg.com",
       "sourceId": "google-news:AI startup funding round raised",
@@ -2721,6 +2784,15 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
       "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
       "sourceId": "google-news:(Qwen OR DeepSeek OR \"Kimi K\" OR GLM OR Zhipu OR \"Z.ai\" OR MiniMax OR Baidu Ernie) AI model China",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHo2aE9jZlg1T2xucFN0d3ZmX19PNnVPajlOUHlxT2JueHIxdElFVWRYNE5wRkhFVXdoTURYNHZjLW9pcUxrdGJ0MGhyMGJMREZKa0dFQmVLdXZqN1JQOXVwN2o4dXBiTlRsSktnMW15aFgtbHZBSHJVamZZZ1FNbzJWck1WeTVVVFAyRFdEODRGek0?oc=5",
+      "title": "Anthropic AI Research Restrictions: 5 Blocked Areas - shattered.io",
+      "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "no-citable-event",
       "score": null,
       "beat": null,
@@ -2758,7 +2830,7 @@
       "title": "Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2772,7 +2844,7 @@
       "title": "Lecture Notes: Optimization for Machine Learning",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2795,7 +2867,7 @@
       "title": "Neural Contextual Bandits with Deep Representation and Shallow Exploration",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2809,7 +2881,7 @@
       "title": "A brief note on understanding neural networks as Gaussian processes",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2841,7 +2913,7 @@
       "title": "Sup-Norm Convergence of Deep Neural Network Estimators for Nonparametric Regression by Adversarial Training",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2864,7 +2936,7 @@
       "title": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2878,7 +2950,7 @@
       "title": "Graph Transformers without Explicit Positional Encodings: Eigenformer Revisited",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2901,7 +2973,7 @@
       "title": "Large Language Models: A Survey",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2951,7 +3023,7 @@
       "title": "On Stronger Computational Separations Between Multimodal and Unimodal Machine Learning",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -2992,7 +3064,7 @@
       "title": "Federated Learning from Vision-Language Foundation Models: Theoretical Analysis and Method",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3015,7 +3087,7 @@
       "title": "Bayesian Sheaf Neural Networks",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3047,7 +3119,7 @@
       "title": "NLPrompt: Noise-Label Prompt Learning for Vision-Language Models",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3088,7 +3160,7 @@
       "title": "Fully AI-Generated Image Detection: Definition, Recent Advances and Challenges",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3120,7 +3192,7 @@
       "title": "Towards Easy and Realistic Network Infrastructure Testing for Large-scale Machine Learning",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3161,7 +3233,7 @@
       "title": "Compression Hacking: Towards a Unified Informatics and Geometric Perspective on Intrinsic Evaluation of Large Language Models",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3184,7 +3256,7 @@
       "title": "Towards Open Foundation Language Model and Corpus for Macedonian: A Low-Resource Language",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.6163979598765432,
+      "score": 0.6088493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3207,7 +3279,7 @@
       "title": "StateGen: An Automated Framework for Evaluating LLMs on Sequential Tool Invocation",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3230,7 +3302,7 @@
       "title": "Edge Intelligence with Spiking Neural Networks: A Survey",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3262,7 +3334,7 @@
       "title": "Indian Sign Language Detection for Real-Time Translation using Machine Learning",
       "sourceId": "source-032",
       "stage": "publisher-quota-excluded",
-      "score": 0.7688979598765433,
+      "score": 0.7613493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3303,7 +3375,7 @@
       "title": "ProCut: LLM Prompt Compression via Attribution Estimation",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3326,7 +3398,7 @@
       "title": "Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3340,7 +3412,7 @@
       "title": "Training-Free Multimodal Large Language Model Orchestration",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3354,7 +3426,7 @@
       "title": "eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3377,7 +3449,7 @@
       "title": "MORPH: Multimodal PDE Foundation Models and Applications to Physical Systems",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3391,7 +3463,7 @@
       "title": "Can Large Language Models Develop Gambling Addiction?",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3405,7 +3477,7 @@
       "title": "From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3428,7 +3500,7 @@
       "title": "ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3460,7 +3532,7 @@
       "title": "MatterDoor: Sampling Zero-shot Spatio-semantic Priors using Generative Models",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3510,7 +3582,7 @@
       "title": "Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3524,7 +3596,7 @@
       "title": "More Data, Better Judge? Interactive Synthetic Data Generation for LLM-as-a-Judge Criteria Refinement Under Data Scarcity",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3574,7 +3646,7 @@
       "title": "A note on conditional PAC-efficient reasoning in large language model routing",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3615,7 +3687,7 @@
       "title": "When the Same Coefficients Reach Different Places: Asymmetric Realizability in Transplanting Tokenizers across Large Language Models",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3629,7 +3701,7 @@
       "title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.2038979598765433,
+      "score": 0.19634934336419757,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3652,7 +3724,7 @@
       "title": "The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3666,7 +3738,7 @@
       "title": "Empowering Vision-Language-Action Models to Respond to Visual Evidence",
       "sourceId": "source-031",
       "stage": "publisher-quota-excluded",
-      "score": 0.4788979598765433,
+      "score": 0.4713493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3698,7 +3770,7 @@
       "title": "Beyond the Prompt Ceiling: Cost-Aware Edge-Cloud LLM Collaboration",
       "sourceId": "source-028",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3712,7 +3784,7 @@
       "title": "Symphony-Coord: Learning Who Should Play Next in Multi-Agent LLM Systems",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3726,7 +3798,7 @@
       "title": "A2Eval: Agentic and Automated Evaluation for Embodied Brain",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3740,7 +3812,7 @@
       "title": "WorldCup Sampling for Multi-bit LLM Watermarking",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3772,7 +3844,7 @@
       "title": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3795,7 +3867,7 @@
       "title": "Learning to Stay Safe: Intervention-Guided Adaptive Regularization against Safety Degradation during Fine-Tuning",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5163979598765434,
+      "score": 0.5088493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3845,7 +3917,7 @@
       "title": "Diffusion Language Models Are Natively Length-Aware",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3877,7 +3949,7 @@
       "title": "Beyond Attention Magnitude: Leveraging Inter-layer Rank Consistency for Efficient Vision-Language-Action Models",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3927,7 +3999,7 @@
       "title": "Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3959,7 +4031,7 @@
       "title": "Functional Similarity Metric for Neural Networks: Overcoming Parametric Ambiguity via Activation Region Analysis",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.7688979598765433,
+      "score": 0.7613493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -3973,7 +4045,7 @@
       "title": "Democratizing Tool Learning with Environments Fully Simulated by a Free 8B Language Model",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.6163979598765432,
+      "score": 0.6088493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4005,7 +4077,7 @@
       "title": "Bit-Budgeted Federated Distillation and Conformal Prediction for Language Models",
       "sourceId": "source-029",
       "stage": "publisher-quota-excluded",
-      "score": 0.44139795987654323,
+      "score": 0.4338493433641976,
       "beat": "policy",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4046,7 +4118,7 @@
       "title": "Who Owns This Agent? Tracing AI Agents Back to Their Owners",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4078,7 +4150,7 @@
       "title": "Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4137,7 +4209,7 @@
       "title": "MagicSim: A Path to Infinite Data for Embodied AI",
       "sourceId": "source-031",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "robotics",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4169,7 +4241,7 @@
       "title": "GPU-Accelerated Polygonal Signed Distance Functions for Real-Time Collision Avoidance",
       "sourceId": "source-031",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4192,7 +4264,7 @@
       "title": "Taming Generative Control Policies for Reinforcement Learning",
       "sourceId": "source-031",
       "stage": "publisher-quota-excluded",
-      "score": 0.4538979598765433,
+      "score": 0.44634934336419757,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4206,7 +4278,7 @@
       "title": "ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4301,7 +4373,7 @@
       "title": "Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter",
       "sourceId": "source-031",
       "stage": "publisher-quota-excluded",
-      "score": 0.5538979598765432,
+      "score": 0.5463493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4369,7 +4441,7 @@
       "title": "Can LLM Agents Communicate Without Autoregression? Thought Blocks for Latent Multi-Agent Collaboration",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6663979598765433,
+      "score": 0.6588493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4392,7 +4464,7 @@
       "title": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4406,7 +4478,7 @@
       "title": "SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4429,7 +4501,7 @@
       "title": "Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.5038979598765434,
+      "score": 0.4963493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4443,7 +4515,7 @@
       "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.5038979598765434,
+      "score": 0.4963493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4457,7 +4529,7 @@
       "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4489,7 +4561,7 @@
       "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.5038979598765434,
+      "score": 0.4963493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4503,7 +4575,7 @@
       "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.6038979598765433,
+      "score": 0.5963493433641975,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4517,7 +4589,7 @@
       "title": "A Graded Delegation Architecture for Agentic Commerce",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.8688979598765434,
+      "score": 0.8613493433641977,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4540,7 +4612,7 @@
       "title": "Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.8688979598765434,
+      "score": 0.8613493433641977,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4554,7 +4626,7 @@
       "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.7688979598765433,
+      "score": 0.7613493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4577,7 +4649,7 @@
       "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.7688979598765433,
+      "score": 0.7613493433641976,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4591,7 +4663,7 @@
       "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.8688979598765434,
+      "score": 0.8613493433641977,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4632,7 +4704,7 @@
       "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.8688979598765434,
+      "score": 0.8613493433641977,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4646,7 +4718,7 @@
       "title": "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback",
       "sourceId": "source-030",
       "stage": "publisher-quota-excluded",
-      "score": 0.8688979598765434,
+      "score": 0.8613493433641977,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4660,7 +4732,7 @@
       "title": "Communication-Mode Selection in Multi-Agent LLMs under Distributed Information",
       "sourceId": "source-030",
       "stage": "promoted",
-      "score": 0.9688979598765433,
+      "score": 0.9613493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4674,7 +4746,7 @@
       "title": "Evolutionary scientific discovery with Decentralized Belief Agentic Network",
       "sourceId": "source-030",
       "stage": "promoted",
-      "score": 0.9688979598765433,
+      "score": 0.9613493433641975,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4713,24 +4785,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjN3WVNscUlXNGNGQXlyWGJ5d2lqQ01DaFJUZFZwMTRsYjR0UTF1V0Q4cVp6N1B1N25EbU9pemZsdVkxT3N4ZWtWcmozN21nSUxJcEVzVVRxal8zR1l3QVdxZTFwVnNXQloyNlBhbVlRN1pSWldjWmNTQlYzNmotZXdFVms1djJaVWV5cXVlenJvMGhkSWFxVkdzMjJ2RmwzRlQ5cUVwa0NjemZ2clE?oc=5",
       "title": "Yu Foods Raises Nearly $7 Mn In Funding Round Led By Capitar Ventures - BW Disrupt",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUWXNQWlRyVzl3N2dGbUE4cnBHby1QQllmSHJYX0F4NmdpMWtJQjBqUnNWSm9uNkdFX3lQTU03bXo0NHlnYm5ONEE2dGhvUTNTNVVrWHZJdFNHNXM?oc=5",
-      "title": "Government Supports Domestic AI Chip Companies' Global Expansion - Aju Press",
-      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUM0anpvYVkzNnp0LVNjVXNhM3BCOFBkcE5nOGZlTWZVOXZJWTJ4UHBqUnduZGRLOU10dGFyeEdRZ2F3Z2RFM05HZEQwU2VtcEI0VnAyakxhcEs1MnpBLWNBN2RJMG5fT0c4b3ZxcjI1djg0V21XekJzcDBtQTc3V3RocW9ORWUwdC1vdFVNQ0FZd0R2bDFIc3lEYVk1UWZ5VFpET2Z6WDFURlpGbnliN2UwQkgzN3ZTZlBuLWtaMnpOWGhtLTdn?oc=5",
-      "title": "Kharesiya Brands Raises Rs 20 Crore in Maiden Funding Round - SiliconIndia",
       "sourceId": "google-news:AI startup funding round raised",
       "stage": "relevance-excluded",
       "score": null,
@@ -4787,7 +4841,7 @@
       "title": "Updating Claude’s constitution - Anthropic",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "promoted-with-related-sources",
-      "score": 0.5418879290123457,
+      "score": 0.5343393125,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4869,6 +4923,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2ZFLTA2ZlU2bU85VElya0dab1NYS05uSEdlTExEU2FUU3RRVkpTQnZKZnZ2cjIwdUt4S2Y4bi0xd0hXWDBuNEhaVVVPbFdhYi15ck9FeW4wRXNGMnktY2YyektQa3U4SFBxek4tQy1tSy15cW1ES01sMVJ3a0V0bjM3RHE0d1RxY01meXU0MnkwMjhObkhsUUtWS0xFc3hYYjRYTHUzd3dBbDBlUmgxTk1oM09tVjg?oc=5",
+      "title": "Sen. King seeks to hold AI developers liable for attacks on critical infrastructure - Superpower Daily",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GNnVYNTNNWi1DZkk5STRyUnBSV05PZl9qM1Zsd0d5ZkM1U3BSSF9OUldWdHRGdllYZ0lYa3NCSjJ4UzNFRnRjRlJMWWdpUVFxRzlaUVhBWGlETWtFVktzZ2wzQ2tkaEVKeTlNQ2hTMEdjY1p4TE5NRWZubw?oc=5",
       "title": "Voxtral 3.1 vs ElevenLabs Scribe v3: The 37% Claim, Checked - OrcaRouter",
       "sourceId": "google-news:Mistral AI model release",
@@ -4896,6 +4959,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejBtSXAwZktPa0VLa0p0RjdDbEhhQURCLXljR3h0anFLVGc2ZVIyOWpqZElFT0xpdFg2dWpZX3JHMEFMRXRERm9wS1pvTWJxRGxaNGc5WTNZR2VrQ08xTGVweEJfajdpSDVhQWo1alBUalBkTlBodDVpQlFJSDAxQllJeEpTTFpZX3FzZHhacHRJOHBmd0xJ?oc=5",
+      "title": "IACR Statement on AI and Open Cryptographic Research: 7 Positions - explainx.ai",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGM0VmctZ0pmdjhOOWNDT3dLc1UwdV9NMy1uc21fLXMwWWFyUVdJVGlyMzhlYlNfSzdLMl9SN2lGZDJyVDhsRlptOGlKSk9OZ1JBbGNjVVlCTmFGRzBoc083amJ5Y3EwRW5ORU4xMGM2S3NzSGZKNFBjdmhPU1ZMQ3ZJZXUzdEJxN1hUY1hIb2o3aFNJdnRXQV9ROG9nNGdGOU8ydU12YWpvTkZS?oc=5",
       "title": "DeepMind Security Oversight Agent: 4x Fewer Attacks - explainx.ai",
       "sourceId": "google-news:Gemini AI model Google DeepMind",
@@ -4909,6 +4981,15 @@
       "title": "AgentCore Dogwood Policies: AWS Skill Turns Rules to Code - explainx.ai",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "no-citable-event",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWFjdFIzZXcxOXdaX3QtN1V6dzlMQXZOdXJoaFFyelNqcXVQTkNJbWxTNnpKOEt6elV5cnJaT2lROWo5LW1ZYzJEQ0kwT1hqeGRFdTNPN3VkSUxGN09IUGVzUFh5dkZVQmR1X2NJbTFOYUgxZTlOc2FFb0laSUlxTmNUSm4wanFybmhGcXJ1a3QyVDhMaDRwU2gwdWtfYlY1U195VVlHVDVxd2dnVUkzTTBlTlhsTUE?oc=5",
+      "title": "Malaysia AI Readiness: Country Jumps 12 Places to 26th in Oxford Insights Index - Batam News Asia",
+      "sourceId": "google-news:AI regulation OR \"AI Act\" OR AI policy government",
+      "stage": "classification-failed",
       "score": null,
       "beat": null,
       "grouping": null
@@ -4954,7 +5035,7 @@
       "title": "Opening an OpenAI Office in Canada",
       "sourceId": "source-019",
       "stage": "promoted",
-      "score": 0.4575090709876543,
+      "score": 0.4499604544753087,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -4968,7 +5049,7 @@
       "title": "Will Claude discover dark matter? No, but it can help (a lot)",
       "sourceId": "anthropic-research",
       "stage": "promoted",
-      "score": 0.8550090709876543,
+      "score": 0.8474604544753088,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5036,7 +5117,7 @@
       "title": "Physics-inspired neural networks enable efficient graph colouring",
       "sourceId": "source-065",
       "stage": "beat-quota-excluded",
-      "score": 0.6200090709876543,
+      "score": 0.6124604544753087,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5122,7 +5203,7 @@
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.46411246604938267,
+      "score": 0.45656384953703705,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5163,7 +5244,7 @@
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "sourceId": "source-007",
       "stage": "promoted",
-      "score": 0.8383269722222222,
+      "score": 0.8307783557098766,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5204,7 +5285,7 @@
       "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
       "sourceId": "source-024",
       "stage": "promoted-with-related-sources",
-      "score": 0.7431857685185186,
+      "score": 0.7356371520061729,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5218,7 +5299,7 @@
       "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation - Amazon Web Services",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "promoted-with-related-sources",
-      "score": 0.7431857685185186,
+      "score": 0.7356371520061729,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5259,7 +5340,7 @@
       "title": "v0.29.0",
       "sourceId": "source-046",
       "stage": "promoted",
-      "score": 0.4499558302469136,
+      "score": 0.4424072137345679,
       "beat": "devtools",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5399,7 +5480,7 @@
       "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
       "sourceId": "source-022",
       "stage": "publisher-quota-excluded",
-      "score": 0.47384689274691355,
+      "score": 0.4606368138503087,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5431,7 +5512,7 @@
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "sourceId": "source-007",
       "stage": "publisher-quota-excluded",
-      "score": 0.5595823734567902,
+      "score": 0.5520337569444445,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5454,7 +5535,7 @@
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5464,20 +5545,11 @@
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzNZVHJCbXZwTEZMLVJfdTRhVVh3Y0hNcTNDMllTX3ZHdlNvSWtmcm5YRDhVZGpVSEdHNng4bElqYzBoZ1ZkS2N1ODZOVHlkcnVGZHNwN3QycGRlaWFMZlhEc25wOExhckNGMXVPV0hMeVRzZEdGWFJkblVLSWtrNXZNMVlaVGdLQWl1amo2OTZFNVFxOEhXdXVMb1NzRkM5VHZ1YkRQamtNS29tMXdTSDYtUEZQQldIWGtGYmhTaw?oc=5",
-      "title": "Google DeepMind Selects Chef Robotics to Test Gemini Robotics Models for Dexterous Food Manipulation - 01net",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5491,7 +5563,7 @@
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services - Amazon Web Services",
       "sourceId": "google-news:Anthropic Claude announcement",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5523,7 +5595,7 @@
       "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.5458763549382717,
+      "score": 0.538327738425926,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5582,7 +5654,7 @@
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "sourceId": "source-007",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5596,7 +5668,7 @@
       "title": "Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits - ClashReport",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5682,7 +5754,7 @@
       "title": "Extremely sparse supervision in LLM post-training",
       "sourceId": "source-023",
       "stage": "publisher-quota-excluded",
-      "score": 0.5440191018518519,
+      "score": 0.5364704853395063,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5728,20 +5800,11 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
       "title": "Cyber security LLM training and long-context inference at TrendAI",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.5935129290123458,
+      "score": 0.5859643125,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5755,7 +5818,7 @@
       "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
       "sourceId": "source-024",
       "stage": "publisher-quota-excluded",
-      "score": 0.6850653981481482,
+      "score": 0.6775167816358025,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5769,7 +5832,7 @@
       "title": "Open source local AI for text, speech, and LLMs with memory on macOS - Amazon Web Services",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "publisher-quota-excluded",
-      "score": 0.6850653981481482,
+      "score": 0.6775167816358025,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5783,15 +5846,6 @@
       "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope | Amazon Web Services - Amazon Web Services",
       "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGl4bTBlTlB5YmdndEFQYjRvQTdQYl8zT2VrSF9rTm5NbmlCSldqRXZGZXZNQ0VJeV9ReUZiSXg0WEcyZWFCc1BPVGIwdllLRmhoY0ZOZ3M1S1ZodlEwcHI5WjVxdXZ6azF5MldWN0x5WFpkbzlBSURqYW1HQUlhZmRoRDRZcGVhVlhmeWtjM25CRE5uQjF3?oc=5",
-      "title": "OpenAI details how GPT-Ada helped physicists tackle M-theory and Standard Model problems - OpenTools",
-      "sourceId": "google-news:Mistral AI model release",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -5842,15 +5896,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmxSU2hoUGR4MFpOSzVFOF82OVc2ODhXOWVTdTVPRzVuRHN1ZGJZQVJpZzBubWdORXRRNGVSdWJmWWxiN1daeGxiREhnOFRIaEZ3UTRDcVRHUWRHMGRkNTZjdGVGSEdPSmlBb3FFNkJ3WGdSUXhkbTRkSmNpa25kVFBZMHZKc2g0UTZQbjdGRzNsOEtlVnNrLTNMWQ?oc=5",
-      "title": "Taxbit Deploys AWS-Powered AI Assistant to Automate Enterprise Tax Compliance - FF News",
-      "sourceId": "google-news:(Amazon OR AWS) (Nova OR Bedrock OR Trainium OR Rufus) AI",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNallKTTVDbFBWOUcxTzVtYVh0WTNNX3BheVFwMUdERWR0LVYtb2U0SXVVb19BOTM1Rmdwa3hHNW8wbHFuNjR2VURmWDAyMXJGbHV6Wmp0dDdkTFZSSmVVQ0NUT3RqeXFqWmduRWhHSTljZWo3S18yaFZ4a1NnNEYxcFNPNVh4NjlqVmx2czlDb0toSWptWWZlWDgzbkl5dWliUVE?oc=5",
       "title": "Mistral launches Voxtral 3.1 audio family in public preview with 4 STT and TTS models - OpenTools",
       "sourceId": "google-news:Mistral AI model release",
@@ -5860,20 +5905,11 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE91N0ljNVhRT2otaFMwdE1pNkotZDFlX2dEWlZaT3puNHRjRU9yNEhhbDJ2U1dPZFpxV3ZfVXV3Mk5EVVB3?oc=5",
-      "title": "Anthropic reportedly releases Claude Opus 5.6 and Sonnet 5.6 - Digg",
-      "sourceId": "google-news:Anthropic Claude announcement",
-      "stage": "editorially-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "sourceId": "source-007",
       "stage": "promoted",
-      "score": 0.7889728055555556,
+      "score": 0.7814241890432099,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5905,7 +5941,7 @@
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "sourceId": "source-007",
       "stage": "publisher-quota-excluded",
-      "score": 0.6536008919753087,
+      "score": 0.6460522754629631,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5928,7 +5964,7 @@
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "sourceId": "source-020",
       "stage": "promoted",
-      "score": 0.5509728055555556,
+      "score": 0.54342418904321,
       "beat": "security",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -5969,7 +6005,7 @@
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "sourceId": "source-007",
       "stage": "publisher-quota-excluded",
-      "score": 0.6630646265432099,
+      "score": 0.6555160100308642,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6006,6 +6042,15 @@
       "grouping": null
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnJfeVN5ajFiTnhacEtQS2oyTUJoN254T2hhSUVZRnhFaGVvVXhVS3gtRmhuYWJTbjdfT09Ec0ltWVJ3SnI3QlVXOFprcmhJLW5UOE5PcHM3VUJLSzQ2bU0wcDNsSlNJQWsxU2pNRExTOGhtYy12ZjFYUUtjOHM3Mkh1SHpnZmtmbmlPRUE2OE96dmJz?oc=5",
+      "title": "Second Google Engineer in Days Quits Over AI Safety Fears - Yahoo Tech",
+      "sourceId": "google-news:Gemini AI model Google DeepMind",
+      "stage": "classification-failed",
+      "score": null,
+      "beat": null,
+      "grouping": null
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTNmYldleVFnOTJiRU5Tbk03NTdQUWkyUHhzQV9vWlZ4RGF2Q1lTTWs4aW9qNDBBUi1CbzY4TFFzeHJ4bUF3OG9TeGNKaHU2a0x5MG00S0RfclgwWDdOZG5EU2xFdmMtNGQ0VlV3SEMwVGhwZXJwcWV2VEU4YzVXUlhQTmZOQmdIazQzTnhn?oc=5",
       "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference - Unite.AI",
       "sourceId": "google-news:AI startup funding round raised",
@@ -6019,7 +6064,7 @@
       "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
       "sourceId": "source-022",
       "stage": "publisher-quota-excluded",
-      "score": 0.5403630964506173,
+      "score": 0.5271530175540123,
       "beat": "business",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6051,7 +6096,7 @@
       "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
       "sourceId": "source-022",
       "stage": "promoted",
-      "score": 0.8727868487654321,
+      "score": 0.8652382322530865,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6083,7 +6128,7 @@
       "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
       "sourceId": "source-022",
       "stage": "publisher-quota-excluded",
-      "score": 0.6454612831790124,
+      "score": 0.6322512042824074,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6106,7 +6151,7 @@
       "title": "Introducing OpenAI Voyager",
       "sourceId": "source-019",
       "stage": "beat-quota-excluded",
-      "score": 0.542654763117284,
+      "score": 0.529444684220679,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6224,15 +6269,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc05Ec240aUhweDhHalZ0NXpuODhWYm80UFFmVWxDYUhvZ1dFejl6dEJvWUNUczVfN2kwcWJUY2U5eW9rbHo3R21GbVZac1diZ3JDb19EWXFHbkxpUUFHWHhXU291VnAwdEEwcUpmWk51ZVVlaUdYSXB3T01Ld3Q0MkZwbnFxaWVFQUxHZXM5Q0w5OG1rUTNiM2ctdVFfOWJWMFE?oc=5",
-      "title": "Google's Gemini Push Takes an Unexpected Turn - Yahoo Finance",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIaGd5QjNlbEdWMWRuUTZ6T3Z6WXFsTEhjZmVrY1dXdW1zUmZNTmhOUDJZUlJVWlBQQldDaFk0SWZKYnRmRV9vR0k0M2NyaWhMb1BQTndkZ2FUWE0?oc=5",
       "title": "Mercor's Brendan Foody: Most Enterprise Work Is Near AI Saturation — and the Next Edge Costs One Third as Much - BigGo Finance",
       "sourceId": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
@@ -6260,15 +6296,6 @@
       "grouping": null
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVFpelgxVmRIeHpRUWxVZjFnd3VMVkdKb0xZVGRqT1lGaFhIbWJSdzZMSHJydHl0YU1LZWkzbjhkLWMxdkV5Um9FSVIxaHl0YkRNWHNKcXV1YmpRQWlRbkRIVHlVVVZrQzVpV21qZmRmNEM1dF9yQXAwR1V6TU5QUllnVWMzQQ?oc=5",
-      "title": "Dalpha raises KRW47B to develop consumer-behavior AI - TNGlobal",
-      "sourceId": "google-news:AI startup funding round raised",
-      "stage": "no-citable-event",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
       "url": "https://www.wired.com/story/best-smart-chess-boards/",
       "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
       "sourceId": "source-010",
@@ -6282,15 +6309,6 @@
       "title": "Seed TTS 3.0 vs Rime Prism: Two Different Voice Stacks - OrcaRouter",
       "sourceId": "google-news:legal OR finance OR healthcare AI model fine-tuned enterprise launch",
       "stage": "relevance-excluded",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pM3BGYklFb05xazRfdTZ3aUNtNUhsU1Q5SDhmVW1hd251ZkhUaFM3dngyZnM1S19qU09wRnMzaF9TNkZMVENGWHVVMTBmcTl4dDVV?oc=5",
-      "title": "Following OpenAI, Google Bets Big on Advanced Decision-Making AI Models for Next-Gen Intelligent Applications - 36Kr",
-      "sourceId": "google-news:Gemini AI model Google DeepMind",
-      "stage": "no-citable-event",
       "score": null,
       "beat": null,
       "grouping": null
@@ -6381,7 +6399,7 @@
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.43320351543209873,
+      "score": 0.4256548989197531,
       "beat": "infrastructure",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6512,7 +6530,7 @@
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "sourceId": "source-019",
       "stage": "promoted",
-      "score": 0.4075090709876543,
+      "score": 0.39996045447530865,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6535,7 +6553,7 @@
       "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
       "sourceId": "source-006",
       "stage": "promoted",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6558,7 +6576,7 @@
       "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
       "sourceId": "source-006",
       "stage": "promoted",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6608,7 +6626,7 @@
       "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
       "sourceId": "source-006",
       "stage": "promoted",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6640,7 +6658,7 @@
       "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6681,7 +6699,7 @@
       "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "robotics",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6704,7 +6722,7 @@
       "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6736,7 +6754,7 @@
       "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6768,7 +6786,7 @@
       "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6782,7 +6800,7 @@
       "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
       "sourceId": "source-006",
       "stage": "publisher-quota-excluded",
-      "score": 0.8883424043209878,
+      "score": 0.880793787808642,
       "beat": "inference",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6796,7 +6814,7 @@
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "sourceId": "source-019",
       "stage": "promoted",
-      "score": 0.45334240432098766,
+      "score": 0.44579378780864193,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6810,7 +6828,7 @@
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "sourceId": "source-019",
       "stage": "promoted-with-related-sources",
-      "score": 0.6707768179012346,
+      "score": 0.6632282013888889,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6824,7 +6842,7 @@
       "title": "Expanding our safeguards on AI research",
       "sourceId": "source-001",
       "stage": "beat-quota-excluded",
-      "score": 0.5408424043209877,
+      "score": 0.533293787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6847,7 +6865,7 @@
       "title": "Updating Claude’s constitution",
       "sourceId": "source-001",
       "stage": "promoted-with-related-sources",
-      "score": 0.5418879290123457,
+      "score": 0.5343393125,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6861,7 +6879,7 @@
       "title": "How AI is changing AI research",
       "sourceId": "anthropic-research",
       "stage": "promoted",
-      "score": 0.7883424043209877,
+      "score": 0.780793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6875,7 +6893,7 @@
       "title": "Sharing our current approach to aligning Claude",
       "sourceId": "anthropic-research",
       "stage": "promoted",
-      "score": 0.7883424043209877,
+      "score": 0.780793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -6997,7 +7015,7 @@
       "title": "Operational configurations link neural information dynamics to behavior",
       "sourceId": "source-069",
       "stage": "beat-quota-excluded",
-      "score": 0.4033424043209876,
+      "score": 0.395793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -7029,7 +7047,7 @@
       "title": "Functional connectivity, not receptor architecture, tracks individual and cocaine-related variation in intrinsic neural timescales in macaques",
       "sourceId": "source-069",
       "stage": "beat-quota-excluded",
-      "score": 0.4033424043209876,
+      "score": 0.395793787808642,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -7133,7 +7151,7 @@
       "title": "A forward look on AI foundation models in computational fluid dynamics",
       "sourceId": "source-065",
       "stage": "promoted",
-      "score": 0.5533424043209877,
+      "score": 0.5457937878086421,
       "beat": "models",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -7147,7 +7165,7 @@
       "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
       "sourceId": "source-065",
       "stage": "beat-quota-excluded",
-      "score": 0.5533424043209877,
+      "score": 0.5457937878086421,
       "beat": "research",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -7206,7 +7224,7 @@
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "sourceId": "source-010",
       "stage": "promoted",
-      "score": 0.36584240432098764,
+      "score": 0.358293787808642,
       "beat": "agents",
       "grouping": {
         "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -9046,15 +9064,6 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "sourceId": "source-019",
-      "stage": "date-ineligible",
-      "score": null,
-      "beat": null,
-      "grouping": null
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "title": "v2.1.347",
-      "sourceId": "source-041",
       "stage": "date-ineligible",
       "score": null,
       "beat": null,
