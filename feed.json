@@ -7,19 +7,19 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-23T04:30:51.251Z",
+    "updated_at": "2026-12-23T08:49:59.660Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:3981f7e6153e86d0a4c6f121dbf49a7df2a52d46630e8fb8c17cbba27453282b",
-      "url": "https://arxiv.org/abs/2612.32102",
-      "external_url": "https://arxiv.org/abs/2612.32102",
-      "title": "Communication-Mode Selection in Multi-Agent LLMs under Distributed Information",
-      "content_text": "arXiv:2612.32102v1 Announce Type: new Abstract: Published studies reach different conclusions about whether LLM agents should discuss or vote.",
-      "date_published": "2026-12-22T05:00:00.000Z",
+      "id": "urn:vission:news:8539cdeb8a2943cb029874fb2dbe3504f1b4871037462bcee7e5205f02dd5bb8",
+      "url": "https://arxiv.org/abs/2612.37492",
+      "external_url": "https://arxiv.org/abs/2612.37492",
+      "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+      "content_text": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+      "date_published": "2026-12-23T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -28,9 +28,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Communication-Mode Selection in Multi-Agent LLMs under Distributed Information",
+            "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.32102",
+            "url": "https://arxiv.org/abs/2612.37492",
             "tier": 1
           }
         ],
@@ -59,7 +59,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6734133834876543,
+            "recency": 0.9467605709876543,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -75,17 +75,17 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": {
           "status": "preprint",
-          "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
           "latestRevisionAt": null,
-          "abstract": "arXiv:2612.32102v1 Announce Type: new Abstract: Published studies reach different conclusions about whether LLM agents should discuss or vote. We show that the answer depends on the task's information structure. Holding the protocol set, models and information budget fixed, we compare five communication modes on two tasks: an official 65-task hidden-profile benchmark, where the deciding facts are split across agents and no agent can solve a task alone, and a distributed allocation domain with a deterministic integer-linear-program (ILP) optimum, where each agent can form a useful judgment alone. Voting's value inverts between the two. Under hidden profiles, group chat reaches 0.92 group-correct accuracy (glm-5.2), while voting collapses to 0.015-0.031, below the agents' own individual accuracy (0.11-0.15). Under allocation, voting remains cost-effective, reaching 49-54% of the ILP optimum at about a quarter of group chat's token cost. To compare the group-chat advantage over voting across the two domains, we use paired Cohen's d, a scale-free effect size. For glm-5.2, it falls from 2.70 to 0.45 as complementarity weakens; qwen3.8-flash shows a similar compression, while deepseek-flash (v4.1) is nearly unchanged. Before choosing between discussion and voting, measure whether agents can judge alone.",
+          "abstract": "arXiv:2612.37492v1 Announce Type: new Abstract: In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific knowledge, and are prone to hallucination. These limitations highlight the need for personalized industrial knowledge systems that can effectively organize heterogeneous technical documents and deliver reliable, evidence-grounded answers. To this end, we propose HAT-RAG, a hierarchical agentic retrieval-augmented generation (RAG) framework that transforms unstructured document collections into a queryable knowledge base for industrial question answering (QA). It coordinates four specialized LLM agents to progressively organize documents, interpret queries, retrieve relevant content through coarse-to-fine filtering, and synthesize verified answers via iterative reasoning with cross-document evidence accumulation. The framework requires no additional model training or fine-tuning, facilitating its adaptation to different industrial knowledge domains. To support quantitative assessment of system reliability, an LLM-driven benchmark generation pipeline is developed for automated quality assessment with human-in-the-loop refinement. Experimental results on two complementary benchmarks, IndustrialQA covering diverse industrial systems and BioPrintQA focusing on 3D bioprinting, demonstrate that HAT-RAG outperforms existing RAG baselines, achieving accuracies of 96.00% and 87.65% and precisions of 97.06% and 92.25%, respectively.",
           "institution": null,
           "problem": null,
           "method": null,
@@ -99,12 +99,12 @@
       }
     },
     {
-      "id": "urn:vission:news:1228dcb9ad66e0af1471866cb884f0cad3509da1b20bf8f79c2c7a667fe5c102",
-      "url": "https://arxiv.org/abs/2612.32107",
-      "external_url": "https://arxiv.org/abs/2612.32107",
-      "title": "Evolutionary scientific discovery with Decentralized Belief Agentic Network",
-      "content_text": "arXiv:2612.32107v1 Announce Type: new Abstract: In scientific discovery loop, researchers propose hypotheses, obtain feedback from experiments, and revise their hypotheses accordingly.",
-      "date_published": "2026-12-22T05:00:00.000Z",
+      "id": "urn:vission:news:3a44aef54a875f9b1f6bb023d5621edd357ca2c9bbc1b412f3ea227c55b04785",
+      "url": "https://arxiv.org/abs/2612.36100",
+      "external_url": "https://arxiv.org/abs/2612.36100",
+      "title": "Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems",
+      "content_text": "arXiv:2612.36100v1 Announce Type: new Abstract: LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment.",
+      "date_published": "2026-12-23T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -113,9 +113,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Evolutionary scientific discovery with Decentralized Belief Agentic Network",
+            "title": "Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.32107",
+            "url": "https://arxiv.org/abs/2612.36100",
             "tier": 1
           }
         ],
@@ -144,7 +144,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6734133834876543,
+            "recency": 0.9467605709876543,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -160,17 +160,17 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": {
           "status": "preprint",
-          "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
           "latestRevisionAt": null,
-          "abstract": "arXiv:2612.32107v1 Announce Type: new Abstract: In scientific discovery loop, researchers propose hypotheses, obtain feedback from experiments, and revise their hypotheses accordingly. Recent advances in language-model-based multi-agent systems have demonstrated remarkable potential across diverse scientific domains. However, existing approaches predominantly rely on heuristic coordination through natural-language aggregation, debate or voting, without explicitly representing how individual agents evaluate competing hypotheses and revise their judgments in response to experimental evidence. Here we introduce Decentralized Belief Agentic Networks (DBAN), a framework for evolutionary scientific discovery through collective belief coordination. In DBAN, agents independently propose candidate scientific actions and express explicit beliefs over competing candidates. These beliefs are integrated through the closed-form solution of a variational information projection to guide experimental selection, while measured outcomes inform subsequent hypotheses and judgments. Across gene-perturbation design, molecular optimization and scientific computing, DBAN achieves consistently strong performance across heterogeneous model families. We further demonstrate that collective beliefs can preserve valuable hypotheses overlooked by text-based aggregation and prioritize candidate experiments in agreement with previously unseen outcomes. Together, these findings establish belief coordination as a principled mechanism for connecting distributed scientific reasoning with iterative hypothesis selection and experimental refinement, offering a path toward evolutionary scientific discovery.",
+          "abstract": "arXiv:2612.36100v1 Announce Type: new Abstract: LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment. When failures happen, whether an agent lacks resources, a protocol executes incorrectly, or a handoff fails, locating the root cause is difficult because different faults can produce the same failed outcomes. To solve this problem, we propose a Bayesian framework for diagnosing persistent faults by comparing reference and audit task executions. Instead of only looking at final team outcomes, our approach uses multiple evidence sources: verified member answers, execution conformance, and delivery records. A joint model separates reference reliability from new deterioration at the agent, protocol, and compatibility levels, accounting for the uncertainty in both. The framework combines these estimated performance drops with scope checks and duplicate-signal controls to assign a fault-level diagnosis, and abstains when evidence is insufficient. Experiments with controlled faults in code generation and mathematical reasoning show that our framework achieves higher fault-level accuracy and fewer off-scope alerts than an evidence-matched statistical detector and two LLM-as-a-judge evaluators.",
           "institution": null,
           "problem": null,
           "method": null,
@@ -181,6 +181,248 @@
         "independently_fact_checked": false,
         "research_announcement_type": "new",
         "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:3326d28b24e2d68d158e34df49b444e51a79ce8d3cec37a6fd22f855b02ebc4c",
+      "url": "https://arxiv.org/abs/2612.36104",
+      "external_url": "https://arxiv.org/abs/2612.36104",
+      "title": "The Winner Effect in LLM Multi-Agent Systems",
+      "content_text": "The Winner Effect in LLM Multi-Agent Systems",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "The Winner Effect in LLM Multi-Agent Systems",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.36104",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9467605709876543,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.36104v1 Announce Type: new Abstract: Winning begets winning: individuals with a history of victories are more likely to win again, in part because others defer to them. As large language models (LLMs) have become cheap and easy to call, multi-agent systems in which models consult one another have matured rapidly, and their final judgments depend on how each model weighs what it is told. If a model favors an answer because its source is presented as a winner rather than because the answer has merit, this bias can propagate and distort the system's judgment. We therefore ask whether LLMs exhibit a winner effect, and in which directions. We examine this effect along four dimensions. Subject models span families and capability levels, including open-weight models run offline and proprietary models accessed online. Questions span domains in which a model's own competence differs, and include both closed questions with a correct answer and open questions without one. The winner signal takes the form of a win-loss record, a ranking, or a history of previous answers. Finally, we vary the identity of the winner across other models, humans, and external information sources. For each model and question, we compare the model's choice distribution when it answers alone with its distribution after receiving the signal, isolating the shift the signal causes. We find that winner signals shift the answers models choose, and we characterize how this influence differs across the four dimensions. These findings reveal when multi-agent systems are vulnerable to winner bias and how the signals they expose to their agents should be designed.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:bbc5bb42e2b6d1395587e0185b5859cdada4e9a5011be642455c2db817c21c55",
+      "url": "https://arxiv.org/abs/2612.37485",
+      "external_url": "https://arxiv.org/abs/2612.37485",
+      "title": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams",
+      "content_text": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.37485",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9467605709876543,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-23T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.37485v1 Announce Type: new Abstract: Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent's leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at substantially lower context overhead.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:6cb484820246c4984c4446302cb3770920e1bf589813c5a7b3d39a9f0a85bdf8",
+      "url": "https://arxiv.org/abs/2612.28209",
+      "external_url": "https://arxiv.org/abs/2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "content_text": "We test this aspect of conditional knowledge across seven families of reasoning tasks.",
+      "date_published": "2026-12-22T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.28209",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5439827932098766,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
       }
     },
     {
@@ -233,8 +475,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.5024600671296295,
-            "recency": 0.8374334452160493,
+            "urgency": 0.4664683796296296,
+            "recency": 0.7774472993827161,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -253,7 +495,7 @@
           "originalPublishedAt": "2026-12-22T16:48:34.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -311,7 +553,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.7136988773148147,
+            "recency": 0.6537127314814815,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -330,228 +572,7 @@
           "originalPublishedAt": "2026-12-22T07:54:02.000Z",
           "modifiedAt": "2026-12-22T07:54:02.000Z",
           "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:5eeba7d70c541e13fdce91a0fb890311c2757d9dbb3a47c3d1099a595cc0ab3a",
-      "url": "https://arxiv.org/abs/2612.33947",
-      "external_url": "https://arxiv.org/abs/2612.33947",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "content_text": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated.",
-      "date_published": "2026-12-21T00:00:00.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.33947",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "Coding Agents"
-            }
-          ],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.27063560570987655,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:43db11803c73e1bc4d16b4fbf0520252a0866210cf63f08ad60c60f31c1a3808",
-      "url": "https://arxiv.org/abs/2612.34082",
-      "external_url": "https://arxiv.org/abs/2612.34082",
-      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-      "content_text": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
-      "date_published": "2026-12-21T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.34082",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.27063560570987655,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e6da39b52199afa429e0ada9e27c1b9304ff378fd30cd51c94c0151de1563ca1",
-      "url": "https://arxiv.org/abs/2612.29884",
-      "external_url": "https://arxiv.org/abs/2612.29884",
-      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-      "content_text": "AI agents do millisecond-scale work between second-scale LLM waits.",
-      "date_published": "2026-12-21T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.29884",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.27063560570987655,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -608,8 +629,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.29571469675925927,
-            "recency": 0.49285782793209876,
+            "urgency": 0.2597230092592593,
+            "recency": 0.4328716820987655,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -628,7 +649,7 @@
           "originalPublishedAt": "2026-12-21T16:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -681,7 +702,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.6039689390432099,
+            "recency": 0.5439827932098766,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -700,7 +721,7 @@
           "originalPublishedAt": "2026-12-22T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -753,7 +774,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9295167785493827,
+            "recency": 0.8695306327160494,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -772,7 +793,7 @@
           "originalPublishedAt": "2026-12-22T23:26:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -825,7 +846,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7984172415123457,
+            "recency": 0.7384310956790123,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -844,7 +865,7 @@
           "originalPublishedAt": "2026-12-22T14:00:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -902,7 +923,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5705584452160494,
+            "recency": 0.510572299382716,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -921,7 +942,7 @@
           "originalPublishedAt": "2026-12-21T21:35:40.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -974,7 +995,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.992892550154321,
+            "recency": 0.9329064043209876,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -993,7 +1014,7 @@
           "originalPublishedAt": "2026-12-23T04:00:09.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T04:30:46.594Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1046,7 +1067,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.523787611882716,
+            "recency": 0.46380146604938277,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1065,7 +1086,7 @@
           "originalPublishedAt": "2026-12-21T18:13:37.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1118,7 +1139,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.27063560570987655,
+            "recency": 0.21064945987654327,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1137,7 +1158,7 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1190,7 +1211,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.27063560570987655,
+            "recency": 0.21064945987654327,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1209,7 +1230,7 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1267,7 +1288,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9049488773148149,
+            "recency": 0.8449627314814815,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1286,7 +1307,7 @@
           "originalPublishedAt": "2026-12-22T21:40:14.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1294,28 +1315,28 @@
       }
     },
     {
-      "id": "urn:vission:news:35b22862b4a6296debad1cfb6a482c6e481b7063ff212e08bd95d081aec7a106",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "content_text": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-      "date_published": "2026-12-21T21:20:55.000Z",
+      "id": "urn:vission:news:3a8ca996351b14524ff04f5a267aece40f71c94f34728d3954700ebc62a659ce",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "content_text": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.",
+      "date_published": "2026-12-22T22:45:37.000Z",
       "tags": [
-        "research"
+        "agents"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+            "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
             "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "research",
+          "topic": "agents",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -1334,16 +1355,16 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
+            "technicalSignificance": 0,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0,
             "urgency": 0,
-            "recency": 0.8865190933641975,
+            "recency": 0.860097762345679,
             "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 0.6666666666666666,
-            "uncorroboratedFirstParty": false,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -1351,14 +1372,14 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 3
+            "sourceCount": 1
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-21T21:20:55.000Z",
+          "originalPublishedAt": "2026-12-22T22:45:37.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1416,7 +1437,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.8541348341049383,
+            "recency": 0.7941486882716049,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1435,7 +1456,7 @@
           "originalPublishedAt": "2026-12-22T18:00:43.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1488,7 +1509,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.8987606057098765,
+            "recency": 0.8387744598765432,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1507,7 +1528,7 @@
           "originalPublishedAt": "2026-12-22T21:13:30.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1560,7 +1581,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8918971797839506,
+            "recency": 0.8319110339506173,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1579,7 +1600,7 @@
           "originalPublishedAt": "2026-12-22T20:43:51.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1637,7 +1658,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.7922328279320987,
+            "recency": 0.7322466820987654,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1656,7 +1677,7 @@
           "originalPublishedAt": "2026-12-22T13:33:18.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1713,8 +1734,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.4646846041666666,
-            "recency": 0.7744743402777777,
+            "urgency": 0.42869291666666665,
+            "recency": 0.7144881944444444,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1733,7 +1754,84 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:01f46f7e0cf7f13036147bed4793467da7bd60a7645fdcb4854a15d147e503e9",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+      "external_url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+      "title": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+      "content_text": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+      "date_published": "2026-12-23T07:57:10.000Z",
+      "tags": [
+        "policy"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "policy",
+          "eventType": "policy_development",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "regulator"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9877713734567901,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T07:57:10.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1786,7 +1884,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9193624575617284,
+            "recency": 0.859376311728395,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1805,7 +1903,7 @@
           "originalPublishedAt": "2026-12-22T22:42:30.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1863,7 +1961,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9625684760802469,
+            "recency": 0.9025823302469136,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1882,7 +1980,7 @@
           "originalPublishedAt": "2026-12-23T01:49:09.000Z",
           "modifiedAt": "2026-12-23T01:49:09.000Z",
           "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -1935,7 +2033,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.715080050154321,
+            "recency": 0.6550939043209876,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1954,7 +2052,7 @@
           "originalPublishedAt": "2026-12-22T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2012,7 +2110,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.922159525462963,
+            "recency": 0.8621733796296296,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2031,7 +2129,7 @@
           "originalPublishedAt": "2026-12-22T22:54:35.000Z",
           "modifiedAt": "2026-12-22T23:28:05.000Z",
           "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2084,7 +2182,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.715080050154321,
+            "recency": 0.6550939043209876,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2103,7 +2201,7 @@
           "originalPublishedAt": "2026-12-22T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2156,7 +2254,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.27063560570987655,
+            "recency": 0.21064945987654327,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2175,7 +2273,7 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
-          "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2228,7 +2326,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.508787611882716,
+            "recency": 0.44880146604938276,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2247,7 +2345,7 @@
           "originalPublishedAt": "2026-12-21T17:08:49.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2300,7 +2398,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6300298958333334,
+            "recency": 0.57004375,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2319,7 +2417,7 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2372,7 +2470,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.877850111882716,
+            "recency": 0.8178639660493827,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2391,88 +2489,7 @@
           "originalPublishedAt": "2026-12-22T19:43:10.000Z",
           "modifiedAt": "2026-12-22T19:54:24.000Z",
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0168ae3950ac1def1840b16b4c8c99cd21b162cb1bc83625069fb7503a533276",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
-      "title": "llama.cpp b13636",
-      "content_text": "llama.cpp b13636",
-      "date_published": "2026-12-22T20:04:42.000Z",
-      "tags": [
-        "inference"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "b13636",
-            "publisher": "llama.cpp",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "inference",
-          "eventType": "maintenance_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "engineering capability",
-              "evidence": "Add support for"
-            },
-            {
-              "signal": "release channel",
-              "evidence": "maintenance_release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.8828346797839506,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T20:04:42.000Z",
-          "modifiedAt": "2026-12-22T20:04:42.000Z",
-          "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2525,7 +2542,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8678578279320988,
+            "recency": 0.8078716820987655,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2544,7 +2561,7 @@
           "originalPublishedAt": "2026-12-22T19:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2597,7 +2614,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7908439390432098,
+            "recency": 0.7308577932098765,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2616,7 +2633,7 @@
           "originalPublishedAt": "2026-12-22T13:27:18.000Z",
           "modifiedAt": "2026-12-22T17:33:24.000Z",
           "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2669,7 +2686,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7428578279320988,
+            "recency": 0.6828716820987655,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2688,7 +2705,7 @@
           "originalPublishedAt": "2026-12-22T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2741,7 +2758,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.7707976427469135,
+            "recency": 0.7108114969135803,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2760,7 +2777,7 @@
           "originalPublishedAt": "2026-12-22T12:00:42.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2813,7 +2830,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5744859143518519,
+            "recency": 0.5144997685185186,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2832,7 +2849,7 @@
           "originalPublishedAt": "2026-12-21T21:52:38.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2885,7 +2902,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.6039689390432099,
+            "recency": 0.5439827932098766,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2904,7 +2921,7 @@
           "originalPublishedAt": "2026-12-22T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -2957,7 +2974,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.27063560570987655,
+            "recency": 0.21064945987654327,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2976,7 +2993,7 @@
           "originalPublishedAt": "2026-12-21T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -3034,7 +3051,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.5662027353395062,
+            "recency": 0.5062165895061729,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3053,7 +3070,7 @@
           "originalPublishedAt": "2026-12-21T21:16:51.000Z",
           "modifiedAt": "2026-12-21T21:16:51.000Z",
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -3106,7 +3123,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.41994116126543213,
+            "recency": 0.35995501543209885,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3125,7 +3142,7 @@
           "originalPublishedAt": "2026-12-21T10:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -3178,7 +3195,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.3539689390432099,
+            "recency": 0.29398279320987664,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3197,7 +3214,7 @@
           "originalPublishedAt": "2026-12-21T06:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,
@@ -3250,7 +3267,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.08313560570987655,
+            "recency": 0.023149459876543266,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3269,7 +3286,7 @@
           "originalPublishedAt": "2026-12-20T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-20T11:30:08.770Z",
-          "contentVerifiedAt": "2026-12-23T04:30:46.594Z",
+          "contentVerifiedAt": "2026-12-23T08:49:54.933Z",
           "eventDate": null
         },
         "research": null,

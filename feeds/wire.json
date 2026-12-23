@@ -7,19 +7,19 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-23T04:30:51.251Z",
+    "updated_at": "2026-12-23T08:49:59.660Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:0aca1ce7ebd325658c4daa9a060f110938eade7fc9c5748e3bd4e3c7877ecd7e",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
-      "title": "b13642",
-      "content_text": "<details open=\"\"> <p>opencl: add CPY f32 -&gt; q8_0/q4_0 for the KV cache shift, and 32-bit row index math in kernel_fwht (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7084547893\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35030\"",
-      "date_published": "2026-12-23T04:29:40.000Z",
+      "id": "urn:vission:news:b8b654be859fee69c727ce591e9ce5ec8ed15c57809239fe0f056dcc1007a8ea",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
+      "title": "b13647",
+      "content_text": "<details open=\"\"> <p>CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7191862197\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35567\" data-hovercard-type=\"pul",
+      "date_published": "2026-12-23T08:44:07.000Z",
       "tags": [
         "wire"
       ],
@@ -28,9 +28,452 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "b13642",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
+            "title": "b13647",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
             "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:1ade85afeaaa12fb24f22041d4d7eb8813ce2cd789a888b64cbdb62b8296b84f",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "title": "b13648: CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)",
+      "content_text": "<p>cublasSgemmBatched gets its matrix pointers from device memory, so it<br> can not check their alignment on the host. A src0 view that is not<br> 16-byte aligned, with a broadcast, aborts with \"misaligned address\".</p> <p>Run one cublasSgemm per matrix when a pointer or a batch stride is not<br> 16-byte aligned. The ",
+      "date_published": "2026-12-23T08:23:35.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13648: CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:d94c03cb0d81e156d166c07525082f43b3c0562c8afd6021bbc3c931aa520f5c",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646",
+      "title": "b13646",
+      "content_text": "<details open=\"\"> <p>openvino: CI fixes, multimodal, MoE and recurrent model updates. (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7207527900\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35655\" data-hovercard-type=\"pull_request\" ",
+      "date_published": "2026-12-23T08:21:35.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13646",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:96cc3b6568afb488063ad066eb8f1255a0b8d66c9c39077e6974e6a060a67f08",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+      "title": "trunk/40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+      "content_text": "<p>Avoid introducing input-output or output-output aliasing in joint_gra…</p>",
+      "date_published": "2026-12-23T08:12:40.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:1c5919c491557ad686ab7d42756630bc022edc15327a6027eb40eca8f757351a",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
+      "title": "b13645",
+      "content_text": "<details open=\"\"> <p>vulkan: one-warp mul_mat_id tiles for Adreno with cooperative matrix (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7201863541\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35601\" data-hovercard-type=\"pull_reque",
+      "date_published": "2026-12-23T08:04:27.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13645",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2e45f0397c3c008fca8e9c65ab16100c6eb3a23eecc0314c7d115fdff841f6cb",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+      "title": "rust-v0.181.0-alpha.7",
+      "content_text": "<p>Release 0.181.0-alpha.7</p>",
+      "date_published": "2026-12-23T07:59:14.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "rust-v0.181.0-alpha.7",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:01f46f7e0cf7f13036147bed4793467da7bd60a7645fdcb4854a15d147e503e9",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+      "external_url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+      "title": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+      "content_text": "Singapore’s financial regulator has ⁠placed the ⁠financial sector ⁠on “heightened alert” following the global rise in cyber breaches, it said in a statement on Wednesday. It comes as financial ‌firms worldwide are facing a wave of cyberattacks, raising concerns over how prepared companies are for attacks using artifici",
+      "date_published": "2026-12-23T07:57:10.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:c76fcf06f0c40b30e2b453f64f60d487adbe4031f8bb08d587ad4d52c11486ac",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
+      "title": "b13644",
+      "content_text": "<details open=\"\"> <p>vulkan: submit more often on Qualcomm to stay under the GPU timeout (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7200048359\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35596\" data-hovercard-type=\"pull_reques",
+      "date_published": "2026-12-23T07:51:33.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13644",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:da55052173c24ddbbd0cfb79f032b09953fafcba8eff7db732984c23a2314942",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+      "title": "0.181.0-alpha.6",
+      "content_text": "<p>Release 0.181.0-alpha.6</p>",
+      "date_published": "2026-12-23T06:32:16.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.181.0-alpha.6",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:78643ba5f69c09512e56bbf10e5038aba039ccbcd265d7a07df23971407c564b",
+      "url": "https://arxiv.org/abs/2307.11962",
+      "external_url": "https://arxiv.org/abs/2307.11962",
+      "title": "MIMONet: Multi-Input Multi-Output On-Robot Deep Learning",
+      "content_text": "arXiv:2307.11962v3 Announce Type: replace Abstract: Future intelligent robots are expected to process multiple inputs simultaneously (such as image and audio data) and generate multiple outputs accordingly (such as gender and emotion), similar to humans. Recent research has shown that multi-input single-output (MISO) d",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "MIMONet: Multi-Input Multi-Output On-Robot Deep Learning",
+            "url": "https://arxiv.org/abs/2307.11962",
+            "publisher": "arXiv — cs.RO"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": {
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2026-12-23T05:00:00.000Z",
+          "abstract": "arXiv:2307.11962v3 Announce Type: replace Abstract: Future intelligent robots are expected to process multiple inputs simultaneously (such as image and audio data) and generate multiple outputs accordingly (such as gender and emotion), similar to humans. Recent research has shown that multi-input single-output (MISO) deep neural networks (DNNs) outperform traditional single-input single-output (SISO) models, representing a significant step towards this goal. In this paper, we propose MIMONet, a novel on-device multi-input multi-output (MIMO) DNN framework that achieves high accuracy and on-device efficiency in terms of critical performance metrics such as latency, energy, and memory usage. Leveraging existing SISO model compression techniques, MIMONet develops a new deep-compression method that is specifically tailored to MIMO models. This new method explores unique yet non-trivial properties of the MIMO model, resulting in boosted accuracy and on-device efficiency. Extensive experiments on three embedded platforms commonly used in robotic systems, as well as a case study using the TurtleBot3 robot, demonstrate that MIMONet achieves higher accuracy and superior on-device efficiency compared to state-of-the-art SISO and MISO models, as well as a baseline MIMO model we constructed. Our evaluation highlights the real-world applicability of MIMONet and its potential to significantly enhance the performance of intelligent robotic systems.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "replace",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:ae34ec96b7fb85f773619e22c071a44247992852b701db1fb63d0b1694366995",
+      "url": "https://arxiv.org/abs/2404.01077",
+      "external_url": "https://arxiv.org/abs/2404.01077",
+      "title": "Efficient Prompting Methods for Large Language Models: A Survey",
+      "content_text": "arXiv:2404.01077v3 Announce Type: replace Abstract: Prompting is a mainstream paradigm for adapting large language models to specific natural language processing tasks without modifying internal parameters. Therefore, detailed supplementary knowledge needs to be integrated into external prompts, which inevitably brings",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Efficient Prompting Methods for Large Language Models: A Survey",
+            "url": "https://arxiv.org/abs/2404.01077",
+            "publisher": "arXiv — cs.CL"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": {
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2026-12-23T05:00:00.000Z",
+          "abstract": "arXiv:2404.01077v3 Announce Type: replace Abstract: Prompting is a mainstream paradigm for adapting large language models to specific natural language processing tasks without modifying internal parameters. Therefore, detailed supplementary knowledge needs to be integrated into external prompts, which inevitably brings extra human efforts and computational burdens for practical applications. As an effective solution to mitigate resource consumption, Efficient Prompting Methods have attracted a wide range of attention. We provide mathematical formulations at a high level to deeply discuss Automatic Prompt Engineering for different prompt components and Prompt Compression in continuous and discrete spaces. Finally, we highlight promising future directions to inspire researchers interested in this field.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "replace",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:1eb410820c0ff0472a6e6addec2452bcf4e139ce3b0c345408d61c71803c03aa",
+      "url": "https://arxiv.org/abs/2407.07613",
+      "external_url": "https://arxiv.org/abs/2407.07613",
+      "title": "Randomness Helps Rigor: A Probabilistic Learning Rate Scheduler Bridging Theory and Deep Learning Practice",
+      "content_text": "arXiv:2407.07613v3 Announce Type: replace Abstract: Learning rate schedulers have shown great success in speeding up the convergence of learning algorithms in practice. However, their convergence to a minimum has not been proven theoretically. This difficulty mainly arises from the fact that, while traditional converge",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Randomness Helps Rigor: A Probabilistic Learning Rate Scheduler Bridging Theory and Deep Learning Practice",
+            "url": "https://arxiv.org/abs/2407.07613",
+            "publisher": "arXiv — cs.LG"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": {
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2026-12-23T05:00:00.000Z",
+          "abstract": "arXiv:2407.07613v3 Announce Type: replace Abstract: Learning rate schedulers have shown great success in speeding up the convergence of learning algorithms in practice. However, their convergence to a minimum has not been proven theoretically. This difficulty mainly arises from the fact that, while traditional convergence analysis prescribes to monotonically decreasing (or constant) learning rates, schedulers opt for rates that often increase and decrease through the training epochs. In this work, we aim to bridge the gap by proposing a probabilistic learning rate scheduler (PLRS) that does not conform to the monotonically decreasing condition, with provable convergence guarantees. To cement the relevance and utility of our work in modern day applications, we show experimental results on deep neural network architectures such as ResNet, WRN, VGG, and DenseNet on CIFAR-10, CIFAR-100, and Tiny ImageNet datasets. We show that PLRS performs as well as or better than existing state-of-the-art learning rate schedulers in terms of convergence as well as accuracy. For example, while training ResNet-110 on the CIFAR-100 dataset, we outperform the state-of-the-art knee scheduler by $1.56\\%$ in terms of classification accuracy. Furthermore, on the Tiny ImageNet dataset using ResNet-50 architecture, we show a significantly more stable convergence than the cosine scheduler and a better classification accuracy than the existing schedulers.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "replace",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:fe1ed2ca2e45c1b73eef09d73e62e6afea54be9561bfbd36d1a609ad2cbd2351",
+      "url": "https://arxiv.org/abs/2411.14516",
+      "external_url": "https://arxiv.org/abs/2411.14516",
+      "title": "Memory Backdoor Attacks on Neural Networks",
+      "content_text": "arXiv:2411.14516v3 Announce Type: replace-cross Abstract: Neural networks are often trained on proprietary datasets, making them attractive attack targets. We present a novel dataset extraction method leveraging an innovative training time backdoor attack, allowing a malicious federated learning server to systematicall",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Memory Backdoor Attacks on Neural Networks",
+            "url": "https://arxiv.org/abs/2411.14516",
+            "publisher": "arXiv — cs.LG"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": {
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2026-12-23T05:00:00.000Z",
+          "abstract": "arXiv:2411.14516v3 Announce Type: replace-cross Abstract: Neural networks are often trained on proprietary datasets, making them attractive attack targets. We present a novel dataset extraction method leveraging an innovative training time backdoor attack, allowing a malicious federated learning server to systematically and deterministically extract complete client training samples through a simple indexing process. Unlike prior techniques, our approach guarantees exact data recovery rather than probabilistic reconstructions or hallucinations, provides precise control over which samples are memorized and how many, and shows high capacity and robustness. Infected models output data samples when they receive a patternbased index trigger, enabling systematic extraction of meaningful patches from each clients local data without disrupting global model utility. To address small model output sizes, we extract patches and then recombined them. The attack requires only a minor modification to the training code that can easily evade detection during client-side verification. Hence, this vulnerability represents a realistic FL supply-chain threat, where a malicious server can distribute modified training code to clients and later recover private data from their updates. Evaluations across classifiers, segmentation models, and large language models demonstrate that thousands of sensitive training samples can be recovered from client models with minimal impact on task performance, and a clients entire dataset can be stolen after multiple FL rounds. For instance, a medical segmentation dataset can be extracted with only a 3 percent utility drop. These findings expose a critical privacy vulnerability in FL systems, emphasizing the need for stronger integrity and transparency in distributed training pipelines.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "replace-cross",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:5a45219ad9e56c7823d2310cb1d083807553212752c2066c7d9ed09a493363b3",
+      "url": "https://arxiv.org/abs/2411.15024",
+      "external_url": "https://arxiv.org/abs/2411.15024",
+      "title": "DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models",
+      "content_text": "arXiv:2411.15024v4 Announce Type: replace-cross Abstract: Video large language models (VLLMs) have significantly advanced recently in processing complex video content, yet their inference efficiency remains constrained because of the high computational cost stemming from the thousands of visual tokens generated from th",
+      "date_published": "2026-12-23T05:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models",
+            "url": "https://arxiv.org/abs/2411.15024",
+            "publisher": "arXiv — cs.LG"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": {
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2026-12-23T05:00:00.000Z",
+          "abstract": "arXiv:2411.15024v4 Announce Type: replace-cross Abstract: Video large language models (VLLMs) have significantly advanced recently in processing complex video content, yet their inference efficiency remains constrained because of the high computational cost stemming from the thousands of visual tokens generated from the video inputs. We empirically observe that, unlike single image inputs, VLLMs typically attend visual tokens from different frames at different decoding iterations, making a one-shot pruning strategy prone to removing important tokens by mistake. Motivated by this, we present DyCoke, a training-free token compression method to optimize token representation and accelerate VLLMs. DyCoke incorporates a plug-and-play temporal compression module to minimize temporal redundancy by merging redundant tokens across frames, and applies dynamic KV cache reduction to prune spatially redundant tokens selectively. It ensures high-quality inference by dynamically retaining the critical tokens at each decoding step. Extensive experimental results demonstrate that DyCoke can outperform the prior SoTA counterparts, achieving 1.5X inference speedup, 1.4X memory reduction against the baseline VLLM, while still improving the performance, with no training.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "replace-cross",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:4f1192466d08e801bdbf3ec6adf5788d4b53140205744ccd66c87497be12c3e8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "title": "0.181.0-alpha.5",
+      "content_text": "<p>Release 0.181.0-alpha.5</p>",
+      "date_published": "2026-12-23T04:54:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "0.181.0-alpha.5",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+            "publisher": "OpenAI Codex — releases"
           }
         ],
         "editorial": null,
@@ -68,33 +511,6 @@
       }
     },
     {
-      "id": "urn:vission:news:df0508fbb8330dfd9d8688b7da69a56da5679181b4386c4860b002cfe581c920",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
-      "title": "b13641",
-      "content_text": "<details open=\"\"> <p>opencl : make build_program_from_source_ex internal and cache remaining ops (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7183897543\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35535\" data-hovercard-type=\"pul",
-      "date_published": "2026-12-23T04:15:10.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13641",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:033e00ca939b7cd57d2501bcfdc7aa89b599b8b60f38dc26a59565db7cf9e5e0",
       "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
       "external_url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
@@ -122,12 +538,12 @@
       }
     },
     {
-      "id": "urn:vission:news:51f66b57668d6795a48ddaa22f69cd05a9660d18a1769df26ef32b142f52cd93",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f9b9228e941464a5871d0da362dd52cab6d13bc",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f9b9228e941464a5871d0da362dd52cab6d13bc",
-      "title": "trunk/5f9b9228e941464a5871d0da362dd52cab6d13bc",
-      "content_text": "<p>[Testcase Refactoring] Add hardware classification labels to test_che…</p>",
-      "date_published": "2026-12-23T03:59:24.000Z",
+      "id": "urn:vission:news:7ca8ea03cbc7744fcc4999db75e0ab83ce6eb1cdb2943f6b5d6c6300e1e28b43",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798014195",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798014195",
+      "title": "viable/strict/1798014195",
+      "content_text": "<p>[inductor] Loosen fp32 tolerance in test_multi_kernel test_split_scan…</p>",
+      "date_published": "2026-12-23T03:33:59.000Z",
       "tags": [
         "wire"
       ],
@@ -136,8 +552,8 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "trunk/5f9b9228e941464a5871d0da362dd52cab6d13bc",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f9b9228e941464a5871d0da362dd52cab6d13bc",
+            "title": "viable/strict/1798014195",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798014195",
             "publisher": "PyTorch — releases"
           }
         ],
@@ -149,12 +565,12 @@
       }
     },
     {
-      "id": "urn:vission:news:094919173717fc5e37df4aec67fe26e316332e1d64eec9b053fb1a9d118782f1",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F757ba495db4038824e45b51b12445542d7bbc913",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F757ba495db4038824e45b51b12445542d7bbc913",
-      "title": "trunk/757ba495db4038824e45b51b12445542d7bbc913",
-      "content_text": "<p>[Testcase Refactoring] Add hardware classification labels to test_ful…</p>",
-      "date_published": "2026-12-23T03:55:15.000Z",
+      "id": "urn:vission:news:4a8c753d30f5229e0552a66d4b99a2e015877c4cd2f16ac9c68026d602ba5562",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798010563",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798010563",
+      "title": "viable/strict/1798010563",
+      "content_text": "<p>[Testcase Refactoring] Add hw_classification to hop and package expor…</p>",
+      "date_published": "2026-12-23T03:16:16.000Z",
       "tags": [
         "wire"
       ],
@@ -163,90 +579,9 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "trunk/757ba495db4038824e45b51b12445542d7bbc913",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F757ba495db4038824e45b51b12445542d7bbc913",
+            "title": "viable/strict/1798010563",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798010563",
             "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:46d489f6a0833bc0b5fc528c65cd3d75b5124787018c87d67270866997e97b0a",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
-      "title": "b13640",
-      "content_text": "<details open=\"\"> <p>opencl: support COL2IM_1D (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7186268707\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35542\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/llama.cpp",
-      "date_published": "2026-12-23T03:55:09.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13640",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c177498574db30e2ca531773f6acb652c53ba1dfca389fa79b05ca2b2452b7d8",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
-      "title": "b13639",
-      "content_text": "<details open=\"\"> <p>CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6634710720\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33149\" data-hovercard-type=\"pull_request\" d",
-      "date_published": "2026-12-23T03:40:16.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13639",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4f1192466d08e801bdbf3ec6adf5788d4b53140205744ccd66c87497be12c3e8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
-      "title": "rust-v0.181.0-alpha.5",
-      "content_text": "<p>Release 0.181.0-alpha.5</p>",
-      "date_published": "2026-12-23T03:36:58.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "rust-v0.181.0-alpha.5",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
-            "publisher": "OpenAI Codex — releases"
           }
         ],
         "editorial": null,
@@ -284,33 +619,6 @@
       }
     },
     {
-      "id": "urn:vission:news:e2a3a3d22a1a5d4a67371d2149c53afb74135566fdc88449c49189a9d6fafd6a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8ff725f0bcab77dee86b0d1079965622b294da7d",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8ff725f0bcab77dee86b0d1079965622b294da7d",
-      "title": "trunk/8ff725f0bcab77dee86b0d1079965622b294da7d",
-      "content_text": "<p>[Testcase Refactoring] Add hw_classification to CuTeDSL template, gro…</p>",
-      "date_published": "2026-12-23T03:06:31.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/8ff725f0bcab77dee86b0d1079965622b294da7d",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8ff725f0bcab77dee86b0d1079965622b294da7d",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:74dfb01fcec61866252e966e93c7d79d12d1c597de3f6264b0417aa8fef694c1",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
       "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
@@ -338,12 +646,12 @@
       }
     },
     {
-      "id": "urn:vission:news:aec8039d276fa7f1cca1855482a44d0bc2dbb57cce0e478e2ce60c2911efe90e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
-      "title": "trunk/935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
-      "content_text": "<p>[pr-review] Route a percentage of reviews to the OSDC agent sandbox (…</p>",
-      "date_published": "2026-12-23T03:01:52.000Z",
+      "id": "urn:vission:news:282ad94095e10798abfb3204b6d87694ff3f531672790f4a7fad3ba713bdb25d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+      "title": "trunk/8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+      "content_text": "<p>Revert \"[Test] Decouple unbacked SymInt tests from device selection (…</p>",
+      "date_published": "2026-12-23T02:52:48.000Z",
       "tags": [
         "wire"
       ],
@@ -352,8 +660,8 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "trunk/935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F935aa8f1d3ffca1760b5e847b46cb1f27169c43c",
+            "title": "trunk/8948b809a7b94423182c71cbd8802f5e3ca99c4b",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8948b809a7b94423182c71cbd8802f5e3ca99c4b",
             "publisher": "PyTorch — releases"
           }
         ],
@@ -381,33 +689,6 @@
           {
             "title": "0.180.0",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f29c069af95f93164a8f6517190ef49c677b95fd7a1f4381400d1e5327a1d77a",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
-      "title": "0.181.0-alpha.3",
-      "content_text": "<p>Release 0.181.0-alpha.3</p>",
-      "date_published": "2026-12-23T00:09:55.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.181.0-alpha.3",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
             "publisher": "OpenAI Codex — releases"
           }
         ],
@@ -554,33 +835,6 @@
       }
     },
     {
-      "id": "urn:vission:news:32e3365aed1489f0080b7482fa721182f7aa346a4a46edf290d50a80f48b1eed",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
-      "title": "0.181.0-alpha.2",
-      "content_text": "<p>Release 0.181.0-alpha.2</p>",
-      "date_published": "2026-12-22T22:36:25.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.181.0-alpha.2",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:cb03e3445be918e967c0d2abbd7835406d3f7995ee909ca0d8cc3af8062e15e3",
       "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
       "external_url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
@@ -625,33 +879,6 @@
             "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
             "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
             "publisher": "AWS — Machine Learning"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c5444011d504297536a4c871df4f71f0230dc349ff009d93c056e5a4724af47c",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-      "title": "b13638",
-      "content_text": "<details open=\"\"> <p>inkling: use OUT_PROD for depth mix (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7127850512\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35255\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org",
-      "date_published": "2026-12-22T21:14:29.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13638",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-            "publisher": "llama.cpp — releases"
           }
         ],
         "editorial": null,
@@ -922,168 +1149,6 @@
             "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
             "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
             "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:9e7f9c1012a5e4fc6a25fef455b8139782c93e757438be8442311a9771040189",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
-      "external_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
-      "title": "langchain-anthropic==1.9.3",
-      "content_text": "<p>Changes since langchain-anthropic==1.9.2</p> <p>release(anthropic): 1.9.3 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7167690133\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42594\" data-hovercard-type=\"pull_request\" data-",
-      "date_published": "2026-12-22T16:07:05.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "langchain-anthropic==1.9.3",
-            "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
-            "publisher": "LangChain — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:3df0162a4f68cdb9525d10c6f44e0cb78eb187f9bb46e9d008f0861d39c41842",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "external_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
-      "content_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date_published": "2026-12-22T14:02:46.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Bringing real-time security oversight to AI agents",
-            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-            "publisher": "Google DeepMind"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:3f59a63a234894ca09ca9e90e3150640d35a9f0c11858b1391c2fda0b840116e",
-      "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "external_url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "content_text": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 pa",
-      "date_published": "2026-12-22T14:00:01.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "AI’s Next New Thing Could Be an Old Idea",
-            "url": "https://spectrum.ieee.org/recurrent-neural-network",
-            "publisher": "IEEE Spectrum — AI"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:fd11a2c641581e401db4cd125f94c3c3b08811dc313965d037fdda87bab5ff8b",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "external_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "content_text": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "date_published": "2026-12-22T13:33:18.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-            "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-            "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "external_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "content_text": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"",
-      "date_published": "2026-12-22T13:27:18.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-            "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-            "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0694f395fcb90d8fd65482402227f3eba509459f1feb5c192d8ec97e22d8d180",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "external_url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "content_text": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list ",
-      "date_published": "2026-12-22T13:10:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-            "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-            "publisher": "MIT Technology Review"
           }
         ],
         "editorial": null,
