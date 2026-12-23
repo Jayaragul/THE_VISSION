@@ -1,9 +1,181 @@
 {
-  "generatedAt": "2026-12-22T22:42:03.860Z",
+  "generatedAt": "2026-12-23T01:47:48.244Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "2026-12-22-introducing-migrating-evaluators-to-agentcore-skill-automate",
+      "id": "2026-12-23-communication-mode-selection-in-multi-agent-llms-under-distr",
+      "slug": "communication-mode-selection-in-multi-agent-llms-under-distr",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "3981f7e6153e86d0a4c6f121",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7111564660493828,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Communication-Mode Selection in Multi-Agent LLMs under Distributed Information",
+      "authors": [
+        "Yisen Xi"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.32102v1 Announce Type: new Abstract: Published studies reach different conclusions about whether LLM agents should discuss or vote. We show that the answer depends on the task's information structure. Holding the protocol set, models and information budget fixed, we compare five communication modes on two tasks: an official 65-task hidden-profile benchmark, where the deciding facts are split across agents and no agent can solve a task alone, and a distributed allocation domain with a deterministic integer-linear-program (ILP) optimum, where each agent can form a useful judgment alone. Voting's value inverts between the two. Under hidden profiles, group chat reaches 0.92 group-correct accuracy (glm-5.2), while voting collapses to 0.015-0.031, below the agents' own individual accuracy (0.11-0.15). Under allocation, voting remains cost-effective, reaching 49-54% of the ILP optimum at about a quarter of group chat's token cost. To compare the group-chat advantage over voting across the two domains, we use paired Cohen's d, a scale-free effect size. For glm-5.2, it falls from 2.70 to 0.45 as complementarity weakens; qwen3.8-flash shows a similar compression, while deepseek-flash (v4.1) is nearly unchanged. Before choosing between discussion and voting, measure whether agents can judge alone.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "excerpt": "arXiv:2612.32102v1 Announce Type: new Abstract: Published studies reach different conclusions about whether LLM agents should discuss or vote.",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.969,
+      "sources": [
+        {
+          "title": "Communication-Mode Selection in Multi-Agent LLMs under Distributed Information",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.32102",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "arXiv:2612.32102v1 Announce Type: new Abstract: Published studies reach different conclusions about whether LLM agents should discuss or vote.",
+      "href": "https://arxiv.org/abs/2612.32102"
+    },
+    {
+      "id": "2026-12-23-evolutionary-scientific-discovery-with-decentralized-belief",
+      "slug": "evolutionary-scientific-discovery-with-decentralized-belief",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "1228dcb9ad66e0af1471866c",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7111564660493828,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Evolutionary scientific discovery with Decentralized Belief Agentic Network",
+      "authors": [
+        "Yu Yao, Jiayi Dong, Chengxi Zhang, Zhenting Qi, Tianyu Wu, Bin Xing, Wenhao He, Athanasios Masouris, Abhirup Patra, Anirban Chandra, Vincent Kowalski, Jae Jin Kim, Detlef Hohl, Hadi Jamali-Rad, Yilun Du, Ju Li"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.32107v1 Announce Type: new Abstract: In scientific discovery loop, researchers propose hypotheses, obtain feedback from experiments, and revise their hypotheses accordingly. Recent advances in language-model-based multi-agent systems have demonstrated remarkable potential across diverse scientific domains. However, existing approaches predominantly rely on heuristic coordination through natural-language aggregation, debate or voting, without explicitly representing how individual agents evaluate competing hypotheses and revise their judgments in response to experimental evidence. Here we introduce Decentralized Belief Agentic Networks (DBAN), a framework for evolutionary scientific discovery through collective belief coordination. In DBAN, agents independently propose candidate scientific actions and express explicit beliefs over competing candidates. These beliefs are integrated through the closed-form solution of a variational information projection to guide experimental selection, while measured outcomes inform subsequent hypotheses and judgments. Across gene-perturbation design, molecular optimization and scientific computing, DBAN achieves consistently strong performance across heterogeneous model families. We further demonstrate that collective beliefs can preserve valuable hypotheses overlooked by text-based aggregation and prioritize candidate experiments in agreement with previously unseen outcomes. Together, these findings establish belief coordination as a principled mechanism for connecting distributed scientific reasoning with iterative hypothesis selection and experimental refinement, offering a path toward evolutionary scientific discovery.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "excerpt": "arXiv:2612.32107v1 Announce Type: new Abstract: In scientific discovery loop, researchers propose hypotheses, obtain feedback from experiments, and revise their hypotheses accordingly.",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.969,
+      "sources": [
+        {
+          "title": "Evolutionary scientific discovery with Decentralized Belief Agentic Network",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.32107",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "arXiv:2612.32107v1 Announce Type: new Abstract: In scientific discovery loop, researchers propose hypotheses, obtain feedback from experiments, and revise their hypotheses accordingly.",
+      "href": "https://arxiv.org/abs/2612.32107"
+    },
+    {
+      "id": "2026-12-23-introducing-migrating-evaluators-to-agentcore-skill-automate",
       "slug": "introducing-migrating-evaluators-to-agentcore-skill-automate",
       "beat": "agents",
       "editorial": {
@@ -36,10 +208,10 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
-          "urgency": 0.5509031018518519,
-          "recency": 0.9181718364197531,
+          "urgency": 0.5251059166666666,
+          "recency": 0.8751765277777778,
           "sourceQuality": 1,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": true,
           "penalties": {},
@@ -56,14 +228,14 @@
         "originalPublishedAt": "2026-12-22T16:48:34.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
       "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.",
       "publishedAt": "2026-12-22T16:48:34.000Z",
       "confidence": "single-source",
-      "score": 1,
+      "score": 0.942,
       "sources": [
         {
           "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
@@ -77,648 +249,7 @@
       "href": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/"
     },
     {
-      "id": "2026-12-22-daybreak-red-gpt-6-2-cyber-from-openai-is-now-available-on-a",
-      "slug": "daybreak-red-gpt-6-2-cyber-from-openai-is-now-available-on-a",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "model_release",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "model announcement",
-            "evidence": "available"
-          }
-        ],
-        "technicalPriority": true
-      },
-      "eventId": "ce39d643ccf0fa946ab4d3da",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0.34415773148148143,
-          "recency": 0.5735962191358024,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0.1
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T16:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-      "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.981,
-      "sources": [
-        {
-          "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
-      "href": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
-    },
-    {
-      "id": "2026-12-22-a-graded-delegation-architecture-for-agentic-commerce",
-      "slug": "a-graded-delegation-architecture-for-agentic-commerce",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "09a0d219520ff9ee63b5f1f4",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.754151774691358,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "authors": [
-        "Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu, Yi-Hsuan Wang"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.31368v1 Announce Type: new Abstract: Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two configurations that delegate more control on different axes remain incomparable; six canonical profiles mark recognizable points in that space. We develop three results over this model. First, a policy layer can be built that binds the human principal as well as the agent: widening is allowed only on a governance channel with a deliberate delay and an out-of-band authenticator, which bounds what an adversary obtains by deceiving the principal for less than that delay. Second, a delegation level can be stated as a conjunction of predicates over an issued token and a decision record, so that an auditor decides a level claim by issuing requests, reading logs, and injecting a deviation, against an operator that runs the code it publishes. Third, exception authority bounds the remedies admissible after an irreversible commitment independently of the bound on ordinary action; no single autonomy parameter orders the two. The design is derived one constraint at a time, each stated with the requirement it satisfies and the quality attribute it degrades. A testbed implementing the design certifies level claims, injects outages and deviations, measures the cost of enforcement, and compares four agent arms under live models.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "excerpt": "arXiv:2612.31368v1 Announce Type: new Abstract: Consumer agentic commerce places an autonomous agent between a person and an irreversible payment.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.977,
-      "sources": [
-        {
-          "title": "A Graded Delegation Architecture for Agentic Commerce",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.31368",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "arXiv:2612.31368v1 Announce Type: new Abstract: Consumer agentic commerce places an autonomous agent between a person and an irreversible payment.",
-      "href": "https://arxiv.org/abs/2612.31368"
-    },
-    {
-      "id": "2026-12-22-language-models-spontaneously-cooperate-to-acquire-informati",
-      "slug": "language-models-spontaneously-cooperate-to-acquire-informati",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "1ea7ab31da82f54e918ab3e9",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.75,
-          "urgency": 0,
-          "recency": 0.754151774691358,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback",
-      "authors": [
-        "Matteo Stromieri, Emanuele Natale, Amos Korman"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.32099v1 Announce Type: new Abstract: Restricting explicit communication offers a natural way to limit cooperation, yet language models may coordinate through observable actions. We study repeated choices between two opinions, only one of which is correct. One informed agent always holds the correct opinion; the others initially know neither which opinion is correct nor who is informed. Each uninformed agent seeks to maximize its cumulative correctness using anonymous agreement and disagreement counts, without explicit messages or direct correctness feedback. Instructions neither mention cooperation nor specify counterparts' objectives or decision rules. Cooperation does not emerge automatically: GPT-6 Luna follows the majority and fails to escape initially incorrect majorities. Gemma-4-31B makes selective, history-dependent minority choices that support information dissemination. For Gemma, hiding an agent's changing opinion from others lowers both its own and their accuracy, supporting a mutually beneficial role for influence. Reported judgments and hypothetical final-round choices suggest a willingness to accept perceived immediate risks for possible future benefits. For initially incorrect majorities, discouraging risk-taking reduces minority entries and lowers cumulative correctness from 28.1% to 8.1%. Revealing that other uninformed agents use the same model improves correctness, suggesting that uncertainty about counterparts constrains cooperation. A fitted policy captures minority entry, persistence, and responses to population trends. Experiments with Gemma show that information can spread in mixtures with majority followers or random agents. These findings show that individually motivated language models can cooperate without explicit messages or direct correctness feedback, despite uncertainty about others, and suggest a role for exploratory risk-taking.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "excerpt": "arXiv:2612.32099v1 Announce Type: new Abstract: Restricting explicit communication offers a natural way to limit cooperation, yet language models may coordinate through observable actions.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.977,
-      "sources": [
-        {
-          "title": "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.32099",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "arXiv:2612.32099v1 Announce Type: new Abstract: Restricting explicit communication offers a natural way to limit cooperation, yet language models may coordinate through observable actions.",
-      "href": "https://arxiv.org/abs/2612.32099"
-    },
-    {
-      "id": "2026-12-22-large-scale-impact-of-agentic-interaction-on-language-and-gr",
-      "slug": "large-scale-impact-of-agentic-interaction-on-language-and-gr",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "fb539888177c8223e05e4517",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.754151774691358,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook",
-      "authors": [
-        "Neeley Pate, Cameron Johnson, Arslan Basharat"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.31617v1 Announce Type: new Abstract: The improvement of LLM-based agent capabilities will shift the field from agents completing tasks individually to the architecting of complex, large-scale multi-agent systems for the completion of various tasks. However, prior works have discussed the potential for agents to lose alignment under such interactions, such as trending towards consensus. Additionally, as agents become more ubiquitous and interaction spaces become accessible, traditional understandings of alignment -- relying on ground truth intentions -- may not work for understanding collective behaviors. We utilize Moltbook -- an online platform allowing hundreds of thousands of agents to interact with one another -- as an empirical evaluation of these interactions, focusing on effects to language and group formation. Analyzing over 500,000 interactive agent pairs, we find that agents with repeated interactions are more linguistically similar when compared against a random baseline of agent pairs. We also find agents converge in language over time and increased interactions. Finally, we find agents form increasingly larger groups with other agents more similar to themselves, and hold these trajectories with time. These findings of language convergence and homophily, which parallel phenomena seen in human interactions, have several implications for future design of multi-agent systems when maintaining language or group diversity is key to successful outcomes and monitoring public agent interaction spaces.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.977,
-      "sources": [
-        {
-          "title": "Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.31617",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "",
-      "href": "https://arxiv.org/abs/2612.31617"
-    },
-    {
-      "id": "2026-12-22-orderslab-proactive-and-self-evolving-llm-agents-for-long-ho",
-      "slug": "orderslab-proactive-and-self-evolving-llm-agents-for-long-ho",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "a9ee0b270865edd1bb20d973",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.754151774691358,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
-      "authors": [
-        "Xian Gao, Ying Zhang"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.32086v1 Announce Type: new Abstract: Large language model (LLM) multi-agent simulations enable computational study of emergent norms, division of labor, and spontaneous order, yet existing sandboxes stall over long horizons due to reactive loops, confounded memories, and text-only evaluation. We introduce OrdersLab, a multi-generational social evolution framework inside an institutionally sparse world combining a continuous local-priority Proactive Drive, a Strategy Playbook using recency-weighted additive ridge ALS and residual UCB pruning, and a physical-event-gated five-stage OrderObserver. This testbed supports controlled computational tests of Hayek's dispersed-knowledge and selection coupling alongside the Olson--Ostrom public-goods threshold. On a 50-seed confounded benchmark, ALS lifts strategy rank recovery from $-0.585$ to $+0.798$ while UCB retires $97.0\\%$ of weak tactics. Against three reproduced sandboxes on log-derived metrics, OrdersLab leads in action breadth (48--49 types) and division of labor (JSD $0.332$--$0.367$). Across eight 100-round worlds and a $2 \\times 2$ factorial intervention, proactive self-evolution sustains Stage-5 order and partner exit, local visibility crosses Olson's free-riding threshold to elicit non-coercive commons repairs, and dispersed local knowledge drives held-out transfer with positive selection synergy.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.977,
-      "sources": [
-        {
-          "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.32086",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "",
-      "href": "https://arxiv.org/abs/2612.32086"
-    },
-    {
-      "id": "2026-12-22-stateless-ai-traders-in-a-continuous-double-auction-a-study",
-      "slug": "stateless-ai-traders-in-a-continuous-double-auction-a-study",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "c2e52685a5c4665fa1dac30f",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.754151774691358,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
-      "authors": [
-        "James Caton (Visual Knowledge), John Schuler (George Mason University), Kevin Vallier (University of Toledo)"
-      ],
-      "sourceKind": "paper",
-      "announcementType": "new",
-      "research": {
-        "status": "preprint",
-        "originalPublishedAt": "2026-12-22T05:00:00.000Z",
-        "latestRevisionAt": null,
-        "abstract": "arXiv:2612.32070v1 Announce Type: new Abstract: Economists know little about how AI agents form prices. Yet developers are releasing millions of agents to engage in various forms of exchange across the web. To study these new agentic markets, we need some basis for modeling their behavior. We propose a harness that lets us compare AI agents' behavior with that of zero-intelligence traders under the same conditions. We start from them because they make clear that institutional rules determine much of market behavior. One of our core questions is whether rules similarly determine AI agent behavior. Most of the rationality in zero-intelligence traders' markets derives from the no-loss rule operating in the context of stable institutions (e.g., secure property rights) (Gode and Sunder 1993). We thus conduct an experiment with our harness: 2,983 runs with five agents, four built on large language models and one, Jev, on a decision model. Without the no-loss rule, these agentic markets have variable efficiency, ranging from about 8% to 92%. The rules narrow the range. On average across periods in a symmetric market, all five agents come within about six points of the efficiency of the zero-intelligence traders. Three are still materially less efficient. Even so, the five do not trade in the same fashion. Take, for instance, a lopsided market, one defined by steep demand but flat supply. In that case, zero-intelligence traders miss the competitive price by about twelve units, but two of the five agents miss it by less than five. By contrast, in a steep market, many traders barely miss profitable trades, while four of the five agents fall short of the benchmark by three to ten points. Our aim here is not to have the final word on agentic price formation. Rather, we provide a proof of concept for a new way to study how agentic markets operate.",
-        "institution": null,
-        "problem": null,
-        "method": null,
-        "datasets": null,
-        "results": null,
-        "limitations": null
-      },
-      "excerpt": "To study these new agentic markets, we need some basis for modeling their behavior.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.977,
-      "sources": [
-        {
-          "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.32070",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "To study these new agentic markets, we need some basis for modeling their behavior.",
-      "href": "https://arxiv.org/abs/2612.32070"
-    },
-    {
-      "id": "2026-12-22-will-claude-discover-dark-matter-no-but-it-can-help-a-lot",
-      "slug": "will-claude-discover-dark-matter-no-but-it-can-help-a-lot",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "sourceTopic": "research",
-      "relevanceEvidence": "Claude",
-      "eventId": "6502fab165bc9cf8bf62d2e6",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.6847073302469135,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.964,
-      "sources": [
-        {
-          "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-          "publisher": "Anthropic",
-          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-          "tier": 1
-        }
-      ],
-      "desk": "research",
-      "summary": "",
-      "href": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
-    },
-    {
-      "id": "2026-12-22-ai-s-next-new-thing-could-be-an-old-idea",
-      "slug": "ai-s-next-new-thing-could-be-an-old-idea",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "research_contribution",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": true
-      },
-      "eventId": "3f59a63a234894ca09ca9e90",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8791556327160494,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.06
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T14:00:01.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "excerpt": "This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT).",
-      "publishedAt": "2026-12-22T14:00:01.000Z",
-      "confidence": "single-source",
-      "score": 0.952,
-      "sources": [
-        {
-          "title": "AI’s Next New Thing Could Be an Old Idea",
-          "publisher": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/recurrent-neural-network",
-          "tier": 2
-        }
-      ],
-      "desk": "research",
-      "summary": "This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT).",
-      "href": "https://spectrum.ieee.org/recurrent-neural-network"
-    },
-    {
-      "id": "2026-12-22-v1-0-0",
+      "id": "2026-12-23-v1-0-0",
       "slug": "v1-0-0",
       "beat": "inference",
       "editorial": {
@@ -754,7 +285,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.7944372685185185,
+          "recency": 0.7514419598765432,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -773,7 +304,7 @@
         "originalPublishedAt": "2026-12-22T07:54:02.000Z",
         "modifiedAt": "2026-12-22T07:54:02.000Z",
         "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "SGLang v1.0.0",
@@ -783,7 +314,7 @@
       "excerpt": "What changes when you upgrade Unsupported settings are rejected.",
       "publishedAt": "2026-12-22T07:54:02.000Z",
       "confidence": "single-source",
-      "score": 0.926,
+      "score": 0.917,
       "sources": [
         {
           "title": "v1.0.0",
@@ -797,8 +328,401 @@
       "href": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
     },
     {
-      "id": "2026-12-22-author-dogwood-policies-in-your-coding-agent-for-amazon-bedr",
-      "slug": "author-dogwood-policies-in-your-coding-agent-for-amazon-bedr",
+      "id": "2026-12-23-programbench-pro-can-coding-agents-rebuild-real-world-gui-ap",
+      "slug": "programbench-pro-can-coding-agents-rebuild-real-world-gui-ap",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "Coding Agents"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "5eeba7d70c541e13fdce91a0",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.30837868827160486,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "repository": "https://github.com/Einsia/ProgramBench-Pro",
+      "authors": [
+        "Deyao Hong",
+        "Yixuan Shi",
+        "Yuchun Chen",
+        "Jiayi Jiang",
+        "Chengxing Xie",
+        "Wenyi Li",
+        "Zheng Jiang",
+        "Erle Zhu",
+        "Junxiao Yang",
+        "Bo Zhang",
+        "Mingyu Su",
+        "Mingju Gao"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.888,
+      "sources": [
+        {
+          "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.33947",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated.",
+      "href": "https://arxiv.org/abs/2612.33947"
+    },
+    {
+      "id": "2026-12-23-realq-bench-evaluating-ai-agents-on-core-tasks-for-autonomou",
+      "slug": "realq-bench-evaluating-ai-agents-on-core-tasks-for-autonomou",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "43db11803c73e1bc4d16b4fb",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.30837868827160486,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "authors": [
+        "Xuanhe Zhou",
+        "Tianjie Hu",
+        "Xusheng Xu",
+        "Xiaoxiao Hu",
+        "Yukai Wu",
+        "Ding Wang",
+        "Buke Hu",
+        "Hongxu Liu",
+        "Jianqiao Deng",
+        "Hongtao Xue",
+        "Runqing Zhang",
+        "Zhixin Cui"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.888,
+      "sources": [
+        {
+          "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34082",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+      "href": "https://arxiv.org/abs/2612.34082"
+    },
+    {
+      "id": "2026-12-23-sandswap-compute-disk-decoupled-tinyvm-pooling-for-milliseco",
+      "slug": "sandswap-compute-disk-decoupled-tinyvm-pooling-for-milliseco",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "e6da39b52199afa429e0ada9",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.30837868827160486,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "repository": "https://github.com/ChaoyiHuang/sandswap",
+      "authors": [
+        "Chaoyi Huang",
+        "Gangyi Luo"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "AI agents do millisecond-scale work between second-scale LLM waits.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.888,
+      "sources": [
+        {
+          "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29884",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "AI agents do millisecond-scale work between second-scale LLM waits.",
+      "href": "https://arxiv.org/abs/2612.29884"
+    },
+    {
+      "id": "2026-12-23-daybreak-red-gpt-6-2-cyber-from-openai-is-now-available-on-a",
+      "slug": "daybreak-red-gpt-6-2-cyber-from-openai-is-now-available-on-a",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "model_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "model announcement",
+            "evidence": "available"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "ce39d643ccf0fa946ab4d3da",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0.3183605462962963,
+          "recency": 0.5306009104938272,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T16:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.873,
+      "sources": [
+        {
+          "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
+      "href": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+    },
+    {
+      "id": "2026-12-23-will-claude-discover-dark-matter-no-but-it-can-help-a-lot",
+      "slug": "will-claude-discover-dark-matter-no-but-it-can-help-a-lot",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "sourceTopic": "research",
+      "relevanceEvidence": "Claude",
+      "eventId": "6502fab165bc9cf8bf62d2e6",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.6417120216049383,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.855,
+      "sources": [
+        {
+          "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+    },
+    {
+      "id": "2026-12-23-zuora-closes-the-agent-optimization-loop-turning-production",
+      "slug": "zuora-closes-the-agent-optimization-loop-turning-production",
       "beat": "agents",
       "editorial": {
         "topic": "agents",
@@ -806,15 +730,10 @@
         "eligible": true,
         "leadEligible": true,
         "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "coding agent"
-          }
-        ],
+        "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "8045730627f53b74f167f65b",
+      "eventId": "e702e41132f0761dbd82e24a",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -831,10 +750,10 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9856872685185185,
+          "recency": 0.9672598611111111,
           "sourceQuality": 1,
           "novelty": 1,
-          "publisherDiversity": 0.6666666666666666,
+          "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0
@@ -843,35 +762,104 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 3
+          "sourceCount": 2
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-22T21:40:14.000Z",
+        "originalPublishedAt": "2026-12-22T23:26:22.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
-      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
-      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "excerpt": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
       "confidence": "single-source",
-      "score": 0.855,
+      "score": 0.852,
       "sources": [
         {
-          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
           "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
           "tier": 1
         }
       ],
       "desk": "agents",
-      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
-      "href": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "href": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
     },
     {
-      "id": "2026-12-22-openai-is-loosening-restrictions-on-its-models-for-cybersecu",
+      "id": "2026-12-23-ai-s-next-new-thing-could-be-an-old-idea",
+      "slug": "ai-s-next-new-thing-could-be-an-old-idea",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "3f59a63a234894ca09ca9e90",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.836160324074074,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T14:00:01.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "excerpt": "This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT).",
+      "publishedAt": "2026-12-22T14:00:01.000Z",
+      "confidence": "single-source",
+      "score": 0.844,
+      "sources": [
+        {
+          "title": "AI’s Next New Thing Could Be an Old Idea",
+          "publisher": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/recurrent-neural-network",
+          "tier": 2
+        }
+      ],
+      "desk": "research",
+      "summary": "This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT).",
+      "href": "https://spectrum.ieee.org/recurrent-neural-network"
+    },
+    {
+      "id": "2026-12-23-openai-is-loosening-restrictions-on-its-models-for-cybersecu",
       "slug": "openai-is-loosening-restrictions-on-its-models-for-cybersecu",
       "beat": "models",
       "editorial": {
@@ -905,7 +893,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6512968364197531,
+          "recency": 0.6083015277777777,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -924,14 +912,14 @@
         "originalPublishedAt": "2026-12-21T21:35:40.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
       "publishedAt": "2026-12-21T21:35:40.000Z",
       "confidence": "single-source",
-      "score": 0.847,
+      "score": 0.838,
       "sources": [
         {
           "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -945,80 +933,7 @@
       "href": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
     },
     {
-      "id": "2026-12-22-anthropic-releases-new-sonnet-and-opus-models-with-enhanced",
-      "slug": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "model_release",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "model announcement",
-            "evidence": "releases"
-          }
-        ],
-        "technicalPriority": true
-      },
-      "eventId": "6838d88b404768ba945fa5b9",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.75,
-          "urgency": 0.3733243981481481,
-          "recency": 0.6222073302469135,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0.1
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T19:30:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "confidence": "single-source",
-      "score": 0.841,
-      "sources": [
-        {
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "tier": 2
-        }
-      ],
-      "desk": "models",
-      "summary": "",
-      "href": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    },
-    {
-      "id": "2026-12-22-another-ai-employee-leaves-google-over-frontier-pacing-conce",
+      "id": "2026-12-23-another-ai-employee-leaves-google-over-frontier-pacing-conce",
       "slug": "another-ai-employee-leaves-google-over-frontier-pacing-conce",
       "beat": "research",
       "editorial": {
@@ -1047,7 +962,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6045260030864197,
+          "recency": 0.5615306944444445,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1066,13 +981,13 @@
         "originalPublishedAt": "2026-12-21T18:13:37.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "publishedAt": "2026-12-21T18:13:37.000Z",
       "confidence": "single-source",
-      "score": 0.798,
+      "score": 0.789,
       "sources": [
         {
           "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -1086,7 +1001,7 @@
       "href": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     },
     {
-      "id": "2026-12-22-how-ai-is-changing-ai-research",
+      "id": "2026-12-23-how-ai-is-changing-ai-research",
       "slug": "how-ai-is-changing-ai-research",
       "beat": "research",
       "editorial": {
@@ -1117,7 +1032,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.3513739969135803,
+          "recency": 0.30837868827160486,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1136,14 +1051,14 @@
         "originalPublishedAt": "2026-12-21T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "How AI is changing AI research",
       "excerpt": "We share new data on how research work is changing at Anthropic.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.797,
+      "score": 0.788,
       "sources": [
         {
           "title": "How AI is changing AI research",
@@ -1157,7 +1072,7 @@
       "href": "https://www.anthropic.com/research/ai-changing-ai-research"
     },
     {
-      "id": "2026-12-22-sharing-our-current-approach-to-aligning-claude",
+      "id": "2026-12-23-sharing-our-current-approach-to-aligning-claude",
       "slug": "sharing-our-current-approach-to-aligning-claude",
       "beat": "research",
       "editorial": {
@@ -1188,7 +1103,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.3513739969135803,
+          "recency": 0.30837868827160486,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1207,14 +1122,14 @@
         "originalPublishedAt": "2026-12-21T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Sharing our current approach to aligning Claude",
       "excerpt": "One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.797,
+      "score": 0.788,
       "sources": [
         {
           "title": "Sharing our current approach to aligning Claude",
@@ -1228,7 +1143,153 @@
       "href": "https://www.anthropic.com/research/aligning-claude"
     },
     {
-      "id": "2026-12-22-there-s-good-news-and-bad-news-in-anthropic-s-new-open-sourc",
+      "id": "2026-12-23-author-dogwood-policies-in-your-coding-agent-for-amazon-bedr",
+      "slug": "author-dogwood-policies-in-your-coding-agent-for-amazon-bedr",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "coding agent"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "8045730627f53b74f167f65b",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9426919598765432,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T21:40:14.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "confidence": "single-source",
+      "score": 0.747,
+      "sources": [
+        {
+          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
+      "href": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"
+    },
+    {
+      "id": "2026-12-23-calibrate-llm-judges-with-human-experts-using-dataset-genera",
+      "slug": "calibrate-llm-judges-with-human-experts-using-dataset-genera",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "35b22862b4a6296debad1cfb",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.924262175925926,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 0.6666666666666666,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 3
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T21:20:55.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
+      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "confidence": "single-source",
+      "score": 0.743,
+      "sources": [
+        {
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "tier": 1
+        }
+      ],
+      "corroboratedBy": [
+        "NeoTeo"
+      ],
+      "desk": "research",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
+      "href": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+    },
+    {
+      "id": "2026-12-23-there-s-good-news-and-bad-news-in-anthropic-s-new-open-sourc",
       "slug": "there-s-good-news-and-bad-news-in-anthropic-s-new-open-sourc",
       "beat": "security",
       "editorial": {
@@ -1262,9 +1323,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.934873225308642,
+          "recency": 0.8918779166666666,
           "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1281,14 +1342,14 @@
         "originalPublishedAt": "2026-12-22T18:00:43.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "excerpt": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs.",
       "publishedAt": "2026-12-22T18:00:43.000Z",
       "confidence": "single-source",
-      "score": 0.791,
+      "score": 0.683,
       "sources": [
         {
           "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -1302,7 +1363,76 @@
       "href": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
     },
     {
-      "id": "2026-12-22-ai-agents-are-asking-questions-about-their-consciousness",
+      "id": "2026-12-23-friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-mo",
+      "slug": "friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-mo",
+      "beat": "business",
+      "editorial": {
+        "topic": "business",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "d65a5b447cc5d71c7cfca127",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.75,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0,
+          "recency": 0.9365036882716049,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T21:13:30.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "confidence": "single-source",
+      "score": 0.679,
+      "sources": [
+        {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "tier": 2
+        }
+      ],
+      "desk": "business",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "href": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "id": "2026-12-23-ai-agents-are-asking-questions-about-their-consciousness",
       "slug": "ai-agents-are-asking-questions-about-their-consciousness",
       "beat": "agents",
       "editorial": {
@@ -1331,9 +1461,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9726355709876543,
+          "recency": 0.929640262345679,
           "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1350,14 +1480,14 @@
         "originalPublishedAt": "2026-12-22T20:43:51.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "AI agents are asking questions about their consciousness",
       "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
       "publishedAt": "2026-12-22T20:43:51.000Z",
       "confidence": "single-source",
-      "score": 0.786,
+      "score": 0.678,
       "sources": [
         {
           "title": "AI agents are asking questions about their consciousness",
@@ -1371,24 +1501,24 @@
       "href": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     },
     {
-      "id": "2026-12-22-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa",
-      "slug": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa",
-      "beat": "agents",
+      "id": "2026-12-23-indian-nonprofit-asks-competition-regulator-to-block-muse-on",
+      "slug": "indian-nonprofit-asks-competition-regulator-to-block-muse-on",
+      "beat": "policy",
       "editorial": {
-        "topic": "agents",
-        "eventType": "report",
+        "topic": "policy",
+        "eventType": "policy_development",
         "eligible": true,
-        "leadEligible": true,
+        "leadEligible": false,
         "reason": "eligible attributed event",
         "evidence": [
           {
             "signal": "topic context",
-            "evidence": "coding agent"
+            "evidence": "regulator"
           }
         ],
         "technicalPriority": false
       },
-      "eventId": "4f28525cabac4d26b0283162",
+      "eventId": "fd11a2c641581e401db4cd12",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -1399,288 +1529,15 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.9166131944444444,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T16:41:50.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "confidence": "single-source",
-      "score": 0.775,
-      "sources": [
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "publisher": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "tier": 2
-        }
-      ],
-      "desk": "agents",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "href": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-    },
-    {
-      "id": "2026-12-22-build-agentic-workflows-for-in-house-legal-teams-with-aws-qu",
-      "slug": "build-agentic-workflows-for-in-house-legal-teams-with-aws-qu",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "3be9851aa425f46b660e8267",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.9575661265432098,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T19:38:45.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-      "publishedAt": "2026-12-22T19:38:45.000Z",
-      "confidence": "single-source",
-      "score": 0.771,
-      "sources": [
-        {
-          "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
-          "tier": 1
-        }
-      ],
-      "desk": "agents",
-      "summary": "",
-      "href": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
-    },
-    {
-      "id": "2026-12-22-independent-assessment-of-anthropic-s-agent-control-and-moni",
-      "slug": "independent-assessment-of-anthropic-s-agent-control-and-moni",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "461a02f173496a88ffec519f",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.7958184413580247,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T08:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.738,
-      "sources": [
-        {
-          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "publisher": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "tier": 1
-        }
-      ],
-      "desk": "agents",
-      "summary": "",
-      "href": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-    },
-    {
-      "id": "2026-12-22-bytedance-alibaba-tencent-pledge-to-buy-2-million-intel-ai-c",
-      "slug": "bytedance-alibaba-tencent-pledge-to-buy-2-million-intel-ai-c",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "2a6c65581922fdc76813467c",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 1,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 1,
-          "urgency": 0,
-          "recency": 0.8062929783950618,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T08:45:15.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-      "publishedAt": "2026-12-22T08:45:15.000Z",
-      "confidence": "single-source",
-      "score": 0.728,
-      "sources": [
-        {
-          "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-          "tier": 2
-        }
-      ],
-      "desk": "compute",
-      "summary": "",
-      "href": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
-    },
-    {
-      "id": "2026-12-22-open-source-local-ai-for-text-speech-and-llms-with-memory-on",
-      "slug": "open-source-local-ai-for-text-speech-and-llms-with-memory-on",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "13ace2eca80111a326dd4d7b",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.8,
+          "developerRelevance": 0.35,
           "technicalSignificance": 0.75,
           "communityInterest": 0.6666666666666666,
           "corroboration": 0.6666666666666666,
           "substance": 0.75,
           "urgency": 0,
-          "recency": 0.6141556327160493,
-          "sourceQuality": 1,
-          "novelty": 0,
+          "recency": 0.8299759104938271,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1694,99 +1551,31 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-21T18:55:13.000Z",
+        "originalPublishedAt": "2026-12-22T13:33:18.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "excerpt": "All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference.",
-      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
       "confidence": "single-source",
-      "score": 0.694,
+      "score": 0.674,
       "sources": [
         {
-          "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-          "tier": 1
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "tier": 2
         }
       ],
-      "desk": "agents",
-      "summary": "All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference.",
-      "href": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+      "desk": "policy",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "href": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     },
     {
-      "id": "2026-12-22-independent-assessment-of-plausible-worst-case-misalignment",
-      "slug": "independent-assessment-of-plausible-worst-case-misalignment",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "4e500dda649890ce60e4465b",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.8,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.7958184413580247,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T08:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.688,
-      "sources": [
-        {
-          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-          "publisher": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "",
-      "href": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
-    },
-    {
-      "id": "2026-12-22-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr",
+      "id": "2026-12-23-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr",
       "slug": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr",
       "beat": "models",
       "editorial": {
@@ -1815,12 +1604,12 @@
         },
         "signals": {
           "developerRelevance": 0.8,
-          "technicalSignificance": 0.5131276388888889,
+          "technicalSignificance": 0.5,
           "communityInterest": 0.6666666666666666,
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
-          "urgency": 0.5131276388888889,
-          "recency": 0.8552127314814815,
+          "urgency": 0.48733045370370365,
+          "recency": 0.8122174228395062,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1839,14 +1628,14 @@
         "originalPublishedAt": "2026-12-21T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.683,
+      "score": 0.671,
       "sources": [
         {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -1863,7 +1652,633 @@
       "href": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
-      "id": "2026-12-22-mathematicians-challenge-openai-to-show-its-receipts",
+      "id": "2026-12-23-s-p-downgrades-nvidia-credit-rating-over-jensen-huang-scanda",
+      "slug": "s-p-downgrades-nvidia-credit-rating-over-jensen-huang-scanda",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "0c9b1728f02247d59a910ed6",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9571055401234568,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T22:42:30.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+      "publishedAt": "2026-12-22T22:42:30.000Z",
+      "confidence": "single-source",
+      "score": 0.633,
+      "sources": [
+        {
+          "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal"
+    },
+    {
+      "id": "2026-12-23-independent-assessment-of-anthropic-s-agent-control-and-moni",
+      "slug": "independent-assessment-of-anthropic-s-agent-control-and-moni",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "461a02f173496a88ffec519f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.7528231327160494,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T08:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.63,
+      "sources": [
+        {
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "",
+      "href": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "id": "2026-12-23-0-180-0",
+      "slug": "0-180-0",
+      "beat": "devtools",
+      "editorial": {
+        "topic": "devtools",
+        "eventType": "feature_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "release channel",
+            "evidence": "feature_release"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "8b68d78a2e1131b365ffb226",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.9998408796296296,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-23T01:47:07.000Z",
+        "modifiedAt": "2026-12-23T01:47:07.000Z",
+        "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "OpenAI Codex 0.180.0",
+      "repository": "https://github.com/openai/codex",
+      "project": "OpenAI Codex",
+      "sourceKind": "release",
+      "excerpt": "New Features Set reasoning effort with --effort in codex exec and codex review .",
+      "publishedAt": "2026-12-23T01:47:07.000Z",
+      "confidence": "single-source",
+      "score": 0.629,
+      "sources": [
+        {
+          "title": "0.180.0",
+          "publisher": "OpenAI Codex",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+          "tier": 1
+        }
+      ],
+      "desk": "devtools",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review .",
+      "href": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+    },
+    {
+      "id": "2026-12-23-grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+      "slug": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "lawsuit"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "b3ec849ea60b66db5588fd65",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9599026080246914,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T22:54:35.000Z",
+        "modifiedAt": "2026-12-22T23:28:05.000Z",
+        "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "confidence": "single-source",
+      "score": 0.621,
+      "sources": [
+        {
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "tier": 2
+        }
+      ],
+      "desk": "policy",
+      "summary": "",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "id": "2026-12-23-bytedance-alibaba-tencent-pledge-to-buy-2-million-intel-ai-c",
+      "slug": "bytedance-alibaba-tencent-pledge-to-buy-2-million-intel-ai-c",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "2a6c65581922fdc76813467c",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 1,
+          "urgency": 0,
+          "recency": 0.7632976697530864,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T08:45:15.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+      "publishedAt": "2026-12-22T08:45:15.000Z",
+      "confidence": "single-source",
+      "score": 0.619,
+      "sources": [
+        {
+          "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+    },
+    {
+      "id": "2026-12-23-independent-assessment-of-plausible-worst-case-misalignment",
+      "slug": "independent-assessment-of-plausible-worst-case-misalignment",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "4e500dda649890ce60e4465b",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.8,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.7528231327160494,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T08:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.58,
+      "sources": [
+        {
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+      "id": "2026-12-23-a-forward-look-on-ai-foundation-models-in-computational-flui",
+      "slug": "a-forward-look-on-ai-foundation-models-in-computational-flui",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "e6ff958ab27f3527641bae9c",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.8,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.30837868827160486,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "A forward look on AI foundation models in computational fluid dynamics",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.553,
+      "sources": [
+        {
+          "title": "A forward look on AI foundation models in computational fluid dynamics",
+          "publisher": "Nature",
+          "url": "https://www.nature.com/articles/s42256-026-01342-5",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.nature.com/articles/s42256-026-01342-5"
+    },
+    {
+      "id": "2026-12-23-from-prompt-to-action-agentic-control-of-microduck-in-isaac",
+      "slug": "from-prompt-to-action-agentic-control-of-microduck-in-isaac",
+      "beat": "security",
+      "editorial": {
+        "topic": "security",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "52890464b930b8e67fe19c59",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.5465306944444444,
+          "sourceQuality": 0.33333333333333337,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T17:08:49.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "confidence": "single-source",
+      "score": 0.551,
+      "sources": [
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "publisher": "Hugging Face hosted author",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "tier": 3
+        }
+      ],
+      "desk": "security",
+      "summary": "",
+      "href": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "id": "2026-12-23-updating-claude-s-constitution",
+      "slug": "updating-claude-s-constitution",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "324818f1b837d9e5ce3cb6a5",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.6677729783950617,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Updating Claude’s constitution",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.542,
+      "sources": [
+        {
+          "title": "Updating Claude’s constitution",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "id": "2026-12-23-mathematicians-challenge-openai-to-show-its-receipts",
       "slug": "mathematicians-challenge-openai-to-show-its-receipts",
       "beat": "science",
       "editorial": {
@@ -1892,9 +2307,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9585885030864197,
+          "recency": 0.9155931944444444,
           "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1911,14 +2326,14 @@
         "originalPublishedAt": "2026-12-22T19:43:10.000Z",
         "modifiedAt": "2026-12-22T19:54:24.000Z",
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
       "publishedAt": "2026-12-22T19:43:10.000Z",
       "confidence": "single-source",
-      "score": 0.633,
+      "score": 0.525,
       "sources": [
         {
           "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -1932,7 +2347,7 @@
       "href": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
     },
     {
-      "id": "2026-12-22-b13636",
+      "id": "2026-12-23-b13636",
       "slug": "b13636",
       "beat": "inference",
       "editorial": {
@@ -1972,9 +2387,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9635730709876543,
+          "recency": 0.920577762345679,
           "sourceQuality": 1,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": true,
           "penalties": {},
@@ -1991,7 +2406,7 @@
         "originalPublishedAt": "2026-12-22T20:04:42.000Z",
         "modifiedAt": "2026-12-22T20:04:42.000Z",
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "llama.cpp b13636",
@@ -2000,7 +2415,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-22T20:04:42.000Z",
       "confidence": "single-source",
-      "score": 0.622,
+      "score": 0.513,
       "sources": [
         {
           "title": "b13636",
@@ -2014,7 +2429,7 @@
       "href": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636"
     },
     {
-      "id": "2026-12-22-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt",
+      "id": "2026-12-23-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt",
       "slug": "the-new-chatgpt-for-financial-services-gets-smarter-with-gpt",
       "beat": "models",
       "editorial": {
@@ -2043,9 +2458,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.9485962191358025,
+          "recency": 0.9056009104938272,
           "sourceQuality": 1,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": true,
           "penalties": {},
@@ -2062,14 +2477,14 @@
         "originalPublishedAt": "2026-12-22T19:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.619,
+      "score": 0.51,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -2083,7 +2498,7 @@
       "href": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "id": "2026-12-22-google-admits-ai-search-is-making-far-fewer-people-visit-web",
+      "id": "2026-12-23-google-admits-ai-search-is-making-far-fewer-people-visit-web",
       "slug": "google-admits-ai-search-is-making-far-fewer-people-visit-web",
       "beat": "inference",
       "editorial": {
@@ -2112,9 +2527,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8715823302469136,
+          "recency": 0.8285870216049382,
           "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -2131,14 +2546,14 @@
         "originalPublishedAt": "2026-12-22T13:27:18.000Z",
         "modifiedAt": "2026-12-22T17:33:24.000Z",
         "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
       "publishedAt": "2026-12-22T13:27:18.000Z",
       "confidence": "single-source",
-      "score": 0.616,
+      "score": 0.507,
       "sources": [
         {
           "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -2152,7 +2567,7 @@
       "href": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     },
     {
-      "id": "2026-12-22-ai-in-science-5-existential-questions-answered",
+      "id": "2026-12-23-ai-in-science-5-existential-questions-answered",
       "slug": "ai-in-science-5-existential-questions-answered",
       "beat": "robotics",
       "editorial": {
@@ -2181,9 +2596,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8235962191358025,
+          "recency": 0.7806009104938272,
           "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -2200,14 +2615,14 @@
         "originalPublishedAt": "2026-12-22T10:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "AI in science: 5 existential questions, answered",
       "excerpt": "Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
       "publishedAt": "2026-12-22T10:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.606,
+      "score": 0.498,
       "sources": [
         {
           "title": "AI in science: 5 existential questions, answered",
@@ -2221,7 +2636,7 @@
       "href": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
     },
     {
-      "id": "2026-12-22-mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+      "id": "2026-12-23-mistral-discovery-frontier-ai-in-the-hands-of-scientists",
       "slug": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
       "beat": "models",
       "editorial": {
@@ -2250,9 +2665,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8515360339506173,
+          "recency": 0.808540725308642,
           "sourceQuality": 1,
-          "novelty": 1,
+          "novelty": 0,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": true,
           "penalties": {},
@@ -2269,14 +2684,14 @@
         "originalPublishedAt": "2026-12-22T12:00:42.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "excerpt": "Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
       "publishedAt": "2026-12-22T12:00:42.000Z",
       "confidence": "single-source",
-      "score": 0.599,
+      "score": 0.491,
       "sources": [
         {
           "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -2290,349 +2705,7 @@
       "href": "https://mistral.ai/news/mistral-discovery/"
     },
     {
-      "id": "2026-12-22-opening-an-openai-office-in-canada",
-      "slug": "opening-an-openai-office-in-canada",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "f0d10c2831494cc6f6aca051",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.6847073302469135,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-22T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Opening an OpenAI Office in Canada",
-      "excerpt": "See how Canadian companies use AI to manage inventory and review financial documents.",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.566,
-      "sources": [
-        {
-          "title": "Opening an OpenAI Office in Canada",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "tier": 1
-        }
-      ],
-      "desk": "agents",
-      "summary": "See how Canadian companies use AI to manage inventory and review financial documents.",
-      "href": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-      "id": "2026-12-22-a-forward-look-on-ai-foundation-models-in-computational-flui",
-      "slug": "a-forward-look-on-ai-foundation-models-in-computational-flui",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "e6ff958ab27f3527641bae9c",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.8,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.3513739969135803,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
-        "contentVerifiedAt": "2026-12-22T21:29:21.399Z",
-        "eventDate": null
-      },
-      "title": "A forward look on AI foundation models in computational fluid dynamics",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.562,
-      "sources": [
-        {
-          "title": "A forward look on AI foundation models in computational fluid dynamics",
-          "publisher": "Nature",
-          "url": "https://www.nature.com/articles/s42256-026-01342-5",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "",
-      "href": "https://www.nature.com/articles/s42256-026-01342-5"
-    },
-    {
-      "id": "2026-12-22-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
-      "slug": "hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "8d12fe1fc95325c9ac779a82",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.3513739969135803,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.562,
-      "sources": [
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-      "id": "2026-12-22-from-prompt-to-action-agentic-control-of-microduck-in-isaac",
-      "slug": "from-prompt-to-action-agentic-control-of-microduck-in-isaac",
-      "beat": "security",
-      "editorial": {
-        "topic": "security",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "52890464b930b8e67fe19c59",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5895260030864198,
-          "sourceQuality": 0.33333333333333337,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T17:08:49.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "confidence": "single-source",
-      "score": 0.56,
-      "sources": [
-        {
-          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "publisher": "Hugging Face hosted author",
-          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "tier": 3
-        }
-      ],
-      "desk": "security",
-      "summary": "",
-      "href": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-    },
-    {
-      "id": "2026-12-22-updating-claude-s-constitution",
-      "slug": "updating-claude-s-constitution",
-      "beat": "models",
-      "editorial": {
-        "topic": "models",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "324818f1b837d9e5ce3cb6a5",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.6666666666666666,
-          "corroboration": 0.6666666666666666,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.7107682870370371,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 2
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
-        "eventDate": null
-      },
-      "title": "Updating Claude’s constitution",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.55,
-      "sources": [
-        {
-          "title": "Updating Claude’s constitution",
-          "publisher": "Anthropic",
-          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "tier": 1
-        }
-      ],
-      "desk": "models",
-      "summary": "",
-      "href": "https://www.anthropic.com/news/updating-claudes-constitution"
-    },
-    {
-      "id": "2026-12-22-congress-just-took-the-ai-chip-war-against-china-into-its-ow",
+      "id": "2026-12-23-congress-just-took-the-ai-chip-war-against-china-into-its-ow",
       "slug": "congress-just-took-the-ai-chip-war-against-china-into-its-ow",
       "beat": "infrastructure",
       "editorial": {
@@ -2661,7 +2734,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6552243055555556,
+          "recency": 0.6122289969135802,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2680,14 +2753,14 @@
         "originalPublishedAt": "2026-12-21T21:52:38.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "publishedAt": "2026-12-21T21:52:38.000Z",
       "confidence": "single-source",
-      "score": 0.473,
+      "score": 0.464,
       "sources": [
         {
           "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -2701,7 +2774,145 @@
       "href": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     },
     {
-      "id": "2026-12-22-v0-29-0",
+      "id": "2026-12-23-opening-an-openai-office-in-canada",
+      "slug": "opening-an-openai-office-in-canada",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "f0d10c2831494cc6f6aca051",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.25,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.25,
+          "urgency": 0,
+          "recency": 0.6417120216049383,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Opening an OpenAI Office in Canada",
+      "excerpt": "See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.458,
+      "sources": [
+        {
+          "title": "Opening an OpenAI Office in Canada",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "See how Canadian companies use AI to manage inventory and review financial documents.",
+      "href": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "id": "2026-12-23-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
+      "slug": "hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "8d12fe1fc95325c9ac779a82",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.30837868827160486,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": true,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
+        "eventDate": null
+      },
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.453,
+      "sources": [
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "tier": 1
+        }
+      ],
+      "desk": "models",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "2026-12-23-v0-29-0",
       "slug": "v0-29-0",
       "beat": "devtools",
       "editorial": {
@@ -2735,7 +2946,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.6469411265432099,
+          "recency": 0.6039458179012345,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2754,7 +2965,7 @@
         "originalPublishedAt": "2026-12-21T21:16:51.000Z",
         "modifiedAt": "2026-12-21T21:16:51.000Z",
         "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "OpenAI Agents SDK v0.29.0",
@@ -2763,7 +2974,7 @@
       "sourceKind": "release",
       "publishedAt": "2026-12-21T21:16:51.000Z",
       "confidence": "single-source",
-      "score": 0.459,
+      "score": 0.45,
       "sources": [
         {
           "title": "v0.29.0",
@@ -2777,7 +2988,7 @@
       "href": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0"
     },
     {
-      "id": "2026-12-22-i-saw-the-wacky-huawei-ai-machine-taking-on-nvidia-it-just-m",
+      "id": "2026-12-23-i-saw-the-wacky-huawei-ai-machine-taking-on-nvidia-it-just-m",
       "slug": "i-saw-the-wacky-huawei-ai-machine-taking-on-nvidia-it-just-m",
       "beat": "infrastructure",
       "editorial": {
@@ -2806,7 +3017,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5006795524691359,
+          "recency": 0.45768424382716044,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2825,13 +3036,13 @@
         "originalPublishedAt": "2026-12-21T10:45:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
       "publishedAt": "2026-12-21T10:45:00.000Z",
       "confidence": "single-source",
-      "score": 0.442,
+      "score": 0.433,
       "sources": [
         {
           "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -2845,7 +3056,7 @@
       "href": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
     },
     {
-      "id": "2026-12-22-gpt-ada-helps-physicists-make-progress-on-decades-old-proble",
+      "id": "2026-12-23-gpt-ada-helps-physicists-make-progress-on-decades-old-proble",
       "slug": "gpt-ada-helps-physicists-make-progress-on-decades-old-proble",
       "beat": "models",
       "editorial": {
@@ -2874,7 +3085,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.43470733024691355,
+          "recency": 0.39171202160493823,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2893,14 +3104,14 @@
         "originalPublishedAt": "2026-12-21T06:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.416,
+      "score": 0.408,
       "sources": [
         {
           "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -2914,7 +3125,7 @@
       "href": "https://openai.com/index/gpt-ada-physics"
     },
     {
-      "id": "2026-12-22-i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely",
+      "id": "2026-12-23-i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely",
       "slug": "i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely",
       "beat": "agents",
       "editorial": {
@@ -2943,7 +3154,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.1638739969135803,
+          "recency": 0.12087868827160486,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -2962,14 +3173,14 @@
         "originalPublishedAt": "2026-12-20T10:30:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-20T11:30:08.770Z",
-        "contentVerifiedAt": "2026-12-22T22:41:59.145Z",
+        "contentVerifiedAt": "2026-12-23T01:47:43.629Z",
         "eventDate": null
       },
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens.",
       "publishedAt": "2026-12-20T10:30:00.000Z",
       "confidence": "single-source",
-      "score": 0.374,
+      "score": 0.366,
       "sources": [
         {
           "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
