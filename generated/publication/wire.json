@@ -2,40 +2,51 @@
   "version": 1,
   "mode": "wire",
   "passed": true,
-  "checkedAt": "2026-12-24T04:37:58.857Z",
-  "harvestedAt": "2026-12-24T04:37:58.343Z",
+  "checkedAt": "2026-12-24T13:06:22.020Z",
+  "harvestedAt": "2026-12-24T13:06:21.166Z",
   "metrics": {
-    "successfulFeeds": 69,
+    "successfulFeeds": 67,
     "totalFeeds": 69,
-    "collected": 1483,
-    "usable": 420,
+    "collected": 1470,
+    "usable": 399,
     "selected": 40,
     "recentItems": 40,
     "publishers": 14
   },
-  "failedSources": [],
-  "warnings": [],
+  "failedSources": [
+    {
+      "source": "Nature Machine Intelligence",
+      "error": "HTTP 503"
+    },
+    {
+      "source": "bioRxiv neuroscience",
+      "error": "HTTP 500"
+    }
+  ],
+  "warnings": [
+    "2 collection endpoint(s) failed; inspect the source-health report"
+  ],
   "errors": [],
   "topStories": [
     {
-      "title": "b13682",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682"
+      "title": "b13688",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688"
     },
     {
-      "title": "ciflow/trunk/209683: [UPDATE] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209683"
+      "title": "b13687",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687"
     },
     {
-      "title": "v2.1.358",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+      "title": "b13685",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685"
     },
     {
-      "title": "0.181.0-alpha.15",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15"
+      "title": "b13689: model : set n_rot for plamo2 (#35789)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689"
     },
     {
-      "title": "ciflow/trunk/209732: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209732"
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     }
   ]
 }

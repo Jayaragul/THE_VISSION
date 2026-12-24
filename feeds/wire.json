@@ -7,19 +7,19 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-24T08:54:07.005Z",
+    "updated_at": "2026-12-24T13:06:21.166Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:f02821a396cbde5884a6e2e15dc9bf700c1826a5833a6eb08b0da813148c766d",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
-      "title": "b13685: ggml : add HGGC backend (#34899)",
-      "content_text": "<ul> <li>ggml : add PPU backend</li> </ul> <p>Enable PPU inference through the HGGC runtime and ACBLAS.<br> Reuse CUDA kernels with backend registration, build support and fallbacks for NVIDIA-only paths.</p> <p>Assisted-by: Qoder</p> <ul> <li>ggml : rename PPU backend to HGGC</li> </ul> <p>Name the backend after the H",
-      "date_published": "2026-12-24T08:39:05.000Z",
+      "id": "urn:vission:news:298379ae0079a71bb23faceeaedaba24e73542301049917d04b50fbaf35207c6",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688",
+      "title": "b13688",
+      "content_text": "<details open=\"\"> <p>models : add GLM-5.4 text support (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7222048104\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35707\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/l",
+      "date_published": "2026-12-24T13:06:13.000Z",
       "tags": [
         "wire"
       ],
@@ -28,9 +28,252 @@
         "kind": "wire_headline",
         "sources": [
           {
-            "title": "b13685: ggml : add HGGC backend (#34899)",
+            "title": "b13688",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:8905c0ab1f8d72e08d0e960b9b6fd196e569bc01faee1b5bd6f424178ff01640",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+      "title": "b13687",
+      "content_text": "<details open=\"\"> <p>vulkan: add Intel Xe2 int8 coopmat matmul support (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7190291292\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35560\" data-hovercard-type=\"pull_request\" data-hovercard-",
+      "date_published": "2026-12-24T12:55:34.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13687",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:f02821a396cbde5884a6e2e15dc9bf700c1826a5833a6eb08b0da813148c766d",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+      "title": "b13685",
+      "content_text": "<details open=\"\"> <p>ggml : add HGGC backend (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7050498760\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34899\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/llama.cpp/p",
+      "date_published": "2026-12-24T12:35:17.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13685",
             "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
             "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:a536196a368f42b51dc40dc516593dfadb711e2a445d2c52b002e37326fbc4f4",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689",
+      "title": "b13689: model : set n_rot for plamo2 (#35789)",
+      "content_text": "<p>The first layer of PLaMo 2 has no attention heads, so the loader leaves n_rot at 0, RoPE is skipped and the first decode aborts on the unused position input.<br> Set n_rot from the head size next to the key and value lengths, and put the recurrent layer first in the test model so that test-llama-archs covers this la",
+      "date_published": "2026-12-24T12:22:45.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13689: model : set n_rot for plamo2 (#35789)",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "content_text": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some ",
+      "date_published": "2026-12-24T10:50:37.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "publisher": "The Verge"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:bbf2dd10743ed3c7a7ec3333b6d360206c6c40d2a5b5c8a1a0c9a2fe4cd8d5f6",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks",
+      "external_url": "https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks",
+      "title": "Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks",
+      "content_text": "Singapore’s online community was served a kaleidoscope of talking points this year, ranging from viral moments in politics and diplomacy to artificial intelligence and ambassadors. For weeks, heated discourse also centred on the annual transboundary smog that triggered neighbourly jibes and much finger-pointing. We rec",
+      "date_published": "2026-12-24T10:00:08.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks",
+            "url": "https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "external_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "title": "AI is giving people an extreme case of future shock",
+      "content_text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI ",
+      "date_published": "2026-12-24T10:00:00.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "AI is giving people an extreme case of future shock",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+            "publisher": "MIT Technology Review"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:42f83960da828804517828780a181f47c1b9a0fa0d2f224ecdcb9448ad3f3a4d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb31190c6649f7fc4eae319ce660618b44cdeb6b6",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb31190c6649f7fc4eae319ce660618b44cdeb6b6",
+      "title": "trunk/b31190c6649f7fc4eae319ce660618b44cdeb6b6: Fix out-of-range shift counts on MPS (#202784)",
+      "content_text": "<p>Go through the following checklist</p> <ul class=\"contains-task-list\"> <li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> Passes lint (<code>spin fixlint</code>)</li> <li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disab",
+      "date_published": "2026-12-24T09:51:29.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/b31190c6649f7fc4eae319ce660618b44cdeb6b6: Fix out-of-range shift counts on MPS (#202784)",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb31190c6649f7fc4eae319ce660618b44cdeb6b6",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:8445a5ad7173e52f9144444d87a36b5c417c00f12d87641229c679b127ed13a8",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+      "external_url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+      "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
+      "content_text": "Singapore public healthcare group NHG Health ⁠was the ⁠target of a suspected ⁠cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the ‌national health tech agency Synapxe. In the press release posted on the h",
+      "date_published": "2026-12-24T09:29:08.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:56b91f1252eb4aa97be0ad75a4d9a51ae45281e8938a0cb86b939bcc652ef377",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "external_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "title": "v0.36.0rc2",
+      "content_text": "<p>[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…</p>",
+      "date_published": "2026-12-24T09:14:36.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "v0.36.0rc2",
+            "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+            "publisher": "vLLM — releases"
           }
         ],
         "editorial": null,
@@ -99,7 +342,7 @@
       "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
       "external_url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
       "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-      "content_text": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had seen an ",
+      "content_text": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had see",
       "date_published": "2026-12-24T07:00:17.000Z",
       "tags": [
         "wire"
@@ -112,33 +355,6 @@
             "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
             "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
             "publisher": "SCMP — China"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:f6a0ea3eca02533412ce031478ab84e36cf3d6e49f5087eea4db68df70131fbe",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
-      "title": "ciflow/xpu/205111: refined test cases",
-      "content_text": "<p>Signed-off-by: Ma, Jing1 <a href=\"mailto:jing1.ma@intel.com\">jing1.ma@intel.com</a></p>",
-      "date_published": "2026-12-24T06:29:01.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/205111: refined test cases",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -274,33 +490,6 @@
             "title": "v0.40.26",
             "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
             "publisher": "Ollama — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c414484d68efae6f22d84f1d95746f0b09bec19232642673e4d102cae3ade0a6",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
-      "title": "b13682",
-      "content_text": "<details open=\"\"> <p>opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6140123088\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/31485\" data-hovercard-type=\"pull_request",
-      "date_published": "2026-12-24T05:19:40.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13682",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
-            "publisher": "llama.cpp — releases"
           }
         ],
         "editorial": null,
@@ -592,60 +781,6 @@
       }
     },
     {
-      "id": "urn:vission:news:ddf1bd4077ec54a648a5131b23014ae098ebbc1e23797b51481c7cae655b0886",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
-      "title": "b13681",
-      "content_text": "<details open=\"\"> <p>llama : gather DFlash target features on the target device (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7203979187\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35642\" data-hovercard-type=\"pull_request\" data-h",
-      "date_published": "2026-12-24T02:41:05.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13681",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:469839285910d0da21bc86c9023ef5533b0550c1cb12cba6435a8b85b8a64325",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
-      "title": "b13680",
-      "content_text": "<details open=\"\"> <p>hex-gdn: use widening multiply on qf16 add result in f16 output path (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7051907928\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/34902\" data-hovercard-type=\"pull_reque",
-      "date_published": "2026-12-24T02:19:40.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13680",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:09352137d5064cb0485f15288cfa90b83437dd7b22bab1e063733612b060dba0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
       "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
@@ -717,33 +852,6 @@
             "title": "v0.40.26-rc0",
             "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
             "publisher": "Ollama — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1fa0a13a2136cb8eef01862621bea6e6360f24c368d8cfe1074318faa7f789c0",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-      "external_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-      "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-      "content_text": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks, Octopus and the Faster Pa",
-      "date_published": "2026-12-24T00:30:06.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-            "publisher": "SCMP — China"
           }
         ],
         "editorial": null,
@@ -1040,114 +1148,6 @@
           {
             "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-            "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:427fda9871f4f408903be60da07b530f2f78659a25e4147f36f2775eecc06934",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "external_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "content_text": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "date_published": "2026-12-23T16:01:07.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "US AI regulations, from principles to (a lack of) actions",
-            "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-            "publisher": "Ars Technica"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:51a55f59a1ebf7c0ec5ca1ba86bab6e3ed4d9e635731e03b035583cadc4d8cae",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-      "content_text": "<p>We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these mo",
-      "date_published": "2026-12-23T16:00:00.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-            "publisher": "AWS — What’s New"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:51a741208226a7658724b7279c89dbffa5c9c6504c737c315a604e9cc3b0f475",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "title": "Claude is refusing to do a ton of math now",
-      "content_text": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it d",
-      "date_published": "2026-12-23T15:13:22.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Claude is refusing to do a ton of math now",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-            "publisher": "The Verge"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "content_text": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experien",
-      "date_published": "2026-12-23T14:03:21.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Friend’s AI pendant is now $999 per month",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
             "publisher": "The Verge"
           }
         ],
