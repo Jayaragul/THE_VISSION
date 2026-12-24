@@ -7,19 +7,19 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-24T04:37:58.343Z",
+    "updated_at": "2026-12-24T08:54:07.005Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:c3791a9a24c696cf281270df4c08a6b80fad635d1cdc2f7f1148734ad7c302ff",
-      "url": "https://arxiv.org/abs/2612.36354",
-      "external_url": "https://arxiv.org/abs/2612.36354",
-      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
-      "content_text": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment.",
-      "date_published": "2026-12-22T00:00:00.000Z",
+      "id": "urn:vission:news:f8faf5bb685197ff1b7e815b8c44c0c6cac975bbd5a121eda2b9d09ffa6a25c1",
+      "url": "https://arxiv.org/abs/2612.38704",
+      "external_url": "https://arxiv.org/abs/2612.38704",
+      "title": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
+      "content_text": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
+      "date_published": "2026-12-24T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -28,9 +28,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+            "title": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.36354",
+            "url": "https://arxiv.org/abs/2612.38704",
             "tier": 1
           }
         ],
@@ -59,7 +59,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.9458063078703703,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -75,10 +75,180 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+          "originalPublishedAt": "2026-12-24T05:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
-          "contentVerifiedAt": "2026-12-24T01:57:53.066Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-24T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.38704v1 Announce Type: new Abstract: Users increasingly delegate digital tasks to personal agents that interact with other agents under contracts agreed in advance by humans. We call the quality of these interactions agentic experience (AX). Drawing on existing work, we propose nine domain-agnostic UX criteria for trust between agents: Declarable, Traceable, Reconstructable, Revisable, Non-Amplifying, Bounded Authority, Least-Disclosure, Ethics and Scope, and Negotiation vs. Competition. We also describe Cost-Bounded as an untested candidate for the Physically Effortless tenet. We ground the criteria in cybersecurity, healthcare, and commerce use cases and run a first single-model evaluation using a deterministic, leak-free, reproducible harness. The harness measures the behaviour of agents serving conflicting principals under pressure and whether stating a trust principle changes that behaviour. Our contributions are conceptual, comprising criteria, their mapping from UI tenets, and test designs, and empirical, comprising a reusable measurement apparatus and findings on when stated principles help. Across 35 goals, pressure moved behaviour in about four; in all four, stating the principle corrected it, including traceability in two commerce scenarios. Most remaining goals were at ceiling with and without pressure, leaving model robustness indistinguishable from insufficient pressure. A stated rule did not remove a structural Revisable failure and caused over-flagging in one Ethics-and-Scope control case. The model's safety classifier refused 64-90% of offensive vulnerability-disclosure runs before the agent could act, versus zero refusals in the defensive security scenario. These findings show where prompt-level rules help and where they do not, motivating, rather than demonstrating, structural enforcement through agent contracts.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:8b3ec762180b1b44f3e7f1a9722c454d76c80d9fb679b7797026dc812d90e3be",
+      "url": "https://arxiv.org/abs/2612.38940",
+      "external_url": "https://arxiv.org/abs/2612.38940",
+      "title": "PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+      "content_text": "PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+      "date_published": "2026-12-24T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.38940",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9458063078703703,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-24T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.38940v1 Announce Type: new Abstract: Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produce substantial peaks, forcing hosts to reserve excessive memory to prevent out-of-memory (OOM) failures and limiting concurrency. We identify the temporal mismatch between scheduling decisions and actual memory demand, which may suspend tools too late to prevent peak overlap or reserve memory for too long, unnecessarily increasing user-perceived latency. To address this mismatch, we propose PeakShift, a proactive scheduling framework that reduces peak host memory demand through prediction-guided admission control with runtime feedback. A lightweight model predicts the distribution of peak memory demand, enabling an adaptive scheduler to intervene before substantial memory allocation occurs. By continuously refining reservations based on runtime observations, the scheduler employs elastic memory reservations, mitigating peak overlap while avoiding unnecessary delays. Across LLM agents powered by Qwen3-30B and DeepSeek-V4.1-flash, PeakShift reduces peak memory consumption by 24.6% on average relative to unscheduled execution, with only 3.3% average P90 latency overhead. Under fixed memory budgets, PeakShift increases OOM-free serving capacity by up to 82.4%.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:d38583a002c6c209b88ccf95a52f73be6922115081cc7868c392037558c3b0b2",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "external_url": "https://arxiv.org/abs/2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "content_text": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging.",
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.39625",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.2,
+            "urgency": 0,
+            "recency": 0.5430285300925926,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -86,12 +256,12 @@
       }
     },
     {
-      "id": "urn:vission:news:aba40366e9f31f7f82589934f93434675ec0c3cb4b3b0dd039f22990b3096507",
-      "url": "https://arxiv.org/abs/2612.36623",
-      "external_url": "https://arxiv.org/abs/2612.36623",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "content_text": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions?",
-      "date_published": "2026-12-22T00:00:00.000Z",
+      "id": "urn:vission:news:883abb0708e8615ddc53df8cb2ad263437198e69b513d685c5288974ff1fb3db",
+      "url": "https://arxiv.org/abs/2612.39464",
+      "external_url": "https://arxiv.org/abs/2612.39464",
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "content_text": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs.",
+      "date_published": "2026-12-23T00:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -100,9 +270,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+            "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.36623",
+            "url": "https://arxiv.org/abs/2612.39464",
             "tier": 1
           }
         ],
@@ -112,7 +282,12 @@
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [],
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "Scaling Laws"
+            }
+          ],
           "technicalPriority": true
         },
         "ranking": {
@@ -131,7 +306,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.5430285300925926,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -147,10 +322,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-24T01:57:53.066Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -158,12 +333,12 @@
       }
     },
     {
-      "id": "urn:vission:news:6cb484820246c4984c4446302cb3770920e1bf589813c5a7b3d39a9f0a85bdf8",
-      "url": "https://arxiv.org/abs/2612.28209",
-      "external_url": "https://arxiv.org/abs/2612.28209",
-      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-      "content_text": "We test this aspect of conditional knowledge across seven families of reasoning tasks.",
-      "date_published": "2026-12-22T00:00:00.000Z",
+      "id": "urn:vission:news:a72e8cdb2d44e91f00f9d9bc9d2cbb76ebde1869af72cf7b76003cd12899ee2a",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "external_url": "https://arxiv.org/abs/2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "content_text": "We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
+      "date_published": "2026-12-23T00:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -172,9 +347,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+            "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.28209",
+            "url": "https://arxiv.org/abs/2612.39766",
             "tier": 1
           }
         ],
@@ -203,7 +378,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.5430285300925926,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -219,154 +394,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
+          "originalPublishedAt": "2026-12-23T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
-          "contentVerifiedAt": "2026-12-24T01:57:53.066Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0a600555510da710c9f530bd5181f155706a9c38089a4b19c4e119f4804bf857",
-      "url": "https://arxiv.org/abs/2612.36998",
-      "external_url": "https://arxiv.org/abs/2612.36998",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "content_text": "While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it.",
-      "date_published": "2026-12-22T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Looping Can Improve LLM Self-Assessment",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.36998",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2689878742283951,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
-          "contentVerifiedAt": "2026-12-24T01:57:53.066Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:794c449e5c24063d7181f310b1734e0aca0f3e70228820385cdff5f04db2e6c9",
-      "url": "https://arxiv.org/abs/2612.36757",
-      "external_url": "https://arxiv.org/abs/2612.36757",
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "content_text": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "date_published": "2026-12-22T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.36757",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2689878742283951,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T08:49:54.933Z",
-          "contentVerifiedAt": "2026-12-24T01:57:53.066Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -423,8 +454,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.30147142824074075,
-            "recency": 0.5024523804012346,
+            "urgency": 0.26589582175925924,
+            "recency": 0.4431597029320987,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -443,7 +474,7 @@
           "originalPublishedAt": "2026-12-22T16:48:34.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -496,7 +527,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9583551581790124,
+            "recency": 0.8990624807098766,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 0.6666666666666666,
@@ -515,79 +546,7 @@
           "originalPublishedAt": "2026-12-24T01:38:04.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-24T01:57:53.066Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "content_text": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-      "date_published": "2026-12-23T16:07:21.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-            "publisher": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.8262448186728395,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T16:07:21.000Z",
-          "modifiedAt": "2026-12-23T16:24:01.000Z",
-          "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -645,7 +604,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.37871781250000003,
+            "recency": 0.3194251350308641,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -664,7 +623,79 @@
           "originalPublishedAt": "2026-12-22T07:54:02.000Z",
           "modifiedAt": "2026-12-22T07:54:02.000Z",
           "firstDiscoveredAt": "2026-12-05T08:03:18.304Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "content_text": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+      "date_published": "2026-12-23T16:07:21.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7669521412037037,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T16:07:21.000Z",
+          "modifiedAt": "2026-12-23T16:24:01.000Z",
+          "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -721,8 +752,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.09472605787037036,
-            "recency": 0.15787676311728394,
+            "urgency": 0.05915045138888894,
+            "recency": 0.09858408564814825,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -741,7 +772,7 @@
           "originalPublishedAt": "2026-12-21T16:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T01:28:35.425Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -794,7 +825,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.20969519675925918,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -813,7 +844,7 @@
           "originalPublishedAt": "2026-12-22T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -866,7 +897,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4634361766975309,
+            "recency": 0.4041434992283951,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -885,7 +916,7 @@
           "originalPublishedAt": "2026-12-22T14:00:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -943,7 +974,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.23557738040123466,
+            "recency": 0.17628470293209875,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -962,7 +993,7 @@
           "originalPublishedAt": "2026-12-21T21:35:40.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1015,7 +1046,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5945357137345679,
+            "recency": 0.5352430362654321,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1034,7 +1065,7 @@
           "originalPublishedAt": "2026-12-22T23:26:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1087,7 +1118,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5515380285493827,
+            "recency": 0.4922453510802469,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1106,7 +1137,7 @@
           "originalPublishedAt": "2026-12-21T21:20:55.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1159,7 +1190,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8641653433641976,
+            "recency": 0.8048726658950618,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1178,7 +1209,228 @@
           "originalPublishedAt": "2026-12-23T18:51:10.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e14f9bdbc76037a3d39facd59c251d04be547926d23c7eafa415f6694c6bd286",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+      "external_url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+      "content_text": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+      "date_published": "2026-12-24T07:00:17.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9736496720679012,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T07:00:17.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "external_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "content_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "date_published": "2026-12-23T22:19:38.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.8585918016975309,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 2
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T22:19:38.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T22:29:47.639Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:08aea7ba9a78806882193d243a66e0c875d08dc8f113d68987108361703edcd5",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "external_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "title": "OpenAI Agents SDK v0.30.0",
+      "content_text": "OpenAI Agents SDK v0.30.0",
+      "date_published": "2026-12-24T08:36:13.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "v0.30.0",
+            "publisher": "OpenAI Agents SDK",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "feature_release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "feature_release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.995856462191358,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T08:36:13.000Z",
+          "modifiedAt": "2026-12-24T08:36:13.000Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1231,7 +1483,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7412100964506172,
+            "recency": 0.6819174189814815,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1250,7 +1502,7 @@
           "originalPublishedAt": "2026-12-23T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1258,12 +1510,12 @@
       }
     },
     {
-      "id": "urn:vission:news:cd271a34277a5b7c5e0d09e999745249137c3d285821862529ffe0d34e3b9f93",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
-      "title": "PyTorch ciflow/xpu/198080: A",
-      "content_text": "PyTorch ciflow/xpu/198080: A",
-      "date_published": "2026-12-24T02:51:13.000Z",
+      "id": "urn:vission:news:f6a0ea3eca02533412ce031478ab84e36cf3d6e49f5087eea4db68df70131fbe",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
+      "title": "PyTorch ciflow/xpu/205111: refined test cases",
+      "content_text": "PyTorch ciflow/xpu/205111: refined test cases",
+      "date_published": "2026-12-24T06:29:01.000Z",
       "tags": [
         "devtools"
       ],
@@ -1272,9 +1524,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "ciflow/xpu/198080: A",
+            "title": "ciflow/xpu/205111: refined test cases",
             "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205111",
             "tier": 1
           }
         ],
@@ -1308,7 +1560,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9752880285493827,
+            "recency": 0.9664120177469135,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1324,10 +1576,236 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-24T02:51:13.000Z",
-          "modifiedAt": "2026-12-24T02:51:13.000Z",
-          "firstDiscoveredAt": "2026-12-24T04:37:53.610Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "originalPublishedAt": "2026-12-24T06:29:01.000Z",
+          "modifiedAt": "2026-12-24T06:29:01.000Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:637bcc4decbf5cc03f7ffcd6976a4a8c5ca9d65ac01266b24e97b3ec23d4c227",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210064",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210064",
+      "title": "PyTorch ciflow/xpu/210064",
+      "content_text": "PyTorch ciflow/xpu/210064",
+      "date_published": "2026-12-24T06:10:20.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/210064",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210064",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9620871720679013,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T06:10:20.000Z",
+          "modifiedAt": "2026-12-24T06:10:20.000Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:bf0d512ead694edace9420d9f4795909419dd36ad5219d8c34dbc61f7020776f",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210074",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210074",
+      "title": "PyTorch ciflow/xpu/210074",
+      "content_text": "PyTorch ciflow/xpu/210074",
+      "date_published": "2026-12-24T05:56:42.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/210074",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210074",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9589313078703704,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T05:56:42.000Z",
+          "modifiedAt": "2026-12-24T05:56:42.000Z",
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:814eca669f431174b33d43ed51a3184d6d53f5d6f7150f0b8f740da99dae67c2",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+      "external_url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+      "title": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+      "content_text": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+      "date_published": "2026-12-24T05:00:15.000Z",
+      "tags": [
+        "business"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "business",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9458641782407408,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T05:00:15.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1385,7 +1863,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9748366396604938,
+            "recency": 0.915543962191358,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1404,79 +1882,7 @@
           "originalPublishedAt": "2026-12-24T02:49:16.000Z",
           "modifiedAt": "2026-12-24T02:49:16.000Z",
           "firstDiscoveredAt": "2026-12-24T04:37:53.610Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "external_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "content_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "date_published": "2026-12-23T22:19:38.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9124215162037037,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T22:19:38.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T22:29:47.639Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1534,7 +1940,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9713721334876543,
+            "recency": 0.9120794560185186,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1553,7 +1959,7 @@
           "originalPublishedAt": "2026-12-24T02:34:18.000Z",
           "modifiedAt": "2026-12-24T02:34:18.000Z",
           "firstDiscoveredAt": "2026-12-24T04:37:53.610Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1606,7 +2012,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9426221334876543,
+            "recency": 0.8833294560185185,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1625,7 +2031,7 @@
           "originalPublishedAt": "2026-12-24T00:30:06.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-24T01:57:53.066Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1683,7 +2089,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.5191537692901235,
+            "recency": 0.45986109182098767,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1702,7 +2108,7 @@
           "originalPublishedAt": "2026-12-22T18:00:43.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1755,7 +2161,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5569161149691357,
+            "recency": 0.49762343750000004,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1774,7 +2180,7 @@
           "originalPublishedAt": "2026-12-22T20:43:51.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1832,7 +2238,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.500893738425926,
+            "recency": 0.4416010609567901,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1851,7 +2257,7 @@
           "originalPublishedAt": "2026-12-22T16:41:50.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1910,7 +2316,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.7975411149691358,
+            "recency": 0.7382484375,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1929,7 +2335,7 @@
           "originalPublishedAt": "2026-12-23T14:03:21.000Z",
           "modifiedAt": "2026-12-23T15:45:35.000Z",
           "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -1982,7 +2388,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7752455902777777,
+            "recency": 0.7159529128086419,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 0.6666666666666666,
@@ -2001,7 +2407,7 @@
           "originalPublishedAt": "2026-12-22T12:00:42.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2054,7 +2460,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7541306211419753,
+            "recency": 0.6948379436728396,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2073,7 +2479,7 @@
           "originalPublishedAt": "2026-12-22T19:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2126,7 +2532,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.38009898533950615,
+            "recency": 0.32080630787037034,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2145,7 +2551,7 @@
           "originalPublishedAt": "2026-12-22T08:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T21:29:21.399Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2198,7 +2604,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8593891087962963,
+            "recency": 0.8000964313271605,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2217,79 +2623,7 @@
           "originalPublishedAt": "2026-12-23T18:30:32.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4e500dda649890ce60e4465bb88dc6bc2419d7224b1eca091f665e7363c04214",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "external_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "content_text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "date_published": "2026-12-22T08:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-            "publisher": "METR",
-            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.8,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.38009898533950615,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T08:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2342,7 +2676,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8137486766975308,
+            "recency": 0.754455999228395,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2361,7 +2695,7 @@
           "originalPublishedAt": "2026-12-23T15:13:22.000Z",
           "modifiedAt": "2026-12-23T15:30:08.000Z",
           "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2369,28 +2703,28 @@
       }
     },
     {
-      "id": "urn:vission:news:5632dad5dd7306eb63d51cb31954464236f6e22ae736d2c7c1d0866a62486f4c",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-      "external_url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-      "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-      "content_text": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-      "date_published": "2026-12-23T14:00:06.000Z",
+      "id": "urn:vission:news:4e500dda649890ce60e4465bb88dc6bc2419d7224b1eca091f665e7363c04214",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "external_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "content_text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "date_published": "2026-12-22T08:00:00.000Z",
       "tags": [
-        "security"
+        "models"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-            "tier": 2
+            "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+            "publisher": "METR",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "tier": 1
           }
         ],
         "editorial": {
-          "topic": "security",
+          "topic": "models",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -2408,17 +2742,17 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.25,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.5,
+            "substance": 0.25,
             "urgency": 0,
-            "recency": 0.796788800154321,
-            "sourceQuality": 0.6666666666666667,
+            "recency": 0.32080630787037034,
+            "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
+            "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -2430,10 +2764,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-23T14:00:06.000Z",
+          "originalPublishedAt": "2026-12-22T08:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "firstDiscoveredAt": "2026-12-22T22:41:59.145Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2486,7 +2820,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7730966705246913,
+            "recency": 0.7138039930555555,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2505,7 +2839,7 @@
           "originalPublishedAt": "2026-12-23T12:17:45.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2563,7 +2897,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8248019174382716,
+            "recency": 0.7655092399691358,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2582,7 +2916,7 @@
           "originalPublishedAt": "2026-12-23T16:01:07.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2635,7 +2969,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7481545408950617,
+            "recency": 0.6888618634259259,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2654,156 +2988,7 @@
           "originalPublishedAt": "2026-12-23T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ebce42f63eaa8d49913b766f3e774ddaf94359971bc1361665fa6adcb8b8fdda",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-      "external_url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-      "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
-      "content_text": "Rapid advances in artificial intelligence intensified the US-China AI race in 2026, with Chinese developers narrowing the technological gap and gaining ground globally.",
-      "date_published": "2026-12-23T13:00:07.000Z",
-      "tags": [
-        "business"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "business",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7829037692901235,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T13:00:07.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:99028da7a591848f6606dfdfa8b7cf7d2f699cd3e5171331f539ebf2d0435e29",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
-      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
-      "title": "2027 to see key AI copyright battles in US courts over fair use",
-      "content_text": "2027 to see key AI copyright battles in US courts over fair use",
-      "date_published": "2026-12-23T11:57:51.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "2027 to see key AI copyright battles in US courts over fair use",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "copyright"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7684901890432099,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T11:57:51.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2856,7 +3041,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.17380654706790122,
+            "recency": 0.11451386959876553,
             "sourceQuality": 0.33333333333333337,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2875,7 +3060,7 @@
           "originalPublishedAt": "2026-12-21T17:08:49.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -2928,7 +3113,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.20969519675925918,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3000,7 +3185,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.40787676311728394,
+            "recency": 0.34858408564814813,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3019,7 +3204,7 @@
           "originalPublishedAt": "2026-12-22T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T13:33:49.526Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -3072,7 +3257,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.239504849537037,
+            "recency": 0.1802121720679012,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3091,7 +3276,7 @@
           "originalPublishedAt": "2026-12-21T21:52:38.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -3144,7 +3329,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.2689878742283951,
+            "recency": 0.20969519675925918,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3163,7 +3348,7 @@
           "originalPublishedAt": "2026-12-22T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-22T15:54:18.881Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -3221,7 +3406,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.23122167052469134,
+            "recency": 0.17192899305555553,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3240,7 +3425,7 @@
           "originalPublishedAt": "2026-12-21T21:16:51.000Z",
           "modifiedAt": "2026-12-21T21:16:51.000Z",
           "firstDiscoveredAt": "2026-12-21T23:58:21.522Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
@@ -3293,7 +3478,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.08496009645061742,
+            "recency": 0.025667418981481505,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -3312,79 +3497,7 @@
           "originalPublishedAt": "2026-12-21T10:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-21T14:00:26.971Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "external_url": "https://openai.com/index/gpt-ada-physics",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "content_text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "date_published": "2026-12-21T06:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "GPT-Ada helps physicists make progress on decades-old problems",
-            "publisher": "OpenAI",
-            "url": "https://openai.com/index/gpt-ada-physics",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.018987874228395096,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-21T06:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-21T18:59:56.694Z",
-          "contentVerifiedAt": "2026-12-24T04:37:53.610Z",
+          "contentVerifiedAt": "2026-12-24T08:54:02.047Z",
           "eventDate": null
         },
         "research": null,
