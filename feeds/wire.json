@@ -7,12 +7,255 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-25T01:53:40.478Z",
+    "updated_at": "2026-12-25T04:17:34.406Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:bec19b3c0a4514442db263dd48c511fdb822271e6c89d7eae5653e851b25ec69",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+      "title": "b13709",
+      "content_text": "<p>sycl: fix local memory size in SOFT_MAX (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7222207190\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/35708\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ggml-org/llama.cpp/pul",
+      "date_published": "2026-12-25T03:55:42.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "b13709",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+            "publisher": "llama.cpp — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:cd271a34277a5b7c5e0d09e999745249137c3d285821862529ffe0d34e3b9f93",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
+      "title": "ciflow/xpu/198080: [dynamo] Compile privateuse1 stream/synchronize/exchange_device calls",
+      "content_text": "<p>TorchInGraphFunctionVariable only registered torch.cuda/xpu/mps/cpu<br> current_stream, synchronize and exchange_device functions, so a<br> PrivateUse1 backend (e.g. NPU) could not use these APIs under<br> torch.compile(): the calls either graph-broke, or hit cuda-only codegen<br> -- exchange_device_helper hard-code",
+      "date_published": "2026-12-25T03:28:55.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/198080: [dynamo] Compile privateuse1 stream/synchronize/exchange_device calls",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F198080",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:0fade968fc9f72726df14abf28bc2c8ef685393f16c473bc29be7c6a959b28c9",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210482",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210482",
+      "title": "ciflow/xpu/210482: [XPU] Move the n-1 Linux CI image to OMIX 0.5.0",
+      "content_text": "<p>Keep n-1 one OMIX release behind n, which this PR moves to 0.6.0.</p> <p>Test Plan:</p> <div class=\"highlight highlight-source-shell notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"bash -n .ci/docker/build.sh git diff --check lintrunner .ci/docker/build.sh\"><pre>bash -n .ci/docker/b",
+      "date_published": "2026-12-25T03:25:33.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/210482: [XPU] Move the n-1 Linux CI image to OMIX 0.5.0",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210482",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:5bc16eb7856fe55646556be74d78d45fa23b755a5b5e0961e4587a60e3d6059a",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "title": "rust-v0.181.0-alpha.22",
+      "content_text": "<p>Release 0.181.0-alpha.22</p>",
+      "date_published": "2026-12-25T03:23:42.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "rust-v0.181.0-alpha.22",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+            "publisher": "OpenAI Codex — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:9185f122be6f4dc055c01f7caded1fd1b69c4b44f67162216f336e70c0529d10",
+      "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "external_url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+      "content_text": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech reckoning from China From EVs to robotics, China’s advancement in cutting-edge tech has",
+      "date_published": "2026-12-25T03:20:07.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+            "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b21cd36b6fad009b0b3650da90c1a13cd618a2c684770f2f45a7687b7dd62a3d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "content_text": "<p>[dynamo] Fix test_advanced_contextmanager_as_argument_error for the n…</p>",
+      "date_published": "2026-12-25T03:04:26.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:87a536c7066c748e2261cd7fa93633430b53b2b86d72c48784fe089c7ace2192",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "external_url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "content_text": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the matter told the South China Morning Post on Thursday. The comments come amid rumours on Chinese social med",
+      "date_published": "2026-12-25T03:00:13.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+            "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+            "publisher": "SCMP — China"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:e487b9ce289c4d6afc40776603af80f72102b3df0785b623beec7ff561eb0ee8",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "title": "trunk/f3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "content_text": "<p>[XPU][Inductor] Skip AOT eager compatibility test pending XPUGraph RN…</p>",
+      "date_published": "2026-12-25T02:08:50.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "trunk/f3e92a6baba950e95344b77289dd8ed36e8ddfff",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff3e92a6baba950e95344b77289dd8ed36e8ddfff",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:06b752224bce8d746f0e6b14cd84872ec3e5b348aa748b6103863525af8ca11c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209921",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209921",
+      "title": "ciflow/xpu/209921",
+      "content_text": "<p>Optimize code format</p>",
+      "date_published": "2026-12-25T02:04:55.000Z",
+      "tags": [
+        "wire"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "wire_headline",
+        "sources": [
+          {
+            "title": "ciflow/xpu/209921",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209921",
+            "publisher": "PyTorch — releases"
+          }
+        ],
+        "editorial": null,
+        "ranking": null,
+        "timestamps": null,
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:6794cfcb43300559e4944e3dbd1824e9182a84dd26e46ea6619141473edbf595",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
@@ -31,87 +274,6 @@
             "title": "0.181.0-alpha.21",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
             "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:9c087e31adc1fcbaa3f4ae36d62b39efa05319c2bca8ee021c02d0a047703e4b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93a9956ec345279d30476acf559e2c773aeb744a",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93a9956ec345279d30476acf559e2c773aeb744a",
-      "title": "trunk/93a9956ec345279d30476acf559e2c773aeb744a",
-      "content_text": "<p>[BE] Replace scalar bit loop with <code>std::popcnt</code> in `_sobol_engine_scr…</p>",
-      "date_published": "2026-12-25T01:44:50.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/93a9956ec345279d30476acf559e2c773aeb744a",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93a9956ec345279d30476acf559e2c773aeb744a",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:8f32f05c86ad5f67e197dce76e8b72cae64e100ba76a0761c925327c0e9877a7",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-      "title": "trunk/dcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-      "content_text": "<p>[serialization] Validate sparse results during weights-only unpicklin…</p>",
-      "date_published": "2026-12-25T01:39:19.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/dcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:36aaad1852f54bd58e90dc623cc4a33f58556836e8d6f780d7c71997442deffb",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-      "title": "trunk/978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-      "content_text": "<p>Replace remaining std::vector erase-remove idioms with std::erase_if …</p>",
-      "date_published": "2026-12-25T01:21:44.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "trunk/978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -166,60 +328,6 @@
             "title": "v0.40.26",
             "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
             "publisher": "Ollama — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:4a1a8f0f703d1307dfaa49c182f7154c8b68dbba48d432604ce4da84675abb34",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211011",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211011",
-      "title": "ciflow/trunk/211011: [UPDATE] Update",
-      "content_text": "<p>[ghstack-poisoned]</p>",
-      "date_published": "2026-12-25T00:16:07.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/trunk/211011: [UPDATE] Update",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211011",
-            "publisher": "PyTorch — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:72221d9a97bacb56adf59155cc44cd72be4163929c4da680113e4656a13f3204",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211012",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211012",
-      "title": "ciflow/trunk/211012: [UPDATE] Update",
-      "content_text": "<p>[ghstack-poisoned]</p>",
-      "date_published": "2026-12-25T00:16:07.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "ciflow/trunk/211012: [UPDATE] Update",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211012",
-            "publisher": "PyTorch — releases"
           }
         ],
         "editorial": null,
@@ -446,33 +554,6 @@
       }
     },
     {
-      "id": "urn:vission:news:400293aa76b362c7792596f997ebe4ae711b3b23abc3b2aec89be6b773807b23",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
-      "external_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
-      "title": "b13704",
-      "content_text": "<details open=\"\"> <p>ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6748621215\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ggml-org/llama.cpp/issues/33543\" data-hovercard-type=\"pull",
-      "date_published": "2026-12-24T20:35:20.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "b13704",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
-            "publisher": "llama.cpp — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
       "id": "urn:vission:news:b85430b53cf6ab157cda780940b4d86e19a08f446e0bf6530da5d8aeb849c2dd",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
       "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
@@ -489,33 +570,6 @@
           {
             "title": "0.181.0-alpha.18",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-            "publisher": "OpenAI Codex — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ca696ea036bb5d4f584d43044f703da2e3ea5971ee774f0045e4c3bd28338fe8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
-      "title": "0.181.0-alpha.17",
-      "content_text": "<p>Release 0.181.0-alpha.17</p>",
-      "date_published": "2026-12-24T16:38:21.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "0.181.0-alpha.17",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
             "publisher": "OpenAI Codex — releases"
           }
         ],
@@ -760,33 +814,6 @@
             "title": "v0.30.0",
             "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
             "publisher": "OpenAI Agents SDK — releases"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e14f9bdbc76037a3d39facd59c251d04be547926d23c7eafa415f6694c6bd286",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-      "external_url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-      "content_text": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had see",
-      "date_published": "2026-12-24T07:00:17.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-            "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-            "publisher": "SCMP — China"
           }
         ],
         "editorial": null,
@@ -1122,33 +1149,6 @@
             "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
             "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
             "publisher": "TechCrunch"
-          }
-        ],
-        "editorial": null,
-        "ranking": null,
-        "timestamps": null,
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:5576c234f354a465e6ea73fb5fb05d74b7bfced013a0e2acba22d1b0e48dbe21",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "content_text": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-      "date_published": "2026-12-23T21:52:19.000Z",
-      "tags": [
-        "wire"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "wire_headline",
-        "sources": [
-          {
-            "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-            "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-            "publisher": "AWS — Machine Learning"
           }
         ],
         "editorial": null,
