@@ -1,67 +1,67 @@
 {
   "$comment": "Written by tools/harvest.mjs. consecutiveFailures resets to 0 on any successful fetch; consecutiveEmpty counts fetches that returned 200 with no items, which consecutiveFailures cannot see. A feed at or above deadAfter is reported loudly by the harvest and should be fixed or removed from FEEDS; the weekly maintenance job reports the softer degrading and silent states before they get that far. Feeds removed from FEEDS drop out of this file on the next run.",
-  "updatedAt": "2026-12-25T21:38:36.045Z",
+  "updatedAt": "2026-12-25T22:23:46.994Z",
   "deadAfter": 8,
   "feeds": {
     "source-001": {
       "feed": "Anthropic",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 21,
       "endpoint": "https://www.anthropic.com/news",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-002": {
       "feed": "METR",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://metr.org/feed.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-003": {
       "feed": "UK AI Security Institute",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://www.aisi.gov.uk/blog",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-004": {
       "feed": "Mistral AI",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://mistral.ai/news/rss",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-005": {
       "feed": "Ai2",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 25,
       "endpoint": "https://allenai.org/rss.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-006": {
       "feed": "Hugging Face — daily papers",
@@ -79,193 +79,193 @@
       "feed": "TechCrunch",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://techcrunch.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-008": {
       "feed": "The Verge",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 10,
       "endpoint": "https://www.theverge.com/rss/index.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-009": {
       "feed": "Ars Technica",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://arstechnica.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-010": {
       "feed": "WIRED",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://www.wired.com/feed/rss",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-011": {
       "feed": "MIT Technology Review",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 10,
       "endpoint": "https://www.technologyreview.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-012": {
       "feed": "IEEE Spectrum — AI",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 30,
       "endpoint": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
-      "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
+      "httpStatus": 304,
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-013": {
       "feed": "SCMP — China",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://www.scmp.com/rss/91/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
-      "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
+      "httpStatus": 304,
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-014": {
       "feed": "NVIDIA",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 18,
       "endpoint": "https://blogs.nvidia.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-015": {
       "feed": "NVIDIA — Developer",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://developer.nvidia.com/blog/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-016": {
       "feed": "NVIDIA — Newsroom",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://nvidianews.nvidia.com/releases.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-017": {
       "feed": "Google AI",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://blog.google/technology/ai/rss/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-018": {
       "feed": "Google DeepMind",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://deepmind.google/blog/rss.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-019": {
       "feed": "OpenAI",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://openai.com/news/rss.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-020": {
       "feed": "Hugging Face — blog",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://huggingface.co/blog/feed.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-021": {
       "feed": "AWS — News Blog",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://aws.amazon.com/blogs/aws/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-022": {
       "feed": "AWS — What’s New",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 15,
       "endpoint": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-023": {
       "feed": "Amazon Science",
@@ -283,49 +283,49 @@
       "feed": "AWS — Machine Learning",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-025": {
       "feed": "Microsoft",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 10,
       "endpoint": "https://blogs.microsoft.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-026": {
       "feed": "Meta Newsroom",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 10,
       "endpoint": "https://about.fb.com/news/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-027": {
       "feed": "Meta Engineering",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 9,
       "endpoint": "https://engineering.fb.com/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-028": {
       "feed": "arXiv — cs.AI",
@@ -727,37 +727,37 @@
       "feed": "Microsoft Research",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 10,
       "endpoint": "https://www.microsoft.com/en-us/research/feed/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 304,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-062": {
       "feed": "Google Research",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://research.google/blog/rss/",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-063": {
       "feed": "Google AI Developers",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 20,
       "endpoint": "https://developers.googleblog.com/feeds/posts/default",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-065": {
       "feed": "Nature Machine Intelligence",
@@ -776,25 +776,25 @@
       "feed": "CISA advisories",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 30,
       "endpoint": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-067": {
       "feed": "NIST",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 112,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 113,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 40,
       "endpoint": "https://www.nist.gov/news-events/news/rss.xml",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     },
     "source-068": {
       "feed": "Science",
@@ -824,13 +824,13 @@
       "feed": "Anthropic Research",
       "consecutiveFailures": 0,
       "consecutiveEmpty": 0,
-      "totalRuns": 109,
-      "lastOk": "2026-12-25T21:38:31.122Z",
+      "totalRuns": 110,
+      "lastOk": "2026-12-25T22:23:45.364Z",
       "lastCount": 21,
       "endpoint": "https://www.anthropic.com/research",
-      "lastAttempt": "2026-12-25T21:38:31.122Z",
+      "lastAttempt": "2026-12-25T22:23:45.364Z",
       "httpStatus": 200,
-      "nextAttempt": "2026-12-25T22:08:31.122Z"
+      "nextAttempt": "2026-12-25T22:53:45.364Z"
     }
   }
 }
