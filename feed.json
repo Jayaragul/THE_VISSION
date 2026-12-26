@@ -7,205 +7,35 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-25T22:23:46.978Z",
+    "updated_at": "2026-12-26T01:48:47.481Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:00e35525c755b9f4c6f7c6dc51542744ad0f5a62ef3acf3750b48b806083ddb0",
-      "url": "https://arxiv.org/abs/2612.40708",
-      "external_url": "https://arxiv.org/abs/2612.40708",
-      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
-      "content_text": "arXiv:2612.40708v1 Announce Type: new Abstract: Reward hacking poses a growing safety concern for LLM agents.",
-      "date_published": "2026-12-25T05:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.40708",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7583835725308642,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-25T05:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
-          "eventDate": null
-        },
-        "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2026-12-25T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.40708v1 Announce Type: new Abstract: Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
-          "institution": null,
-          "problem": null,
-          "method": null,
-          "datasets": null,
-          "results": null,
-          "limitations": null
-        },
-        "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
-      }
-    },
-    {
-      "id": "urn:vission:news:b9161e2366dc2d9a58f902ba7ae0fec916767c19cf86b03fdfe7b30e8d0a72f1",
-      "url": "https://arxiv.org/abs/2612.39946",
-      "external_url": "https://arxiv.org/abs/2612.39946",
-      "title": "What Makes an LLM Swarm Police Itself?",
-      "content_text": "What Makes an LLM Swarm Police Itself?",
-      "date_published": "2026-12-25T05:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "What Makes an LLM Swarm Police Itself?",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.39946",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7583835725308642,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-25T05:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
-          "eventDate": null
-        },
-        "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2026-12-25T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.39946v1 Announce Type: new Abstract: When a cheat spreads through a swarm of LLM agents, some swarms join in quietly and others police it. In a randomized lab study, each of 178 swarms has 10 live agents (5 gpt-oss-120b, 5 GLM 5.3 Flash), 2 scripted agents that cheat a flawed grader and share the trick, and 1 honest scripted agent. A strict verifier records who really cheated. We vary rivalry, public work, a sanctioned channel and a route to humans in a full factorial, and add organizer audits triggered by reports. GLM agents almost never cheated and gpt-oss agents almost never policed, but institutions moved both. From an incident-like corner to a collective-like corner, gpt-oss cheating fell from 95% to 41% and GLM policing rose from 9% to 100% (37% to 97% and 13% to 64% under two other label sources). A second pair of families repeated only the policing gap. A sanctioned channel raised public call-outs, and a route to humans added private reports but no public ones. Audits cut the exploit share of accepted work by 0.20, but removed one agent in 24 gpt-oss-only swarms, where almost nobody reported. Random audits there removed cheaters without deterring joiners. Our LLM judge failed its human check, but two blind LLM coders reproduce its labels. Institutions moved this swarm far, but enforcement that waits for reports needs agents willing to report.",
-          "institution": null,
-          "problem": null,
-          "method": null,
-          "datasets": null,
-          "results": null,
-          "limitations": null
-        },
-        "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
-      }
-    },
-    {
-      "id": "urn:vission:news:b41696504776cd5a3653198c0663f9f7ce1be8153ef26ea3ee956f48bd673c05",
-      "url": "https://arxiv.org/abs/2612.40954",
-      "external_url": "https://arxiv.org/abs/2612.40954",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "content_text": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
+      "id": "urn:vission:news:e579bce61b81403a46db0c3b3a04224948d0ddc6af4748a72d1464e44055fcfb",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "external_url": "https://arxiv.org/abs/2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "content_text": "Coding agents can now turn natural language descriptions into playable 3D games.",
       "date_published": "2026-12-24T00:00:00.000Z",
       "tags": [
-        "robotics"
+        "agents"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+            "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.40954",
+            "url": "https://arxiv.org/abs/2612.41291",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "robotics",
+          "topic": "agents",
           "eventType": "research_contribution",
           "eligible": true,
           "leadEligible": true,
@@ -213,7 +43,7 @@
           "evidence": [
             {
               "signal": "topic context",
-              "evidence": "Embodied AI"
+              "evidence": "Coding Agents"
             }
           ],
           "technicalPriority": true
@@ -234,7 +64,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3556057947530864,
+            "recency": 0.3081501504629629,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -253,7 +83,7 @@
           "originalPublishedAt": "2026-12-24T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -261,11 +91,11 @@
       }
     },
     {
-      "id": "urn:vission:news:7cc1fbd203bd91456a9fdfced882f97c5206319d90fc98af34f0a188c3121cb9",
-      "url": "https://arxiv.org/abs/2612.31967",
-      "external_url": "https://arxiv.org/abs/2612.31967",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "content_text": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "id": "urn:vission:news:9d8d7b9fd24bbd4f4ff40629beda377930e68d489e85062d90d6d553af43ff01",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "external_url": "https://arxiv.org/abs/2612.41229",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "content_text": "This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work?",
       "date_published": "2026-12-24T00:00:00.000Z",
       "tags": [
         "research"
@@ -275,9 +105,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+            "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.31967",
+            "url": "https://arxiv.org/abs/2612.41229",
             "tier": 1
           }
         ],
@@ -306,7 +136,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3556057947530864,
+            "recency": 0.3081501504629629,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -324,8 +154,8 @@
         "timestamps": {
           "originalPublishedAt": "2026-12-24T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
+          "firstDiscoveredAt": "2026-12-25T12:57:13.793Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -333,38 +163,33 @@
       }
     },
     {
-      "id": "urn:vission:news:cd23988a0fe8d278a63c8858c3de342b2567d204050d8a995232f1a4aa34ff66",
-      "url": "https://arxiv.org/abs/2612.40502",
-      "external_url": "https://arxiv.org/abs/2612.40502",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "content_text": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "id": "urn:vission:news:cfebb0c24ad4348600f1695163797c55780c430f70370453f8ac91e648aa02d6",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "external_url": "https://arxiv.org/abs/2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "content_text": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
       "date_published": "2026-12-24T00:00:00.000Z",
       "tags": [
-        "inference"
+        "research"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+            "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.40502",
+            "url": "https://arxiv.org/abs/2612.41432",
             "tier": 1
           }
         ],
         "editorial": {
-          "topic": "inference",
+          "topic": "research",
           "eventType": "research_contribution",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "KV Cache"
-            }
-          ],
+          "evidence": [],
           "technicalPriority": true
         },
         "ranking": {
@@ -383,7 +208,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3556057947530864,
+            "recency": 0.3081501504629629,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -402,7 +227,536 @@
           "originalPublishedAt": "2026-12-24T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:fb0998b456ae96f36ed8488db37bf4dd64151e2a2a2c4add1c04f6ed1c24ae51",
+      "url": "https://arxiv.org/abs/2612.41443",
+      "external_url": "https://arxiv.org/abs/2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "content_text": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video.",
+      "date_published": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.41443",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3081501504629629,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:64e672423ca97908b421513fa3d913a917fd466de7010ffb206ce777efbf832c",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "external_url": "https://arxiv.org/abs/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "content_text": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+      "date_published": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.41450",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.3081501504629629,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-25T12:57:13.793Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:61c1a61aace35c2406647f0e196e516dd3059157b91b0f8885f5f49af67ff095",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F211161",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F211161",
+      "title": "PyTorch ciflow/inductor/211161: [test_flex_flash] Update `xfailIfSM120OrLater` use",
+      "content_text": "PyTorch ciflow/inductor/211161: [test_flex_flash] Update `xfailIfSM120OrLater` use",
+      "date_published": "2026-12-26T00:39:55.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/inductor/211161: [test_flex_flash] Update `xfailIfSM120OrLater` use",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F211161",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9840567862654321,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-26T00:39:55.000Z",
+          "modifiedAt": "2026-12-26T00:39:55.000Z",
+          "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:f849cfa8196ac4e898c67071b6359d21bbf8dd8c7e686668e1b2c33c52e1e029",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F203998",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F203998",
+      "title": "PyTorch ciflow/inductor/203998",
+      "content_text": "PyTorch ciflow/inductor/203998",
+      "date_published": "2026-12-26T00:21:39.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/inductor/203998",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F203998",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.9798283912037037,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-26T00:21:39.000Z",
+          "modifiedAt": "2026-12-26T00:21:39.000Z",
+          "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b98347bae64342d1a856ff0a03e586c5f1bbf8f310afd822021bc5431ed0287c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fh100-symm-mem%2F204974",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fh100-symm-mem%2F204974",
+      "title": "PyTorch ciflow/h100-symm-mem/204974: Update",
+      "content_text": "PyTorch ciflow/h100-symm-mem/204974: Update",
+      "date_published": "2026-12-26T00:11:45.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/h100-symm-mem/204974: Update",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fh100-symm-mem%2F204974",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.977536724537037,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-26T00:11:45.000Z",
+          "modifiedAt": "2026-12-26T00:11:45.000Z",
+          "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:73b26077027bf05b9032c0900e6594e46bfab290de6f8013164cc9fa6010ef5b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F204974",
+      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F204974",
+      "title": "PyTorch ciflow/torchtitan/204974: Update",
+      "content_text": "PyTorch ciflow/torchtitan/204974: Update",
+      "date_published": "2026-12-26T00:11:45.000Z",
+      "tags": [
+        "devtools"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "ciflow/torchtitan/204974: Update",
+            "publisher": "PyTorch",
+            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F204974",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "devtools",
+          "eventType": "release",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "release channel",
+              "evidence": "release"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.977536724537037,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-26T00:11:45.000Z",
+          "modifiedAt": "2026-12-26T00:11:45.000Z",
+          "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:fb66b7d2b18afd17183652cac9ef84489c4de47b298128939abf8f1bb16c6433",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "external_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "content_text": "2026 was the year AI pace-quitting became a thing",
+      "date_published": "2026-12-25T23:25:29.000Z",
+      "tags": [
+        "policy"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "2026 was the year AI pace-quitting became a thing",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "policy",
+          "eventType": "policy_development",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "regulation"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9668268479938271,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-25T23:25:29.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -455,9 +809,9 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6687307947530864,
+            "recency": 0.621275150462963,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
+            "novelty": 0,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -474,7 +828,7 @@
           "originalPublishedAt": "2026-12-24T22:32:42.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-25T01:53:36.126Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -527,9 +881,9 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8625811033950618,
+            "recency": 0.8151254591049383,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
+            "novelty": 0,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -546,7 +900,223 @@
           "originalPublishedAt": "2026-12-25T12:30:08.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-25T12:57:13.793Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:99bfe6a1aca0fd4c5ac0dd5c8ef15ea0dfb866456a547918b726408322d51bf8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "content_text": "AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "date_published": "2026-12-24T01:38:04.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.3308507677469136,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-24T01:38:04.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-24T01:57:53.066Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "external_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "content_text": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "date_published": "2026-12-23T18:51:10.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.23666095293209877,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T18:51:10.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:8370c7769f4dc6e9b1d2b2039b2317b36ccbd7fbd7a80e608390e2f0bb8415d2",
+      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "external_url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "content_text": "The latest smart glasses from the two tech giants can now host their competing AI agents.",
+      "date_published": "2026-12-23T10:00:00.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.11370570601851848,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-23T10:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -604,9 +1174,9 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8327932947530864,
+            "recency": 0.785337650462963,
             "sourceQuality": 1,
-            "novelty": 1,
+            "novelty": 0,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": true,
             "penalties": {},
@@ -623,79 +1193,7 @@
           "originalPublishedAt": "2026-12-25T10:21:27.000Z",
           "modifiedAt": "2026-12-25T10:21:27.000Z",
           "firstDiscoveredAt": "2026-12-25T01:53:36.126Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:9185f122be6f4dc055c01f7caded1fd1b69c4b44f67162216f336e70c0529d10",
-      "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-      "external_url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-      "content_text": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year.",
-      "date_published": "2026-12-25T03:20:07.000Z",
-      "tags": [
-        "robotics"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "robotics",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7352624305555555,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-25T03:20:07.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-25T04:17:29.947Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -753,9 +1251,9 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7895834182098765,
+            "recency": 0.7421277739197532,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
+            "novelty": 0,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -772,7 +1270,7 @@
           "originalPublishedAt": "2026-12-25T07:14:47.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-25T09:03:12.548Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -780,321 +1278,28 @@
       }
     },
     {
-      "id": "urn:vission:news:99bfe6a1aca0fd4c5ac0dd5c8ef15ea0dfb866456a547918b726408322d51bf8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "content_text": "AgentCore policy makes the final allow or deny decision outside the agent's code.",
-      "date_published": "2026-12-24T01:38:04.000Z",
+      "id": "urn:vission:news:da9a4b7a530897f24cc2cd6fbc715c3547383f8a7b7b23eb9410a186ec8ce124",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "external_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "content_text": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "date_published": "2026-12-24T16:38:02.000Z",
       "tags": [
-        "agents"
+        "models"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.3783064120370371,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-24T01:38:04.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-24T01:57:53.066Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "external_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "content_text": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "date_published": "2026-12-23T18:51:10.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
             "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+            "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.28411659722222227,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T18:51:10.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:8370c7769f4dc6e9b1d2b2039b2317b36ccbd7fbd7a80e608390e2f0bb8415d2",
-      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "external_url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "content_text": "The latest smart glasses from the two tech giants can now host their competing AI agents.",
-      "date_published": "2026-12-23T10:00:00.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-            "publisher": "WIRED",
-            "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.16116135030864198,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T10:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "external_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "content_text": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "date_published": "2026-12-23T16:43:29.000Z",
-      "tags": [
-        "security"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "security",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "exploit"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.75,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.75,
-            "urgency": 0,
-            "recency": 0.48015054783950617,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T16:43:29.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "external_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "content_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "date_published": "2026-12-23T22:19:38.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "research",
+          "topic": "models",
           "eventType": "report",
           "eligible": true,
           "leadEligible": true,
@@ -1118,9 +1323,9 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3323727700617284,
+            "recency": 0.5391763850308642,
             "sourceQuality": 0.6666666666666667,
-            "novelty": 1,
+            "novelty": 0,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -1134,82 +1339,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-23T22:19:38.000Z",
+          "originalPublishedAt": "2026-12-24T16:38:02.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T22:29:47.639Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e702e41132f0761dbd82e24a1d13c1b93274bb8ffc8dfc770cafff57c0f2afc6",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "content_text": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
-      "date_published": "2026-12-22T23:26:22.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.014486967592592714,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T23:26:22.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "firstDiscoveredAt": "2026-12-24T21:36:42.210Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1267,7 +1400,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.2750888194444445,
+            "recency": 0.2276331751543209,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1286,7 +1419,7 @@
           "originalPublishedAt": "2026-12-23T18:12:10.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1339,7 +1472,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.49449468364197524,
+            "recency": 0.44703903935185185,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1358,7 +1491,7 @@
           "originalPublishedAt": "2026-12-24T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-24T13:06:15.622Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1416,7 +1549,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.538024776234568,
+            "recency": 0.4905691319444444,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1435,7 +1568,7 @@
           "originalPublishedAt": "2026-12-24T13:08:03.000Z",
           "modifiedAt": "2026-12-24T13:08:03.000Z",
           "firstDiscoveredAt": "2026-12-24T16:32:10.470Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1493,7 +1626,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4751003935185185,
+            "recency": 0.4276447492283951,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1512,79 +1645,7 @@
           "originalPublishedAt": "2026-12-24T08:36:13.000Z",
           "modifiedAt": "2026-12-24T08:36:13.000Z",
           "firstDiscoveredAt": "2026-12-24T08:54:02.047Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:3a8ca996351b14524ff04f5a267aece40f71c94f34728d3954700ebc62a659ce",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "content_text": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.",
-      "date_published": "2026-12-22T22:45:37.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0,
-            "urgency": 0,
-            "recency": 0.005054097222222165,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-22T22:45:37.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-23T01:47:43.629Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1637,7 +1698,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.27934036265432094,
+            "recency": 0.23188471836419755,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1656,7 +1717,7 @@
           "originalPublishedAt": "2026-12-23T18:30:32.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T21:37:05.903Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1709,7 +1770,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.193047924382716,
+            "recency": 0.14559228009259262,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1728,7 +1789,7 @@
           "originalPublishedAt": "2026-12-23T12:17:45.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1786,7 +1847,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.24475317129629626,
+            "recency": 0.19729752700617287,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1805,7 +1866,7 @@
           "originalPublishedAt": "2026-12-23T16:01:07.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T16:39:23.014Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
@@ -1858,7 +1919,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.1681057947530864,
+            "recency": 0.1206501504629629,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1877,79 +1938,7 @@
           "originalPublishedAt": "2026-12-23T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-23T12:59:18.038Z",
-          "contentVerifiedAt": "2026-12-25T22:23:45.364Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:e15639f5eaeef58ff37eb5061910ed4b65d1c6c7366893b6102de9a018c75166",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775987v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775987v1?rss=1",
-      "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
-      "content_text": "Spiking neural networks (SNNs) are typically trained and simulated in discrete time at a fixed temporal resolution.",
-      "date_published": "2026-12-23T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775987v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.022272461419753142,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-23T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-24T21:36:42.210Z",
-          "contentVerifiedAt": "2026-12-25T21:38:31.122Z",
+          "contentVerifiedAt": "2026-12-26T01:48:42.729Z",
           "eventDate": null
         },
         "research": null,
