@@ -7,38 +7,38 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-28T08:09:59.624Z",
+    "updated_at": "2026-12-28T15:24:17.324Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
     {
-      "id": "urn:vission:news:985ab8b122165ee2bf3ed0507af78d50dcc242677a301a16cafa081a335ce5fe",
-      "url": "https://www.scmp.com/news/world/article/3379478/ant-group-blocks-anthropic-japan-snowstorm-disrupts-tourists-5-weekend-reads-you-missed",
-      "external_url": "https://www.scmp.com/news/world/article/3379478/ant-group-blocks-anthropic-japan-snowstorm-disrupts-tourists-5-weekend-reads-you-missed",
-      "title": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads you missed",
-      "content_text": "Ant Group AI team joins global backlash to block Anthropic from using its models 2.",
-      "date_published": "2026-12-28T04:15:06.000Z",
+      "id": "urn:vission:news:9a5bb11f6f89d3b3518eebae449fff5e6624e90f581734e4437c1cf71ef526c1",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks",
+      "external_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks",
+      "title": "AI lifts Hong Kong exports 43% in November, though shifting trade policies pose risks",
+      "content_text": "AI lifts Hong Kong exports 43% in November, though shifting trade policies pose risks",
+      "date_published": "2026-12-28T08:57:43.000Z",
       "tags": [
-        "models"
+        "policy"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads you missed",
+            "title": "AI lifts Hong Kong exports 43% in November, though shifting trade policies pose risks",
             "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/article/3379478/ant-group-blocks-anthropic-japan-snowstorm-disrupts-tourists-5-weekend-reads-you-missed",
+            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "models",
-          "eventType": "report",
+          "topic": "policy",
+          "eventType": "policy_development",
           "eligible": true,
-          "leadEligible": true,
+          "leadEligible": false,
           "reason": "eligible attributed event",
           "evidence": [],
           "technicalPriority": false
@@ -53,13 +53,90 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 0.4,
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.6666666666666666,
+            "corroboration": 0.6666666666666666,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.910515725308642,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 2
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-28T08:57:43.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:2f8309797957af8e361cfd6cda9399d249f6ecb620be5c566675fb34d811999d",
+      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "external_url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "title": "China’s top legislature begins reviewing first comprehensive AI law",
+      "content_text": "China’s top legislature begins reviewing first comprehensive AI law",
+      "date_published": "2026-12-28T09:55:47.000Z",
+      "tags": [
+        "policy"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "China’s top legislature begins reviewing first comprehensive AI law",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "policy",
+          "eventType": "policy_development",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "legislation"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
             "technicalSignificance": 0.75,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.945626450617284,
+            "recency": 0.9239570833333334,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -75,10 +152,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-28T04:15:06.000Z",
+          "originalPublishedAt": "2026-12-28T09:55:47.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-28T04:22:54.575Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -86,12 +163,84 @@
       }
     },
     {
-      "id": "urn:vission:news:f76b6ba51b11de101d7ba29a80ac19987e2c0a0882e01200890634e273876660",
-      "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
-      "external_url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
-      "title": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
-      "content_text": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
-      "date_published": "2026-12-28T00:00:11.000Z",
+      "id": "urn:vission:news:9cddf240f6998b29f6b7a19daad0415ffda7892188244370af06c00f8117cdd6",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "external_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "The year AI broke our faith in the written world",
+      "content_text": "The year AI broke our faith in the written world",
+      "date_published": "2026-12-28T12:30:00.000Z",
+      "tags": [
+        "society"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "The year AI broke our faith in the written world",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "society",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9596553858024691,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-28T12:30:00.000Z",
+          "modifiedAt": "2026-12-23T18:06:53.000Z",
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "title": "The AI race to where?",
+      "content_text": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+      "date_published": "2026-12-28T12:00:00.000Z",
       "tags": [
         "compute"
       ],
@@ -100,9 +249,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
+            "title": "The AI race to where?",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
             "tier": 2
           }
         ],
@@ -126,12 +275,12 @@
           },
           "signals": {
             "developerRelevance": 0.4,
-            "technicalSignificance": 0.75,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.75,
+            "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8866179629629629,
+            "recency": 0.9527109413580247,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -147,10 +296,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-28T00:00:11.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-28T01:08:25.113Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "originalPublishedAt": "2026-12-28T12:00:00.000Z",
+          "modifiedAt": "2026-12-22T19:04:50.000Z",
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -158,12 +307,12 @@
       }
     },
     {
-      "id": "urn:vission:news:462ddb3d9a6f407a215196d06c9627c1e819e372a52b1f00d402815c5ae89ed6",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
-      "external_url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
-      "title": "After turbulent 2026, the global AI boom’s reality check for 2027: memory, money and megawatts",
-      "content_text": "2026 saw Nvidia face its most turbulent test since the artificial intelligence boom began.",
-      "date_published": "2026-12-28T02:00:05.000Z",
+      "id": "urn:vission:news:cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "external_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "content_text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "date_published": "2026-12-28T15:13:10.000Z",
       "tags": [
         "policy"
       ],
@@ -172,9 +321,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "After turbulent 2026, the global AI boom’s reality check for 2027: memory, money and megawatts",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
+            "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
             "tier": 2
           }
         ],
@@ -187,7 +336,7 @@
           "evidence": [
             {
               "signal": "topic context",
-              "evidence": "lawmakers"
+              "evidence": "legislation"
             }
           ],
           "technicalPriority": false
@@ -208,7 +357,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9143725925925926,
+            "recency": 0.9974254475308642,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -224,10 +373,87 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-28T02:00:05.000Z",
+          "originalPublishedAt": "2026-12-28T15:13:10.000Z",
+          "modifiedAt": "2026-12-28T15:13:10.000Z",
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:05df843d5355fbebd19cbc8809a7d0dcc1c8f8bb277f398de4035f55e37e318b",
+      "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
+      "external_url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
+      "title": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
+      "content_text": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
+      "date_published": "2026-12-28T13:00:05.000Z",
+      "tags": [
+        "policy"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "policy",
+          "eventType": "policy_development",
+          "eligible": true,
+          "leadEligible": false,
+          "reason": "eligible attributed event",
+          "evidence": [
+            {
+              "signal": "topic context",
+              "evidence": "legislation"
+            }
+          ],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.35,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9666191203703703,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-28T13:00:05.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-28T04:22:54.575Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -280,10 +506,10 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.9916449691358025,
+            "recency": 0.9774678858024691,
             "sourceQuality": 1,
             "novelty": 0,
-            "publisherDiversity": 0.1111111111111111,
+            "publisherDiversity": 0.2,
             "uncorroboratedFirstParty": true,
             "penalties": {},
             "categoryBoost": 0
@@ -292,14 +518,14 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 9
+            "sourceCount": 5
           }
         },
         "timestamps": {
           "originalPublishedAt": "2026-12-27T14:50:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -352,7 +578,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8246233641975309,
+            "recency": 0.724092114197531,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -371,7 +597,7 @@
           "originalPublishedAt": "2026-12-27T19:32:22.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-27T21:03:26.905Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -424,7 +650,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5532421913580247,
+            "recency": 0.4527109413580247,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -443,7 +669,7 @@
           "originalPublishedAt": "2026-12-27T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -496,7 +722,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.47574219135802465,
+            "recency": 0.3752109413580247,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -515,7 +741,7 @@
           "originalPublishedAt": "2026-12-26T18:25:12.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-26T19:44:04.581Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -568,7 +794,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4282499074074074,
+            "recency": 0.32771865740740735,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -587,7 +813,7 @@
           "originalPublishedAt": "2026-12-26T15:00:02.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-26T15:18:59.175Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -640,7 +866,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.36574219135802466,
+            "recency": 0.2652109413580247,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -659,7 +885,7 @@
           "originalPublishedAt": "2026-12-26T10:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-26T12:17:58.786Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
@@ -717,7 +943,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.21191888888888888,
+            "recency": 0.11138763888888892,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -736,156 +962,7 @@
           "originalPublishedAt": "2026-12-25T23:25:29.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-26T01:48:42.729Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c65fdced01abb5267a566f1d38da22b5812c2e5cb68a269d436b7685064162a1",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "external_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "title": "vLLM v0.36.0",
-      "content_text": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)!",
-      "date_published": "2026-12-25T10:21:27.000Z",
-      "tags": [
-        "inference"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "v0.36.0",
-            "publisher": "vLLM",
-            "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "inference",
-          "eventType": "feature_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "feature_release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.030429691358024646,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-25T10:21:27.000Z",
-          "modifiedAt": "2026-12-25T10:21:27.000Z",
-          "firstDiscoveredAt": "2026-12-25T01:53:36.126Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:9790775337a465deb35a550c47e0c5a96333e8f555366fb7bc53f9b2b36ce71a",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775028v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775028v1?rss=1",
-      "title": "Lower brain pH is linked to neural hyperexcitation in alcohol use disorder",
-      "content_text": "Abstract Brain pH is routinely recorded in postmortem studies but rarely examined as a disease-relevant measure.",
-      "date_published": "2026-12-26T00:00:00.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Lower brain pH is linked to neural hyperexcitation in alcohol use disorder",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775028v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2199088580246913,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-26T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-26T19:44:04.581Z",
-          "contentVerifiedAt": "2026-12-28T08:09:54.608Z",
+          "contentVerifiedAt": "2026-12-28T15:24:08.031Z",
           "eventDate": null
         },
         "research": null,
