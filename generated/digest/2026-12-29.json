@@ -2,8 +2,8 @@
   "$schema": "../../schema/digest.schema.json",
   "edition": {
     "date": "2026-12-29",
-    "generatedAt": "2026-12-29T02:25:40.805Z",
-    "itemCount": 21
+    "generatedAt": "2026-12-29T10:03:30.848Z",
+    "itemCount": 25
   },
   "items": [
     {
@@ -40,11 +40,11 @@
           "communityInterest": 0.6666666666666666,
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
-          "urgency": 0.5878708217592592,
-          "recency": 0.9797847029320987,
+          "urgency": 0.5696878518518518,
+          "recency": 0.9494797530864197,
           "sourceQuality": 1,
           "novelty": 0,
-          "publisherDiversity": 0.6666666666666666,
+          "publisherDiversity": 0.4,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0.1
@@ -53,20 +53,20 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 3
+          "sourceCount": 5
         }
       },
       "timestamps": {
         "originalPublishedAt": "2026-12-28T17:08:11.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
       "publishedAt": "2026-12-28T17:08:11.000Z",
       "confidence": "single-source",
-      "score": 0.979,
+      "score": 0.973,
       "sources": [
         {
           "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
@@ -76,7 +76,226 @@
         }
       ],
       "corroboratedBy": [
-        "Emergent"
+        "remio",
+        "Emergent",
+        "The Defiant",
+        "MLQ.ai"
+      ]
+    },
+    {
+      "id": "2026-12-29-redapt-recurrent-depth-adaptation-for-large-reasoning-models",
+      "slug": "redapt-recurrent-depth-adaptation-for-large-reasoning-models",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "78b209f8747f079e321c28a6",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.5269643209876544,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "authors": [
+        "Yecheng Wu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops.",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.932,
+      "sources": [
+        {
+          "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44397",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-can-image-models-animate-on-cue-a-benchmark-and-agentic-work",
+      "slug": "can-image-models-animate-on-cue-a-benchmark-and-agentic-work",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "b55f891c34a52b308848f3e3",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.5269643209876544,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "repository": "https://github.com/Met4physics/GIFGen",
+      "authors": [
+        "Maohua Li",
+        "Qirui Li",
+        "Peng Chen",
+        "Yiduo Li",
+        "Hanlin Tang",
+        "Yixuan Xu",
+        "Kan Liu",
+        "Tao Lan",
+        "Shao-Qun Zhang"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation.",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.932,
+      "sources": [
+        {
+          "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44940",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-cuhk-launches-ai-platform-to-boost-gut-health-research-and-f",
+      "slug": "cuhk-launches-ai-platform-to-boost-gut-health-research-and-f",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "2dde18a53258bb029dc1022a",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.75,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0.5966438703703704,
+          "recency": 0.9944064506172839,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T09:39:21.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
+      "publishedAt": "2026-12-29T09:39:21.000Z",
+      "confidence": "single-source",
+      "score": 0.853,
+      "sources": [
+        {
+          "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
+          "tier": 2
+        }
       ]
     },
     {
@@ -109,7 +328,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8841674189814814,
+          "recency": 0.7781873148148148,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -128,14 +347,14 @@
         "originalPublishedAt": "2026-12-28T18:05:17.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
       "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
       "publishedAt": "2026-12-28T18:05:17.000Z",
       "confidence": "single-source",
-      "score": 0.735,
+      "score": 0.714,
       "sources": [
         {
           "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -143,6 +362,79 @@
           "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
           "tier": 1
         }
+      ]
+    },
+    {
+      "id": "2026-12-29-ant-group-s-embodied-ai-spin-off-robbyant-raises-us-896-2-mi",
+      "slug": "ant-group-s-embodied-ai-spin-off-robbyant-raises-us-896-2-mi",
+      "beat": "business",
+      "editorial": {
+        "topic": "business",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "embodied AI"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "dd85a0ef738c1983ba7ff620",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.15,
+          "technicalSignificance": 1,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 1,
+          "urgency": 0,
+          "recency": 0.9636772839506172,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T05:01:11.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+      "publishedAt": "2026-12-29T05:01:11.000Z",
+      "confidence": "single-source",
+      "score": 0.714,
+      "sources": [
+        {
+          "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+          "tier": 2
+        }
+      ],
+      "corroboratedBy": [
+        "Reuters"
       ]
     },
     {
@@ -175,7 +467,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8622847029320988,
+          "recency": 0.7563045987654321,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -194,13 +486,13 @@
         "originalPublishedAt": "2026-12-28T16:30:45.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
       "publishedAt": "2026-12-28T16:30:45.000Z",
       "confidence": "single-source",
-      "score": 0.681,
+      "score": 0.66,
       "sources": [
         {
           "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
@@ -239,8 +531,8 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
-          "urgency": 0.5510189699074074,
-          "recency": 0.918364949845679,
+          "urgency": 0.4874309074074074,
+          "recency": 0.8123848456790124,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -259,13 +551,13 @@
         "originalPublishedAt": "2026-12-28T20:33:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "publishedAt": "2026-12-28T20:33:01.000Z",
       "confidence": "single-source",
-      "score": 0.675,
+      "score": 0.654,
       "sources": [
         {
           "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -305,7 +597,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.8412777584876543,
+          "recency": 0.7352976543209877,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -324,20 +616,151 @@
         "originalPublishedAt": "2026-12-28T15:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
       "excerpt": "This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use.",
       "publishedAt": "2026-12-28T15:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.647,
+      "score": 0.626,
       "sources": [
         {
           "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
           "publisher": "Amazon Web Services",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
           "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-scmp-plus-year-in-review-2026-artificial-intelligence",
+      "slug": "scmp-plus-year-in-review-2026-artificial-intelligence",
+      "beat": "business",
+      "editorial": {
+        "topic": "business",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "8673805cb6bec537e6daff9f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9714319135802469,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T08:00:06.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "SCMP Plus’ year in review 2026: artificial intelligence",
+      "publishedAt": "2026-12-29T08:00:06.000Z",
+      "confidence": "single-source",
+      "score": 0.623,
+      "sources": [
+        {
+          "title": "SCMP Plus’ year in review 2026: artificial intelligence",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tourist-disputes-bar-bill-in-thailand-japan-s-word-for-ai-jo",
+      "slug": "tourist-disputes-bar-bill-in-thailand-japan-s-word-for-ai-jo",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "1a2033337cdd9fac60d1d806",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.961034537037037,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T07:15:11.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
+      "excerpt": "If you would like to see more of our reporting, please consider subscribing.",
+      "publishedAt": "2026-12-29T07:15:11.000Z",
+      "confidence": "single-source",
+      "score": 0.621,
+      "sources": [
+        {
+          "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights",
+          "tier": 2
         }
       ]
     },
@@ -371,7 +794,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9308610918209876,
+          "recency": 0.8248809876543209,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -390,166 +813,20 @@
         "originalPublishedAt": "2026-12-28T21:27:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Can a word-guessing game keep AI under control?",
       "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "publishedAt": "2026-12-28T21:27:00.000Z",
       "confidence": "single-source",
-      "score": 0.628,
+      "score": 0.607,
       "sources": [
         {
           "title": "Can a word-guessing game keep AI under control?",
           "publisher": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
           "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-ciflow-xpu-206862-update",
-      "slug": "ciflow-xpu-206862-update",
-      "beat": "devtools",
-      "editorial": {
-        "topic": "devtools",
-        "eventType": "release",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "release channel",
-            "evidence": "release"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "32c9d7122e00aead3c1f6f93",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.9667754436728395,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-29T00:02:09.000Z",
-        "modifiedAt": "2026-12-29T00:02:09.000Z",
-        "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T01:25:52.236Z",
-        "eventDate": null
-      },
-      "title": "ciflow/xpu/206862: Update",
-      "repository": "https://github.com/pytorch/pytorch",
-      "project": "PyTorch",
-      "sourceKind": "release",
-      "publishedAt": "2026-12-29T00:02:09.000Z",
-      "confidence": "single-source",
-      "score": 0.623,
-      "sources": [
-        {
-          "title": "ciflow/xpu/206862: Update",
-          "publisher": "PyTorch",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206862",
-          "tier": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-ciflow-xpu-205743-update",
-      "slug": "ciflow-xpu-205743-update",
-      "beat": "devtools",
-      "editorial": {
-        "topic": "devtools",
-        "eventType": "release",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "release channel",
-            "evidence": "release"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "e1291562610c929e34570fdd",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.25,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.25,
-          "urgency": 0,
-          "recency": 0.9667715856481481,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": true,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-29T00:02:08.000Z",
-        "modifiedAt": "2026-12-29T00:02:08.000Z",
-        "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T01:25:52.236Z",
-        "eventDate": null
-      },
-      "title": "ciflow/xpu/205743: Update",
-      "repository": "https://github.com/pytorch/pytorch",
-      "project": "PyTorch",
-      "sourceKind": "release",
-      "publishedAt": "2026-12-29T00:02:08.000Z",
-      "confidence": "single-source",
-      "score": 0.623,
-      "sources": [
-        {
-          "title": "ciflow/xpu/205743: Update",
-          "publisher": "PyTorch",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205743",
-          "tier": 1
         }
       ]
     },
@@ -583,7 +860,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8987391782407408,
+          "recency": 0.7927590740740741,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -602,19 +879,105 @@
         "originalPublishedAt": "2026-12-28T19:08:14.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "How Hinge is courting an AI-wary Gen Z",
       "publishedAt": "2026-12-28T19:08:14.000Z",
       "confidence": "single-source",
-      "score": 0.621,
+      "score": 0.6,
       "sources": [
         {
           "title": "How Hinge is courting an AI-wary Gen Z",
           "publisher": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
           "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-codar-dna-bench-systematic-evaluation-of-dna-language-models",
+      "slug": "codar-dna-bench-systematic-evaluation-of-dna-language-models",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "regulatory"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "211b2789508150ecacf7d6c5",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.5269643209876544,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "eventDate": null
+      },
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "repository": "https://github.com/SpeedAI-Lab/Codar-DNA-Bench",
+      "authors": [
+        "Zhuoxiao Yang",
+        "Yifan Fu",
+        "Yuen Zeng",
+        "Wenhao Fang",
+        "Peilin Li",
+        "Junye Zhang",
+        "Zhangchi Feng",
+        "Yangyifei Luo",
+        "Yuanlong Yan",
+        "Richong Zhang",
+        "Jianxin Li"
+      ],
+      "sourceKind": "paper",
+      "excerpt": "Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences.",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.585,
+      "sources": [
+        {
+          "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44391",
+          "tier": 1
         }
       ]
     },
@@ -648,10 +1011,10 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7869876350308642,
+          "recency": 0.6810075308641975,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
-          "publisherDiversity": 0.4,
+          "publisherDiversity": 0.6666666666666666,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0
@@ -660,21 +1023,21 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 5
+          "sourceCount": 3
         }
       },
       "timestamps": {
         "originalPublishedAt": "2026-12-27T19:32:22.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-27T21:03:26.905Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "publishedAt": "2026-12-27T19:32:22.000Z",
       "confidence": "single-source",
-      "score": 0.516,
+      "score": 0.495,
       "sources": [
         {
           "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -718,7 +1081,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8065555362654321,
+          "recency": 0.7005754320987654,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -737,13 +1100,13 @@
         "originalPublishedAt": "2026-12-28T12:30:00.000Z",
         "modifiedAt": "2026-12-23T18:06:53.000Z",
         "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "The year AI broke our faith in the written world",
       "publishedAt": "2026-12-28T12:30:00.000Z",
       "confidence": "single-source",
-      "score": 0.503,
+      "score": 0.482,
       "sources": [
         {
           "title": "The year AI broke our faith in the written world",
@@ -783,7 +1146,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7996110918209877,
+          "recency": 0.693630987654321,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -802,14 +1165,14 @@
         "originalPublishedAt": "2026-12-28T12:00:00.000Z",
         "modifiedAt": "2026-12-22T19:04:50.000Z",
         "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "The AI race to where?",
       "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.502,
+      "score": 0.48,
       "sources": [
         {
           "title": "The AI race to where?",
@@ -854,7 +1217,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8443255979938271,
+          "recency": 0.7383454938271605,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -873,88 +1236,18 @@
         "originalPublishedAt": "2026-12-28T15:13:10.000Z",
         "modifiedAt": "2026-12-28T15:13:10.000Z",
         "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "publishedAt": "2026-12-28T15:13:10.000Z",
       "confidence": "single-source",
-      "score": 0.498,
+      "score": 0.477,
       "sources": [
         {
           "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
           "publisher": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-beijing-should-rally-universities-europe-against-sweeping-us",
-      "slug": "beijing-should-rally-universities-europe-against-sweeping-us",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "legislation"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "05df843d5355fbebd19cbc88",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.8135192708333333,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T13:00:05.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
-        "eventDate": null
-      },
-      "title": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
-      "publishedAt": "2026-12-28T13:00:05.000Z",
-      "confidence": "single-source",
-      "score": 0.492,
-      "sources": [
-        {
-          "title": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
           "tier": 2
         }
       ]
@@ -989,7 +1282,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.632944425154321,
+          "recency": 0.5269643209876544,
           "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1008,13 +1301,13 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T01:25:52.236Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.468,
+      "score": 0.447,
       "sources": [
         {
           "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
@@ -1054,7 +1347,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.5057492091049383,
+          "recency": 0.39976910493827167,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1073,13 +1366,13 @@
         "originalPublishedAt": "2026-12-27T14:50:31.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "confidence": "single-source",
-      "score": 0.43,
+      "score": 0.409,
       "sources": [
         {
           "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -1119,7 +1412,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.22211109182098765,
+          "recency": 0.11613098765432095,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1138,13 +1431,13 @@
         "originalPublishedAt": "2026-12-26T18:25:12.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-26T19:44:04.581Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "publishedAt": "2026-12-26T18:25:12.000Z",
       "confidence": "single-source",
-      "score": 0.386,
+      "score": 0.365,
       "sources": [
         {
           "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1184,7 +1477,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.17461880787037043,
+          "recency": 0.06863870370370373,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1203,14 +1496,14 @@
         "originalPublishedAt": "2026-12-26T15:00:02.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-26T15:18:59.175Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "excerpt": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models.",
       "publishedAt": "2026-12-26T15:00:02.000Z",
       "confidence": "single-source",
-      "score": 0.377,
+      "score": 0.355,
       "sources": [
         {
           "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -1250,7 +1543,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.632944425154321,
+          "recency": 0.5269643209876544,
           "sourceQuality": 0,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1269,14 +1562,14 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T01:25:52.236Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Neural control of fluid adaptation in pregnancy",
       "excerpt": "Pregnancy requires profound adaptation of fluid balance accompanied by enhanced fluid intake and retention.",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.368,
+      "score": 0.347,
       "sources": [
         {
           "title": "Neural control of fluid adaptation in pregnancy",
@@ -1316,7 +1609,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.632944425154321,
+          "recency": 0.5269643209876544,
           "sourceQuality": 0,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1335,14 +1628,14 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T01:25:52.236Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Unified neural attractor network for integrating position and orientation",
       "excerpt": "Place cells and head-direction cells of the brain encode an animal's position and heading.",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.368,
+      "score": 0.347,
       "sources": [
         {
           "title": "Unified neural attractor network for integrating position and orientation",
@@ -1382,7 +1675,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.11211109182098766,
+          "recency": 0.006130987654321074,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1401,14 +1694,14 @@
         "originalPublishedAt": "2026-12-26T10:30:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-26T12:17:58.786Z",
-        "contentVerifiedAt": "2026-12-29T02:25:39.487Z",
+        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
         "eventDate": null
       },
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "publishedAt": "2026-12-26T10:30:00.000Z",
       "confidence": "single-source",
-      "score": 0.364,
+      "score": 0.343,
       "sources": [
         {
           "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
