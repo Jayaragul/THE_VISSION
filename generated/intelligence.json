@@ -1,7 +1,250 @@
 {
-  "generatedAt": "2026-12-29T10:03:30.848Z",
+  "generatedAt": "2026-12-29T14:25:55.610Z",
   "lookbackHours": 72,
   "items": [
+    {
+      "id": "2026-12-29-us-chip-bill-targets-china-s-open-weight-ai-models-but-can-w",
+      "slug": "us-chip-bill-targets-china-s-open-weight-ai-models-but-can-w",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "model_release",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "model announcement",
+            "evidence": "open-weight"
+          }
+        ],
+        "technicalPriority": true
+      },
+      "eventId": "facf8f44b73439c529df5bc9",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.75,
+          "urgency": 0.5839245138888889,
+          "recency": 0.9732075231481482,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.1
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T12:30:11.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+      "publishedAt": "2026-12-29T12:30:11.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+          "tier": 2
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+    },
+    {
+      "id": "2026-12-29-ainur-planetary-scale-societal-simulation-without-per-agent",
+      "slug": "ainur-planetary-scale-societal-simulation-without-per-agent",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "75deccce4b8c835a32d3a8c5",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.8689984182098766,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "authors": [
+        "Sanjay Das, Ethan Seefried, Tirthankar Ghosal"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-29T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.42560v1 Announce Type: new Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather than embedding an LLM inside every simulated citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable state precision (float32 continuous states up to 10^6, 8-bit bitfields at 10^9, and 2-bit discrete percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 33.6%-73.5% against 12 statistical and exogenous-aware ML baselines, tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r = 0.94) while exposing low-income equity traps, predicts 24-nation carbon-tax survival zero-shot at 95.8%-100%, and elevates live LLM crisis response across 13 anonymized worlds from 34.6% to 92.3% with 0% backfires.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.42560",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "id": "2026-12-29-how-good-must-a-detector-be-graded-failure-detection-for-llm",
+      "slug": "how-good-must-a-detector-be-graded-failure-detection-for-llm",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "7f9901023fde71ae81433bbc",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.8689984182098766,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T05:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
+      "authors": [
+        "Sami Rashid, Md Akil Raihan Iftee, AKM Mahbubur Rahman, Sajib Mistry"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "new",
+      "research": {
+        "status": "preprint",
+        "originalPublishedAt": "2026-12-29T05:00:00.000Z",
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.42216v1 Announce Type: new Abstract: Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 1,
+      "sources": [
+        {
+          "title": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.42216",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2612.42216"
+    },
     {
       "id": "2026-12-29-introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "slug": "introducing-amazon-bedrock-managed-agents-for-openai-preview",
@@ -36,11 +279,11 @@
           "communityInterest": 0.6666666666666666,
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
-          "urgency": 0.5696878518518518,
-          "recency": 0.9494797530864197,
+          "urgency": 0.5830333101851851,
+          "recency": 0.9717221836419753,
           "sourceQuality": 1,
           "novelty": 0,
-          "publisherDiversity": 0.4,
+          "publisherDiversity": 0.5,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0.1
@@ -49,20 +292,20 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 5
+          "sourceCount": 4
         }
       },
       "timestamps": {
         "originalPublishedAt": "2026-12-28T17:08:11.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
       "publishedAt": "2026-12-28T17:08:11.000Z",
       "confidence": "single-source",
-      "score": 0.973,
+      "score": 0.978,
       "sources": [
         {
           "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
@@ -72,8 +315,7 @@
         }
       ],
       "corroboratedBy": [
-        "remio",
-        "Emergent",
+        "OpenTools",
         "The Defiant",
         "MLQ.ai"
       ],
@@ -111,7 +353,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5269643209876544,
+          "recency": 0.46622064043209877,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -130,7 +372,7 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
@@ -150,7 +392,7 @@
       "excerpt": "Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation.",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.932,
+      "score": 0.92,
       "sources": [
         {
           "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
@@ -193,7 +435,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5269643209876544,
+          "recency": 0.46622064043209877,
           "sourceQuality": 1,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -212,7 +454,7 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
@@ -225,7 +467,7 @@
       "excerpt": "Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops.",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.932,
+      "score": 0.92,
       "sources": [
         {
           "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
@@ -237,6 +479,74 @@
       "desk": "research",
       "summary": "Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops.",
       "href": "https://arxiv.org/abs/2612.44397"
+    },
+    {
+      "id": "2026-12-29-minimax-overhauls-cybersecurity-after-ai-systems-repeatedly",
+      "slug": "minimax-overhauls-cybersecurity-after-ai-systems-repeatedly",
+      "beat": "society",
+      "editorial": {
+        "topic": "society",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "0d95c41ad5ec8c3ce81ccc0b",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.9870925540123456,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0.9870925540123456,
+          "recency": 0.9870925540123456,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T13:30:10.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+      "publishedAt": "2026-12-29T13:30:10.000Z",
+      "confidence": "single-source",
+      "score": 0.911,
+      "sources": [
+        {
+          "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+          "tier": 2
+        }
+      ],
+      "desk": "society",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences"
     },
     {
       "id": "2026-12-29-cuhk-launches-ai-platform-to-boost-gut-health-research-and-f",
@@ -267,8 +577,8 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
-          "urgency": 0.5966438703703704,
-          "recency": 0.9944064506172839,
+          "urgency": 0.560197662037037,
+          "recency": 0.9336627700617284,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -287,13 +597,13 @@
         "originalPublishedAt": "2026-12-29T09:39:21.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
       "publishedAt": "2026-12-29T09:39:21.000Z",
       "confidence": "single-source",
-      "score": 0.853,
+      "score": 0.841,
       "sources": [
         {
           "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
@@ -305,6 +615,162 @@
       "desk": "research",
       "summary": "",
       "href": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics"
+    },
+    {
+      "id": "2026-12-29-buyer-agents-against-ai-pricing-monocultures-prompt-optimiza",
+      "slug": "buyer-agents-against-ai-pricing-monocultures-prompt-optimiza",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "research_contribution",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": true
+      },
+      "eventId": "7d5f6b712bb3101b05479e55",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 1,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.8689984182098766,
+          "sourceQuality": 1,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {
+            "paperCrosslist": 0.2
+          },
+          "categoryBoost": 0.06
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": null,
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Buyer Agents against AI Pricing Monocultures: Prompt Optimization in Multi-Agent Markets",
+      "authors": [
+        "Xiaoli Han, Jianxin Wang, Xiaolin Xu, Donghao Zhu"
+      ],
+      "sourceKind": "paper",
+      "announcementType": "cross",
+      "research": {
+        "status": "cross-listed-preprint",
+        "originalPublishedAt": null,
+        "latestRevisionAt": null,
+        "abstract": "arXiv:2612.41794v1 Announce Type: cross Abstract: Autonomous AI agents are increasingly participating in market transactions, yet research on algorithmic pricing has largely focused on seller-side agents, with comparatively limited attention to autonomous buyers. We study how autonomous buyer agents reshape market dynamics when multiple seller agents rely on a shared foundation model. Because seller agents share a model state that evolves through performance-driven learning, their pricing decisions can become correlated and reinforce high-price behavior. We introduce an autonomous procurement agent that strategically searches over prompts to sellers' language interfaces before requesting binding quotes, increasing the likelihood of lower-price quotes without altering verified transaction information. We characterize how buyer-side prompt optimization, under different levels of buyer adoption, changes the long-run learning dynamics of the shared seller model. We show that optimizing prompts on a larger number of seller interfaces monotonically weakens the tendency of the model to reinforce high prices and that sufficiently effective prompt optimization eliminates the stable high price equilibrium. We further model the foundation-model provider's defense decision as a Stackelberg game and study the impact of imperfect transfer when buyer agents optimize surrogate models. The results show that the same language interface that can facilitate coordination between seller agents can also provide autonomous buyers with a mechanism to counteract algorithmically reinforced pricing dynamics.",
+        "institution": null,
+        "problem": null,
+        "method": null,
+        "datasets": null,
+        "results": null,
+        "limitations": null
+      },
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.8,
+      "sources": [
+        {
+          "title": "Buyer Agents against AI Pricing Monocultures: Prompt Optimization in Multi-Agent Markets",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41794",
+          "tier": 1
+        }
+      ],
+      "desk": "research",
+      "summary": "",
+      "href": "https://arxiv.org/abs/2612.41794"
+    },
+    {
+      "id": "2026-12-29-how-wex-built-a-shared-identity-aware-mcp-gateway-for-people",
+      "slug": "how-wex-built-a-shared-identity-aware-mcp-gateway-for-people",
+      "beat": "agents",
+      "editorial": {
+        "topic": "agents",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "29a94ad86f3e69249e3e55a0",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 1,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.6666666666666666,
+          "corroboration": 0.6666666666666666,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7174436342592593,
+          "sourceQuality": 1,
+          "novelty": 0,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 2
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-28T18:05:17.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "confidence": "single-source",
+      "score": 0.702,
+      "sources": [
+        {
+          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "tier": 1
+        }
+      ],
+      "desk": "agents",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+      "href": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
     },
     {
       "id": "2026-12-29-ant-group-s-embodied-ai-spin-off-robbyant-raises-us-896-2-mi",
@@ -341,7 +807,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 1,
           "urgency": 0,
-          "recency": 0.9636772839506172,
+          "recency": 0.9029336033950617,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -360,13 +826,13 @@
         "originalPublishedAt": "2026-12-29T05:01:11.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
       "publishedAt": "2026-12-29T05:01:11.000Z",
       "confidence": "single-source",
-      "score": 0.714,
+      "score": 0.701,
       "sources": [
         {
           "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
@@ -381,75 +847,6 @@
       "desk": "business",
       "summary": "",
       "href": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
-    },
-    {
-      "id": "2026-12-29-how-wex-built-a-shared-identity-aware-mcp-gateway-for-people",
-      "slug": "how-wex-built-a-shared-identity-aware-mcp-gateway-for-people",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "29a94ad86f3e69249e3e55a0",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 1,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.6666666666666666,
-          "corroboration": 0.6666666666666666,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.7781873148148148,
-          "sourceQuality": 1,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 2
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T18:05:17.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
-      "publishedAt": "2026-12-28T18:05:17.000Z",
-      "confidence": "single-source",
-      "score": 0.714,
-      "sources": [
-        {
-          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-          "publisher": "Amazon Web Services",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-          "tier": 1
-        }
-      ],
-      "desk": "agents",
-      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
-      "href": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
     },
     {
       "id": "2026-12-29-design-for-fast-changing-models-managing-foundation-model-en",
@@ -481,7 +878,7 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7563045987654321,
+          "recency": 0.6955609182098765,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -500,13 +897,13 @@
         "originalPublishedAt": "2026-12-28T16:30:45.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
       "publishedAt": "2026-12-28T16:30:45.000Z",
       "confidence": "single-source",
-      "score": 0.66,
+      "score": 0.647,
       "sources": [
         {
           "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
@@ -548,8 +945,8 @@
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.75,
-          "urgency": 0.4874309074074074,
-          "recency": 0.8123848456790124,
+          "urgency": 0.45098469907407407,
+          "recency": 0.7516411651234568,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -568,13 +965,13 @@
         "originalPublishedAt": "2026-12-28T20:33:01.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "publishedAt": "2026-12-28T20:33:01.000Z",
       "confidence": "single-source",
-      "score": 0.654,
+      "score": 0.642,
       "sources": [
         {
           "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -586,6 +983,283 @@
       "desk": "business",
       "summary": "",
       "href": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "id": "2026-12-29-claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
+      "slug": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "b693adb911cd1e4fee1bf142",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9801095293209876,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T13:00:00.000Z",
+        "modifiedAt": "2026-12-23T17:28:42.000Z",
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.638,
+      "sources": [
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "tier": 2
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    },
+    {
+      "id": "2026-12-29-moore-threads-targets-us-china-computing-gap-with-new-256-ch",
+      "slug": "moore-threads-targets-us-china-computing-gap-with-new-256-ch",
+      "beat": "infrastructure",
+      "editorial": {
+        "topic": "infrastructure",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "3ddd47893271378a94c35f44",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9593726466049383,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T11:30:25.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+      "publishedAt": "2026-12-29T11:30:25.000Z",
+      "confidence": "single-source",
+      "score": 0.634,
+      "sources": [
+        {
+          "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+          "tier": 2
+        }
+      ],
+      "desk": "compute",
+      "summary": "",
+      "href": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+    },
+    {
+      "id": "2026-12-29-anthropic-removes-claude-feature-that-silently-scanned-your",
+      "slug": "anthropic-removes-claude-feature-that-silently-scanned-your",
+      "beat": "models",
+      "editorial": {
+        "topic": "models",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "5f7be6b405c87c77a556d0be",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9549899305555556,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T11:11:29.000Z",
+        "modifiedAt": "2026-12-29T11:11:29.000Z",
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "confidence": "single-source",
+      "score": 0.633,
+      "sources": [
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "tier": 2
+        }
+      ],
+      "desk": "models",
+      "summary": "",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "id": "2026-12-29-playstation-has-been-training-ai-on-your-personal-data-for-m",
+      "slug": "playstation-has-been-training-ai-on-your-personal-data-for-m",
+      "beat": "policy",
+      "editorial": {
+        "topic": "policy",
+        "eventType": "policy_development",
+        "eligible": true,
+        "leadEligible": false,
+        "reason": "eligible attributed event",
+        "evidence": [
+          {
+            "signal": "topic context",
+            "evidence": "personal data"
+          }
+        ],
+        "technicalPriority": false
+      },
+      "eventId": "410813efb31a7a331ce8237f",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.35,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.9933579861111111,
+          "sourceQuality": 0.6666666666666667,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T13:57:14.000Z",
+        "modifiedAt": "2026-12-29T14:14:03.000Z",
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "PlayStation has been training AI on your personal data for months",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "confidence": "single-source",
+      "score": 0.628,
+      "sources": [
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "tier": 2
+        }
+      ],
+      "desk": "policy",
+      "summary": "",
+      "href": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
       "id": "2026-12-29-aws-quick-brings-flows-automation-research-upgraded-agents-a",
@@ -617,7 +1291,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.7352976543209877,
+          "recency": 0.674553973765432,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -636,14 +1310,14 @@
         "originalPublishedAt": "2026-12-28T15:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
       "excerpt": "This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use.",
       "publishedAt": "2026-12-28T15:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.626,
+      "score": 0.614,
       "sources": [
         {
           "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
@@ -657,19 +1331,19 @@
       "href": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
     },
     {
-      "id": "2026-12-29-scmp-plus-year-in-review-2026-artificial-intelligence",
-      "slug": "scmp-plus-year-in-review-2026-artificial-intelligence",
-      "beat": "business",
+      "id": "2026-12-29-how-human-is-an-ai-model-of-the-brain-in-silico-cortical-dyn",
+      "slug": "how-human-is-an-ai-model-of-the-brain-in-silico-cortical-dyn",
+      "beat": "models",
       "editorial": {
-        "topic": "business",
+        "topic": "models",
         "eventType": "report",
         "eligible": true,
-        "leadEligible": false,
+        "leadEligible": true,
         "reason": "eligible attributed event",
         "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "8673805cb6bec537e6daff9f",
+      "eventId": "1889753e3736fcf5b7662a2e",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -680,14 +1354,14 @@
           "communityInterest": 0.05
         },
         "signals": {
-          "developerRelevance": 0.35,
+          "developerRelevance": 0.8,
           "technicalSignificance": 0.5,
           "communityInterest": 0.3333333333333333,
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.9714319135802469,
-          "sourceQuality": 0.6666666666666667,
+          "recency": 0.7995539737654321,
+          "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
@@ -702,96 +1376,27 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-29T08:00:06.000Z",
+        "originalPublishedAt": "2026-12-29T00:00:00.000Z",
         "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
-      "title": "SCMP Plus’ year in review 2026: artificial intelligence",
-      "publishedAt": "2026-12-29T08:00:06.000Z",
+      "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.623,
+      "score": 0.602,
       "sources": [
         {
-          "title": "SCMP Plus’ year in review 2026: artificial intelligence",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
-          "tier": 2
+          "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
+          "tier": 4
         }
       ],
-      "desk": "business",
+      "desk": "models",
       "summary": "",
-      "href": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence"
-    },
-    {
-      "id": "2026-12-29-tourist-disputes-bar-bill-in-thailand-japan-s-word-for-ai-jo",
-      "slug": "tourist-disputes-bar-bill-in-thailand-japan-s-word-for-ai-jo",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "1a2033337cdd9fac60d1d806",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.961034537037037,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-29T07:15:11.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
-      "excerpt": "If you would like to see more of our reporting, please consider subscribing.",
-      "publishedAt": "2026-12-29T07:15:11.000Z",
-      "confidence": "single-source",
-      "score": 0.621,
-      "sources": [
-        {
-          "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
-          "publisher": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights",
-          "tier": 2
-        }
-      ],
-      "desk": "policy",
-      "summary": "If you would like to see more of our reporting, please consider subscribing.",
-      "href": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights"
+      "href": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1"
     },
     {
       "id": "2026-12-29-can-a-word-guessing-game-keep-ai-under-control",
@@ -823,7 +1428,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.8248809876543209,
+          "recency": 0.7641373070987654,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -842,14 +1447,14 @@
         "originalPublishedAt": "2026-12-28T21:27:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Can a word-guessing game keep AI under control?",
       "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "publishedAt": "2026-12-28T21:27:00.000Z",
       "confidence": "single-source",
-      "score": 0.607,
+      "score": 0.594,
       "sources": [
         {
           "title": "Can a word-guessing game keep AI under control?",
@@ -892,7 +1497,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7927590740740741,
+          "recency": 0.7320153935185185,
           "sourceQuality": 0.6666666666666667,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -911,13 +1516,13 @@
         "originalPublishedAt": "2026-12-28T19:08:14.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "How Hinge is courting an AI-wary Gen Z",
       "publishedAt": "2026-12-28T19:08:14.000Z",
       "confidence": "single-source",
-      "score": 0.6,
+      "score": 0.588,
       "sources": [
         {
           "title": "How Hinge is courting an AI-wary Gen Z",
@@ -929,95 +1534,6 @@
       "desk": "india",
       "summary": "",
       "href": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
-    },
-    {
-      "id": "2026-12-29-codar-dna-bench-systematic-evaluation-of-dna-language-models",
-      "slug": "codar-dna-bench-systematic-evaluation-of-dna-language-models",
-      "beat": "policy",
-      "editorial": {
-        "topic": "policy",
-        "eventType": "policy_development",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [
-          {
-            "signal": "topic context",
-            "evidence": "regulatory"
-          }
-        ],
-        "technicalPriority": false
-      },
-      "eventId": "211b2789508150ecacf7d6c5",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.35,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5269643209876544,
-          "sourceQuality": 1,
-          "novelty": 1,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-      "repository": "https://github.com/SpeedAI-Lab/Codar-DNA-Bench",
-      "authors": [
-        "Zhuoxiao Yang",
-        "Yifan Fu",
-        "Yuen Zeng",
-        "Wenhao Fang",
-        "Peilin Li",
-        "Junye Zhang",
-        "Zhangchi Feng",
-        "Yangyifei Luo",
-        "Yuanlong Yan",
-        "Richong Zhang",
-        "Jianxin Li"
-      ],
-      "sourceKind": "paper",
-      "excerpt": "Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences.",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.585,
-      "sources": [
-        {
-          "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.44391",
-          "tier": 1
-        }
-      ],
-      "desk": "policy",
-      "summary": "Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences.",
-      "href": "https://arxiv.org/abs/2612.44391"
     },
     {
       "id": "2026-12-29-google-says-it-s-adding-guardrails-to-prevent-gemini-from-we",
@@ -1049,10 +1565,10 @@
           "corroboration": 0.6666666666666666,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.6810075308641975,
+          "recency": 0.9671812885802469,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
-          "publisherDiversity": 0.6666666666666666,
+          "publisherDiversity": 0.18181818181818182,
           "uncorroboratedFirstParty": false,
           "penalties": {},
           "categoryBoost": 0
@@ -1061,21 +1577,21 @@
           "method": "canonical URL, stable paper ID or title overlap within time window",
           "similarity": 0.32,
           "windowHours": 60,
-          "sourceCount": 3
+          "sourceCount": 11
         }
       },
       "timestamps": {
         "originalPublishedAt": "2026-12-27T19:32:22.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-27T21:03:26.905Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "publishedAt": "2026-12-27T19:32:22.000Z",
       "confidence": "single-source",
-      "score": 0.495,
+      "score": 0.552,
       "sources": [
         {
           "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -1085,87 +1601,23 @@
         }
       ],
       "corroboratedBy": [
-        "IT Voice Media",
-        "Ammon News"
+        "TipRanks",
+        "SSBCrack",
+        "Quantum Zeitgeist",
+        "Equitypandit",
+        "TechTimes Vietnam",
+        "IT Voice Media"
       ],
       "desk": "models",
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "href": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
     },
     {
-      "id": "2026-12-29-the-year-ai-broke-our-faith-in-the-written-world",
-      "slug": "the-year-ai-broke-our-faith-in-the-written-world",
-      "beat": "society",
+      "id": "2026-12-29-inhibitory-priming-enables-visual-feature-preference-in-neur",
+      "slug": "inhibitory-priming-enables-visual-feature-preference-in-neur",
+      "beat": "research",
       "editorial": {
-        "topic": "society",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": false,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "9cddf240f6998b29f6b7a19d",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.7005754320987654,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T12:30:00.000Z",
-        "modifiedAt": "2026-12-23T18:06:53.000Z",
-        "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "The year AI broke our faith in the written world",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
-      "confidence": "single-source",
-      "score": 0.482,
-      "sources": [
-        {
-          "title": "The year AI broke our faith in the written world",
-          "publisher": "The Verge",
-          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-          "tier": 2
-        }
-      ],
-      "desk": "society",
-      "summary": "",
-      "href": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-    },
-    {
-      "id": "2026-12-29-the-ai-race-to-where",
-      "slug": "the-ai-race-to-where",
-      "beat": "infrastructure",
-      "editorial": {
-        "topic": "infrastructure",
+        "topic": "research",
         "eventType": "report",
         "eligible": true,
         "leadEligible": true,
@@ -1173,7 +1625,7 @@
         "evidence": [],
         "technicalPriority": false
       },
-      "eventId": "7998aa4757501d6d13b41d59",
+      "eventId": "ef4968ba8ab74f5ffb79a97d",
       "ranking": {
         "weights": {
           "developerRelevance": 0.25,
@@ -1190,9 +1642,9 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.693630987654321,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
+          "recency": 0.7995539737654321,
+          "sourceQuality": 0,
+          "novelty": 1,
           "publisherDiversity": 1,
           "uncorroboratedFirstParty": false,
           "penalties": {},
@@ -1206,28 +1658,165 @@
         }
       },
       "timestamps": {
-        "originalPublishedAt": "2026-12-28T12:00:00.000Z",
-        "modifiedAt": "2026-12-22T19:04:50.000Z",
-        "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
-      "title": "The AI race to where?",
-      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "title": "Inhibitory Priming Enables Visual Feature Preference in Neural Networks",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.48,
+      "score": 0.502,
       "sources": [
         {
-          "title": "The AI race to where?",
-          "publisher": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-          "tier": 2
+          "title": "Inhibitory Priming Enables Visual Feature Preference in Neural Networks",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1?rss=1",
+          "tier": 4
         }
       ],
-      "desk": "compute",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+      "desk": "research",
+      "summary": "",
+      "href": "https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1?rss=1"
+    },
+    {
+      "id": "2026-12-29-reusable-robotic-microdrive-for-silicon-neural-probes",
+      "slug": "reusable-robotic-microdrive-for-silicon-neural-probes",
+      "beat": "robotics",
+      "editorial": {
+        "topic": "robotics",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "7b9eb6b26d9adb84181be87d",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7995539737654321,
+          "sourceQuality": 0,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Reusable robotic microdrive for silicon neural probes",
+      "excerpt": "Background: Extracellular electrophysiology with silicon probes enables large-scale single-neuron recording but remains costly, limiting accessibility.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.502,
+      "sources": [
+        {
+          "title": "Reusable robotic microdrive for silicon neural probes",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776513v1?rss=1",
+          "tier": 4
+        }
+      ],
+      "desk": "robotics",
+      "summary": "Background: Extracellular electrophysiology with silicon probes enables large-scale single-neuron recording but remains costly, limiting accessibility.",
+      "href": "https://www.biorxiv.org/content/10.64898/2026.12.23.776513v1?rss=1"
+    },
+    {
+      "id": "2026-12-29-synaptic-neuromodulation-permits-accurate-low-dimensional-co",
+      "slug": "synaptic-neuromodulation-permits-accurate-low-dimensional-co",
+      "beat": "research",
+      "editorial": {
+        "topic": "research",
+        "eventType": "report",
+        "eligible": true,
+        "leadEligible": true,
+        "reason": "eligible attributed event",
+        "evidence": [],
+        "technicalPriority": false
+      },
+      "eventId": "87e7fd772d8dc1209f8894f8",
+      "ranking": {
+        "weights": {
+          "developerRelevance": 0.25,
+          "technicalSignificance": 0.25,
+          "recency": 0.2,
+          "sourceQuality": 0.15,
+          "novelty": 0.1,
+          "communityInterest": 0.05
+        },
+        "signals": {
+          "developerRelevance": 0.4,
+          "technicalSignificance": 0.5,
+          "communityInterest": 0.3333333333333333,
+          "corroboration": 0.3333333333333333,
+          "substance": 0.5,
+          "urgency": 0,
+          "recency": 0.7995539737654321,
+          "sourceQuality": 0,
+          "novelty": 1,
+          "publisherDiversity": 1,
+          "uncorroboratedFirstParty": false,
+          "penalties": {},
+          "categoryBoost": 0
+        },
+        "grouping": {
+          "method": "canonical URL, stable paper ID or title overlap within time window",
+          "similarity": 0.32,
+          "windowHours": 60,
+          "sourceCount": 1
+        }
+      },
+      "timestamps": {
+        "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+        "modifiedAt": null,
+        "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
+        "eventDate": null
+      },
+      "title": "Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation",
+      "excerpt": "Rapid adaptation of cortical dynamics to changing environments is a hallmark of cognitive function, often thought to be accomplished through neuromodulation.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "confidence": "single-source",
+      "score": 0.502,
+      "sources": [
+        {
+          "title": "Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation",
+          "publisher": "biorxiv.org",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1?rss=1",
+          "tier": 4
+        }
+      ],
+      "desk": "research",
+      "summary": "Rapid adaptation of cortical dynamics to changing environments is a hallmark of cognitive function, often thought to be accomplished through neuromodulation.",
+      "href": "https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1?rss=1"
     },
     {
       "id": "2026-12-29-trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil",
@@ -1264,7 +1853,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.7383454938271605,
+          "recency": 0.677601813271605,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1283,13 +1872,13 @@
         "originalPublishedAt": "2026-12-28T15:13:10.000Z",
         "modifiedAt": "2026-12-28T15:13:10.000Z",
         "firstDiscoveredAt": "2026-12-28T15:24:08.031Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "publishedAt": "2026-12-28T15:13:10.000Z",
       "confidence": "single-source",
-      "score": 0.477,
+      "score": 0.465,
       "sources": [
         {
           "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -1332,7 +1921,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.5269643209876544,
+          "recency": 0.46622064043209877,
           "sourceQuality": 0,
           "novelty": 1,
           "publisherDiversity": 1,
@@ -1351,13 +1940,13 @@
         "originalPublishedAt": "2026-12-28T00:00:00.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "confidence": "single-source",
-      "score": 0.447,
+      "score": 0.435,
       "sources": [
         {
           "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
@@ -1400,7 +1989,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.25,
           "urgency": 0,
-          "recency": 0.39976910493827167,
+          "recency": 0.3390254243827161,
           "sourceQuality": 1,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1419,13 +2008,13 @@
         "originalPublishedAt": "2026-12-27T14:50:31.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "confidence": "single-source",
-      "score": 0.409,
+      "score": 0.397,
       "sources": [
         {
           "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -1468,7 +2057,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.11613098765432095,
+          "recency": 0.05538730709876538,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1487,13 +2076,13 @@
         "originalPublishedAt": "2026-12-26T18:25:12.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-26T19:44:04.581Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "publishedAt": "2026-12-26T18:25:12.000Z",
       "confidence": "single-source",
-      "score": 0.365,
+      "score": 0.353,
       "sources": [
         {
           "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1536,7 +2125,7 @@
           "corroboration": 0.3333333333333333,
           "substance": 0.5,
           "urgency": 0,
-          "recency": 0.06863870370370373,
+          "recency": 0.007895023148148272,
           "sourceQuality": 0.6666666666666667,
           "novelty": 0,
           "publisherDiversity": 1,
@@ -1555,14 +2144,14 @@
         "originalPublishedAt": "2026-12-26T15:00:02.000Z",
         "modifiedAt": null,
         "firstDiscoveredAt": "2026-12-26T15:18:59.175Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
+        "contentVerifiedAt": "2026-12-29T14:25:50.492Z",
         "eventDate": null
       },
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "excerpt": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models.",
       "publishedAt": "2026-12-26T15:00:02.000Z",
       "confidence": "single-source",
-      "score": 0.355,
+      "score": 0.343,
       "sources": [
         {
           "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -1574,213 +2163,6 @@
       "desk": "compute",
       "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models.",
       "href": "https://spectrum.ieee.org/analog-ai-chips"
-    },
-    {
-      "id": "2026-12-29-neural-control-of-fluid-adaptation-in-pregnancy",
-      "slug": "neural-control-of-fluid-adaptation-in-pregnancy",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "b76ea4708c76a7a6a28233ae",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5269643209876544,
-          "sourceQuality": 0,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "Neural control of fluid adaptation in pregnancy",
-      "excerpt": "Pregnancy requires profound adaptation of fluid balance accompanied by enhanced fluid intake and retention.",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.347,
-      "sources": [
-        {
-          "title": "Neural control of fluid adaptation in pregnancy",
-          "publisher": "biorxiv.org",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776207v1?rss=1",
-          "tier": 4
-        }
-      ],
-      "desk": "research",
-      "summary": "Pregnancy requires profound adaptation of fluid balance accompanied by enhanced fluid intake and retention.",
-      "href": "https://www.biorxiv.org/content/10.64898/2026.12.22.776207v1?rss=1"
-    },
-    {
-      "id": "2026-12-29-unified-neural-attractor-network-for-integrating-position-an",
-      "slug": "unified-neural-attractor-network-for-integrating-position-an",
-      "beat": "research",
-      "editorial": {
-        "topic": "research",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "0608fcf41d5acdeab1a0f171",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.5269643209876544,
-          "sourceQuality": 0,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-28T00:00:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "Unified neural attractor network for integrating position and orientation",
-      "excerpt": "Place cells and head-direction cells of the brain encode an animal's position and heading.",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "confidence": "single-source",
-      "score": 0.347,
-      "sources": [
-        {
-          "title": "Unified neural attractor network for integrating position and orientation",
-          "publisher": "biorxiv.org",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776432v1?rss=1",
-          "tier": 4
-        }
-      ],
-      "desk": "research",
-      "summary": "Place cells and head-direction cells of the brain encode an animal's position and heading.",
-      "href": "https://www.biorxiv.org/content/10.64898/2026.12.23.776432v1?rss=1"
-    },
-    {
-      "id": "2026-12-29-google-gemini-ai-gems-are-becoming-skills-and-they-re-free-f",
-      "slug": "google-gemini-ai-gems-are-becoming-skills-and-they-re-free-f",
-      "beat": "agents",
-      "editorial": {
-        "topic": "agents",
-        "eventType": "report",
-        "eligible": true,
-        "leadEligible": true,
-        "reason": "eligible attributed event",
-        "evidence": [],
-        "technicalPriority": false
-      },
-      "eventId": "ed5aaa499ef23adb881bf4de",
-      "ranking": {
-        "weights": {
-          "developerRelevance": 0.25,
-          "technicalSignificance": 0.25,
-          "recency": 0.2,
-          "sourceQuality": 0.15,
-          "novelty": 0.1,
-          "communityInterest": 0.05
-        },
-        "signals": {
-          "developerRelevance": 0.4,
-          "technicalSignificance": 0.5,
-          "communityInterest": 0.3333333333333333,
-          "corroboration": 0.3333333333333333,
-          "substance": 0.5,
-          "urgency": 0,
-          "recency": 0.006130987654321074,
-          "sourceQuality": 0.6666666666666667,
-          "novelty": 0,
-          "publisherDiversity": 1,
-          "uncorroboratedFirstParty": false,
-          "penalties": {},
-          "categoryBoost": 0
-        },
-        "grouping": {
-          "method": "canonical URL, stable paper ID or title overlap within time window",
-          "similarity": 0.32,
-          "windowHours": 60,
-          "sourceCount": 1
-        }
-      },
-      "timestamps": {
-        "originalPublishedAt": "2026-12-26T10:30:00.000Z",
-        "modifiedAt": null,
-        "firstDiscoveredAt": "2026-12-26T12:17:58.786Z",
-        "contentVerifiedAt": "2026-12-29T10:03:27.262Z",
-        "eventDate": null
-      },
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "publishedAt": "2026-12-26T10:30:00.000Z",
-      "confidence": "single-source",
-      "score": 0.343,
-      "sources": [
-        {
-          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-          "publisher": "WIRED",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-          "tier": 2
-        }
-      ],
-      "desk": "agents",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "href": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
     }
   ]
 }
