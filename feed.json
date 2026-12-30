@@ -7,12 +7,313 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-30T04:40:11.313Z",
+    "updated_at": "2026-12-30T11:20:54.666Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
   },
   "items": [
+    {
+      "id": "urn:vission:news:9db775bc410af6766a9085d70c3e1b06c8e9f548fd149025fc88a56654d2e0af",
+      "url": "https://arxiv.org/abs/2612.46302",
+      "external_url": "https://arxiv.org/abs/2612.46302",
+      "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+      "content_text": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+      "date_published": "2026-12-30T05:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.46302",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9118261342592593,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T05:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "eventDate": null
+        },
+        "research": {
+          "status": "preprint",
+          "originalPublishedAt": "2026-12-30T05:00:00.000Z",
+          "latestRevisionAt": null,
+          "abstract": "arXiv:2612.46302v1 Announce Type: new Abstract: When several large language model (LLM) agents solve different parts of a planning problem, locally acceptable decisions may conflict under shared constraints. We propose HYPER-MACNET, a task-aware hypergraph framework that coordinates these decisions through higher-order collaboration. Each executable hyperedge associates a subtask with a team of agents, a collaboration protocol, and a structured result. The hypergraph represents team membership separately from a directed acyclic graph (DAG) that specifies dependencies between subtask outputs. Within each hyperedge, a deterministic router selects a protocol according to the subtask; across hyperedges, predecessor-aware consistency checks and a shared blackboard propagate intermediate commitments and unresolved conflicts. Task-specific collaboration structures are constructed at inference time without training a topology generator. On 50 complex planning tasks, joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7% for a matched pairwise replacement (32.56 percentage points higher). On the full 110-task Complex Long-horizon Multi-task (CLM) benchmark, HYPER-MACNET obtains a mean rank of 1.34 versus 3.15 for the strongest evaluated baseline. Across three standard benchmarks, its macro-average score is 70.35 versus 66.32 for the strongest baseline. Agreement between language-model and human rankings reaches 81.9% in normalized discounted cumulative gain at rank three. These results provide empirical evidence for explicit group-level collaboration and dependency-aware coordination in reasoning tasks with coupled constraints.",
+          "institution": null,
+          "problem": null,
+          "method": null,
+          "datasets": null,
+          "results": null,
+          "limitations": null
+        },
+        "independently_fact_checked": false,
+        "research_announcement_type": "new",
+        "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:97bd43c39c2600a1f5835faf961baa24715fd81aceac2ebdd0f60d7d5e235f35",
+      "url": "https://arxiv.org/abs/2612.46632",
+      "external_url": "https://arxiv.org/abs/2612.46632",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "content_text": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.46632",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5090483564814815,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:0f4c9ad3f82cdbc122dfd5a5bed092564dfa9134720a29918f6ee7aea471c7d2",
+      "url": "https://arxiv.org/abs/2612.46746",
+      "external_url": "https://arxiv.org/abs/2612.46746",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "content_text": "We show that retaining access to this context does not require updating every position at every layer.",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.46746",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5090483564814815,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:c0049a30a63532ee7c4a5213eb9e8b859fc703fb101ede1377a8ce16325ecce3",
+      "url": "https://arxiv.org/abs/2612.45943",
+      "external_url": "https://arxiv.org/abs/2612.45943",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "content_text": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms.",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.45943",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.5090483564814815,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
     {
       "id": "urn:vission:news:5b7c48bfa741c5bbbe83dcd978c9e187398c96745ab2099c588a916986a116a1",
       "url": "https://arxiv.org/abs/2612.46070",
@@ -59,7 +360,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -78,7 +379,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -135,8 +436,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.464385849537037,
-            "recency": 0.7739764158950617,
+            "urgency": 0.4087299398148148,
+            "recency": 0.6812165663580247,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 0.5,
@@ -155,7 +456,7 @@
           "originalPublishedAt": "2026-12-28T17:08:11.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -163,111 +464,34 @@
       }
     },
     {
-      "id": "urn:vission:news:57ba5f4de9e0834d7ff102ae8d9d1d2e7053fd12bf430fb0790ffe801207b284",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
-      "external_url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
-      "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
-      "content_text": "Google says hacker stole code from 2 Gemini AI models in data breach",
-      "date_published": "2026-12-29T20:56:01.000Z",
+      "id": "urn:vission:news:2d14db50783e6c73010c1a9e52d82b02e81d818079b1ebd485c7245c17fbc07f",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+      "external_url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+      "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+      "content_text": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+      "date_published": "2026-12-30T09:00:09.000Z",
       "tags": [
-        "models"
+        "compute"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+            "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
             "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
             "tier": 2
           }
         ],
         "editorial": {
-          "topic": "models",
-          "eventType": "model_release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "model announcement",
-              "evidence": "released"
-            }
-          ],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0.9564378356481481,
-            "recency": 0.9564378356481481,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 0.16666666666666666,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.1
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 12
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T20:56:01.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:48841ff276a75861ff085c6b6a676f33b53caebfe7b0b4412081d3ecc4ad7611",
-      "url": "https://arxiv.org/abs/2612.45073",
-      "external_url": "https://arxiv.org/abs/2612.45073",
-      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-      "content_text": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-      "date_published": "2026-12-28T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.45073",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
+          "topic": "infrastructure",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -279,19 +503,19 @@
             "communityInterest": 0.05
           },
           "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.75,
-            "urgency": 0.16108492361111112,
-            "recency": 0.2684748726851852,
-            "sourceQuality": 1,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.967416412037037,
+            "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
-            "categoryBoost": 0.06
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -301,252 +525,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-28T00:00:00.000Z",
+          "originalPublishedAt": "2026-12-30T09:00:09.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:75deccce4b8c835a32d3a8c55885ee2bbc1ce3ae4e7415f1200b4ba234690f22",
-      "url": "https://arxiv.org/abs/2612.42560",
-      "external_url": "https://arxiv.org/abs/2612.42560",
-      "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "content_text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "date_published": "2026-12-29T05:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.42560",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.671252650462963,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T05:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
-          "eventDate": null
-        },
-        "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2026-12-29T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.42560v1 Announce Type: new Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather than embedding an LLM inside every simulated citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable state precision (float32 continuous states up to 10^6, 8-bit bitfields at 10^9, and 2-bit discrete percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 33.6%-73.5% against 12 statistical and exogenous-aware ML baselines, tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r = 0.94) while exposing low-income equity traps, predicts 24-nation carbon-tax survival zero-shot at 95.8%-100%, and elevates live LLM crisis response across 13 anonymized worlds from 34.6% to 92.3% with 0% backfires.",
-          "institution": null,
-          "problem": null,
-          "method": null,
-          "datasets": null,
-          "results": null,
-          "limitations": null
-        },
-        "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
-      }
-    },
-    {
-      "id": "urn:vission:news:7f9901023fde71ae81433bbcce480c9e5cb666dd932a57941720c855b6cfc61c",
-      "url": "https://arxiv.org/abs/2612.42216",
-      "external_url": "https://arxiv.org/abs/2612.42216",
-      "title": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
-      "content_text": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
-      "date_published": "2026-12-29T05:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.42216",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.671252650462963,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T05:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
-          "eventDate": null
-        },
-        "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2026-12-29T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.42216v1 Announce Type: new Abstract: Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.",
-          "institution": null,
-          "problem": null,
-          "method": null,
-          "datasets": null,
-          "results": null,
-          "limitations": null
-        },
-        "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
-      }
-    },
-    {
-      "id": "urn:vission:news:78b209f8747f079e321c28a62ff645e4a8f9a89d7d8bc73e41bca43421e12b80",
-      "url": "https://arxiv.org/abs/2612.44397",
-      "external_url": "https://arxiv.org/abs/2612.44397",
-      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
-      "content_text": "Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops.",
-      "date_published": "2026-12-28T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.44397",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.2684748726851852,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-28T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T10:03:27.262Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -599,7 +581,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5196978665123457,
+            "recency": 0.42693801697530864,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -618,7 +600,7 @@
           "originalPublishedAt": "2026-12-28T18:05:17.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -626,38 +608,33 @@
       }
     },
     {
-      "id": "urn:vission:news:08fd56eab10bb84c5b9d35f4640ccd2608029fc9101a34fb73468a628faf9bd0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211113",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211113",
-      "title": "PyTorch ciflow/xpu/211113",
-      "content_text": "PyTorch ciflow/xpu/211113",
-      "date_published": "2026-12-30T03:44:40.000Z",
+      "id": "urn:vission:news:9d115d4bddf3915466e28225e69eab134de60eb2f34d5205ef5a1161b35ccc88",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "external_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "title": "Job titles of the future: Neural implant trainer",
+      "content_text": "Job titles of the future: Neural implant trainer",
+      "date_published": "2026-12-30T10:00:00.000Z",
       "tags": [
-        "devtools"
+        "research"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "ciflow/xpu/211113",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211113",
-            "tier": 1
+            "title": "Job titles of the future: Neural implant trainer",
+            "publisher": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+            "tier": 2
           }
         ],
         "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
+          "topic": "research",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
+          "evidence": [],
           "technicalPriority": false
         },
         "ranking": {
@@ -671,16 +648,16 @@
           },
           "signals": {
             "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.25,
+            "substance": 0.5,
             "urgency": 0,
-            "recency": 0.987147712191358,
-            "sourceQuality": 1,
+            "recency": 0.9812705787037037,
+            "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
+            "uncorroboratedFirstParty": false,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -692,10 +669,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-30T03:44:40.000Z",
-          "modifiedAt": "2026-12-30T03:44:40.000Z",
-          "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "originalPublishedAt": "2026-12-30T10:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -703,38 +680,33 @@
       }
     },
     {
-      "id": "urn:vission:news:2df17c854f8265957fef42a93ce52a7d112f5c2a297da05fedaec904d9d0a04f",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211901",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211901",
-      "title": "PyTorch ciflow/xpu/211901: Update",
-      "content_text": "PyTorch ciflow/xpu/211901: Update",
-      "date_published": "2026-12-30T02:20:17.000Z",
+      "id": "urn:vission:news:ca0fec2366340a098ac57e66f69b365b69d50766b35250f665a575960c41e145",
+      "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+      "external_url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+      "title": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+      "content_text": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+      "date_published": "2026-12-30T07:00:08.000Z",
       "tags": [
-        "devtools"
+        "agents"
       ],
       "_vission": {
         "schema_version": 1,
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "ciflow/xpu/211901: Update",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211901",
-            "tier": 1
+            "title": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+            "tier": 2
           }
         ],
         "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
+          "topic": "agents",
+          "eventType": "report",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
+          "evidence": [],
           "technicalPriority": false
         },
         "ranking": {
@@ -748,16 +720,16 @@
           },
           "signals": {
             "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.25,
+            "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9676145331790124,
-            "sourceQuality": 1,
+            "recency": 0.9396347762345679,
+            "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
+            "uncorroboratedFirstParty": false,
             "penalties": {},
             "categoryBoost": 0
           },
@@ -769,10 +741,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-30T02:20:17.000Z",
-          "modifiedAt": "2026-12-30T02:20:17.000Z",
-          "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "originalPublishedAt": "2026-12-30T07:00:08.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -780,166 +752,12 @@
       }
     },
     {
-      "id": "urn:vission:news:a3e1b7f8d568a2853c805c531b1289c3c9aad059ae37ab7bf0d53aa6a5539b05",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211900",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211900",
-      "title": "PyTorch ciflow/xpu/211900",
-      "content_text": "PyTorch ciflow/xpu/211900",
-      "date_published": "2026-12-30T02:17:46.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/211900",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211900",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.9670319714506173,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-30T02:17:46.000Z",
-          "modifiedAt": "2026-12-30T02:17:46.000Z",
-          "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:30b06f65d99f08151d2b35260319cf0b87031357e7e374e1a2f92416d427b78e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
-      "external_url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
-      "title": "PyTorch ciflow/xpu/210166",
-      "content_text": "PyTorch ciflow/xpu/210166",
-      "date_published": "2026-12-30T01:47:08.000Z",
-      "tags": [
-        "devtools"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "ciflow/xpu/210166",
-            "publisher": "PyTorch",
-            "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "devtools",
-          "eventType": "release",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "release channel",
-              "evidence": "release"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.9599409220679013,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-30T01:47:08.000Z",
-          "modifiedAt": "2026-12-30T01:47:08.000Z",
-          "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:c5a105e4e856f13ce6265092be99797e5759a3fd3917ea657170c6afc83d658f",
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
-      "external_url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
-      "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
-      "content_text": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
-      "date_published": "2026-12-29T22:00:04.000Z",
+      "id": "urn:vission:news:40fbb3936d6fa5f4bab83ff480d6227b5db266b8444e2408ec11c873b5718260",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "external_url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "content_text": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "date_published": "2026-12-30T11:00:00.000Z",
       "tags": [
         "policy"
       ],
@@ -948,9 +766,9 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+            "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
             "tier": 2
           }
         ],
@@ -963,7 +781,7 @@
           "evidence": [
             {
               "signal": "topic context",
-              "evidence": "lawmakers"
+              "evidence": "Privacy"
             }
           ],
           "technicalPriority": false
@@ -984,7 +802,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9073791936728395,
+            "recency": 0.9951594675925926,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -1000,10 +818,10 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-29T22:00:04.000Z",
+          "originalPublishedAt": "2026-12-30T11:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1056,7 +874,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.497815150462963,
+            "recency": 0.4050553009259259,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1075,7 +893,7 @@
           "originalPublishedAt": "2026-12-28T16:30:45.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1128,7 +946,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.8356237924382716,
+            "recency": 0.7428639429012345,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1147,7 +965,7 @@
           "originalPublishedAt": "2026-12-29T16:50:05.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1200,7 +1018,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.4768082060185185,
+            "recency": 0.3840483564814815,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1219,7 +1037,7 @@
           "originalPublishedAt": "2026-12-28T15:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1272,7 +1090,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.917707125771605,
+            "recency": 0.8249472762345679,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1291,79 +1109,7 @@
           "originalPublishedAt": "2026-12-29T22:44:41.000Z",
           "modifiedAt": "2026-12-29T23:02:50.000Z",
           "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:706825df825499b86585ed774ecec3a774b95eca825cc99560d3a25d04a4595a",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-      "external_url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
-      "content_text": "At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”.",
-      "date_published": "2026-12-29T22:00:22.000Z",
-      "tags": [
-        "compute"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "infrastructure",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.9074486381172839,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T22:00:22.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1421,7 +1167,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8251878356481481,
+            "recency": 0.7324279861111112,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1440,7 +1186,7 @@
           "originalPublishedAt": "2026-12-29T16:05:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1493,7 +1239,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9234748726851851,
+            "recency": 0.8307150231481482,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1512,7 +1258,7 @@
           "originalPublishedAt": "2026-12-29T23:09:36.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T23:41:27.540Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1565,7 +1311,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8205582060185185,
+            "recency": 0.7277983564814814,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1584,7 +1330,7 @@
           "originalPublishedAt": "2026-12-29T15:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1636,8 +1382,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
-            "urgency": 0.33233723842592594,
-            "recency": 0.5538953973765433,
+            "urgency": 0.2766813287037037,
+            "recency": 0.46113554783950617,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1656,7 +1402,7 @@
           "originalPublishedAt": "2026-12-28T20:33:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1709,7 +1455,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7823637615740741,
+            "recency": 0.689603912037037,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1728,7 +1474,7 @@
           "originalPublishedAt": "2026-12-29T13:00:00.000Z",
           "modifiedAt": "2026-12-23T17:28:42.000Z",
           "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1786,7 +1532,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7956122183641975,
+            "recency": 0.7028523688271605,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1805,7 +1551,7 @@
           "originalPublishedAt": "2026-12-29T13:57:14.000Z",
           "modifiedAt": "2026-12-29T14:14:03.000Z",
           "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1858,7 +1604,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1877,7 +1623,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -1930,7 +1676,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5663915393518518,
+            "recency": 0.47363168981481474,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1949,7 +1695,7 @@
           "originalPublishedAt": "2026-12-28T21:27:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2007,7 +1753,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 0,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -2026,7 +1772,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2079,7 +1825,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.5342696257716049,
+            "recency": 0.4415097762345679,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2098,7 +1844,7 @@
           "originalPublishedAt": "2026-12-28T19:08:14.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2151,7 +1897,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2170,7 +1916,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2223,7 +1969,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2242,7 +1988,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2295,7 +2041,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6018082060185186,
+            "recency": 0.5090483564814815,
             "sourceQuality": 0,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2314,7 +2060,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T03:45:35.801Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
@@ -2367,7 +2113,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.14127965663580244,
+            "recency": 0.048519807098765355,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -2386,7 +2132,7 @@
           "originalPublishedAt": "2026-12-27T14:50:31.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-          "contentVerifiedAt": "2026-12-30T04:40:09.807Z",
+          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
           "eventDate": null
         },
         "research": null,
