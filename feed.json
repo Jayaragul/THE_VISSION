@@ -7,7 +7,7 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2026-12-30T13:33:02.571Z",
+    "updated_at": "2026-12-30T18:44:02.180Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
@@ -59,7 +59,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8812400810185185,
+            "recency": 0.8092508487654321,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -78,7 +78,7 @@
           "originalPublishedAt": "2026-12-30T05:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": {
@@ -96,6 +96,78 @@
         "independently_fact_checked": false,
         "research_announcement_type": "new",
         "date_kind": "paper_announcement"
+      }
+    },
+    {
+      "id": "urn:vission:news:5d1ed0b2efb9cec9b6ba78e95a33fd43892686316b21811ce00b2e10e38ce069",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "external_url": "https://arxiv.org/abs/2612.46239",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "content_text": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse.",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.46239",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.4064730709876544,
+            "sourceQuality": 1,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
       }
     },
     {
@@ -144,7 +216,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4784623032407408,
+            "recency": 0.4064730709876544,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -163,79 +235,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0f4c9ad3f82cdbc122dfd5a5bed092564dfa9134720a29918f6ee7aea471c7d2",
-      "url": "https://arxiv.org/abs/2612.46746",
-      "external_url": "https://arxiv.org/abs/2612.46746",
-      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-      "content_text": "We show that retaining access to this context does not require updating every position at every layer.",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-            "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.46746",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "research_contribution",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": true
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 1,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 1,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -288,7 +288,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4784623032407408,
+            "recency": 0.4064730709876544,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -307,7 +307,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -360,7 +360,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.4784623032407408,
+            "recency": 0.4064730709876544,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -379,7 +379,7 @@
           "originalPublishedAt": "2026-12-29T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T03:45:35.801Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -436,11 +436,11 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.3903783078703704,
-            "recency": 0.650630513117284,
+            "urgency": 0.3471847685185185,
+            "recency": 0.5786412808641975,
             "sourceQuality": 1,
             "novelty": 0,
-            "publisherDiversity": 0.5,
+            "publisherDiversity": 0.6666666666666666,
             "uncorroboratedFirstParty": false,
             "penalties": {},
             "categoryBoost": 0.1
@@ -449,14 +449,158 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 4
+            "sourceCount": 3
           }
         },
         "timestamps": {
           "originalPublishedAt": "2026-12-28T17:08:11.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "external_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "content_text": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "date_published": "2026-12-30T14:28:47.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+            "publisher": "The Verge",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.9409136574074074,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0.9409136574074074,
+            "recency": 0.9409136574074074,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T14:28:47.000Z",
+          "modifiedAt": "2026-12-30T14:28:47.000Z",
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:ca9388e1a0dd826370f9e474da2929ff12d7af2cb015cff6d20c7cf81033f277",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776937v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776937v1?rss=1",
+      "title": "Automated Landmark Detection on Rodent Skulls Using Photogrammetry and Deep Learning for Stereotactic Neurosurgery",
+      "content_text": "This paper presents a computational pipeline that combines smartphone photogrammetry, standardized dorsal projections, and deep learning to localize these landmarks.",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Automated Landmark Detection on Rodent Skulls Using Photogrammetry and Deep Learning for Stereotactic Neurosurgery",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776937v1?rss=1",
+            "tier": 4
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "research_contribution",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": true
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 1,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7398064043209877,
+            "sourceQuality": 0,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0.06
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -509,7 +653,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.964758599537037,
+            "recency": 0.8927693672839506,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -528,7 +672,7 @@
           "originalPublishedAt": "2026-12-30T11:00:48.000Z",
           "modifiedAt": "2026-12-30T11:00:48.000Z",
           "firstDiscoveredAt": "2026-12-30T13:32:57.869Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -581,7 +725,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9368303587962963,
+            "recency": 0.8648411265432099,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -600,7 +744,151 @@
           "originalPublishedAt": "2026-12-30T09:00:09.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:529ceb7ff3964413e14596efdc1257e35e7ecb6fe74d163917908cf017685e1f",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1?rss=1",
+      "title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species",
+      "content_text": "The auditory system transforms complex acoustic signals into neural representations that support sound recognition, speech comprehension and environmental awareness.",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1?rss=1",
+            "tier": 4
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.75,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.75,
+            "urgency": 0,
+            "recency": 0.7398064043209877,
+            "sourceQuality": 0,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "external_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "content_text": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "date_published": "2026-12-30T15:27:00.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "How to get the AI pop-ups in your Google Docs to go away",
+            "publisher": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.954389737654321,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T15:27:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -653,7 +941,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9923511921296296,
+            "recency": 0.9203619598765432,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -672,79 +960,7 @@
           "originalPublishedAt": "2026-12-30T13:00:00.000Z",
           "modifiedAt": "2026-12-28T19:59:20.000Z",
           "firstDiscoveredAt": "2026-12-30T13:32:57.869Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:29a94ad86f3e69249e3e55a072db3d1c18c0d19331cbbf619b397c7f816f62cd",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "content_text": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
-      "date_published": "2026-12-28T18:05:17.000Z",
-      "tags": [
-        "agents"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "agents",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 1,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.39635196373456794,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 2
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-28T18:05:17.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -797,7 +1013,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.950684525462963,
+            "recency": 0.8786952932098766,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -816,7 +1032,7 @@
           "originalPublishedAt": "2026-12-30T10:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -869,7 +1085,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9090487229938271,
+            "recency": 0.8370594907407407,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -888,7 +1104,7 @@
           "originalPublishedAt": "2026-12-30T07:00:08.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -946,7 +1162,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9645734143518518,
+            "recency": 0.8925841820987654,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -965,7 +1181,7 @@
           "originalPublishedAt": "2026-12-30T11:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -973,12 +1189,84 @@
       }
     },
     {
-      "id": "urn:vission:news:b9d3fd04362da4be5d1409077ea817e1bcb314f182e615ee639fddef538b48f2",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "external_url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "content_text": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "date_published": "2026-12-28T16:30:45.000Z",
+      "id": "urn:vission:news:b40dee731b7f4bd44ea321303fcd89f8999c27e6b64f393a8fd09ff6eb8e523a",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775936v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775936v1?rss=1",
+      "title": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+      "content_text": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775936v1?rss=1",
+            "tier": 4
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7398064043209877,
+            "sourceQuality": 0,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:3da7babe288ba659f088faf18ddf02916524c93d0b9dcc12627e66f36b42fe39",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777347v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777347v1?rss=1",
+      "title": "GeoFusion: Fusing a sensor-level EEG, fNIRS and physiology graph with EEG foundation models to classify task conditions across held-out teams",
+      "content_text": "GeoFusion: Fusing a sensor-level EEG, fNIRS and physiology graph with EEG foundation models to classify task conditions across held-out teams",
+      "date_published": "2026-12-30T00:00:00.000Z",
       "tags": [
         "models"
       ],
@@ -987,10 +1275,10 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-            "publisher": "Amazon Web Services",
-            "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-            "tier": 1
+            "title": "GeoFusion: Fusing a sensor-level EEG, fNIRS and physiology graph with EEG foundation models to classify task conditions across held-out teams",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777347v1?rss=1",
+            "tier": 4
           }
         ],
         "editorial": {
@@ -1014,13 +1302,13 @@
           "signals": {
             "developerRelevance": 0.8,
             "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.3744692476851852,
-            "sourceQuality": 1,
-            "novelty": 0,
+            "recency": 0.7398064043209877,
+            "sourceQuality": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
             "penalties": {},
@@ -1030,14 +1318,14 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 2
+            "sourceCount": 1
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2026-12-28T16:30:45.000Z",
+          "originalPublishedAt": "2026-12-30T00:00:00.000Z",
           "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1090,7 +1378,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.7122778896604938,
+            "recency": 0.6402886574074074,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1109,7 +1397,79 @@
           "originalPublishedAt": "2026-12-29T16:50:05.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:29a94ad86f3e69249e3e55a072db3d1c18c0d19331cbbf619b397c7f816f62cd",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "content_text": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+      "date_published": "2026-12-28T18:05:17.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 1,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.32436273148148154,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-28T18:05:17.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1162,7 +1522,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.3534623032407408,
+            "recency": 0.2814730709876544,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1181,7 +1541,151 @@
           "originalPublishedAt": "2026-12-28T15:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:d5ef8bf3fe64e371d1f4f923fe443f575818652e546763f2a38853de9f717f0d",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.774063v1?rss=1",
+      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.774063v1?rss=1",
+      "title": "AnAct-Cell: an integrated framework fusing anatomy and activity for neural signal extraction across imaging modalities.",
+      "content_text": "Large-scale calcium-imaging datasets differ in imaging modality, labeling strategy, dimensionality, and signal structure, often requiring tailored workflows.",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "research"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "AnAct-Cell: an integrated framework fusing anatomy and activity for neural signal extraction across imaging modalities.",
+            "publisher": "biorxiv.org",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.774063v1?rss=1",
+            "tier": 4
+          }
+        ],
+        "editorial": {
+          "topic": "research",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.7398064043209877,
+            "sourceQuality": 0,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-30T00:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
+      }
+    },
+    {
+      "id": "urn:vission:news:b9d3fd04362da4be5d1409077ea817e1bcb314f182e615ee639fddef538b48f2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "external_url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "content_text": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "date_published": "2026-12-28T16:30:45.000Z",
+      "tags": [
+        "models"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+            "publisher": "Amazon Web Services",
+            "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+            "tier": 1
+          }
+        ],
+        "editorial": {
+          "topic": "models",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.8,
+            "technicalSignificance": 0.25,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.25,
+            "urgency": 0,
+            "recency": 0.3024800154320988,
+            "sourceQuality": 1,
+            "novelty": 0,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": true,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2026-12-28T16:30:45.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2026-12-28T19:04:25.794Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1234,7 +1738,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7943612229938272,
+            "recency": 0.7223719907407407,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1253,7 +1757,7 @@
           "originalPublishedAt": "2026-12-29T22:44:41.000Z",
           "modifiedAt": "2026-12-29T23:02:50.000Z",
           "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1311,7 +1815,7 @@
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7018419328703704,
+            "recency": 0.629852700617284,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1330,7 +1834,7 @@
           "originalPublishedAt": "2026-12-29T16:05:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1383,7 +1887,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.8001289699074075,
+            "recency": 0.728139737654321,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1402,7 +1906,7 @@
           "originalPublishedAt": "2026-12-29T23:09:36.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T23:41:27.540Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1455,7 +1959,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6972123032407407,
+            "recency": 0.6252230709876543,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1474,7 +1978,7 @@
           "originalPublishedAt": "2026-12-29T15:45:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1526,8 +2030,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
-            "urgency": 0.25832969675925926,
-            "recency": 0.43054949459876546,
+            "urgency": 0.21513615740740735,
+            "recency": 0.35856026234567895,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1546,156 +2050,7 @@
           "originalPublishedAt": "2026-12-28T20:33:01.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:410813efb31a7a331ce8237fdf7f20e76086e51841e92e9fceda077f858209b5",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "external_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "content_text": "PlayStation has been training AI on your personal data for months",
-      "date_published": "2026-12-29T13:57:14.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "PlayStation has been training AI on your personal data for months",
-            "publisher": "The Verge",
-            "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "personal data"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.6722663155864197,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T13:57:14.000Z",
-          "modifiedAt": "2026-12-29T14:14:03.000Z",
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:1889753e3736fcf5b7662a2eb37950296e4055aaa60e1facfc6d5c9bb5f298ab",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-      "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-      "content_text": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.8,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
@@ -1748,7 +2103,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.44304563657407403,
+            "recency": 0.37105640432098763,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1767,444 +2122,7 @@
           "originalPublishedAt": "2026-12-28T21:27:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:fd8b2f2030c872ce0cbd71268f91a0f4ffd59978a262df3c4112c86ffb13877d",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776747v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776747v1?rss=1",
-      "title": "Metabolically regulated synaptic plasticity in all synapses produces stability and E/I balance, and forms memories in neural networks",
-      "content_text": "Synaptic plasticity rules are usually fitted to spiking data or to network-level objectives.",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "policy"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Metabolically regulated synaptic plasticity in all synapses produces stability and E/I balance, and forms memories in neural networks",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776747v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "policy",
-          "eventType": "policy_development",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [
-            {
-              "signal": "topic context",
-              "evidence": "regulated"
-            }
-          ],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.35,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 0,
-            "novelty": 1,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T18:04:16.357Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:abf52307807800cb40290f9c6122472fd495e5aaf9ff293c08270c3a24879391",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "external_url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "content_text": "How Hinge is courting an AI-wary Gen Z",
-      "date_published": "2026-12-28T19:08:14.000Z",
-      "tags": [
-        "india"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "How Hinge is courting an AI-wary Gen Z",
-            "publisher": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "india",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": false,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4109237229938272,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-28T19:08:14.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T01:25:52.236Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:ef4968ba8ab74f5ffb79a97dfae507d8babe73024a8005ec78573ae411faa49f",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1?rss=1",
-      "title": "Inhibitory Priming Enables Visual Feature Preference in Neural Networks",
-      "content_text": "Inhibitory Priming Enables Visual Feature Preference in Neural Networks",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Inhibitory Priming Enables Visual Feature Preference in Neural Networks",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:dd4c23d2e16eb3639e27f67727a8ded8ca4af1226952a8cc8afd2346085928a7",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1",
-      "title": "Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval",
-      "content_text": "Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T22:59:25.669Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:87e7fd772d8dc1209f8894f8948db0b439e88c96ae9e44c154747213306c52c1",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1?rss=1",
-      "title": "Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation",
-      "content_text": "Rapid adaptation of cortical dynamics to changing environments is a hallmark of cognitive function, often thought to be accomplished through neuromodulation.",
-      "date_published": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.4784623032407408,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-29T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-29T14:25:50.492Z",
-          "contentVerifiedAt": "2026-12-30T11:20:50.048Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:a696edd28276d6cb91fad21d5e7233102da96e3207a0570129ca6818d7a5b962",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "external_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "content_text": "Dedicated cryptanalysis safeguards for Gemini",
-      "date_published": "2026-12-27T14:50:31.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Dedicated cryptanalysis safeguards for Gemini",
-            "publisher": "Google DeepMind",
-            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-            "tier": 1
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.25,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.25,
-            "urgency": 0,
-            "recency": 0.017933753858024648,
-            "sourceQuality": 1,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": true,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-27T14:50:31.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-27T16:39:44.036Z",
-          "contentVerifiedAt": "2026-12-30T13:32:57.869Z",
+          "contentVerifiedAt": "2026-12-30T18:43:57.277Z",
           "eventDate": null
         },
         "research": null,
