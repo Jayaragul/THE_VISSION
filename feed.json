@@ -7,7 +7,7 @@
   "language": "en",
   "_vission": {
     "schema_version": 1,
-    "updated_at": "2027-01-02T06:23:17.634Z",
+    "updated_at": "2027-01-02T12:55:25.809Z",
     "suggested_poll_interval_seconds": 1800,
     "documentation_url": "https://jayaragul.github.io/THE_VISSION/feeds.html",
     "schema_url": "https://jayaragul.github.io/THE_VISSION/schema/news-feed.schema.json"
@@ -59,7 +59,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.2,
             "urgency": 0,
-            "recency": 0.24460789351851853,
+            "recency": 0.1538356134259259,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -78,7 +78,7 @@
           "originalPublishedAt": "2026-12-31T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T23:09:49.334Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -131,7 +131,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.24460789351851853,
+            "recency": 0.1538356134259259,
             "sourceQuality": 1,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -150,7 +150,7 @@
           "originalPublishedAt": "2026-12-31T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T14:23:02.417Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -158,12 +158,12 @@
       }
     },
     {
-      "id": "urn:vission:news:16592bead81caffc35af72a9d88ee92c7908dbb3b7043d769bfb42e322be9719",
-      "url": "https://arxiv.org/abs/2612.49205",
-      "external_url": "https://arxiv.org/abs/2612.49205",
-      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
-      "content_text": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
-      "date_published": "2027-01-01T05:00:00.000Z",
+      "id": "urn:vission:news:10c4618fd25245adb8c54d99ae66071d79cff0333664e6e7a34be6df22289975",
+      "url": "https://arxiv.org/abs/2512.07921",
+      "external_url": "https://arxiv.org/abs/2512.07921",
+      "title": "DeepCode: Open Agentic Coding",
+      "content_text": "DeepCode: Open Agentic Coding",
+      "date_published": "2027-01-02T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -172,20 +172,20 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+            "title": "DeepCode: Open Agentic Coding",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.49205",
+            "url": "https://arxiv.org/abs/2512.07921",
             "tier": 1
           }
         ],
         "editorial": {
           "topic": "research",
-          "eventType": "research_contribution",
+          "eventType": "paper_revision",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -198,18 +198,20 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "technicalSignificance": 0.75,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
-            "substance": 0.5,
+            "substance": 0.75,
             "urgency": 0,
-            "recency": 0.6473856712962963,
+            "recency": 0.889946724537037,
             "sourceQuality": 1,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
+            "penalties": {
+              "paperRevision": 0.18
+            },
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -219,17 +221,17 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
+          "originalPublishedAt": null,
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T09:48:58.729Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.49205v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, language, and contact, supervised by per-group distributions of safe demonstrated interaction and recurring interaction prototypes, and used to directly guide a flow-matching action expert. We validate on two real-robot tasks: i) six damage-prone produce categories, each with its own grasp, and ii) appearance-identical cartons with disjoint safe grasp intervals, where the grasp can only be resolved through contact. PiVLA reaches the highest safe success on both tasks against force-agnostic and equal-input force-aware baselines, delivers more cartons of unseen intermediate loads than every baseline, and its readout separates the hidden loads once the object is lifted. Ablations support the combined contribution of physical supervision and direct action guidance to load-adaptive manipulation. Code will be released upon acceptance.",
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2027-01-02T05:00:00.000Z",
+          "abstract": "arXiv:2512.07921v2 Announce Type: replace-cross Abstract: Recent advances in large language models (LLMs) have given rise to powerful coding agents, making it possible for code assistants to evolve into code engineers. However, existing methods still face significant challenges in achieving high-fidelity document-to-codebase synthesis, such as scientific papers to code, primarily due to a fundamental conflict between information overload and the context bottlenecks of LLMs. In this work, we introduce DeepCode, a fully autonomous framework that fundamentally addresses this challenge through principled information-flow management. By treating repository synthesis as a channel optimization problem, DeepCode seamlessly orchestrates four information operations to maximize task-relevant signals under finite context budgets: source compression via blueprint distillation, structured indexing using stateful code memory, conditional knowledge injection via retrieval-augmented generation, and closed-loop error correction. Extensive evaluations on the PaperBench benchmark demonstrate that DeepCode achieves state-of-the-art performance, decisively outperforming leading commercial agents such as Cursor and Claude Code and exceeding the human Best@3 score on the three-paper subset of PaperBench Code-Dev. By systematically transforming paper specifications into production-grade implementations comparable to human expert quality, this work establishes new foundations for autonomous scientific reproduction that can accelerate research evaluation and discovery.",
           "institution": null,
           "problem": null,
           "method": null,
@@ -238,17 +240,17 @@
           "limitations": null
         },
         "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
+        "research_announcement_type": "replace-cross",
+        "date_kind": "paper_update"
       }
     },
     {
-      "id": "urn:vission:news:57e6f2c60ba73d2a00a18f35c97ce01e672816b0582c65ee66c5b592ef49092b",
-      "url": "https://arxiv.org/abs/2612.49497",
-      "external_url": "https://arxiv.org/abs/2612.49497",
-      "title": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
-      "content_text": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
-      "date_published": "2027-01-01T05:00:00.000Z",
+      "id": "urn:vission:news:3d8b3272f9d31ddfe59e3596f988e4d1459a0526da7b298e3f1ea1ae801b0ca8",
+      "url": "https://arxiv.org/abs/2504.02495",
+      "external_url": "https://arxiv.org/abs/2504.02495",
+      "title": "Inference-Time Scaling for Generalist Reward Modeling",
+      "content_text": "arXiv:2504.02495v4 Announce Type: replace-cross Abstract: Reinforcement learning (RL) has been widely adopted in post-training for large language models (LLMs) at scale.",
+      "date_published": "2027-01-02T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -257,20 +259,20 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
+            "title": "Inference-Time Scaling for Generalist Reward Modeling",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.49497",
+            "url": "https://arxiv.org/abs/2504.02495",
             "tier": 1
           }
         ],
         "editorial": {
           "topic": "research",
-          "eventType": "research_contribution",
+          "eventType": "paper_revision",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -283,18 +285,20 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6473856712962963,
+            "recency": 0.889946724537037,
             "sourceQuality": 1,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
+            "penalties": {
+              "paperRevision": 0.18
+            },
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -304,17 +308,17 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
+          "originalPublishedAt": null,
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T09:48:58.729Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.49497v1 Announce Type: new Abstract: Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.",
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2027-01-02T05:00:00.000Z",
+          "abstract": "arXiv:2504.02495v4 Announce Type: replace-cross Abstract: Reinforcement learning (RL) has been widely adopted in post-training for large language models (LLMs) at scale. Recently, the incentivization of reasoning capabilities in LLMs from RL indicates that $\\textit{proper learning methods could enable effective inference-time scalability}$. A key challenge of RL is to obtain accurate reward signals for LLMs in various domains beyond verifiable questions or artificial rules. In this work, we investigate how to improve reward modeling (RM) with more inference compute for general queries, i.e. the $\\textbf{inference-time scalability of generalist RM}$, and further, how to improve the effectiveness of performance-compute scaling with proper learning methods. For the RM approach, we adopt pointwise generative reward modeling (GRM) to enable flexibility for different input types and potential for inference-time scaling. For the learning method, we propose Self-Principled Critique Tuning (SPCT) to foster scalable reward generation behaviors in GRMs through online RL, to generate principles adaptively and critiques accurately, resulting in $\\textbf{DeepSeek-GRM}$ models. Furthermore, for effective inference-time scaling, we use parallel sampling to expand compute usage, and introduce a meta RM to guide voting process for better scaling performance. Empirically, we show that SPCT significantly improves the quality and scalability of GRMs, outperforming existing methods and models in various RM benchmarks without severe biases, and could achieve better performance compared to training-time scaling. DeepSeek-GRM still meets challenges in some tasks, which we believe can be addressed by future efforts in generalist reward systems. The models are released at Hugging Face and ModelScope.",
           "institution": null,
           "problem": null,
           "method": null,
@@ -323,17 +327,17 @@
           "limitations": null
         },
         "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
+        "research_announcement_type": "replace-cross",
+        "date_kind": "paper_update"
       }
     },
     {
-      "id": "urn:vission:news:110a9c89ce2058bd305c8152cfd448fd9dc4b16e97900f7a086e073a8dd06a30",
-      "url": "https://arxiv.org/abs/2612.49260",
-      "external_url": "https://arxiv.org/abs/2612.49260",
-      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
-      "content_text": "arXiv:2612.49260v1 Announce Type: new Abstract: Language-model agents usually perform tool calls sequentially.",
-      "date_published": "2027-01-01T05:00:00.000Z",
+      "id": "urn:vission:news:4370122a00a6094404d3fbbd18b36c184e6b530b2aec1decc2f7095bc5343545",
+      "url": "https://arxiv.org/abs/2509.23614",
+      "external_url": "https://arxiv.org/abs/2509.23614",
+      "title": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
+      "content_text": "arXiv:2509.23614v2 Announce Type: replace Abstract: An agent asked to schedule a monthly transfer may instead propose an immediate payment of the correct amount.",
+      "date_published": "2027-01-02T05:00:00.000Z",
       "tags": [
         "research"
       ],
@@ -342,20 +346,20 @@
         "kind": "publisher_headline",
         "sources": [
           {
-            "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+            "title": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
             "publisher": "arXiv",
-            "url": "https://arxiv.org/abs/2612.49260",
+            "url": "https://arxiv.org/abs/2509.23614",
             "tier": 1
           }
         ],
         "editorial": {
           "topic": "research",
-          "eventType": "research_contribution",
+          "eventType": "paper_revision",
           "eligible": true,
           "leadEligible": true,
           "reason": "eligible attributed event",
           "evidence": [],
-          "technicalPriority": true
+          "technicalPriority": false
         },
         "ranking": {
           "weights": {
@@ -368,18 +372,20 @@
           },
           "signals": {
             "developerRelevance": 1,
-            "technicalSignificance": 1,
+            "technicalSignificance": 0.5,
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.6473856712962963,
+            "recency": 0.889946724537037,
             "sourceQuality": 1,
-            "novelty": 0,
+            "novelty": 1,
             "publisherDiversity": 1,
             "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0.06
+            "penalties": {
+              "paperRevision": 0.18
+            },
+            "categoryBoost": 0
           },
           "grouping": {
             "method": "canonical URL, stable paper ID or title overlap within time window",
@@ -389,17 +395,17 @@
           }
         },
         "timestamps": {
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
+          "originalPublishedAt": null,
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T09:48:58.729Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": {
-          "status": "preprint",
-          "originalPublishedAt": "2027-01-01T05:00:00.000Z",
-          "latestRevisionAt": null,
-          "abstract": "arXiv:2612.49260v1 Announce Type: new Abstract: Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministic validator checks each plan before any tool runs, and deterministic code executes it. We ask whether this plan layer makes small open-weight models viable tool operators, and whether their remaining shortfalls, malformed plans and tasks too hard for them to plan, can be repaired. On a simulated industrial fermentation, the answer is yes for Qwen2.5-14B on everyday operating and monitoring tasks, and no for Qwen2.5-7B. For three Claude models, state-machine plans cut model calls by 39--45\\% with no loss in task completion. Served on a single GPU, with four repair rules applied in code, the 14B model completed every run of five everyday operating tasks. On six monitoring tasks, it significantly outperformed its own stepwise operation, completing 28 of 30 runs with state-machine plans and 16 of 30 with stepwise tool calls ($p = 0.0009$). Stepwise, the 14B model failed mostly by misjudging a comparison, which a state-machine plan leaves to deterministic code. The 7B model completed fewer tasks with plans than without, mostly because its plans were valid but wrong. On five scenarios built to test the limits of the plan language, the 14B model solved none on its own. Executing plans written once by Claude Opus 4.8, it solved 11 of 15 runs (9 with our first prompt), at less than a sixth of the runtime cost of Opus per solved run. Finally, we outline a workflow for regulated manufacturing in which a model drafts the procedure, code tests it, and people sign it.",
+          "status": "updated-preprint",
+          "originalPublishedAt": null,
+          "latestRevisionAt": "2027-01-02T05:00:00.000Z",
+          "abstract": "arXiv:2509.23614v2 Announce Type: replace Abstract: An agent asked to schedule a monthly transfer may instead propose an immediate payment of the correct amount. We present PSG-Agent, a guard for tool-using agents. Its Input Guard decides whether to admit each request using the user profile and conversation history, and Plan Authorization (PA) checks whether each proposed write falls within an approved plan. We introduce a benchmark of 2,900 synthetic cases, each pairing a request, profile and conversation history with an admission decision. On 400 cases, supplying the profile raised the Input Guard's refusal F1 from 0.484 to 0.836. In paired runs of 156 admitted requests with fixed profiles and compiled contracts, blinded model judges flagged unauthorized writes on 17 requests with PA off and 8 with PA on. Among 132 admitted requests labeled Allow, strict completion changed by -1.5 percentage points (95% CI -7.7 to +4.6). With PA on, no out-of-plan write was dispatched under GPT-4o or either of two Qwen models.",
           "institution": null,
           "problem": null,
           "method": null,
@@ -408,8 +414,80 @@
           "limitations": null
         },
         "independently_fact_checked": false,
-        "research_announcement_type": "new",
-        "date_kind": "paper_announcement"
+        "research_announcement_type": "replace",
+        "date_kind": "paper_update"
+      }
+    },
+    {
+      "id": "urn:vission:news:5e4709eedc75f708ad34e14c123848833b205f06688aae1f8cdf6ba5291c746a",
+      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "external_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "content_text": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached.",
+      "date_published": "2027-01-02T10:00:00.000Z",
+      "tags": [
+        "agents"
+      ],
+      "_vission": {
+        "schema_version": 1,
+        "kind": "publisher_headline",
+        "sources": [
+          {
+            "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+            "publisher": "WIRED",
+            "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+            "tier": 2
+          }
+        ],
+        "editorial": {
+          "topic": "agents",
+          "eventType": "report",
+          "eligible": true,
+          "leadEligible": true,
+          "reason": "eligible attributed event",
+          "evidence": [],
+          "technicalPriority": false
+        },
+        "ranking": {
+          "weights": {
+            "developerRelevance": 0.25,
+            "technicalSignificance": 0.25,
+            "recency": 0.2,
+            "sourceQuality": 0.15,
+            "novelty": 0.1,
+            "communityInterest": 0.05
+          },
+          "signals": {
+            "developerRelevance": 0.4,
+            "technicalSignificance": 0.5,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
+            "substance": 0.5,
+            "urgency": 0,
+            "recency": 0.9593911689814815,
+            "sourceQuality": 0.6666666666666667,
+            "novelty": 1,
+            "publisherDiversity": 1,
+            "uncorroboratedFirstParty": false,
+            "penalties": {},
+            "categoryBoost": 0
+          },
+          "grouping": {
+            "method": "canonical URL, stable paper ID or title overlap within time window",
+            "similarity": 0.32,
+            "windowHours": 60,
+            "sourceCount": 1
+          }
+        },
+        "timestamps": {
+          "originalPublishedAt": "2027-01-02T10:00:00.000Z",
+          "modifiedAt": null,
+          "firstDiscoveredAt": "2027-01-02T12:55:21.691Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
+          "eventDate": null
+        },
+        "research": null,
+        "independently_fact_checked": false
       }
     },
     {
@@ -463,7 +541,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9946696219135802,
+            "recency": 0.9038973418209877,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -482,7 +560,7 @@
           "originalPublishedAt": "2027-01-02T06:00:16.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-02T06:23:13.195Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -535,7 +613,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.9391256404320988,
+            "recency": 0.8483533603395061,
             "sourceQuality": 0.6666666666666667,
             "novelty": 1,
             "publisherDiversity": 1,
@@ -554,7 +632,7 @@
           "originalPublishedAt": "2027-01-02T02:00:19.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-02T04:34:25.125Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -607,7 +685,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.75,
             "urgency": 0,
-            "recency": 0.24460789351851853,
+            "recency": 0.1538356134259259,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -626,79 +704,7 @@
           "originalPublishedAt": "2026-12-31T00:00:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-31T21:24:56.909Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:0a3a88c5d2b6cda9f03235d1d1013a6a2095089cbaea1862707d6228645f4e90",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
-      "external_url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
-      "title": "US AI models are pulling ahead, but Beijing still has an edge",
-      "content_text": "Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests.",
-      "date_published": "2027-01-01T12:30:06.000Z",
-      "tags": [
-        "models"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "US AI models are pulling ahead, but Beijing still has an edge",
-            "publisher": "South China Morning Post",
-            "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "models",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.8,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.7515754861111111,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2027-01-01T12:30:06.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2027-01-01T14:23:02.417Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -750,8 +756,8 @@
             "communityInterest": 0.6666666666666666,
             "corroboration": 0.6666666666666666,
             "substance": 0.5,
-            "urgency": 0.3963017731481481,
-            "recency": 0.6605029552469135,
+            "urgency": 0.34183840509259256,
+            "recency": 0.569730675154321,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -770,7 +776,7 @@
           "originalPublishedAt": "2026-12-30T20:33:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-31T23:03:26.883Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -822,8 +828,8 @@
             "communityInterest": 0.3333333333333333,
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
-            "urgency": 0.14263973611111114,
-            "recency": 0.23773289351851856,
+            "urgency": 0.08817636805555555,
+            "recency": 0.14696061342592592,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -842,7 +848,7 @@
           "originalPublishedAt": "2026-12-30T23:30:18.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-31T00:07:50.944Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -895,7 +901,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.25,
             "urgency": 0,
-            "recency": 0.1812707021604938,
+            "recency": 0.09049842206790126,
             "sourceQuality": 1,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -914,7 +920,7 @@
           "originalPublishedAt": "2026-12-30T19:26:23.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T23:11:58.274Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -972,7 +978,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.7448355169753087,
+            "recency": 0.6540632368827161,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -991,7 +997,7 @@
           "originalPublishedAt": "2027-01-01T12:00:59.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2027-01-01T14:23:02.417Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -1040,11 +1046,11 @@
           "signals": {
             "developerRelevance": 0.35,
             "technicalSignificance": 0.5,
-            "communityInterest": 0.6666666666666666,
-            "corroboration": 0.6666666666666666,
+            "communityInterest": 0.3333333333333333,
+            "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.501552337962963,
+            "recency": 0.4107800578703703,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1056,14 +1062,14 @@
             "method": "canonical URL, stable paper ID or title overlap within time window",
             "similarity": 0.32,
             "windowHours": 60,
-            "sourceCount": 2
+            "sourceCount": 1
           }
         },
         "timestamps": {
           "originalPublishedAt": "2026-12-31T18:30:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-31T21:24:56.909Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
@@ -1116,7 +1122,7 @@
             "corroboration": 0.3333333333333333,
             "substance": 0.5,
             "urgency": 0,
-            "recency": 0.1258578935185185,
+            "recency": 0.035085613425925866,
             "sourceQuality": 0.6666666666666667,
             "novelty": 0,
             "publisherDiversity": 1,
@@ -1135,223 +1141,7 @@
           "originalPublishedAt": "2026-12-30T15:27:00.000Z",
           "modifiedAt": null,
           "firstDiscoveredAt": "2026-12-30T18:43:57.277Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:9d115d4bddf3915466e28225e69eab134de60eb2f34d5205ef5a1161b35ccc88",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "external_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "title": "Job titles of the future: Neural implant trainer",
-      "content_text": "Job titles of the future: Neural implant trainer",
-      "date_published": "2026-12-30T10:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Job titles of the future: Neural implant trainer",
-            "publisher": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-            "tier": 2
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.050163449074073996,
-            "sourceQuality": 0.6666666666666667,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-30T10:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-30T11:20:50.048Z",
-          "contentVerifiedAt": "2027-01-02T06:23:13.195Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:538fd4c9a832d5b813a72f8f3fc3b2e3bace75a3ae2e3d2a9983fd185dea9cff",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777379v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777379v1?rss=1",
-      "title": "Behavioral and Neural Mechanisms of Essential Oil-Mediated Spatial Repellency in Anopheles Mosquitoes",
-      "content_text": "Because indoor residual spraying and insecticide-treated nets both depend on insecticides that kill mosquitoes on contact, this resistance directly threatens their effectiveness.",
-      "date_published": "2026-12-31T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Behavioral and Neural Mechanisms of Essential Oil-Mediated Spatial Repellency in Anopheles Mosquitoes",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777379v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.24460789351851853,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-31T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-31T13:47:53.699Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
-          "eventDate": null
-        },
-        "research": null,
-        "independently_fact_checked": false
-      }
-    },
-    {
-      "id": "urn:vission:news:814b663d9f26dd2bf4172aaeff6c2c540c24de239bd681ab5918ff9aea4fd5d6",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775115v1?rss=1",
-      "external_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775115v1?rss=1",
-      "title": "Seeing social interaction differently: Attachment avoidance and idiosyncratic neural representations during naturalistic viewing",
-      "content_text": "Attachment avoidance, a tendency to avoid intimacy and dependence on others, predicts poorer relationship functioning and lower well-being.",
-      "date_published": "2026-12-31T00:00:00.000Z",
-      "tags": [
-        "research"
-      ],
-      "_vission": {
-        "schema_version": 1,
-        "kind": "publisher_headline",
-        "sources": [
-          {
-            "title": "Seeing social interaction differently: Attachment avoidance and idiosyncratic neural representations during naturalistic viewing",
-            "publisher": "biorxiv.org",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775115v1?rss=1",
-            "tier": 4
-          }
-        ],
-        "editorial": {
-          "topic": "research",
-          "eventType": "report",
-          "eligible": true,
-          "leadEligible": true,
-          "reason": "eligible attributed event",
-          "evidence": [],
-          "technicalPriority": false
-        },
-        "ranking": {
-          "weights": {
-            "developerRelevance": 0.25,
-            "technicalSignificance": 0.25,
-            "recency": 0.2,
-            "sourceQuality": 0.15,
-            "novelty": 0.1,
-            "communityInterest": 0.05
-          },
-          "signals": {
-            "developerRelevance": 0.4,
-            "technicalSignificance": 0.5,
-            "communityInterest": 0.3333333333333333,
-            "corroboration": 0.3333333333333333,
-            "substance": 0.5,
-            "urgency": 0,
-            "recency": 0.24460789351851853,
-            "sourceQuality": 0,
-            "novelty": 0,
-            "publisherDiversity": 1,
-            "uncorroboratedFirstParty": false,
-            "penalties": {},
-            "categoryBoost": 0
-          },
-          "grouping": {
-            "method": "canonical URL, stable paper ID or title overlap within time window",
-            "similarity": 0.32,
-            "windowHours": 60,
-            "sourceCount": 1
-          }
-        },
-        "timestamps": {
-          "originalPublishedAt": "2026-12-31T00:00:00.000Z",
-          "modifiedAt": null,
-          "firstDiscoveredAt": "2026-12-31T13:47:53.699Z",
-          "contentVerifiedAt": "2027-01-02T04:34:25.125Z",
+          "contentVerifiedAt": "2027-01-02T12:55:21.691Z",
           "eventDate": null
         },
         "research": null,
